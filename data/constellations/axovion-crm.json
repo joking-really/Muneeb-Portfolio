@@ -1,0 +1,8158 @@
+{
+  "slug": "axovion-crm",
+  "name": "Axovion CRM & AI Agent Orchestrator",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "In Development",
+  "graphSource": "CRM.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 1213,
+    "links": 2092,
+    "communities": 86,
+    "files": 131
+  },
+  "counts": {
+    "dirs": 28,
+    "files": 131,
+    "symbols": 120,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "axovion-crm-repo",
+      "kind": "repo",
+      "label": "Axovion CRM & AI Agent Orchestrator",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "package.json",
+      "nodeCount": 1213,
+      "dirCount": 28,
+      "fileCount": 131,
+      "linkCount": 2092
+    },
+    {
+      "id": "axovion-crm-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.011,
+      "orbitAngle": 1.466,
+      "orbitTilt": 0.534,
+      "orbitSpeed": 0.054,
+      "x": 0.419,
+      "y": 3.433,
+      "z": 2.031,
+      "weight": 0.835,
+      "file": "package.json",
+      "fileCount": 16,
+      "nodeCount": 342
+    },
+    {
+      "id": "axovion-crm-dir-1",
+      "kind": "dir",
+      "label": "extracted_frames",
+      "dir": "extracted_frames",
+      "parentIdx": 0,
+      "orbitRadius": 4.256,
+      "orbitAngle": 3.866,
+      "orbitTilt": -0.372,
+      "orbitSpeed": -0.055,
+      "x": -3.188,
+      "y": -2.628,
+      "z": 1.024,
+      "weight": 0.84,
+      "file": "extracted_frames/frame_005.jpg",
+      "fileCount": 27,
+      "nodeCount": 349
+    },
+    {
+      "id": "axovion-crm-dir-2",
+      "kind": "dir",
+      "label": "src/chat",
+      "dir": "src/chat",
+      "parentIdx": 0,
+      "orbitRadius": 4.79,
+      "orbitAngle": 6.266,
+      "orbitTilt": 0.787,
+      "orbitSpeed": 0.048,
+      "x": 4.79,
+      "y": -0.058,
+      "z": -0.058,
+      "weight": 0.686,
+      "file": "src/chat/chat.service.ts",
+      "fileCount": 5,
+      "nodeCount": 29
+    },
+    {
+      "id": "axovion-crm-dir-3",
+      "kind": "dir",
+      "label": "src/tenant",
+      "dir": "src/tenant",
+      "parentIdx": 0,
+      "orbitRadius": 5.019,
+      "orbitAngle": 2.383,
+      "orbitTilt": -0.626,
+      "orbitSpeed": -0.046,
+      "x": -3.642,
+      "y": 2.798,
+      "z": -2.024,
+      "weight": 0.691,
+      "file": "src/tenant/tenant-connection.service.ts",
+      "fileCount": 5,
+      "nodeCount": 32
+    },
+    {
+      "id": "axovion-crm-dir-4",
+      "kind": "dir",
+      "label": "frontend/src/components",
+      "dir": "frontend/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 5.229,
+      "orbitAngle": 4.783,
+      "orbitTilt": 0.51,
+      "orbitSpeed": 0.064,
+      "x": 0.368,
+      "y": -4.553,
+      "z": -2.545,
+      "weight": 0.681,
+      "file": "frontend/src/components/AgentBuilderView.tsx",
+      "fileCount": 7,
+      "nodeCount": 22
+    },
+    {
+      "id": "axovion-crm-dir-5",
+      "kind": "dir",
+      "label": "frontend/src/hooks",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 0,
+      "orbitRadius": 5.406,
+      "orbitAngle": 0.9,
+      "orbitTilt": -0.761,
+      "orbitSpeed": -0.054,
+      "x": 3.362,
+      "y": 3.064,
+      "z": -2.92,
+      "weight": 0.677,
+      "file": "frontend/src/hooks/useAgents.ts",
+      "fileCount": 5,
+      "nodeCount": 24
+    },
+    {
+      "id": "axovion-crm-dir-6",
+      "kind": "dir",
+      "label": "frontend",
+      "dir": "frontend",
+      "parentIdx": 0,
+      "orbitRadius": 5.523,
+      "orbitAngle": 3.299,
+      "orbitTilt": 0.771,
+      "orbitSpeed": 0.034,
+      "x": -5.455,
+      "y": -0.623,
+      "z": -0.606,
+      "weight": 0.747,
+      "file": "frontend/package.json",
+      "fileCount": 8,
+      "nodeCount": 83
+    },
+    {
+      "id": "axovion-crm-dir-7",
+      "kind": "dir",
+      "label": "src/auth",
+      "dir": "src/auth",
+      "parentIdx": 0,
+      "orbitRadius": 5.842,
+      "orbitAngle": 5.699,
+      "orbitTilt": -0.271,
+      "orbitSpeed": -0.049,
+      "x": 4.874,
+      "y": -3.102,
+      "z": 0.861,
+      "weight": 0.657,
+      "file": "src/auth/roles.decorator.ts",
+      "fileCount": 5,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-dir-8",
+      "kind": "dir",
+      "label": "src/billing",
+      "dir": "src/billing",
+      "parentIdx": 0,
+      "orbitRadius": 5.98,
+      "orbitAngle": 1.816,
+      "orbitTilt": 0.303,
+      "orbitSpeed": 0.032,
+      "x": -1.453,
+      "y": 5.536,
+      "z": 1.732,
+      "weight": 0.677,
+      "file": "src/billing/billing.service.ts",
+      "fileCount": 4,
+      "nodeCount": 26
+    },
+    {
+      "id": "axovion-crm-dir-9",
+      "kind": "dir",
+      "label": "src",
+      "dir": "src",
+      "parentIdx": 0,
+      "orbitRadius": 6.279,
+      "orbitAngle": 4.216,
+      "orbitTilt": -0.567,
+      "orbitSpeed": -0.053,
+      "x": -2.989,
+      "y": -4.657,
+      "z": 2.966,
+      "weight": 0.657,
+      "file": "src/app.module.ts",
+      "fileCount": 5,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-dir-10",
+      "kind": "dir",
+      "label": "src/tenant/schemas",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 0,
+      "orbitRadius": 6.625,
+      "orbitAngle": 0.333,
+      "orbitTilt": 0.542,
+      "orbitSpeed": 0.054,
+      "x": 6.261,
+      "y": 1.855,
+      "z": 1.117,
+      "weight": 0.667,
+      "file": "src/tenant/schemas/tenant.schema.ts",
+      "fileCount": 5,
+      "nodeCount": 19
+    },
+    {
+      "id": "axovion-crm-dir-11",
+      "kind": "dir",
+      "label": "src/chat/schemas",
+      "dir": "src/chat/schemas",
+      "parentIdx": 0,
+      "orbitRadius": 6.549,
+      "orbitAngle": 2.733,
+      "orbitTilt": -0.48,
+      "orbitSpeed": -0.044,
+      "x": -6.01,
+      "y": 2.308,
+      "z": -1.202,
+      "weight": 0.649,
+      "file": "src/chat/schemas/conversation.schema.ts",
+      "fileCount": 4,
+      "nodeCount": 14
+    },
+    {
+      "id": "axovion-crm-dir-12",
+      "kind": "dir",
+      "label": "src/voice",
+      "dir": "src/voice",
+      "parentIdx": 0,
+      "orbitRadius": 6.942,
+      "orbitAngle": 5.133,
+      "orbitTilt": 0.31,
+      "orbitSpeed": 0.051,
+      "x": 2.834,
+      "y": -6.036,
+      "z": -1.931,
+      "weight": 0.64,
+      "file": "src/voice/voice.gateway.ts",
+      "fileCount": 3,
+      "nodeCount": 13
+    },
+    {
+      "id": "axovion-crm-dir-13",
+      "kind": "dir",
+      "label": "src/broadcast",
+      "dir": "src/broadcast",
+      "parentIdx": 0,
+      "orbitRadius": 6.774,
+      "orbitAngle": 1.25,
+      "orbitTilt": -0.436,
+      "orbitSpeed": -0.048,
+      "x": 2.138,
+      "y": 5.827,
+      "z": -2.713,
+      "weight": 0.629,
+      "file": "src/broadcast/broadcast.service.ts",
+      "fileCount": 3,
+      "nodeCount": 10
+    },
+    {
+      "id": "axovion-crm-dir-14",
+      "kind": "dir",
+      "label": "src/email",
+      "dir": "src/email",
+      "parentIdx": 0,
+      "orbitRadius": 7.165,
+      "orbitAngle": 3.65,
+      "orbitTilt": 0.259,
+      "orbitSpeed": 0.053,
+      "x": -6.26,
+      "y": -3.37,
+      "z": -0.892,
+      "weight": 0.64,
+      "file": "src/email/email.service.ts",
+      "fileCount": 3,
+      "nodeCount": 13
+    },
+    {
+      "id": "axovion-crm-dir-15",
+      "kind": "dir",
+      "label": "src/handoff",
+      "dir": "src/handoff",
+      "parentIdx": 0,
+      "orbitRadius": 7.47,
+      "orbitAngle": 6.05,
+      "orbitTilt": -0.448,
+      "orbitSpeed": -0.054,
+      "x": 7.267,
+      "y": -1.558,
+      "z": 0.75,
+      "weight": 0.643,
+      "file": "src/handoff/handoff.controller.ts",
+      "fileCount": 3,
+      "nodeCount": 14
+    },
+    {
+      "id": "axovion-crm-dir-16",
+      "kind": "dir",
+      "label": "frontend/public",
+      "dir": "frontend/public",
+      "parentIdx": 0,
+      "orbitRadius": 7.609,
+      "orbitAngle": 2.166,
+      "orbitTilt": 0.358,
+      "orbitSpeed": 0.033,
+      "x": -4.269,
+      "y": 5.9,
+      "z": 2.208,
+      "weight": 0.66,
+      "file": "frontend/public/globe.svg",
+      "fileCount": 5,
+      "nodeCount": 16
+    },
+    {
+      "id": "axovion-crm-dir-17",
+      "kind": "dir",
+      "label": "frontend/src/store",
+      "dir": "frontend/src/store",
+      "parentIdx": 0,
+      "orbitRadius": 7.495,
+      "orbitAngle": 4.566,
+      "orbitTilt": -0.484,
+      "orbitSpeed": -0.03,
+      "x": -1.091,
+      "y": -6.563,
+      "z": 3.451,
+      "weight": 0.559,
+      "file": "frontend/src/store/useStore.ts",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-dir-18",
+      "kind": "dir",
+      "label": "src/billing/schemas",
+      "dir": "src/billing/schemas",
+      "parentIdx": 0,
+      "orbitRadius": 8.028,
+      "orbitAngle": 0.683,
+      "orbitTilt": 0.542,
+      "orbitSpeed": 0.056,
+      "x": 6.226,
+      "y": 4.342,
+      "z": 2.612,
+      "weight": 0.625,
+      "file": "src/billing/schemas/usage-event.schema.ts",
+      "fileCount": 3,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-dir-19",
+      "kind": "dir",
+      "label": "src/queue",
+      "dir": "src/queue",
+      "parentIdx": 0,
+      "orbitRadius": 7.828,
+      "orbitAngle": 3.083,
+      "orbitTilt": -0.735,
+      "orbitSpeed": -0.047,
+      "x": -7.815,
+      "y": 0.34,
+      "z": -0.307,
+      "weight": 0.625,
+      "file": "src/queue/queue.module.ts",
+      "fileCount": 3,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-dir-20",
+      "kind": "dir",
+      "label": "src/chat/providers",
+      "dir": "src/chat/providers",
+      "parentIdx": 0,
+      "orbitRadius": 8.656,
+      "orbitAngle": 5.483,
+      "orbitTilt": 0.647,
+      "orbitSpeed": 0.037,
+      "x": 6.03,
+      "y": -4.957,
+      "z": -3.742,
+      "weight": 0.652,
+      "file": "src/chat/providers/vector.service.ts",
+      "fileCount": 2,
+      "nodeCount": 19
+    },
+    {
+      "id": "axovion-crm-dir-21",
+      "kind": "dir",
+      "label": "frontend/src/app",
+      "dir": "frontend/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 8.252,
+      "orbitAngle": 1.6,
+      "orbitTilt": -0.241,
+      "orbitSpeed": -0.03,
+      "x": -0.239,
+      "y": 8.01,
+      "z": -1.971,
+      "weight": 0.593,
+      "file": "frontend/src/app/page.tsx",
+      "fileCount": 2,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-dir-22",
+      "kind": "dir",
+      "label": "frontend/src/types",
+      "dir": "frontend/src/types",
+      "parentIdx": 0,
+      "orbitRadius": 8.999,
+      "orbitAngle": 4,
+      "orbitTilt": 0.722,
+      "orbitSpeed": 0.037,
+      "x": -5.884,
+      "y": -5.112,
+      "z": -4.498,
+      "weight": 0.625,
+      "file": "frontend/src/types/index.ts",
+      "fileCount": 1,
+      "nodeCount": 13
+    },
+    {
+      "id": "axovion-crm-dir-23",
+      "kind": "dir",
+      "label": "src/whatsapp",
+      "dir": "src/whatsapp",
+      "parentIdx": 0,
+      "orbitRadius": 9.195,
+      "orbitAngle": 0.117,
+      "orbitTilt": -0.48,
+      "orbitSpeed": -0.028,
+      "x": 9.132,
+      "y": 0.948,
+      "z": -0.494,
+      "weight": 0.611,
+      "file": "src/whatsapp/whatsapp.controller.ts",
+      "fileCount": 2,
+      "nodeCount": 8
+    },
+    {
+      "id": "axovion-crm-dir-24",
+      "kind": "dir",
+      "label": "frontend/src/lib",
+      "dir": "frontend/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 9.343,
+      "orbitAngle": 2.517,
+      "orbitTilt": 0.614,
+      "orbitSpeed": 0.038,
+      "x": -7.576,
+      "y": 4.47,
+      "z": 3.148,
+      "weight": 0.547,
+      "file": "frontend/src/lib/api.ts",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-dir-25",
+      "kind": "dir",
+      "label": "src/common",
+      "dir": "src/common",
+      "parentIdx": 0,
+      "orbitRadius": 9.489,
+      "orbitAngle": 4.916,
+      "orbitTilt": -0.291,
+      "orbitSpeed": -0.034,
+      "x": 1.923,
+      "y": -8.901,
+      "z": 2.667,
+      "weight": 0.57,
+      "file": "src/common/rate-limit.guard.ts",
+      "fileCount": 1,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-dir-26",
+      "kind": "dir",
+      "label": "src/broadcast/schemas",
+      "dir": "src/broadcast/schemas",
+      "parentIdx": 0,
+      "orbitRadius": 9.296,
+      "orbitAngle": 1.033,
+      "orbitTilt": 0.477,
+      "orbitSpeed": 0.046,
+      "x": 4.76,
+      "y": 7.095,
+      "z": 3.663,
+      "weight": 0.559,
+      "file": "src/broadcast/schemas/broadcast.schema.ts",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-dir-27",
+      "kind": "dir",
+      "label": "test",
+      "dir": "test",
+      "parentIdx": 0,
+      "orbitRadius": 10.03,
+      "orbitAngle": 3.433,
+      "orbitTilt": -0.449,
+      "orbitSpeed": -0.052,
+      "x": -9.606,
+      "y": -2.598,
+      "z": 1.251,
+      "weight": 0.532,
+      "file": "test/app.e2e-spec.ts",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-file-0",
+      "kind": "file",
+      "label": "Store / UseStore",
+      "dir": "frontend/src/store",
+      "parentIdx": 18,
+      "file": "frontend/src/store/useStore.ts",
+      "symbols": [
+        "ISystemState"
+      ],
+      "orbitRadius": 5.11,
+      "orbitSpeed": 0.122,
+      "x": -0.262,
+      "y": -2.579,
+      "z": 0.359,
+      "weight": 0.443,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-1",
+      "kind": "file",
+      "label": "Tenant / Tenant Connection.service",
+      "dir": "src/tenant",
+      "parentIdx": 4,
+      "file": "src/tenant/tenant-connection.service.ts",
+      "symbols": [
+        "TenantConnectionService",
+        "Tenant-connection.service.getTenantModel()"
+      ],
+      "orbitRadius": 3.686,
+      "orbitSpeed": -0.11,
+      "x": -0.19,
+      "y": 1.898,
+      "z": -1.096,
+      "weight": 0.441,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-2",
+      "kind": "file",
+      "label": "Chat / Chat.service",
+      "dir": "src/chat",
+      "parentIdx": 3,
+      "file": "src/chat/chat.service.ts",
+      "symbols": [
+        "ChatService",
+        "Chat.service.handleChatInput()"
+      ],
+      "orbitRadius": 2.245,
+      "orbitSpeed": 0.146,
+      "x": 2.8,
+      "y": 0.793,
+      "z": -0.658,
+      "weight": 0.431,
+      "nodeCount": 6
+    },
+    {
+      "id": "axovion-crm-file-3",
+      "kind": "file",
+      "label": "Chat / Chat.controller",
+      "dir": "src/chat",
+      "parentIdx": 3,
+      "file": "src/chat/chat.controller.ts",
+      "symbols": [
+        "ChatController",
+        "Chat.controller.updateFlow()"
+      ],
+      "orbitRadius": 1.893,
+      "orbitSpeed": -0.097,
+      "x": 2.942,
+      "y": 0.349,
+      "z": -0.131,
+      "weight": 0.421,
+      "nodeCount": 11
+    },
+    {
+      "id": "axovion-crm-file-4",
+      "kind": "file",
+      "label": "Billing / Billing.service",
+      "dir": "src/billing",
+      "parentIdx": 9,
+      "file": "src/billing/billing.service.ts",
+      "symbols": [
+        "BillingService",
+        "Billing.service.addCredits()"
+      ],
+      "orbitRadius": 2.896,
+      "orbitSpeed": 0.084,
+      "x": 0.816,
+      "y": 3.738,
+      "z": 1.775,
+      "weight": 0.418,
+      "nodeCount": 10
+    },
+    {
+      "id": "axovion-crm-file-5",
+      "kind": "file",
+      "label": "Tenant / Tenant.service",
+      "dir": "src/tenant",
+      "parentIdx": 4,
+      "file": "src/tenant/tenant.service.ts",
+      "symbols": [
+        "TenantService",
+        "Tenant.service.seedTenantSpecificData()"
+      ],
+      "orbitRadius": 3.199,
+      "orbitSpeed": -0.088,
+      "x": -0.65,
+      "y": 2.527,
+      "z": -0.925,
+      "weight": 0.417,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-6",
+      "kind": "file",
+      "label": "Chat / Chat.module",
+      "dir": "src/chat",
+      "parentIdx": 3,
+      "file": "src/chat/chat.module.ts",
+      "symbols": [
+        "ChatModule"
+      ],
+      "orbitRadius": 2.671,
+      "orbitSpeed": 0.134,
+      "x": 2.165,
+      "y": 0.234,
+      "z": -0.46,
+      "weight": 0.409,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-7",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "package.json",
+      "symbols": [
+        "@nestjs/common",
+        "mongoose"
+      ],
+      "orbitRadius": 2.47,
+      "orbitSpeed": -0.107,
+      "x": 1.166,
+      "y": 1.146,
+      "z": 1.472,
+      "weight": 0.52,
+      "nodeCount": 135
+    },
+    {
+      "id": "axovion-crm-file-8",
+      "kind": "file",
+      "label": "Src / App.module",
+      "dir": "src",
+      "parentIdx": 10,
+      "file": "src/app.module.ts",
+      "symbols": [
+        "AppModule"
+      ],
+      "orbitRadius": 3.219,
+      "orbitSpeed": 0.116,
+      "x": -1.18,
+      "y": -2.425,
+      "z": 1.516,
+      "weight": 0.402,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-detail-s0",
+      "kind": "file",
+      "label": "Types / Index",
+      "dir": "frontend/src/types",
+      "parentIdx": 23,
+      "file": "frontend/src/types/index.ts",
+      "symbols": [
+        "Agent",
+        "BillingOverview"
+      ],
+      "orbitRadius": 3.998,
+      "orbitSpeed": -0.071,
+      "x": -3.04,
+      "y": -2.734,
+      "z": -3.002,
+      "weight": 0.41,
+      "nodeCount": 13
+    },
+    {
+      "id": "axovion-crm-file-10",
+      "kind": "file",
+      "label": "Auth / Roles.decorator",
+      "dir": "src/auth",
+      "parentIdx": 8,
+      "file": "src/auth/roles.decorator.ts",
+      "symbols": [
+        "Roles()",
+        "ROLES_KEY"
+      ],
+      "orbitRadius": 3.122,
+      "orbitSpeed": 0.113,
+      "x": 2.748,
+      "y": -0.828,
+      "z": 0.632,
+      "weight": 0.395,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-11",
+      "kind": "file",
+      "label": "AiVA Transcript Analysis",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "AiVA-Transcript-Analysis.md",
+      "symbols": [
+        "AiVA AI Agent Platform",
+        "AiVA Voice Call Pipeline"
+      ],
+      "orbitRadius": 1.681,
+      "orbitSpeed": -0.133,
+      "x": -0.122,
+      "y": 4.953,
+      "z": 2.504,
+      "weight": 0.407,
+      "nodeCount": 23
+    },
+    {
+      "id": "axovion-crm-file-12",
+      "kind": "file",
+      "label": "Handoff / Handoff.controller",
+      "dir": "src/handoff",
+      "parentIdx": 16,
+      "file": "src/handoff/handoff.controller.ts",
+      "symbols": [
+        "HandoffController",
+        "Handoff.controller.sendOperatorMessage()"
+      ],
+      "orbitRadius": 2.759,
+      "orbitSpeed": 0.119,
+      "x": 4.783,
+      "y": -0.41,
+      "z": 0.401,
+      "weight": 0.387,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-13",
+      "kind": "file",
+      "label": "Tenant / Tenant.module",
+      "dir": "src/tenant",
+      "parentIdx": 4,
+      "file": "src/tenant/tenant.module.ts",
+      "symbols": [
+        "TenantModule"
+      ],
+      "orbitRadius": 2.992,
+      "orbitSpeed": -0.149,
+      "x": -1.304,
+      "y": 1.021,
+      "z": -1.448,
+      "weight": 0.383,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-14",
+      "kind": "file",
+      "label": "Billing / Billing.controller",
+      "dir": "src/billing",
+      "parentIdx": 9,
+      "file": "src/billing/billing.controller.ts",
+      "symbols": [
+        "BillingController",
+        "Billing.controller.stripeWebhook()"
+      ],
+      "orbitRadius": 2.467,
+      "orbitSpeed": 0.109,
+      "x": -0.131,
+      "y": 3.464,
+      "z": 1.939,
+      "weight": 0.387,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-detail-s5",
+      "kind": "file",
+      "label": "Voice / Voice.gateway",
+      "dir": "src/voice",
+      "parentIdx": 13,
+      "file": "src/voice/voice.gateway.ts",
+      "symbols": [
+        "VoiceGateway",
+        "Voice.gateway.constructor()"
+      ],
+      "orbitRadius": 3.121,
+      "orbitSpeed": -0.081,
+      "x": 1.957,
+      "y": -3.119,
+      "z": -1.251,
+      "weight": 0.387,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-16",
+      "kind": "file",
+      "label": "Frontend / Page",
+      "dir": "frontend/src/app",
+      "parentIdx": 22,
+      "file": "frontend/src/app/page.tsx",
+      "symbols": [
+        "Home()"
+      ],
+      "orbitRadius": 4.463,
+      "orbitSpeed": 0.081,
+      "x": -0.301,
+      "y": 3.552,
+      "z": -1.771,
+      "weight": 0.38,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-17",
+      "kind": "file",
+      "label": "Hooks / UseAgents",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 6,
+      "file": "frontend/src/hooks/useAgents.ts",
+      "symbols": [
+        "useAgentSingle()",
+        "useSaveAgentOldFormat()"
+      ],
+      "orbitRadius": 2.735,
+      "orbitSpeed": -0.128,
+      "x": 1.211,
+      "y": 1.881,
+      "z": -1.715,
+      "weight": 0.385,
+      "nodeCount": 6
+    },
+    {
+      "id": "axovion-crm-file-18",
+      "kind": "file",
+      "label": "Product Brief",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "product_brief.md",
+      "symbols": [
+        "NestJS Modular Monolith Backend",
+        "AXOVION.io Conversational CRM & AI Agent ..."
+      ],
+      "orbitRadius": 2.012,
+      "orbitSpeed": 0.128,
+      "x": 0.607,
+      "y": 2.637,
+      "z": 0.193,
+      "weight": 0.41,
+      "nodeCount": 34
+    },
+    {
+      "id": "axovion-crm-file-19",
+      "kind": "file",
+      "label": "Billing / Billing.module",
+      "dir": "src/billing",
+      "parentIdx": 9,
+      "file": "src/billing/billing.module.ts",
+      "symbols": [
+        "BillingModule"
+      ],
+      "orbitRadius": 2.929,
+      "orbitSpeed": -0.142,
+      "x": 0.374,
+      "y": 3.304,
+      "z": 1.224,
+      "weight": 0.378,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-20",
+      "kind": "file",
+      "label": "Index",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "index.html",
+      "symbols": [
+        "Sidebar Navigation & Credits Ledger",
+        "Agent Builder View (#view-agent-builder)"
+      ],
+      "orbitRadius": 1.723,
+      "orbitSpeed": 0.071,
+      "x": 1.094,
+      "y": 4.694,
+      "z": 2.992,
+      "weight": 0.416,
+      "nodeCount": 45
+    },
+    {
+      "id": "axovion-crm-file-21",
+      "kind": "file",
+      "label": "Chat / Opt Out.service",
+      "dir": "src/chat",
+      "parentIdx": 3,
+      "file": "src/chat/opt-out.service.ts",
+      "symbols": [
+        "OptOutService",
+        "Opt-out.service.constructor()"
+      ],
+      "orbitRadius": 2.509,
+      "orbitSpeed": -0.075,
+      "x": 2.583,
+      "y": 1.095,
+      "z": 0.259,
+      "weight": 0.38,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-22",
+      "kind": "file",
+      "label": "Tenant / Tenant.controller",
+      "dir": "src/tenant",
+      "parentIdx": 4,
+      "file": "src/tenant/tenant.controller.ts",
+      "symbols": [
+        "TenantController",
+        "Tenant.controller.getAll()"
+      ],
+      "orbitRadius": 2.948,
+      "orbitSpeed": 0.123,
+      "x": -1.092,
+      "y": 1.781,
+      "z": -0.948,
+      "weight": 0.38,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-23",
+      "kind": "file",
+      "label": "What We Should Learn",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "What-We-Should-Learn.md",
+      "symbols": [
+        "Hybrid Flow-Based + Instruction Architecture",
+        "Emotional Intelligence & Sentiment Escala..."
+      ],
+      "orbitRadius": 1.487,
+      "orbitSpeed": -0.1,
+      "x": -0.949,
+      "y": 3.417,
+      "z": 1.449,
+      "weight": 0.385,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-24",
+      "kind": "file",
+      "label": "Auth / Auth.module",
+      "dir": "src/auth",
+      "parentIdx": 8,
+      "file": "src/auth/auth.module.ts",
+      "symbols": [
+        "AuthModule"
+      ],
+      "orbitRadius": 2.64,
+      "orbitSpeed": 0.101,
+      "x": 2.635,
+      "y": -1.731,
+      "z": 0.594,
+      "weight": 0.376,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-25",
+      "kind": "file",
+      "label": "Chat / Document Upload.service",
+      "dir": "src/chat",
+      "parentIdx": 3,
+      "file": "src/chat/document-upload.service.ts",
+      "symbols": [
+        "DocumentUploadService",
+        "Document-upload.service.constructor()"
+      ],
+      "orbitRadius": 1.861,
+      "orbitSpeed": -0.128,
+      "x": 3.138,
+      "y": -0.727,
+      "z": -0.598,
+      "weight": 0.378,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-26",
+      "kind": "file",
+      "label": "Email / Email.service",
+      "dir": "src/email",
+      "parentIdx": 15,
+      "file": "src/email/email.service.ts",
+      "symbols": [
+        "EmailService",
+        "Email.service.handleInboundEmail()"
+      ],
+      "orbitRadius": 2.517,
+      "orbitSpeed": 0.112,
+      "x": -4.68,
+      "y": -1.421,
+      "z": -0.69,
+      "weight": 0.378,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-27",
+      "kind": "file",
+      "label": "Components / AgentBuilderView",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/AgentBuilderView.tsx",
+      "symbols": [
+        "AgentBuilderView()",
+        "AgentFormValues"
+      ],
+      "orbitRadius": 3.161,
+      "orbitSpeed": -0.073,
+      "x": -0.001,
+      "y": -1.48,
+      "z": -1.902,
+      "weight": 0.376,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-detail-s3",
+      "kind": "file",
+      "label": "Broadcast / Broadcast.service",
+      "dir": "src/broadcast",
+      "parentIdx": 14,
+      "file": "src/broadcast/broadcast.service.ts",
+      "symbols": [
+        "BroadcastService",
+        "Broadcast.service.constructor()"
+      ],
+      "orbitRadius": 1.944,
+      "orbitSpeed": 0.122,
+      "x": 2.705,
+      "y": 5.481,
+      "z": -0.886,
+      "weight": 0.376,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-29",
+      "kind": "file",
+      "label": "Hooks / UseFlows",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 6,
+      "file": "frontend/src/hooks/useFlows.ts",
+      "symbols": [
+        "useFlows()",
+        "useUpdateFlow()"
+      ],
+      "orbitRadius": 3.127,
+      "orbitSpeed": -0.073,
+      "x": 0.983,
+      "y": 1.289,
+      "z": -1.938,
+      "weight": 0.376,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-30",
+      "kind": "file",
+      "label": "Hooks / UseBilling",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 6,
+      "file": "frontend/src/hooks/useBilling.ts",
+      "symbols": [
+        "useBilling()",
+        "useBuyCredits()"
+      ],
+      "orbitRadius": 2.719,
+      "orbitSpeed": 0.143,
+      "x": 1.301,
+      "y": 1.32,
+      "z": -2.6,
+      "weight": 0.373,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-31",
+      "kind": "file",
+      "label": "Hooks / UseHealth",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 6,
+      "file": "frontend/src/hooks/useHealth.ts",
+      "symbols": [
+        "useAnalytics()",
+        "useHealth()"
+      ],
+      "orbitRadius": 2.837,
+      "orbitSpeed": -0.127,
+      "x": 1.804,
+      "y": 1.128,
+      "z": -1.551,
+      "weight": 0.373,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-detail-s4",
+      "kind": "file",
+      "label": "Auth / Roles.guard",
+      "dir": "src/auth",
+      "parentIdx": 8,
+      "file": "src/auth/roles.guard.ts",
+      "symbols": [
+        "RolesGuard",
+        "Roles.guard.canActivate()"
+      ],
+      "orbitRadius": 2.635,
+      "orbitSpeed": 0.077,
+      "x": 3.111,
+      "y": -1.267,
+      "z": 0.179,
+      "weight": 0.373,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-detail-s1",
+      "kind": "file",
+      "label": "Providers / Vector.service",
+      "dir": "src/chat/providers",
+      "parentIdx": 21,
+      "file": "src/chat/providers/vector.service.ts",
+      "symbols": [
+        "VectorService",
+        "Vector.service.addDocument()"
+      ],
+      "orbitRadius": 2.735,
+      "orbitSpeed": -0.096,
+      "x": 5.042,
+      "y": -2.675,
+      "z": -2.603,
+      "weight": 0.383,
+      "nodeCount": 12
+    },
+    {
+      "id": "axovion-crm-file-34",
+      "kind": "file",
+      "label": "Hooks / UseChat",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 6,
+      "file": "frontend/src/hooks/useChat.ts",
+      "symbols": [
+        "useChat()",
+        "useHandoffMessage()"
+      ],
+      "orbitRadius": 2.433,
+      "orbitSpeed": 0.128,
+      "x": 1.751,
+      "y": 1.468,
+      "z": -2.039,
+      "weight": 0.373,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-35",
+      "kind": "file",
+      "label": "Billing / Credit Consumption.service",
+      "dir": "src/billing",
+      "parentIdx": 9,
+      "file": "src/billing/credit-consumption.service.ts",
+      "symbols": [
+        "CreditConsumptionService",
+        "Credit-consumption.service.consume()"
+      ],
+      "orbitRadius": 2.594,
+      "orbitSpeed": -0.119,
+      "x": -0.415,
+      "y": 3.292,
+      "z": 0.948,
+      "weight": 0.376,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-36",
+      "kind": "file",
+      "label": "Schemas / Conversation.schema",
+      "dir": "src/chat/schemas",
+      "parentIdx": 12,
+      "file": "src/chat/schemas/conversation.schema.ts",
+      "symbols": [
+        "IConversation",
+        "ConversationSchema"
+      ],
+      "orbitRadius": 3.227,
+      "orbitSpeed": 0.071,
+      "x": -2.963,
+      "y": 1.291,
+      "z": -0.896,
+      "weight": 0.373,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-37",
+      "kind": "file",
+      "label": "Tenant / Business Hours.service",
+      "dir": "src/tenant",
+      "parentIdx": 4,
+      "file": "src/tenant/business-hours.service.ts",
+      "symbols": [
+        "BusinessHoursService",
+        "Business-hours.service.getOrCreateBusines..."
+      ],
+      "orbitRadius": 2.45,
+      "orbitSpeed": -0.102,
+      "x": -1.739,
+      "y": 1.47,
+      "z": -1.237,
+      "weight": 0.376,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-38",
+      "kind": "file",
+      "label": "Schemas / Tenant.schema",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 11,
+      "file": "src/tenant/schemas/tenant.schema.ts",
+      "symbols": [
+        "ITenant",
+        "TenantSchema"
+      ],
+      "orbitRadius": 2.864,
+      "orbitSpeed": 0.065,
+      "x": 3.543,
+      "y": 2.278,
+      "z": 0.322,
+      "weight": 0.37,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-39",
+      "kind": "file",
+      "label": "Task",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "task.md",
+      "symbols": [
+        "48-Hour Frontend-Backend Wiring Sprint",
+        "Task 3: TanStack Query Hooks"
+      ],
+      "orbitRadius": 2.244,
+      "orbitSpeed": -0.137,
+      "x": 0.489,
+      "y": 2.135,
+      "z": 0.202,
+      "weight": 0.376,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-40",
+      "kind": "file",
+      "label": "Components / SandboxView",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/SandboxView.tsx",
+      "symbols": [
+        "SandboxView()"
+      ],
+      "orbitRadius": 2.815,
+      "orbitSpeed": 0.111,
+      "x": 0.127,
+      "y": -1.947,
+      "z": -1.505,
+      "weight": 0.367,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-41",
+      "kind": "file",
+      "label": "Components / BillingView",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/BillingView.tsx",
+      "symbols": [
+        "BillingView()",
+        "IBillingOverview"
+      ],
+      "orbitRadius": 2.529,
+      "orbitSpeed": -0.144,
+      "x": 0.314,
+      "y": -2.028,
+      "z": -2.415,
+      "weight": 0.367,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-42",
+      "kind": "file",
+      "label": "Email / Email.controller",
+      "dir": "src/email",
+      "parentIdx": 15,
+      "file": "src/email/email.controller.ts",
+      "symbols": [
+        "EmailController",
+        "Email.controller.sendEmail()"
+      ],
+      "orbitRadius": 2.807,
+      "orbitSpeed": 0.073,
+      "x": -3.701,
+      "y": -2.66,
+      "z": 0.018,
+      "weight": 0.37,
+      "nodeCount": 6
+    },
+    {
+      "id": "axovion-crm-file-43",
+      "kind": "file",
+      "label": "Voice / Voicemail.service",
+      "dir": "src/voice",
+      "parentIdx": 13,
+      "file": "src/voice/voicemail.service.ts",
+      "symbols": [
+        "VoicemailService",
+        "Voicemail.service.processVoicemail()"
+      ],
+      "orbitRadius": 2.867,
+      "orbitSpeed": -0.1,
+      "x": 1.311,
+      "y": -3.665,
+      "z": -1.405,
+      "weight": 0.367,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-44",
+      "kind": "file",
+      "label": "Components / DashboardView",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/DashboardView.tsx",
+      "symbols": [
+        "DashboardView()",
+        "ITenant"
+      ],
+      "orbitRadius": 2.556,
+      "orbitSpeed": 0.112,
+      "x": 0.737,
+      "y": -2.206,
+      "z": -1.603,
+      "weight": 0.364,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-45",
+      "kind": "file",
+      "label": "Auth / Jwt Auth.guard",
+      "dir": "src/auth",
+      "parentIdx": 8,
+      "file": "src/auth/jwt-auth.guard.ts",
+      "symbols": [
+        "JwtAuthGuard",
+        "Jwt-auth.guard.canActivate()"
+      ],
+      "orbitRadius": 2.552,
+      "orbitSpeed": -0.098,
+      "x": 3.117,
+      "y": -1.262,
+      "z": 1.06,
+      "weight": 0.364,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-46",
+      "kind": "file",
+      "label": "Providers / Ai Router.service",
+      "dir": "src/chat/providers",
+      "parentIdx": 21,
+      "file": "src/chat/providers/ai-router.service.ts",
+      "symbols": [
+        "AIProviderRouter",
+        "Ai-router.service.getChatCompletion()"
+      ],
+      "orbitRadius": 2.92,
+      "orbitSpeed": 0.113,
+      "x": 4.985,
+      "y": -2.916,
+      "z": -1.934,
+      "weight": 0.367,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-47",
+      "kind": "file",
+      "label": "Components / FlowsView",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/FlowsView.tsx",
+      "symbols": [
+        "FlowsView()",
+        "IFlow"
+      ],
+      "orbitRadius": 2.481,
+      "orbitSpeed": -0.141,
+      "x": -0.352,
+      "y": -2.252,
+      "z": -1.957,
+      "weight": 0.361,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-48",
+      "kind": "file",
+      "label": "Lib / Api",
+      "dir": "frontend/src/lib",
+      "parentIdx": 25,
+      "file": "frontend/src/lib/api.ts",
+      "symbols": [],
+      "orbitRadius": 4.125,
+      "orbitSpeed": 0.101,
+      "x": -4.062,
+      "y": 3.291,
+      "z": 1.337,
+      "weight": 0.358,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-49",
+      "kind": "file",
+      "label": "Broadcast / Broadcast.controller",
+      "dir": "src/broadcast",
+      "parentIdx": 14,
+      "file": "src/broadcast/broadcast.controller.ts",
+      "symbols": [
+        "Broadcast.controller.queueBroadcast()",
+        "BroadcastController"
+      ],
+      "orbitRadius": 2.39,
+      "orbitSpeed": -0.145,
+      "x": 1.902,
+      "y": 4.034,
+      "z": -1.152,
+      "weight": 0.361,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-50",
+      "kind": "file",
+      "label": "Broadcast / Broadcast.module",
+      "dir": "src/broadcast",
+      "parentIdx": 14,
+      "file": "src/broadcast/broadcast.module.ts",
+      "symbols": [
+        "BroadcastModule"
+      ],
+      "orbitRadius": 2.543,
+      "orbitSpeed": 0.148,
+      "x": 2.358,
+      "y": 3.673,
+      "z": -1.381,
+      "weight": 0.358,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-51",
+      "kind": "file",
+      "label": "Voice / Voice.module",
+      "dir": "src/voice",
+      "parentIdx": 13,
+      "file": "src/voice/voice.module.ts",
+      "symbols": [
+        "VoiceModule"
+      ],
+      "orbitRadius": 2.452,
+      "orbitSpeed": -0.117,
+      "x": 1.66,
+      "y": -4.118,
+      "z": -0.955,
+      "weight": 0.351,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-52",
+      "kind": "file",
+      "label": "Schemas / Usage Event.schema",
+      "dir": "src/billing/schemas",
+      "parentIdx": 19,
+      "file": "src/billing/schemas/usage-event.schema.ts",
+      "symbols": [
+        "IUsageEvent",
+        "UsageEventSchema"
+      ],
+      "orbitRadius": 2.203,
+      "orbitSpeed": 0.071,
+      "x": 4.56,
+      "y": 3.657,
+      "z": 1.343,
+      "weight": 0.347,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-53",
+      "kind": "file",
+      "label": "Handoff / Handoff.gateway",
+      "dir": "src/handoff",
+      "parentIdx": 16,
+      "file": "src/handoff/handoff.gateway.ts",
+      "symbols": [
+        "HandoffGateway",
+        "Handoff.gateway.handleJoinRoom()"
+      ],
+      "orbitRadius": 1.838,
+      "orbitSpeed": -0.13,
+      "x": 5.71,
+      "y": -1.036,
+      "z": 1.573,
+      "weight": 0.354,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-54",
+      "kind": "file",
+      "label": "Email / Email.module",
+      "dir": "src/email",
+      "parentIdx": 15,
+      "file": "src/email/email.module.ts",
+      "symbols": [
+        "EmailModule"
+      ],
+      "orbitRadius": 2.035,
+      "orbitSpeed": 0.095,
+      "x": -4.26,
+      "y": -3.275,
+      "z": -0.529,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-55",
+      "kind": "file",
+      "label": "Handoff / Handoff.module",
+      "dir": "src/handoff",
+      "parentIdx": 16,
+      "file": "src/handoff/handoff.module.ts",
+      "symbols": [
+        "HandoffModule"
+      ],
+      "orbitRadius": 2.262,
+      "orbitSpeed": -0.148,
+      "x": 5.033,
+      "y": -1.89,
+      "z": 0.632,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-56",
+      "kind": "file",
+      "label": "Src / App.controller",
+      "dir": "src",
+      "parentIdx": 10,
+      "file": "src/app.controller.ts",
+      "symbols": [
+        "AppController",
+        "App.controller.runRemediation()"
+      ],
+      "orbitRadius": 1.446,
+      "orbitSpeed": 0.145,
+      "x": -3.795,
+      "y": -3.553,
+      "z": 3.439,
+      "weight": 0.351,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-57",
+      "kind": "file",
+      "label": "What To Be Afraid Of",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "What-To-Be-Afraid-Of.md",
+      "symbols": [
+        "Axovion",
+        "What Axovion Should Be Afraid Of"
+      ],
+      "orbitRadius": 1.587,
+      "orbitSpeed": -0.111,
+      "x": 0.039,
+      "y": 4.21,
+      "z": 3.361,
+      "weight": 0.354,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-58",
+      "kind": "file",
+      "label": "Whatsapp / Whatsapp.controller",
+      "dir": "src/whatsapp",
+      "parentIdx": 24,
+      "file": "src/whatsapp/whatsapp.controller.ts",
+      "symbols": [
+        "WhatsappController",
+        "Whatsapp.controller.handleInboundMessage()"
+      ],
+      "orbitRadius": 1.874,
+      "orbitSpeed": 0.116,
+      "x": 7.615,
+      "y": 2.031,
+      "z": -0.297,
+      "weight": 0.347,
+      "nodeCount": 6
+    },
+    {
+      "id": "axovion-crm-file-59",
+      "kind": "file",
+      "label": "Common / Rate Limit.guard",
+      "dir": "src/common",
+      "parentIdx": 26,
+      "file": "src/common/rate-limit.guard.ts",
+      "symbols": [
+        "RateLimitGuard",
+        "Rate-limit.guard.canActivate()"
+      ],
+      "orbitRadius": 2.947,
+      "orbitSpeed": -0.119,
+      "x": 1.886,
+      "y": -5.968,
+      "z": 2.378,
+      "weight": 0.338,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-60",
+      "kind": "file",
+      "label": "Components / HealthView",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/HealthView.tsx",
+      "symbols": [
+        "HealthView()",
+        "IHealth"
+      ],
+      "orbitRadius": 1.573,
+      "orbitSpeed": 0.126,
+      "x": 1.261,
+      "y": -3.297,
+      "z": -2.231,
+      "weight": 0.333,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-61",
+      "kind": "file",
+      "label": "Src / App.service",
+      "dir": "src",
+      "parentIdx": 10,
+      "file": "src/app.service.ts",
+      "symbols": [
+        "AppService",
+        "App.service.getHello()"
+      ],
+      "orbitRadius": 1.53,
+      "orbitSpeed": -0.098,
+      "x": -3.431,
+      "y": -4.151,
+      "z": 1.592,
+      "weight": 0.333,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-62",
+      "kind": "file",
+      "label": "Schemas / Agent.schema",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 11,
+      "file": "src/tenant/schemas/agent.schema.ts",
+      "symbols": [
+        "IAgent",
+        "AgentSchema"
+      ],
+      "orbitRadius": 2.246,
+      "orbitSpeed": 0.085,
+      "x": 4.107,
+      "y": 2.465,
+      "z": 0.944,
+      "weight": 0.333,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-63",
+      "kind": "file",
+      "label": "Schemas / Order.schema",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 11,
+      "file": "src/tenant/schemas/order.schema.ts",
+      "symbols": [
+        "IOrder",
+        "OrderSchema"
+      ],
+      "orbitRadius": 2.227,
+      "orbitSpeed": -0.092,
+      "x": 4.365,
+      "y": 2.163,
+      "z": -0.01,
+      "weight": 0.333,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-64",
+      "kind": "file",
+      "label": "Docker Compose",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "docker-compose.yml",
+      "symbols": [
+        "mongodb",
+        "redis"
+      ],
+      "orbitRadius": 1.664,
+      "orbitSpeed": 0.104,
+      "x": -0.569,
+      "y": 4.163,
+      "z": 0.909,
+      "weight": 0.361,
+      "nodeCount": 18
+    },
+    {
+      "id": "axovion-crm-file-65",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 005.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_005.jpg",
+      "symbols": [
+        "AiVA Manager",
+        "gpt-4o-mini Model"
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": -0.11,
+      "x": -3.489,
+      "y": -0.984,
+      "z": 1.065,
+      "weight": 0.361,
+      "nodeCount": 18
+    },
+    {
+      "id": "axovion-crm-file-66",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 019.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_019.jpg",
+      "symbols": [
+        "iManager StasisStart aivaCall, channelAns...",
+        "AiVA-Dev SecureCRT Background Window (5 P..."
+      ],
+      "orbitRadius": 1.711,
+      "orbitSpeed": 0.088,
+      "x": -4.153,
+      "y": -1.313,
+      "z": 1.539,
+      "weight": 0.361,
+      "nodeCount": 18
+    },
+    {
+      "id": "axovion-crm-file-67",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 020.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_020.jpg",
+      "symbols": [
+        "AIVA-Bridge Voice Call Service (WebSocket...",
+        "Knowledge Search API (POST /api/v1/search..."
+      ],
+      "orbitRadius": 1.674,
+      "orbitSpeed": -0.127,
+      "x": -3.515,
+      "y": -1.205,
+      "z": 0.207,
+      "weight": 0.361,
+      "nodeCount": 18
+    },
+    {
+      "id": "axovion-crm-file-68",
+      "kind": "file",
+      "label": "Queue / Queue.module",
+      "dir": "src/queue",
+      "parentIdx": 20,
+      "file": "src/queue/queue.module.ts",
+      "symbols": [
+        "QueueModule"
+      ],
+      "orbitRadius": 1.819,
+      "orbitSpeed": 0.107,
+      "x": -6.4,
+      "y": 1.357,
+      "z": 0.215,
+      "weight": 0.328,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-69",
+      "kind": "file",
+      "label": "Frontend / Package",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/package.json",
+      "symbols": [
+        "frontend/package.json",
+        "react"
+      ],
+      "orbitRadius": 2.97,
+      "orbitSpeed": -0.083,
+      "x": -2.555,
+      "y": -0.493,
+      "z": -1.235,
+      "weight": 0.441,
+      "nodeCount": 47
+    },
+    {
+      "id": "axovion-crm-file-70",
+      "kind": "file",
+      "label": "App",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "app.js",
+      "symbols": [
+        "bootSystem()",
+        "bindTenantConfigureListeners()"
+      ],
+      "orbitRadius": 1.688,
+      "orbitSpeed": 0.146,
+      "x": 1.919,
+      "y": 3.742,
+      "z": 2.741,
+      "weight": 0.358,
+      "nodeCount": 17
+    },
+    {
+      "id": "axovion-crm-file-71",
+      "kind": "file",
+      "label": "Schemas / Ledger.schema",
+      "dir": "src/billing/schemas",
+      "parentIdx": 19,
+      "file": "src/billing/schemas/ledger.schema.ts",
+      "symbols": [
+        "ICreditLedger",
+        "CreditLedgerSchema"
+      ],
+      "orbitRadius": 2.025,
+      "orbitSpeed": -0.088,
+      "x": 4.215,
+      "y": 4.472,
+      "z": 2.815,
+      "weight": 0.328,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-72",
+      "kind": "file",
+      "label": "Schemas / Subscription.schema",
+      "dir": "src/billing/schemas",
+      "parentIdx": 19,
+      "file": "src/billing/schemas/subscription.schema.ts",
+      "symbols": [
+        "ISubscription",
+        "SubscriptionSchema"
+      ],
+      "orbitRadius": 1.956,
+      "orbitSpeed": 0.106,
+      "x": 4.613,
+      "y": 3.272,
+      "z": 2.332,
+      "weight": 0.328,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-73",
+      "kind": "file",
+      "label": "Schemas / Broadcast.schema",
+      "dir": "src/broadcast/schemas",
+      "parentIdx": 27,
+      "file": "src/broadcast/schemas/broadcast.schema.ts",
+      "symbols": [
+        "IBroadcast",
+        "BroadcastSchema"
+      ],
+      "orbitRadius": 1.771,
+      "orbitSpeed": -0.122,
+      "x": 4.944,
+      "y": 6.928,
+      "z": 1.909,
+      "weight": 0.328,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-74",
+      "kind": "file",
+      "label": "Schemas / Business Hours.schema",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 11,
+      "file": "src/tenant/schemas/business-hours.schema.ts",
+      "symbols": [
+        "IBusinessHours",
+        "IScheduleDay"
+      ],
+      "orbitRadius": 1.724,
+      "orbitSpeed": 0.08,
+      "x": 4.922,
+      "y": 0.955,
+      "z": 1.722,
+      "weight": 0.333,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-75",
+      "kind": "file",
+      "label": "Queue / Webhook.processor",
+      "dir": "src/queue",
+      "parentIdx": 20,
+      "file": "src/queue/webhook.processor.ts",
+      "symbols": [
+        "WebhookProcessor",
+        "Webhook.processor.constructor()"
+      ],
+      "orbitRadius": 1.504,
+      "orbitSpeed": -0.13,
+      "x": -7.564,
+      "y": 1.002,
+      "z": 1.02,
+      "weight": 0.328,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-76",
+      "kind": "file",
+      "label": "Whatsapp / Whatsapp.module",
+      "dir": "src/whatsapp",
+      "parentIdx": 24,
+      "file": "src/whatsapp/whatsapp.module.ts",
+      "symbols": [
+        "WhatsappModule"
+      ],
+      "orbitRadius": 2.245,
+      "orbitSpeed": 0.133,
+      "x": 7.18,
+      "y": -0.114,
+      "z": -0.178,
+      "weight": 0.322,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-77",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 003.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_003.jpg",
+      "symbols": [
+        "Grouped Sidebar Navigation and Super Admi...",
+        "Agents Module"
+      ],
+      "orbitRadius": 1.704,
+      "orbitSpeed": -0.068,
+      "x": -2.768,
+      "y": -1.276,
+      "z": 1.972,
+      "weight": 0.351,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-file-78",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 013.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_013.jpg",
+      "symbols": [
+        "Text-to-Speech (TTS) Configuration Panel",
+        "eCommerce-Flow-Integration (Stylo) (Call)..."
+      ],
+      "orbitRadius": 1.696,
+      "orbitSpeed": 0.108,
+      "x": -4.634,
+      "y": -1.771,
+      "z": 0.796,
+      "weight": 0.351,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-file-79",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 017.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_017.jpg",
+      "symbols": [
+        "Reading API Logs Documentation Page",
+        "AiVA-Bridge-API (PM2 4-Fork Cluster Service)"
+      ],
+      "orbitRadius": 1.677,
+      "orbitSpeed": -0.129,
+      "x": -2.033,
+      "y": -1.563,
+      "z": 0.437,
+      "weight": 0.351,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-file-80",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 021.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_021.jpg",
+      "symbols": [
+        "AiVA Manager Stylo Chat Agent Configurati...",
+        "eCommerce-Flow-Integration (Stylo) (Chat)..."
+      ],
+      "orbitRadius": 1.661,
+      "orbitSpeed": 0.069,
+      "x": -3.809,
+      "y": -1.938,
+      "z": 2.402,
+      "weight": 0.351,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-file-81",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 026.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_026.jpg",
+      "symbols": [
+        "Custom Flows (11) - Your custom conversat...",
+        "AiVA Manager Custom Flows Screen Share View"
+      ],
+      "orbitRadius": 1.698,
+      "orbitSpeed": -0.078,
+      "x": -4.261,
+      "y": -2.037,
+      "z": -0.151,
+      "weight": 0.351,
+      "nodeCount": 15
+    },
+    {
+      "id": "axovion-crm-file-82",
+      "kind": "file",
+      "label": "Schemas / Contact.schema",
+      "dir": "src/chat/schemas",
+      "parentIdx": 12,
+      "file": "src/chat/schemas/contact.schema.ts",
+      "symbols": [
+        "IContact",
+        "ContactSchema"
+      ],
+      "orbitRadius": 2.176,
+      "orbitSpeed": 0.111,
+      "x": -4.148,
+      "y": 2.384,
+      "z": -0.078,
+      "weight": 0.322,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-83",
+      "kind": "file",
+      "label": "Schemas / Document Upload.schema",
+      "dir": "src/chat/schemas",
+      "parentIdx": 12,
+      "file": "src/chat/schemas/document-upload.schema.ts",
+      "symbols": [
+        "IDocumentUpload",
+        "DocumentUploadSchema"
+      ],
+      "orbitRadius": 2.442,
+      "orbitSpeed": -0.097,
+      "x": -3.733,
+      "y": 1.52,
+      "z": -1.603,
+      "weight": 0.322,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-84",
+      "kind": "file",
+      "label": "Schemas / Opt Out Event.schema",
+      "dir": "src/chat/schemas",
+      "parentIdx": 12,
+      "file": "src/chat/schemas/opt-out-event.schema.ts",
+      "symbols": [
+        "IOptOutEvent",
+        "OptOutEventSchema"
+      ],
+      "orbitRadius": 2.386,
+      "orbitSpeed": 0.101,
+      "x": -3.899,
+      "y": 1.252,
+      "z": -0.85,
+      "weight": 0.322,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-85",
+      "kind": "file",
+      "label": "Schemas / Flow.schema",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 11,
+      "file": "src/tenant/schemas/flow.schema.ts",
+      "symbols": [
+        "IFlow",
+        "IFlowStep"
+      ],
+      "orbitRadius": 1.799,
+      "orbitSpeed": -0.1,
+      "x": 4.948,
+      "y": 0.66,
+      "z": 0.824,
+      "weight": 0.328,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-86",
+      "kind": "file",
+      "label": "Walkthrough",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "walkthrough.md",
+      "symbols": [
+        "Walkthrough: AXOVION CRM: 48-Hour Fronten...",
+        "Knowledge Graph Alignment (961 nodes, 1,5..."
+      ],
+      "orbitRadius": 1.871,
+      "orbitSpeed": 0.106,
+      "x": -1.243,
+      "y": 2.579,
+      "z": 1.953,
+      "weight": 0.322,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-87",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 004.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_004.jpg",
+      "symbols": [
+        "Agent Card List UI Pattern (Status Badge,...",
+        "OpenAI Voice/Model Provider (gpt-4o-mini,..."
+      ],
+      "orbitRadius": 1.664,
+      "orbitSpeed": -0.074,
+      "x": -1.898,
+      "y": -1.976,
+      "z": 1.849,
+      "weight": 0.347,
+      "nodeCount": 14
+    },
+    {
+      "id": "axovion-crm-file-88",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 006.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_006.jpg",
+      "symbols": [
+        "AiVA Manager Agents Management UI",
+        "Huzaifa_Testing Agent"
+      ],
+      "orbitRadius": 1.739,
+      "orbitSpeed": 0.099,
+      "x": -4.857,
+      "y": -2.368,
+      "z": 1.435,
+      "weight": 0.347,
+      "nodeCount": 14
+    },
+    {
+      "id": "axovion-crm-file-89",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 007.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_007.jpg",
+      "symbols": [
+        "Chat Configuration Tab",
+        "eCommerce-Flow-Integration (Stylo) (Call)..."
+      ],
+      "orbitRadius": 1.663,
+      "orbitSpeed": -0.144,
+      "x": -2.445,
+      "y": -2.433,
+      "z": -0.451,
+      "weight": 0.347,
+      "nodeCount": 14
+    },
+    {
+      "id": "axovion-crm-file-90",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 016.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_016.jpg",
+      "symbols": [
+        "create_ticket Agent Function",
+        "AiVA Manager Edit Function Screen Share View"
+      ],
+      "orbitRadius": 1.696,
+      "orbitSpeed": 0.115,
+      "x": -2.7,
+      "y": -2.555,
+      "z": 2.647,
+      "weight": 0.347,
+      "nodeCount": 14
+    },
+    {
+      "id": "axovion-crm-file-91",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 009.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_009.jpg",
+      "symbols": [
+        "AiVA Manager Agent Configuration UI",
+        "eCommerce-Flow-Integration (Stylo) (Call)..."
+      ],
+      "orbitRadius": 1.744,
+      "orbitSpeed": -0.075,
+      "x": -4.873,
+      "y": -2.577,
+      "z": 0.58,
+      "weight": 0.342,
+      "nodeCount": 13
+    },
+    {
+      "id": "axovion-crm-file-92",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 025.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_025.jpg",
+      "symbols": [
+        "Conversation Flows Management Dashboard (...",
+        "System Flows Section (4 built-in core fun..."
+      ],
+      "orbitRadius": 1.714,
+      "orbitSpeed": 0.13,
+      "x": -1.544,
+      "y": -2.885,
+      "z": 0.611,
+      "weight": 0.342,
+      "nodeCount": 13
+    },
+    {
+      "id": "axovion-crm-file-93",
+      "kind": "file",
+      "label": "Queue / Broadcast.processor",
+      "dir": "src/queue",
+      "parentIdx": 20,
+      "file": "src/queue/broadcast.processor.ts",
+      "symbols": [
+        "BroadcastSendProcessor",
+        "Broadcast.processor.process()"
+      ],
+      "orbitRadius": 1.632,
+      "orbitSpeed": -0.117,
+      "x": -6.847,
+      "y": -0.882,
+      "z": 0.176,
+      "weight": 0.315,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-94",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 001.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_001.jpg",
+      "symbols": [
+        "Welcome Back Sign-In Form",
+        "Intellicon AiVA Login Screen Share View"
+      ],
+      "orbitRadius": 1.731,
+      "orbitSpeed": 0.07,
+      "x": -4.327,
+      "y": -2.997,
+      "z": 2.274,
+      "weight": 0.338,
+      "nodeCount": 12
+    },
+    {
+      "id": "axovion-crm-file-95",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 008.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_008.jpg",
+      "symbols": [
+        "Core Behavior Rules",
+        "Pre-Tool-Call Dead Air Prevention"
+      ],
+      "orbitRadius": 1.73,
+      "orbitSpeed": -0.071,
+      "x": -3.601,
+      "y": -3.212,
+      "z": -0.551,
+      "weight": 0.338,
+      "nodeCount": 12
+    },
+    {
+      "id": "axovion-crm-file-96",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 011.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_011.jpg",
+      "symbols": [
+        "eCommerce-Flow-Integration (Stylo) (Call)",
+        "AiVA Manager UI"
+      ],
+      "orbitRadius": 1.704,
+      "orbitSpeed": 0.122,
+      "x": -2.297,
+      "y": -3.36,
+      "z": 2.279,
+      "weight": 0.338,
+      "nodeCount": 12
+    },
+    {
+      "id": "axovion-crm-file-97",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 024.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_024.jpg",
+      "symbols": [
+        "Edit Flow Configuration Page (Damaged Art...",
+        "AiVA Manager Edit Flow Screen Share View"
+      ],
+      "orbitRadius": 1.793,
+      "orbitSpeed": -0.089,
+      "x": -4.839,
+      "y": -3.326,
+      "z": 1,
+      "weight": 0.338,
+      "nodeCount": 12
+    },
+    {
+      "id": "axovion-crm-file-98",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 027.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_027.jpg",
+      "symbols": [
+        "AiVA Manager Flow Configuration UI",
+        "Flow Settings Panel"
+      ],
+      "orbitRadius": 1.686,
+      "orbitSpeed": 0.147,
+      "x": -2.199,
+      "y": -3.691,
+      "z": 0.165,
+      "weight": 0.338,
+      "nodeCount": 12
+    },
+    {
+      "id": "axovion-crm-file-99",
+      "kind": "file",
+      "label": "Components / QueryProvider",
+      "dir": "frontend/src/components",
+      "parentIdx": 5,
+      "file": "frontend/src/components/QueryProvider.tsx",
+      "symbols": [
+        "QueryProvider()"
+      ],
+      "orbitRadius": 1.247,
+      "orbitSpeed": -0.119,
+      "x": -0.875,
+      "y": -4.473,
+      "z": -2.488,
+      "weight": 0.308,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-100",
+      "kind": "file",
+      "label": "Src / Main",
+      "dir": "src",
+      "parentIdx": 10,
+      "file": "src/main.ts",
+      "symbols": [
+        "bootstrap()"
+      ],
+      "orbitRadius": 1.612,
+      "orbitSpeed": 0.099,
+      "x": -1.562,
+      "y": -4.42,
+      "z": 3.677,
+      "weight": 0.308,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-101",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 010.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_010.jpg",
+      "symbols": [
+        "eCommerce-Flow-Integration (Stylo) (Call)",
+        "AiVA Manager Agent Configuration UI"
+      ],
+      "orbitRadius": 1.699,
+      "orbitSpeed": -0.098,
+      "x": -3.51,
+      "y": -3.699,
+      "z": 2.303,
+      "weight": 0.333,
+      "nodeCount": 11
+    },
+    {
+      "id": "axovion-crm-file-102",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 012.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_012.jpg",
+      "symbols": [
+        "eCommerce-Flow-Integration (Stylo) (Call)...",
+        "Language Model (LLM) Configuration"
+      ],
+      "orbitRadius": 1.727,
+      "orbitSpeed": 0.123,
+      "x": -4.133,
+      "y": -3.783,
+      "z": 0.155,
+      "weight": 0.333,
+      "nodeCount": 11
+    },
+    {
+      "id": "axovion-crm-file-103",
+      "kind": "file",
+      "label": "Frontend / README",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/README.md",
+      "symbols": [
+        "Frontend README.md",
+        "Next.js"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.088,
+      "x": -6.081,
+      "y": 0.817,
+      "z": -0.211,
+      "weight": 0.322,
+      "nodeCount": 7
+    },
+    {
+      "id": "axovion-crm-file-104",
+      "kind": "file",
+      "label": "Frontend / Layout",
+      "dir": "frontend/src/app",
+      "parentIdx": 22,
+      "file": "frontend/src/app/layout.tsx",
+      "symbols": [
+        "RootLayout()",
+        "metadata"
+      ],
+      "orbitRadius": 2.546,
+      "orbitSpeed": 0.134,
+      "x": -0.389,
+      "y": 5.473,
+      "z": -2.12,
+      "weight": 0.308,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-105",
+      "kind": "file",
+      "label": "Src / App.controller.spec",
+      "dir": "src",
+      "parentIdx": 10,
+      "file": "src/app.controller.spec.ts",
+      "symbols": [],
+      "orbitRadius": 1.305,
+      "orbitSpeed": -0.066,
+      "x": -3.009,
+      "y": -5.962,
+      "z": 2.954,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-file-106",
+      "kind": "file",
+      "label": "Auth / Auth.controller",
+      "dir": "src/auth",
+      "parentIdx": 8,
+      "file": "src/auth/auth.controller.ts",
+      "symbols": [
+        "AuthController",
+        "Auth.controller.generateToken()"
+      ],
+      "orbitRadius": 1.289,
+      "orbitSpeed": 0.099,
+      "x": 4.55,
+      "y": -4.343,
+      "z": 0.996,
+      "weight": 0.308,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-107",
+      "kind": "file",
+      "label": "Test / App.e2e Spec",
+      "dir": "test",
+      "parentIdx": 28,
+      "file": "test/app.e2e-spec.ts",
+      "symbols": [],
+      "orbitRadius": 2.492,
+      "orbitSpeed": -0.066,
+      "x": -7.21,
+      "y": -1.922,
+      "z": 1.339,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-file-108",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 014.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_014.jpg",
+      "symbols": [
+        "AiVA Manager (Agent Configuration UI)",
+        "Language Model (LLM) Configuration (temp ..."
+      ],
+      "orbitRadius": 1.702,
+      "orbitSpeed": 0.122,
+      "x": -2.143,
+      "y": -3.972,
+      "z": 1.016,
+      "weight": 0.328,
+      "nodeCount": 10
+    },
+    {
+      "id": "axovion-crm-file-109",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 022.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_022.jpg",
+      "symbols": [
+        "Agent Management Page (crm.sscbrands.com/...",
+        "LLM Model Selector Dropdown"
+      ],
+      "orbitRadius": 1.782,
+      "orbitSpeed": -0.081,
+      "x": -4.335,
+      "y": -3.844,
+      "z": 1.64,
+      "weight": 0.328,
+      "nodeCount": 10
+    },
+    {
+      "id": "axovion-crm-file-110",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "README.md",
+      "symbols": [
+        "NestJS Framework",
+        "NestJS Starter Repository README"
+      ],
+      "orbitRadius": 1.504,
+      "orbitSpeed": 0.09,
+      "x": 1.45,
+      "y": 3.061,
+      "z": 1.001,
+      "weight": 0.308,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-111",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 002.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_002.jpg",
+      "symbols": [
+        "Tenant Manager Login Screen",
+        "Tenant Manager (Platform Administration)"
+      ],
+      "orbitRadius": 1.74,
+      "orbitSpeed": -0.087,
+      "x": -3.348,
+      "y": -4.127,
+      "z": 0.154,
+      "weight": 0.322,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-112",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 015.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_015.jpg",
+      "symbols": [
+        "create_ticket Agent Function",
+        "AiVA Manager Agent Management UI"
+      ],
+      "orbitRadius": 1.797,
+      "orbitSpeed": 0.105,
+      "x": -2.667,
+      "y": -4.161,
+      "z": 1.804,
+      "weight": 0.322,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-113",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 018.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_018.jpg",
+      "symbols": [
+        "Pipecat Voice Pipeline Runtime Logs",
+        "SecureCRT Tiled SSH Workspace (AiVa-Dev)"
+      ],
+      "orbitRadius": 1.731,
+      "orbitSpeed": -0.126,
+      "x": -4.055,
+      "y": -4.121,
+      "z": 0.908,
+      "weight": 0.322,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-114",
+      "kind": "file",
+      "label": "Extracted Frames / Frame 023.jpg",
+      "dir": "extracted_frames",
+      "parentIdx": 2,
+      "file": "extracted_frames/frame_023.jpg",
+      "symbols": [
+        "Order Identifier Collection Flow Step",
+        "AiVA Manager Agent Flow Configuration UI"
+      ],
+      "orbitRadius": 1.889,
+      "orbitSpeed": 0.129,
+      "x": -3.306,
+      "y": -4.508,
+      "z": 0.878,
+      "weight": 0.322,
+      "nodeCount": 9
+    },
+    {
+      "id": "axovion-crm-file-115",
+      "kind": "file",
+      "label": "Implementation Plan",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "implementation_plan.md",
+      "symbols": [
+        "AXOVION CRM 48-Hour Frontend-Backend Wiri...",
+        "frontend/src/store/useStore.ts"
+      ],
+      "orbitRadius": 1.534,
+      "orbitSpeed": -0.131,
+      "x": 1.282,
+      "y": 2.87,
+      "z": 3.168,
+      "weight": 0.308,
+      "nodeCount": 5
+    },
+    {
+      "id": "axovion-crm-file-116",
+      "kind": "file",
+      "label": "Frontend / AGENTS",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/AGENTS.md",
+      "symbols": [
+        "Frontend AGENTS.md",
+        "Next.js Agent Rules (Breaking Changes Not..."
+      ],
+      "orbitRadius": 1.612,
+      "orbitSpeed": 0.075,
+      "x": -6.188,
+      "y": 0.046,
+      "z": -1.875,
+      "weight": 0.29,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-117",
+      "kind": "file",
+      "label": "Nest Cli",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "nest-cli.json",
+      "symbols": [
+        "$schema",
+        "collection"
+      ],
+      "orbitRadius": 1.643,
+      "orbitSpeed": -0.091,
+      "x": -0.816,
+      "y": 2.587,
+      "z": 1.355,
+      "weight": 0.3,
+      "nodeCount": 6
+    },
+    {
+      "id": "axovion-crm-file-118",
+      "kind": "file",
+      "label": "Tsconfig",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "tsconfig.json",
+      "symbols": [
+        "allowSyntheticDefaultImports",
+        "baseUrl"
+      ],
+      "orbitRadius": 1.643,
+      "orbitSpeed": 0.067,
+      "x": 1.812,
+      "y": 2.564,
+      "z": 2.091,
+      "weight": 0.378,
+      "nodeCount": 23
+    },
+    {
+      "id": "axovion-crm-file-119",
+      "kind": "file",
+      "label": "Frontend / Next.config",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/next.config.ts",
+      "symbols": [
+        "nextConfig"
+      ],
+      "orbitRadius": 1.586,
+      "orbitSpeed": -0.127,
+      "x": -4.856,
+      "y": -0.346,
+      "z": 0.837,
+      "weight": 0.265,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-120",
+      "kind": "file",
+      "label": "Public / Globe.svg",
+      "dir": "frontend/public",
+      "parentIdx": 17,
+      "file": "frontend/public/globe.svg",
+      "symbols": [
+        "Globe SVG Icon (16x16 ViewBox)",
+        "16x16 Rectangular ClipPath Definition (#a)"
+      ],
+      "orbitRadius": 1.663,
+      "orbitSpeed": 0.105,
+      "x": -4.594,
+      "y": 7.526,
+      "z": 2.324,
+      "weight": 0.279,
+      "nodeCount": 4
+    },
+    {
+      "id": "axovion-crm-file-121",
+      "kind": "file",
+      "label": "Frontend / Tsconfig",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/tsconfig.json",
+      "symbols": [
+        "frontend/tsconfig.json",
+        "allowJs"
+      ],
+      "orbitRadius": 1.705,
+      "orbitSpeed": -0.117,
+      "x": -7.143,
+      "y": -0.811,
+      "z": -0.748,
+      "weight": 0.364,
+      "nodeCount": 19
+    },
+    {
+      "id": "axovion-crm-file-122",
+      "kind": "file",
+      "label": "Frontend / CLAUDE",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/CLAUDE.md",
+      "symbols": [
+        "Frontend CLAUDE.md"
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": 0.138,
+      "x": -4.636,
+      "y": -1.584,
+      "z": -1.597,
+      "weight": 0.248,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-file-123",
+      "kind": "file",
+      "label": "Public / File.svg",
+      "dir": "frontend/public",
+      "parentIdx": 17,
+      "file": "frontend/public/file.svg",
+      "symbols": [
+        "File SVG Icon (16x16)",
+        "Document Icon With Folded Corner and Text..."
+      ],
+      "orbitRadius": 1.656,
+      "orbitSpeed": -0.102,
+      "x": -5.24,
+      "y": 6.986,
+      "z": 2.992,
+      "weight": 0.265,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-124",
+      "kind": "file",
+      "label": "Public / Next.svg",
+      "dir": "frontend/public",
+      "parentIdx": 17,
+      "file": "frontend/public/next.svg",
+      "symbols": [
+        "Next.js SVG Wordmark Logo",
+        "Monochrome Black Vector Paths (394x80)"
+      ],
+      "orbitRadius": 1.609,
+      "orbitSpeed": 0.106,
+      "x": -4.465,
+      "y": 6.72,
+      "z": 0.838,
+      "weight": 0.265,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-125",
+      "kind": "file",
+      "label": "Public / Vercel.svg",
+      "dir": "frontend/public",
+      "parentIdx": 17,
+      "file": "frontend/public/vercel.svg",
+      "symbols": [
+        "Vercel Logo SVG (viewBox 0 0 1155 1000)",
+        "Vercel Brand Mark"
+      ],
+      "orbitRadius": 1.634,
+      "orbitSpeed": -0.112,
+      "x": -3.414,
+      "y": 5.374,
+      "z": 3.497,
+      "weight": 0.265,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-126",
+      "kind": "file",
+      "label": "Public / Window.svg",
+      "dir": "frontend/public",
+      "parentIdx": 17,
+      "file": "frontend/public/window.svg",
+      "symbols": [
+        "Rounded Window Border Frame",
+        "Window SVG Icon (16x16)"
+      ],
+      "orbitRadius": 1.611,
+      "orbitSpeed": 0.07,
+      "x": -4.686,
+      "y": 4.376,
+      "z": 2.522,
+      "weight": 0.265,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-127",
+      "kind": "file",
+      "label": "Eslint.config.mjs",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "eslint.config.mjs",
+      "symbols": [],
+      "orbitRadius": 1.656,
+      "orbitSpeed": -0.098,
+      "x": 0.045,
+      "y": 2.063,
+      "z": 2.884,
+      "weight": 0.29,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-file-128",
+      "kind": "file",
+      "label": "Tsconfig.build",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "tsconfig.build.json",
+      "symbols": [
+        "exclude",
+        "extends"
+      ],
+      "orbitRadius": 1.642,
+      "orbitSpeed": 0.067,
+      "x": 0.554,
+      "y": 1.808,
+      "z": 2.223,
+      "weight": 0.279,
+      "nodeCount": 3
+    },
+    {
+      "id": "axovion-crm-file-129",
+      "kind": "file",
+      "label": "Frontend / Eslint.config.mjs",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/eslint.config.mjs",
+      "symbols": [
+        "frontend/eslint.config.mjs",
+        "eslintConfig"
+      ],
+      "orbitRadius": 1.568,
+      "orbitSpeed": -0.096,
+      "x": -6.077,
+      "y": -1.826,
+      "z": 0.184,
+      "weight": 0.265,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-file-130",
+      "kind": "file",
+      "label": "Frontend / Postcss.config.mjs",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/postcss.config.mjs",
+      "symbols": [
+        "config"
+      ],
+      "orbitRadius": 1.687,
+      "orbitSpeed": 0.095,
+      "x": -5.934,
+      "y": -2.24,
+      "z": -0.643,
+      "weight": 0.248,
+      "nodeCount": 2
+    },
+    {
+      "id": "axovion-crm-sym-0",
+      "kind": "symbol",
+      "label": "useStore",
+      "dir": "frontend/src/store",
+      "parentIdx": 29,
+      "file": "frontend/src/store/useStore.ts",
+      "x": -0.262,
+      "y": -2.042,
+      "z": 0.359,
+      "weight": 0.238,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-1",
+      "kind": "symbol",
+      "label": "TenantConnectionService",
+      "dir": "src/tenant",
+      "parentIdx": 30,
+      "file": "src/tenant/tenant-connection.service.ts",
+      "x": -0.505,
+      "y": 2.28,
+      "z": -0.88,
+      "weight": 0.207,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-2",
+      "kind": "symbol",
+      "label": "chat.service.ts",
+      "dir": "src/chat",
+      "parentIdx": 31,
+      "file": "src/chat/chat.service.ts",
+      "x": 2.87,
+      "y": 1.076,
+      "z": -1.256,
+      "weight": 0.199,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-3",
+      "kind": "symbol",
+      "label": "chat.controller.ts",
+      "dir": "src/chat",
+      "parentIdx": 32,
+      "file": "src/chat/chat.controller.ts",
+      "x": 3.535,
+      "y": 0.349,
+      "z": 0.449,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-4",
+      "kind": "symbol",
+      "label": "BillingService",
+      "dir": "src/billing",
+      "parentIdx": 33,
+      "file": "src/billing/billing.service.ts",
+      "x": -0.044,
+      "y": 3.429,
+      "z": 1.661,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-5",
+      "kind": "symbol",
+      "label": "tenant.service.ts",
+      "dir": "src/tenant",
+      "parentIdx": 34,
+      "file": "src/tenant/tenant.service.ts",
+      "x": -0.33,
+      "y": 2.188,
+      "z": -1.078,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-6",
+      "kind": "symbol",
+      "label": "chat.module.ts",
+      "dir": "src/chat",
+      "parentIdx": 35,
+      "file": "src/chat/chat.module.ts",
+      "x": 2.165,
+      "y": -0.367,
+      "z": -0.46,
+      "weight": 0.23,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-7",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "(root)",
+      "parentIdx": 36,
+      "file": "package.json",
+      "x": 1.166,
+      "y": 1.879,
+      "z": 1.472,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-8",
+      "kind": "symbol",
+      "label": "app.module.ts",
+      "dir": "src",
+      "parentIdx": 37,
+      "file": "src/app.module.ts",
+      "x": -0.471,
+      "y": -1.75,
+      "z": 1.71,
+      "weight": 0.225,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-9",
+      "kind": "symbol",
+      "label": "index.ts",
+      "dir": "frontend/src/types",
+      "parentIdx": 38,
+      "file": "frontend/src/types/index.ts",
+      "x": -3.728,
+      "y": -2.471,
+      "z": -2.789,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-10",
+      "kind": "symbol",
+      "label": "Roles()",
+      "dir": "src/auth",
+      "parentIdx": 39,
+      "file": "src/auth/roles.decorator.ts",
+      "x": 3.07,
+      "y": -0.828,
+      "z": 0.116,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-11",
+      "kind": "symbol",
+      "label": "AiVA AI Agent Platform",
+      "dir": "(root)",
+      "parentIdx": 40,
+      "file": "AiVA-Transcript-Analysis.md",
+      "x": 0.184,
+      "y": 4.592,
+      "z": 3.235,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-12",
+      "kind": "symbol",
+      "label": "handoff.controller.ts",
+      "dir": "src/handoff",
+      "parentIdx": 41,
+      "file": "src/handoff/handoff.controller.ts",
+      "x": 4.124,
+      "y": -1.092,
+      "z": 0.114,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-13",
+      "kind": "symbol",
+      "label": "tenant.module.ts",
+      "dir": "src/tenant",
+      "parentIdx": 42,
+      "file": "src/tenant/tenant.module.ts",
+      "x": -1.304,
+      "y": 0.343,
+      "z": -1.448,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-14",
+      "kind": "symbol",
+      "label": "billing.controller.ts",
+      "dir": "src/billing",
+      "parentIdx": 43,
+      "file": "src/billing/billing.controller.ts",
+      "x": -0.131,
+      "y": 3.931,
+      "z": 1.939,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-15",
+      "kind": "symbol",
+      "label": "voice.gateway.ts",
+      "dir": "src/voice",
+      "parentIdx": 44,
+      "file": "src/voice/voice.gateway.ts",
+      "x": 1.862,
+      "y": -2.459,
+      "z": -1.799,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-16",
+      "kind": "symbol",
+      "label": "page.tsx",
+      "dir": "frontend/src/app",
+      "parentIdx": 45,
+      "file": "frontend/src/app/page.tsx",
+      "x": 0.034,
+      "y": 3.707,
+      "z": -1.559,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-17",
+      "kind": "symbol",
+      "label": "useAgents.ts",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 46,
+      "file": "frontend/src/hooks/useAgents.ts",
+      "x": 0.195,
+      "y": 1.881,
+      "z": -1.683,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-18",
+      "kind": "symbol",
+      "label": "NestJS Modular Monolith Backend",
+      "dir": "(root)",
+      "parentIdx": 47,
+      "file": "product_brief.md",
+      "x": 0.916,
+      "y": 2.483,
+      "z": -0.038,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-19",
+      "kind": "symbol",
+      "label": "billing.module.ts",
+      "dir": "src/billing",
+      "parentIdx": 48,
+      "file": "src/billing/billing.module.ts",
+      "x": 0.352,
+      "y": 2.877,
+      "z": 1.581,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-20",
+      "kind": "symbol",
+      "label": "Sidebar Navigation & Credits Ledger",
+      "dir": "(root)",
+      "parentIdx": 49,
+      "file": "index.html",
+      "x": 1.094,
+      "y": 4.013,
+      "z": 2.992,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-21",
+      "kind": "symbol",
+      "label": "OptOutService",
+      "dir": "src/chat",
+      "parentIdx": 50,
+      "file": "src/chat/opt-out.service.ts",
+      "x": 2.583,
+      "y": 2.01,
+      "z": 0.259,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-22",
+      "kind": "symbol",
+      "label": "tenant.controller.ts",
+      "dir": "src/tenant",
+      "parentIdx": 51,
+      "file": "src/tenant/tenant.controller.ts",
+      "x": -1.629,
+      "y": 2.366,
+      "z": -0.668,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-23",
+      "kind": "symbol",
+      "label": "Hybrid Flow-Based + Instruction Architecture",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "What-We-Should-Learn.md",
+      "x": -0.797,
+      "y": 3.663,
+      "z": 0.941,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-24",
+      "kind": "symbol",
+      "label": "auth.module.ts",
+      "dir": "src/auth",
+      "parentIdx": 53,
+      "file": "src/auth/auth.module.ts",
+      "x": 3.13,
+      "y": -1.731,
+      "z": 1.242,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-25",
+      "kind": "symbol",
+      "label": "document-upload.service.ts",
+      "dir": "src/chat",
+      "parentIdx": 54,
+      "file": "src/chat/document-upload.service.ts",
+      "x": 2.46,
+      "y": -0.979,
+      "z": -0.76,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-26",
+      "kind": "symbol",
+      "label": "email.service.ts",
+      "dir": "src/email",
+      "parentIdx": 55,
+      "file": "src/email/email.service.ts",
+      "x": -4.128,
+      "y": -1.965,
+      "z": -0.881,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-27",
+      "kind": "symbol",
+      "label": "AgentBuilderView.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 56,
+      "file": "frontend/src/components/AgentBuilderView.tsx",
+      "x": -0.001,
+      "y": -2.269,
+      "z": -1.902,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-28",
+      "kind": "symbol",
+      "label": "broadcast.service.ts",
+      "dir": "src/broadcast",
+      "parentIdx": 57,
+      "file": "src/broadcast/broadcast.service.ts",
+      "x": 2.705,
+      "y": 6.041,
+      "z": -0.886,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-29",
+      "kind": "symbol",
+      "label": "useFlows.ts",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 58,
+      "file": "frontend/src/hooks/useFlows.ts",
+      "x": 1.402,
+      "y": 1.713,
+      "z": -1.773,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-30",
+      "kind": "symbol",
+      "label": "useBilling.ts",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 59,
+      "file": "frontend/src/hooks/useBilling.ts",
+      "x": 0.806,
+      "y": 1.501,
+      "z": -2.502,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-31",
+      "kind": "symbol",
+      "label": "useHealth.ts",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 60,
+      "file": "frontend/src/hooks/useHealth.ts",
+      "x": 2.169,
+      "y": 1.128,
+      "z": -1.977,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-32",
+      "kind": "symbol",
+      "label": "RolesGuard",
+      "dir": "src/auth",
+      "parentIdx": 61,
+      "file": "src/auth/roles.guard.ts",
+      "x": 3.282,
+      "y": -1.625,
+      "z": 0.926,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-33",
+      "kind": "symbol",
+      "label": "VectorService",
+      "dir": "src/chat/providers",
+      "parentIdx": 62,
+      "file": "src/chat/providers/vector.service.ts",
+      "x": 4.707,
+      "y": -3.054,
+      "z": -2.798,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-34",
+      "kind": "symbol",
+      "label": "useChat.ts",
+      "dir": "frontend/src/hooks",
+      "parentIdx": 63,
+      "file": "frontend/src/hooks/useChat.ts",
+      "x": 1.751,
+      "y": 0.674,
+      "z": -2.039,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-35",
+      "kind": "symbol",
+      "label": "CreditConsumptionService",
+      "dir": "src/billing",
+      "parentIdx": 64,
+      "file": "src/billing/credit-consumption.service.ts",
+      "x": -0.415,
+      "y": 4.239,
+      "z": 0.948,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-36",
+      "kind": "symbol",
+      "label": "conversation.schema.ts",
+      "dir": "src/chat/schemas",
+      "parentIdx": 65,
+      "file": "src/chat/schemas/conversation.schema.ts",
+      "x": -2.961,
+      "y": 1.64,
+      "z": -1.188,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-37",
+      "kind": "symbol",
+      "label": "BusinessHoursService",
+      "dir": "src/tenant",
+      "parentIdx": 66,
+      "file": "src/tenant/business-hours.service.ts",
+      "x": -1.314,
+      "y": 1.693,
+      "z": -0.886,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-38",
+      "kind": "symbol",
+      "label": "ITenant",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 67,
+      "file": "src/tenant/schemas/tenant.schema.ts",
+      "x": 2.755,
+      "y": 2.278,
+      "z": 0.267,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-39",
+      "kind": "symbol",
+      "label": "48-Hour Frontend-Backend Wiring Sprint",
+      "dir": "(root)",
+      "parentIdx": 68,
+      "file": "task.md",
+      "x": 0.964,
+      "y": 1.924,
+      "z": -0.068,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-40",
+      "kind": "symbol",
+      "label": "SandboxView.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 69,
+      "file": "frontend/src/components/SandboxView.tsx",
+      "x": 0.003,
+      "y": -2.569,
+      "z": -0.992,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-41",
+      "kind": "symbol",
+      "label": "BillingView.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 70,
+      "file": "frontend/src/components/BillingView.tsx",
+      "x": 0.314,
+      "y": -3.076,
+      "z": -2.415,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-42",
+      "kind": "symbol",
+      "label": "email.controller.ts",
+      "dir": "src/email",
+      "parentIdx": 71,
+      "file": "src/email/email.controller.ts",
+      "x": -3.701,
+      "y": -1.611,
+      "z": 0.018,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-43",
+      "kind": "symbol",
+      "label": "voicemail.service.ts",
+      "dir": "src/voice",
+      "parentIdx": 72,
+      "file": "src/voice/voicemail.service.ts",
+      "x": 0.833,
+      "y": -3.184,
+      "z": -1.221,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-44",
+      "kind": "symbol",
+      "label": "DashboardView.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 73,
+      "file": "frontend/src/components/DashboardView.tsx",
+      "x": 1.089,
+      "y": -1.848,
+      "z": -2.315,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-45",
+      "kind": "symbol",
+      "label": "JwtAuthGuard",
+      "dir": "src/auth",
+      "parentIdx": 74,
+      "file": "src/auth/jwt-auth.guard.ts",
+      "x": 3.478,
+      "y": -1.262,
+      "z": 1.724,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-46",
+      "kind": "symbol",
+      "label": "AIProviderRouter",
+      "dir": "src/chat/providers",
+      "parentIdx": 75,
+      "file": "src/chat/providers/ai-router.service.ts",
+      "x": 4.241,
+      "y": -3.207,
+      "z": -2.198,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-47",
+      "kind": "symbol",
+      "label": "FlowsView.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 76,
+      "file": "frontend/src/components/FlowsView.tsx",
+      "x": 0.181,
+      "y": -2.75,
+      "z": -2.08,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-48",
+      "kind": "symbol",
+      "label": "api.ts",
+      "dir": "frontend/src/lib",
+      "parentIdx": 77,
+      "file": "frontend/src/lib/api.ts",
+      "x": -4.062,
+      "y": 2.437,
+      "z": 1.337,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-49",
+      "kind": "symbol",
+      "label": "broadcast.controller.ts",
+      "dir": "src/broadcast",
+      "parentIdx": 78,
+      "file": "src/broadcast/broadcast.controller.ts",
+      "x": 1.902,
+      "y": 4.567,
+      "z": -1.152,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-50",
+      "kind": "symbol",
+      "label": "broadcast.module.ts",
+      "dir": "src/broadcast",
+      "parentIdx": 79,
+      "file": "src/broadcast/broadcast.module.ts",
+      "x": 2.92,
+      "y": 4.29,
+      "z": -1.081,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-51",
+      "kind": "symbol",
+      "label": "voice.module.ts",
+      "dir": "src/voice",
+      "parentIdx": 80,
+      "file": "src/voice/voice.module.ts",
+      "x": 1.049,
+      "y": -3.9,
+      "z": -0.898,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-52",
+      "kind": "symbol",
+      "label": "IUsageEvent",
+      "dir": "src/billing/schemas",
+      "parentIdx": 81,
+      "file": "src/billing/schemas/usage-event.schema.ts",
+      "x": 5.126,
+      "y": 3.657,
+      "z": 0.844,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-53",
+      "kind": "symbol",
+      "label": "HandoffGateway",
+      "dir": "src/handoff",
+      "parentIdx": 82,
+      "file": "src/handoff/handoff.gateway.ts",
+      "x": 5.734,
+      "y": -1.264,
+      "z": 2.057,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-54",
+      "kind": "symbol",
+      "label": "email.module.ts",
+      "dir": "src/email",
+      "parentIdx": 83,
+      "file": "src/email/email.module.ts",
+      "x": -4.613,
+      "y": -3.725,
+      "z": -0.798,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-55",
+      "kind": "symbol",
+      "label": "handoff.module.ts",
+      "dir": "src/handoff",
+      "parentIdx": 84,
+      "file": "src/handoff/handoff.module.ts",
+      "x": 5.033,
+      "y": -2.677,
+      "z": 0.632,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-56",
+      "kind": "symbol",
+      "label": "AppController",
+      "dir": "src",
+      "parentIdx": 85,
+      "file": "src/app.controller.ts",
+      "x": -3.795,
+      "y": -2.629,
+      "z": 3.439,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-57",
+      "kind": "symbol",
+      "label": "Axovion",
+      "dir": "(root)",
+      "parentIdx": 86,
+      "file": "What-To-Be-Afraid-Of.md",
+      "x": 0.099,
+      "y": 4.599,
+      "z": 3.038,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-58",
+      "kind": "symbol",
+      "label": "WhatsappController",
+      "dir": "src/whatsapp",
+      "parentIdx": 87,
+      "file": "src/whatsapp/whatsapp.controller.ts",
+      "x": 8.01,
+      "y": 2.277,
+      "z": 0.133,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-59",
+      "kind": "symbol",
+      "label": "RateLimitGuard",
+      "dir": "src/common",
+      "parentIdx": 88,
+      "file": "src/common/rate-limit.guard.ts",
+      "x": 1.275,
+      "y": -5.968,
+      "z": 2.273,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-60",
+      "kind": "symbol",
+      "label": "HealthView.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 89,
+      "file": "frontend/src/components/HealthView.tsx",
+      "x": 1.77,
+      "y": -3.504,
+      "z": -2.447,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-61",
+      "kind": "symbol",
+      "label": "AppService",
+      "dir": "src",
+      "parentIdx": 90,
+      "file": "src/app.service.ts",
+      "x": -3.641,
+      "y": -4.759,
+      "z": 2.077,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-62",
+      "kind": "symbol",
+      "label": "IAgent",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 91,
+      "file": "src/tenant/schemas/agent.schema.ts",
+      "x": 4.107,
+      "y": 1.417,
+      "z": 0.944,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-63",
+      "kind": "symbol",
+      "label": "IOrder",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 92,
+      "file": "src/tenant/schemas/order.schema.ts",
+      "x": 4.365,
+      "y": 3.23,
+      "z": -0.01,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-64",
+      "kind": "symbol",
+      "label": "mongodb",
+      "dir": "(root)",
+      "parentIdx": 93,
+      "file": "docker-compose.yml",
+      "x": -0.903,
+      "y": 4.48,
+      "z": 0.998,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-65",
+      "kind": "symbol",
+      "label": "AiVA Manager",
+      "dir": "extracted_frames",
+      "parentIdx": 94,
+      "file": "extracted_frames/frame_005.jpg",
+      "x": -3.051,
+      "y": -0.654,
+      "z": 0.448,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-66",
+      "kind": "symbol",
+      "label": "iManager StasisStart aivaCall, channelAnswer, and...",
+      "dir": "extracted_frames",
+      "parentIdx": 95,
+      "file": "extracted_frames/frame_019.jpg",
+      "x": -4.033,
+      "y": -1.313,
+      "z": 1.888,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-67",
+      "kind": "symbol",
+      "label": "AIVA-Bridge Voice Call Service (WebSocket, RTP, C...",
+      "dir": "extracted_frames",
+      "parentIdx": 96,
+      "file": "extracted_frames/frame_020.jpg",
+      "x": -4.123,
+      "y": -1.461,
+      "z": -0.089,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-68",
+      "kind": "symbol",
+      "label": "queue.module.ts",
+      "dir": "src/queue",
+      "parentIdx": 97,
+      "file": "src/queue/queue.module.ts",
+      "x": -5.821,
+      "y": 0.832,
+      "z": 0.143,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-69",
+      "kind": "symbol",
+      "label": "frontend/package.json",
+      "dir": "frontend",
+      "parentIdx": 98,
+      "file": "frontend/package.json",
+      "x": -2.555,
+      "y": -1.372,
+      "z": -1.235,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-70",
+      "kind": "symbol",
+      "label": "app.js",
+      "dir": "(root)",
+      "parentIdx": 99,
+      "file": "app.js",
+      "x": 1.919,
+      "y": 4.808,
+      "z": 2.741,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-71",
+      "kind": "symbol",
+      "label": "ICreditLedger",
+      "dir": "src/billing/schemas",
+      "parentIdx": 100,
+      "file": "src/billing/schemas/ledger.schema.ts",
+      "x": 4.788,
+      "y": 5.173,
+      "z": 3.216,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-72",
+      "kind": "symbol",
+      "label": "ISubscription",
+      "dir": "src/billing/schemas",
+      "parentIdx": 101,
+      "file": "src/billing/schemas/subscription.schema.ts",
+      "x": 3.675,
+      "y": 3.603,
+      "z": 2.325,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-73",
+      "kind": "symbol",
+      "label": "IBroadcast",
+      "dir": "src/broadcast/schemas",
+      "parentIdx": 102,
+      "file": "src/broadcast/schemas/broadcast.schema.ts",
+      "x": 5.548,
+      "y": 6.928,
+      "z": 1.502,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-74",
+      "kind": "symbol",
+      "label": "business-hours.schema.ts",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 103,
+      "file": "src/tenant/schemas/business-hours.schema.ts",
+      "x": 4.87,
+      "y": 0.767,
+      "z": 2.119,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-75",
+      "kind": "symbol",
+      "label": "WebhookProcessor",
+      "dir": "src/queue",
+      "parentIdx": 104,
+      "file": "src/queue/webhook.processor.ts",
+      "x": -8.019,
+      "y": 0.325,
+      "z": 0.566,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-76",
+      "kind": "symbol",
+      "label": "whatsapp.module.ts",
+      "dir": "src/whatsapp",
+      "parentIdx": 105,
+      "file": "src/whatsapp/whatsapp.module.ts",
+      "x": 7.18,
+      "y": -0.819,
+      "z": -0.178,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-77",
+      "kind": "symbol",
+      "label": "Grouped Sidebar Navigation and Super Admin Profile",
+      "dir": "extracted_frames",
+      "parentIdx": 106,
+      "file": "extracted_frames/frame_003.jpg",
+      "x": -2.768,
+      "y": -0.199,
+      "z": 1.972,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-78",
+      "kind": "symbol",
+      "label": "Text-to-Speech (TTS) Configuration Panel",
+      "dir": "extracted_frames",
+      "parentIdx": 107,
+      "file": "extracted_frames/frame_013.jpg",
+      "x": -4.541,
+      "y": -1.461,
+      "z": 0.545,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-79",
+      "kind": "symbol",
+      "label": "Reading API Logs Documentation Page",
+      "dir": "extracted_frames",
+      "parentIdx": 108,
+      "file": "extracted_frames/frame_017.jpg",
+      "x": -1.638,
+      "y": -1.254,
+      "z": 1.021,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-80",
+      "kind": "symbol",
+      "label": "AiVA Manager Stylo Chat Agent Configuration Scree...",
+      "dir": "extracted_frames",
+      "parentIdx": 109,
+      "file": "extracted_frames/frame_021.jpg",
+      "x": -4.655,
+      "y": -1.938,
+      "z": 2.163,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-81",
+      "kind": "symbol",
+      "label": "Custom Flows (11) - Your custom conversation flows",
+      "dir": "extracted_frames",
+      "parentIdx": 110,
+      "file": "extracted_frames/frame_026.jpg",
+      "x": -3.637,
+      "y": -2.275,
+      "z": -0.339,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-82",
+      "kind": "symbol",
+      "label": "contact.schema.ts",
+      "dir": "src/chat/schemas",
+      "parentIdx": 111,
+      "file": "src/chat/schemas/contact.schema.ts",
+      "x": -4.434,
+      "y": 1.793,
+      "z": 0.369,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-83",
+      "kind": "symbol",
+      "label": "document-upload.schema.ts",
+      "dir": "src/chat/schemas",
+      "parentIdx": 112,
+      "file": "src/chat/schemas/document-upload.schema.ts",
+      "x": -3.733,
+      "y": 1.046,
+      "z": -1.603,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-84",
+      "kind": "symbol",
+      "label": "IOptOutEvent",
+      "dir": "src/chat/schemas",
+      "parentIdx": 113,
+      "file": "src/chat/schemas/opt-out-event.schema.ts",
+      "x": -3.899,
+      "y": 2.214,
+      "z": -0.85,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-85",
+      "kind": "symbol",
+      "label": "flow.schema.ts",
+      "dir": "src/tenant/schemas",
+      "parentIdx": 114,
+      "file": "src/tenant/schemas/flow.schema.ts",
+      "x": 4.282,
+      "y": 1.269,
+      "z": 0.929,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-86",
+      "kind": "symbol",
+      "label": "Walkthrough: AXOVION CRM: 48-Hour Frontend-Backen...",
+      "dir": "(root)",
+      "parentIdx": 115,
+      "file": "walkthrough.md",
+      "x": -0.869,
+      "y": 2.806,
+      "z": 1.562,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-87",
+      "kind": "symbol",
+      "label": "Agent Card List UI Pattern (Status Badge, Type, P...",
+      "dir": "extracted_frames",
+      "parentIdx": 116,
+      "file": "extracted_frames/frame_004.jpg",
+      "x": -1.773,
+      "y": -1.976,
+      "z": 2.634,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-88",
+      "kind": "symbol",
+      "label": "AiVA Manager Agents Management UI",
+      "dir": "extracted_frames",
+      "parentIdx": 117,
+      "file": "extracted_frames/frame_006.jpg",
+      "x": -5.186,
+      "y": -2.521,
+      "z": 1.223,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-89",
+      "kind": "symbol",
+      "label": "Chat Configuration Tab",
+      "dir": "extracted_frames",
+      "parentIdx": 118,
+      "file": "extracted_frames/frame_007.jpg",
+      "x": -2,
+      "y": -2.831,
+      "z": -0.462,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-90",
+      "kind": "symbol",
+      "label": "create_ticket Agent Function",
+      "dir": "extracted_frames",
+      "parentIdx": 119,
+      "file": "extracted_frames/frame_016.jpg",
+      "x": -2.7,
+      "y": -3.213,
+      "z": 2.647,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-91",
+      "kind": "symbol",
+      "label": "AiVA Manager Agent Configuration UI",
+      "dir": "extracted_frames",
+      "parentIdx": 120,
+      "file": "extracted_frames/frame_009.jpg",
+      "x": -4.873,
+      "y": -1.993,
+      "z": 0.58,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-92",
+      "kind": "symbol",
+      "label": "Conversation Flows Management Dashboard (16 flows)",
+      "dir": "extracted_frames",
+      "parentIdx": 121,
+      "file": "extracted_frames/frame_025.jpg",
+      "x": -1.319,
+      "y": -2.567,
+      "z": 0.817,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-93",
+      "kind": "symbol",
+      "label": "BroadcastSendProcessor",
+      "dir": "src/queue",
+      "parentIdx": 122,
+      "file": "src/queue/broadcast.processor.ts",
+      "x": -7.857,
+      "y": -0.521,
+      "z": 0.067,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-94",
+      "kind": "symbol",
+      "label": "Welcome Back Sign-In Form",
+      "dir": "extracted_frames",
+      "parentIdx": 123,
+      "file": "extracted_frames/frame_001.jpg",
+      "x": -3.671,
+      "y": -2.997,
+      "z": 1.939,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-95",
+      "kind": "symbol",
+      "label": "Core Behavior Rules",
+      "dir": "extracted_frames",
+      "parentIdx": 124,
+      "file": "extracted_frames/frame_008.jpg",
+      "x": -3.829,
+      "y": -3.564,
+      "z": 0.177,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-96",
+      "kind": "symbol",
+      "label": "eCommerce-Flow-Integration (Stylo) (Call)",
+      "dir": "extracted_frames",
+      "parentIdx": 125,
+      "file": "extracted_frames/frame_011.jpg",
+      "x": -2.556,
+      "y": -3.834,
+      "z": 1.932,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-97",
+      "kind": "symbol",
+      "label": "Edit Flow Configuration Page (Damaged Article Com...",
+      "dir": "extracted_frames",
+      "parentIdx": 126,
+      "file": "extracted_frames/frame_024.jpg",
+      "x": -4.839,
+      "y": -3.869,
+      "z": 1,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-98",
+      "kind": "symbol",
+      "label": "AiVA Manager Flow Configuration UI",
+      "dir": "extracted_frames",
+      "parentIdx": 127,
+      "file": "extracted_frames/frame_027.jpg",
+      "x": -2.199,
+      "y": -2.71,
+      "z": 0.165,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-99",
+      "kind": "symbol",
+      "label": "QueryProvider.tsx",
+      "dir": "frontend/src/components",
+      "parentIdx": 128,
+      "file": "frontend/src/components/QueryProvider.tsx",
+      "x": -0.64,
+      "y": -3.94,
+      "z": -2.899,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-100",
+      "kind": "symbol",
+      "label": "main.ts",
+      "dir": "src",
+      "parentIdx": 129,
+      "file": "src/main.ts",
+      "x": -1.416,
+      "y": -4.264,
+      "z": 3.99,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-101",
+      "kind": "symbol",
+      "label": "eCommerce-Flow-Integration (Stylo) (Call)",
+      "dir": "extracted_frames",
+      "parentIdx": 130,
+      "file": "extracted_frames/frame_010.jpg",
+      "x": -4.116,
+      "y": -3.699,
+      "z": 2.059,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-102",
+      "kind": "symbol",
+      "label": "eCommerce-Flow-Integration (Stylo) (Call) Agent",
+      "dir": "extracted_frames",
+      "parentIdx": 131,
+      "file": "extracted_frames/frame_012.jpg",
+      "x": -3.129,
+      "y": -4.149,
+      "z": -0.036,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-103",
+      "kind": "symbol",
+      "label": "Frontend README.md",
+      "dir": "frontend",
+      "parentIdx": 132,
+      "file": "frontend/README.md",
+      "x": -6.363,
+      "y": 0.357,
+      "z": 0.111,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-104",
+      "kind": "symbol",
+      "label": "layout.tsx",
+      "dir": "frontend/src/app",
+      "parentIdx": 133,
+      "file": "frontend/src/app/layout.tsx",
+      "x": -0.389,
+      "y": 4.496,
+      "z": -2.12,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-105",
+      "kind": "symbol",
+      "label": "app.controller.spec.ts",
+      "dir": "src",
+      "parentIdx": 134,
+      "file": "src/app.controller.spec.ts",
+      "x": -3.009,
+      "y": -5.316,
+      "z": 2.954,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-106",
+      "kind": "symbol",
+      "label": "AuthController",
+      "dir": "src/auth",
+      "parentIdx": 135,
+      "file": "src/auth/auth.controller.ts",
+      "x": 3.902,
+      "y": -3.762,
+      "z": 1.032,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-107",
+      "kind": "symbol",
+      "label": "app.e2e-spec.ts",
+      "dir": "test",
+      "parentIdx": 136,
+      "file": "test/app.e2e-spec.ts",
+      "x": -6.9,
+      "y": -1.762,
+      "z": 1.092,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-108",
+      "kind": "symbol",
+      "label": "AiVA Manager (Agent Configuration UI)",
+      "dir": "extracted_frames",
+      "parentIdx": 137,
+      "file": "extracted_frames/frame_014.jpg",
+      "x": -2.156,
+      "y": -3.972,
+      "z": 1.679,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-109",
+      "kind": "symbol",
+      "label": "Agent Management Page (crm.sscbrands.com/aiva/age...",
+      "dir": "extracted_frames",
+      "parentIdx": 138,
+      "file": "extracted_frames/frame_022.jpg",
+      "x": -4.729,
+      "y": -4.054,
+      "z": 1.308,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-110",
+      "kind": "symbol",
+      "label": "NestJS Framework",
+      "dir": "(root)",
+      "parentIdx": 139,
+      "file": "README.md",
+      "x": 1.928,
+      "y": 2.632,
+      "z": 1.038,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-111",
+      "kind": "symbol",
+      "label": "Tenant Manager Login Screen",
+      "dir": "extracted_frames",
+      "parentIdx": 140,
+      "file": "extracted_frames/frame_002.jpg",
+      "x": -3.348,
+      "y": -4.995,
+      "z": 0.154,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-112",
+      "kind": "symbol",
+      "label": "create_ticket Agent Function",
+      "dir": "extracted_frames",
+      "parentIdx": 141,
+      "file": "extracted_frames/frame_015.jpg",
+      "x": -2.667,
+      "y": -3.196,
+      "z": 1.804,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-113",
+      "kind": "symbol",
+      "label": "Pipecat Voice Pipeline Runtime Logs",
+      "dir": "extracted_frames",
+      "parentIdx": 142,
+      "file": "extracted_frames/frame_018.jpg",
+      "x": -3.66,
+      "y": -3.448,
+      "z": 1.389,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-114",
+      "kind": "symbol",
+      "label": "Order Identifier Collection Flow Step",
+      "dir": "extracted_frames",
+      "parentIdx": 143,
+      "file": "extracted_frames/frame_023.jpg",
+      "x": -4.18,
+      "y": -4.187,
+      "z": 0.692,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-115",
+      "kind": "symbol",
+      "label": "AXOVION CRM 48-Hour Frontend-Backend Wiring Sprin...",
+      "dir": "(root)",
+      "parentIdx": 144,
+      "file": "implementation_plan.md",
+      "x": 2.192,
+      "y": 2.87,
+      "z": 2.826,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-116",
+      "kind": "symbol",
+      "label": "Frontend AGENTS.md",
+      "dir": "frontend",
+      "parentIdx": 145,
+      "file": "frontend/AGENTS.md",
+      "x": -6.387,
+      "y": -0.152,
+      "z": -1.483,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-117",
+      "kind": "symbol",
+      "label": "nest-cli.json",
+      "dir": "(root)",
+      "parentIdx": 146,
+      "file": "nest-cli.json",
+      "x": -1.112,
+      "y": 1.866,
+      "z": 0.793,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-118",
+      "kind": "symbol",
+      "label": "tsconfig.json",
+      "dir": "(root)",
+      "parentIdx": 147,
+      "file": "tsconfig.json",
+      "x": 1.812,
+      "y": 1.512,
+      "z": 2.091,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "axovion-crm-sym-119",
+      "kind": "symbol",
+      "label": "next.config.ts",
+      "dir": "frontend",
+      "parentIdx": 148,
+      "file": "frontend/next.config.ts",
+      "x": -4.856,
+      "y": 0.237,
+      "z": 0.837,
+      "weight": 0.145,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.94,
+      0
+    ],
+    [
+      0,
+      3,
+      0.63,
+      0
+    ],
+    [
+      0,
+      4,
+      0.63,
+      0
+    ],
+    [
+      0,
+      5,
+      0.69,
+      0
+    ],
+    [
+      0,
+      6,
+      0.63,
+      0
+    ],
+    [
+      0,
+      7,
+      0.72,
+      0
+    ],
+    [
+      0,
+      8,
+      0.63,
+      0
+    ],
+    [
+      0,
+      9,
+      0.6,
+      0
+    ],
+    [
+      0,
+      10,
+      0.63,
+      0
+    ],
+    [
+      0,
+      11,
+      0.63,
+      0
+    ],
+    [
+      0,
+      12,
+      0.6,
+      0
+    ],
+    [
+      0,
+      13,
+      0.57,
+      0
+    ],
+    [
+      0,
+      14,
+      0.57,
+      0
+    ],
+    [
+      0,
+      15,
+      0.57,
+      0
+    ],
+    [
+      0,
+      16,
+      0.57,
+      0
+    ],
+    [
+      0,
+      17,
+      0.63,
+      0
+    ],
+    [
+      0,
+      18,
+      0.51,
+      0
+    ],
+    [
+      0,
+      19,
+      0.57,
+      0
+    ],
+    [
+      0,
+      20,
+      0.57,
+      0
+    ],
+    [
+      0,
+      21,
+      0.54,
+      0
+    ],
+    [
+      0,
+      22,
+      0.54,
+      0
+    ],
+    [
+      0,
+      23,
+      0.51,
+      0
+    ],
+    [
+      0,
+      24,
+      0.54,
+      0
+    ],
+    [
+      0,
+      25,
+      0.51,
+      0
+    ],
+    [
+      0,
+      26,
+      0.51,
+      0
+    ],
+    [
+      0,
+      27,
+      0.51,
+      0
+    ],
+    [
+      0,
+      28,
+      0.51,
+      0
+    ],
+    [
+      18,
+      29,
+      0.4,
+      0
+    ],
+    [
+      4,
+      30,
+      0.52,
+      0
+    ],
+    [
+      3,
+      31,
+      0.46,
+      0
+    ],
+    [
+      3,
+      32,
+      0.56,
+      0
+    ],
+    [
+      9,
+      33,
+      0.54,
+      0
+    ],
+    [
+      4,
+      34,
+      0.52,
+      0
+    ],
+    [
+      3,
+      35,
+      0.38,
+      0
+    ],
+    [
+      1,
+      36,
+      0.78,
+      0
+    ],
+    [
+      10,
+      37,
+      0.38,
+      0
+    ],
+    [
+      23,
+      38,
+      0.6,
+      0
+    ],
+    [
+      8,
+      39,
+      0.4,
+      0
+    ],
+    [
+      1,
+      40,
+      0.78,
+      0
+    ],
+    [
+      16,
+      41,
+      0.44,
+      0
+    ],
+    [
+      4,
+      42,
+      0.38,
+      0
+    ],
+    [
+      9,
+      43,
+      0.48,
+      0
+    ],
+    [
+      13,
+      44,
+      0.48,
+      0
+    ],
+    [
+      22,
+      45,
+      0.38,
+      0
+    ],
+    [
+      6,
+      46,
+      0.46,
+      0
+    ],
+    [
+      1,
+      47,
+      0.78,
+      0
+    ],
+    [
+      9,
+      48,
+      0.38,
+      0
+    ],
+    [
+      1,
+      49,
+      0.78,
+      0
+    ],
+    [
+      3,
+      50,
+      0.44,
+      0
+    ],
+    [
+      4,
+      51,
+      0.44,
+      0
+    ],
+    [
+      1,
+      52,
+      0.52,
+      0
+    ],
+    [
+      8,
+      53,
+      0.38,
+      0
+    ],
+    [
+      3,
+      54,
+      0.44,
+      0
+    ],
+    [
+      15,
+      55,
+      0.44,
+      0
+    ],
+    [
+      5,
+      56,
+      0.42,
+      0
+    ],
+    [
+      14,
+      57,
+      0.42,
+      0
+    ],
+    [
+      6,
+      58,
+      0.44,
+      0
+    ],
+    [
+      6,
+      59,
+      0.42,
+      0
+    ],
+    [
+      6,
+      60,
+      0.42,
+      0
+    ],
+    [
+      8,
+      61,
+      0.42,
+      0
+    ],
+    [
+      21,
+      62,
+      0.58,
+      0
+    ],
+    [
+      6,
+      63,
+      0.44,
+      0
+    ],
+    [
+      9,
+      64,
+      0.48,
+      0
+    ],
+    [
+      12,
+      65,
+      0.44,
+      0
+    ],
+    [
+      4,
+      66,
+      0.48,
+      0
+    ],
+    [
+      11,
+      67,
+      0.4,
+      0
+    ],
+    [
+      1,
+      68,
+      0.48,
+      0
+    ],
+    [
+      5,
+      69,
+      0.38,
+      0
+    ],
+    [
+      5,
+      70,
+      0.42,
+      0
+    ],
+    [
+      15,
+      71,
+      0.46,
+      0
+    ],
+    [
+      13,
+      72,
+      0.42,
+      0
+    ],
+    [
+      5,
+      73,
+      0.4,
+      0
+    ],
+    [
+      8,
+      74,
+      0.4,
+      0
+    ],
+    [
+      21,
+      75,
+      0.48,
+      0
+    ],
+    [
+      5,
+      76,
+      0.42,
+      0
+    ],
+    [
+      25,
+      77,
+      0.38,
+      0
+    ],
+    [
+      14,
+      78,
+      0.42,
+      0
+    ],
+    [
+      14,
+      79,
+      0.38,
+      0
+    ],
+    [
+      13,
+      80,
+      0.38,
+      0
+    ],
+    [
+      19,
+      81,
+      0.4,
+      0
+    ],
+    [
+      16,
+      82,
+      0.48,
+      0
+    ],
+    [
+      15,
+      83,
+      0.38,
+      0
+    ],
+    [
+      16,
+      84,
+      0.38,
+      0
+    ],
+    [
+      10,
+      85,
+      0.48,
+      0
+    ],
+    [
+      1,
+      86,
+      0.52,
+      0
+    ],
+    [
+      24,
+      87,
+      0.46,
+      0
+    ],
+    [
+      26,
+      88,
+      0.42,
+      0
+    ],
+    [
+      5,
+      89,
+      0.4,
+      0
+    ],
+    [
+      10,
+      90,
+      0.4,
+      0
+    ],
+    [
+      11,
+      91,
+      0.4,
+      0
+    ],
+    [
+      11,
+      92,
+      0.4,
+      0
+    ],
+    [
+      1,
+      93,
+      0.7,
+      0
+    ],
+    [
+      2,
+      94,
+      0.7,
+      0
+    ],
+    [
+      2,
+      95,
+      0.7,
+      0
+    ],
+    [
+      2,
+      96,
+      0.7,
+      0
+    ],
+    [
+      20,
+      97,
+      0.38,
+      0
+    ],
+    [
+      7,
+      98,
+      0.78,
+      0
+    ],
+    [
+      1,
+      99,
+      0.68,
+      0
+    ],
+    [
+      19,
+      100,
+      0.4,
+      0
+    ],
+    [
+      19,
+      101,
+      0.4,
+      0
+    ],
+    [
+      27,
+      102,
+      0.4,
+      0
+    ],
+    [
+      11,
+      103,
+      0.44,
+      0
+    ],
+    [
+      20,
+      104,
+      0.42,
+      0
+    ],
+    [
+      24,
+      105,
+      0.38,
+      0
+    ],
+    [
+      2,
+      106,
+      0.64,
+      0
+    ],
+    [
+      2,
+      107,
+      0.64,
+      0
+    ],
+    [
+      2,
+      108,
+      0.64,
+      0
+    ],
+    [
+      2,
+      109,
+      0.64,
+      0
+    ],
+    [
+      2,
+      110,
+      0.64,
+      0
+    ],
+    [
+      12,
+      111,
+      0.4,
+      0
+    ],
+    [
+      12,
+      112,
+      0.4,
+      0
+    ],
+    [
+      12,
+      113,
+      0.4,
+      0
+    ],
+    [
+      11,
+      114,
+      0.44,
+      0
+    ],
+    [
+      1,
+      115,
+      0.4,
+      0
+    ],
+    [
+      2,
+      116,
+      0.62,
+      0
+    ],
+    [
+      2,
+      117,
+      0.62,
+      0
+    ],
+    [
+      2,
+      118,
+      0.62,
+      0
+    ],
+    [
+      2,
+      119,
+      0.62,
+      0
+    ],
+    [
+      2,
+      120,
+      0.6,
+      0
+    ],
+    [
+      2,
+      121,
+      0.6,
+      0
+    ],
+    [
+      20,
+      122,
+      0.4,
+      0
+    ],
+    [
+      2,
+      123,
+      0.58,
+      0
+    ],
+    [
+      2,
+      124,
+      0.58,
+      0
+    ],
+    [
+      2,
+      125,
+      0.58,
+      0
+    ],
+    [
+      2,
+      126,
+      0.58,
+      0
+    ],
+    [
+      2,
+      127,
+      0.58,
+      0
+    ],
+    [
+      5,
+      128,
+      0.38,
+      0
+    ],
+    [
+      10,
+      129,
+      0.38,
+      0
+    ],
+    [
+      2,
+      130,
+      0.56,
+      0
+    ],
+    [
+      2,
+      131,
+      0.56,
+      0
+    ],
+    [
+      7,
+      132,
+      0.48,
+      0
+    ],
+    [
+      22,
+      133,
+      0.4,
+      0
+    ],
+    [
+      10,
+      134,
+      0.36,
+      0
+    ],
+    [
+      8,
+      135,
+      0.4,
+      0
+    ],
+    [
+      28,
+      136,
+      0.36,
+      0
+    ],
+    [
+      2,
+      137,
+      0.54,
+      0
+    ],
+    [
+      2,
+      138,
+      0.54,
+      0
+    ],
+    [
+      1,
+      139,
+      0.42,
+      0
+    ],
+    [
+      2,
+      140,
+      0.52,
+      0
+    ],
+    [
+      2,
+      141,
+      0.52,
+      0
+    ],
+    [
+      2,
+      142,
+      0.52,
+      0
+    ],
+    [
+      2,
+      143,
+      0.52,
+      0
+    ],
+    [
+      1,
+      144,
+      0.44,
+      0
+    ],
+    [
+      7,
+      145,
+      0.4,
+      0
+    ],
+    [
+      1,
+      146,
+      0.46,
+      0
+    ],
+    [
+      1,
+      147,
+      0.78,
+      0
+    ],
+    [
+      7,
+      148,
+      0.38,
+      0
+    ],
+    [
+      17,
+      149,
+      0.42,
+      0
+    ],
+    [
+      7,
+      150,
+      0.72,
+      0
+    ],
+    [
+      7,
+      151,
+      0.36,
+      0
+    ],
+    [
+      17,
+      152,
+      0.4,
+      0
+    ],
+    [
+      17,
+      153,
+      0.4,
+      0
+    ],
+    [
+      17,
+      154,
+      0.4,
+      0
+    ],
+    [
+      17,
+      155,
+      0.4,
+      0
+    ],
+    [
+      1,
+      156,
+      0.36,
+      0
+    ],
+    [
+      1,
+      157,
+      0.4,
+      0
+    ],
+    [
+      7,
+      158,
+      0.38,
+      0
+    ],
+    [
+      7,
+      159,
+      0.38,
+      0
+    ],
+    [
+      29,
+      160,
+      0.28,
+      0
+    ],
+    [
+      30,
+      161,
+      0.28,
+      0
+    ],
+    [
+      31,
+      162,
+      0.28,
+      0
+    ],
+    [
+      32,
+      163,
+      0.28,
+      0
+    ],
+    [
+      33,
+      164,
+      0.28,
+      0
+    ],
+    [
+      34,
+      165,
+      0.28,
+      0
+    ],
+    [
+      35,
+      166,
+      0.28,
+      0
+    ],
+    [
+      36,
+      167,
+      0.28,
+      0
+    ],
+    [
+      37,
+      168,
+      0.28,
+      0
+    ],
+    [
+      38,
+      169,
+      0.28,
+      0
+    ],
+    [
+      39,
+      170,
+      0.28,
+      0
+    ],
+    [
+      40,
+      171,
+      0.28,
+      0
+    ],
+    [
+      41,
+      172,
+      0.28,
+      0
+    ],
+    [
+      42,
+      173,
+      0.28,
+      0
+    ],
+    [
+      43,
+      174,
+      0.28,
+      0
+    ],
+    [
+      44,
+      175,
+      0.28,
+      0
+    ],
+    [
+      45,
+      176,
+      0.28,
+      0
+    ],
+    [
+      46,
+      177,
+      0.28,
+      0
+    ],
+    [
+      47,
+      178,
+      0.28,
+      0
+    ],
+    [
+      48,
+      179,
+      0.28,
+      0
+    ],
+    [
+      49,
+      180,
+      0.28,
+      0
+    ],
+    [
+      50,
+      181,
+      0.28,
+      0
+    ],
+    [
+      51,
+      182,
+      0.28,
+      0
+    ],
+    [
+      52,
+      183,
+      0.28,
+      0
+    ],
+    [
+      53,
+      184,
+      0.28,
+      0
+    ],
+    [
+      54,
+      185,
+      0.28,
+      0
+    ],
+    [
+      55,
+      186,
+      0.28,
+      0
+    ],
+    [
+      56,
+      187,
+      0.28,
+      0
+    ],
+    [
+      57,
+      188,
+      0.28,
+      0
+    ],
+    [
+      58,
+      189,
+      0.28,
+      0
+    ],
+    [
+      59,
+      190,
+      0.28,
+      0
+    ],
+    [
+      60,
+      191,
+      0.28,
+      0
+    ],
+    [
+      61,
+      192,
+      0.28,
+      0
+    ],
+    [
+      62,
+      193,
+      0.28,
+      0
+    ],
+    [
+      63,
+      194,
+      0.28,
+      0
+    ],
+    [
+      64,
+      195,
+      0.28,
+      0
+    ],
+    [
+      65,
+      196,
+      0.28,
+      0
+    ],
+    [
+      66,
+      197,
+      0.28,
+      0
+    ],
+    [
+      67,
+      198,
+      0.28,
+      0
+    ],
+    [
+      68,
+      199,
+      0.28,
+      0
+    ],
+    [
+      69,
+      200,
+      0.28,
+      0
+    ],
+    [
+      70,
+      201,
+      0.28,
+      0
+    ],
+    [
+      71,
+      202,
+      0.28,
+      0
+    ],
+    [
+      72,
+      203,
+      0.28,
+      0
+    ],
+    [
+      73,
+      204,
+      0.28,
+      0
+    ],
+    [
+      74,
+      205,
+      0.28,
+      0
+    ],
+    [
+      75,
+      206,
+      0.28,
+      0
+    ],
+    [
+      76,
+      207,
+      0.28,
+      0
+    ],
+    [
+      77,
+      208,
+      0.28,
+      0
+    ],
+    [
+      78,
+      209,
+      0.28,
+      0
+    ],
+    [
+      79,
+      210,
+      0.28,
+      0
+    ],
+    [
+      80,
+      211,
+      0.28,
+      0
+    ],
+    [
+      81,
+      212,
+      0.28,
+      0
+    ],
+    [
+      82,
+      213,
+      0.28,
+      0
+    ],
+    [
+      83,
+      214,
+      0.28,
+      0
+    ],
+    [
+      84,
+      215,
+      0.28,
+      0
+    ],
+    [
+      85,
+      216,
+      0.28,
+      0
+    ],
+    [
+      86,
+      217,
+      0.28,
+      0
+    ],
+    [
+      87,
+      218,
+      0.28,
+      0
+    ],
+    [
+      88,
+      219,
+      0.28,
+      0
+    ],
+    [
+      89,
+      220,
+      0.28,
+      0
+    ],
+    [
+      90,
+      221,
+      0.28,
+      0
+    ],
+    [
+      91,
+      222,
+      0.28,
+      0
+    ],
+    [
+      92,
+      223,
+      0.28,
+      0
+    ],
+    [
+      93,
+      224,
+      0.28,
+      0
+    ],
+    [
+      94,
+      225,
+      0.28,
+      0
+    ],
+    [
+      95,
+      226,
+      0.28,
+      0
+    ],
+    [
+      96,
+      227,
+      0.28,
+      0
+    ],
+    [
+      97,
+      228,
+      0.28,
+      0
+    ],
+    [
+      98,
+      229,
+      0.28,
+      0
+    ],
+    [
+      99,
+      230,
+      0.28,
+      0
+    ],
+    [
+      100,
+      231,
+      0.28,
+      0
+    ],
+    [
+      101,
+      232,
+      0.28,
+      0
+    ],
+    [
+      102,
+      233,
+      0.28,
+      0
+    ],
+    [
+      103,
+      234,
+      0.28,
+      0
+    ],
+    [
+      104,
+      235,
+      0.28,
+      0
+    ],
+    [
+      105,
+      236,
+      0.28,
+      0
+    ],
+    [
+      106,
+      237,
+      0.28,
+      0
+    ],
+    [
+      107,
+      238,
+      0.28,
+      0
+    ],
+    [
+      108,
+      239,
+      0.28,
+      0
+    ],
+    [
+      109,
+      240,
+      0.28,
+      0
+    ],
+    [
+      110,
+      241,
+      0.28,
+      0
+    ],
+    [
+      111,
+      242,
+      0.28,
+      0
+    ],
+    [
+      112,
+      243,
+      0.28,
+      0
+    ],
+    [
+      113,
+      244,
+      0.28,
+      0
+    ],
+    [
+      114,
+      245,
+      0.28,
+      0
+    ],
+    [
+      115,
+      246,
+      0.28,
+      0
+    ],
+    [
+      116,
+      247,
+      0.28,
+      0
+    ],
+    [
+      117,
+      248,
+      0.28,
+      0
+    ],
+    [
+      118,
+      249,
+      0.28,
+      0
+    ],
+    [
+      119,
+      250,
+      0.28,
+      0
+    ],
+    [
+      120,
+      251,
+      0.28,
+      0
+    ],
+    [
+      121,
+      252,
+      0.28,
+      0
+    ],
+    [
+      122,
+      253,
+      0.28,
+      0
+    ],
+    [
+      123,
+      254,
+      0.28,
+      0
+    ],
+    [
+      124,
+      255,
+      0.28,
+      0
+    ],
+    [
+      125,
+      256,
+      0.28,
+      0
+    ],
+    [
+      126,
+      257,
+      0.28,
+      0
+    ],
+    [
+      127,
+      258,
+      0.28,
+      0
+    ],
+    [
+      128,
+      259,
+      0.28,
+      0
+    ],
+    [
+      129,
+      260,
+      0.28,
+      0
+    ],
+    [
+      130,
+      261,
+      0.28,
+      0
+    ],
+    [
+      131,
+      262,
+      0.28,
+      0
+    ],
+    [
+      132,
+      263,
+      0.28,
+      0
+    ],
+    [
+      133,
+      264,
+      0.28,
+      0
+    ],
+    [
+      134,
+      265,
+      0.28,
+      0
+    ],
+    [
+      135,
+      266,
+      0.28,
+      0
+    ],
+    [
+      136,
+      267,
+      0.28,
+      0
+    ],
+    [
+      137,
+      268,
+      0.28,
+      0
+    ],
+    [
+      138,
+      269,
+      0.28,
+      0
+    ],
+    [
+      139,
+      270,
+      0.28,
+      0
+    ],
+    [
+      140,
+      271,
+      0.28,
+      0
+    ],
+    [
+      141,
+      272,
+      0.28,
+      0
+    ],
+    [
+      142,
+      273,
+      0.28,
+      0
+    ],
+    [
+      143,
+      274,
+      0.28,
+      0
+    ],
+    [
+      144,
+      275,
+      0.28,
+      0
+    ],
+    [
+      145,
+      276,
+      0.28,
+      0
+    ],
+    [
+      146,
+      277,
+      0.28,
+      0
+    ],
+    [
+      147,
+      278,
+      0.28,
+      0
+    ],
+    [
+      148,
+      279,
+      0.28,
+      0
+    ],
+    [
+      4,
+      11,
+      1,
+      1
+    ],
+    [
+      5,
+      6,
+      0.951,
+      1
+    ],
+    [
+      6,
+      18,
+      0.931,
+      1
+    ],
+    [
+      3,
+      4,
+      0.909,
+      1
+    ],
+    [
+      22,
+      5,
+      0.876,
+      1
+    ],
+    [
+      3,
+      12,
+      0.867,
+      1
+    ],
+    [
+      3,
+      21,
+      0.857,
+      1
+    ],
+    [
+      5,
+      18,
+      0.847,
+      1
+    ],
+    [
+      9,
+      19,
+      0.836,
+      1
+    ],
+    [
+      18,
+      23,
+      0.812,
+      1
+    ],
+    [
+      8,
+      3,
+      0.786,
+      1
+    ],
+    [
+      1,
+      3,
+      0.786,
+      1
+    ],
+    [
+      1,
+      5,
+      0.786,
+      1
+    ],
+    [
+      8,
+      9,
+      0.755,
+      1
+    ],
+    [
+      6,
+      23,
+      0.755,
+      1
+    ],
+    [
+      7,
+      5,
+      0.755,
+      1
+    ],
+    [
+      8,
+      16,
+      0.738,
+      1
+    ],
+    [
+      8,
+      4,
+      0.738,
+      1
+    ],
+    [
+      6,
+      25,
+      0.738,
+      1
+    ],
+    [
+      4,
+      13,
+      0.738,
+      1
+    ],
+    [
+      1,
+      10,
+      0.738,
+      1
+    ],
+    [
+      1,
+      4,
+      0.738,
+      1
+    ],
+    [
+      1,
+      20,
+      0.719,
+      1
+    ],
+    [
+      8,
+      14,
+      0.719,
+      1
+    ],
+    [
+      8,
+      15,
+      0.719,
+      1
+    ],
+    [
+      9,
+      3,
+      0.719,
+      1
+    ],
+    [
+      1,
+      9,
+      0.719,
+      1
+    ],
+    [
+      1,
+      14,
+      0.719,
+      1
+    ],
+    [
+      1,
+      8,
+      0.698,
+      1
+    ],
+    [
+      15,
+      4,
+      0.674,
+      1
+    ],
+    [
+      16,
+      4,
+      0.674,
+      1
+    ],
+    [
+      1,
+      6,
+      0.674,
+      1
+    ],
+    [
+      14,
+      27,
+      0.648,
+      1
+    ],
+    [
+      14,
+      3,
+      0.648,
+      1
+    ],
+    [
+      3,
+      13,
+      0.648,
+      1
+    ],
+    [
+      9,
+      13,
+      0.648,
+      1
+    ],
+    [
+      3,
+      24,
+      0.648,
+      1
+    ],
+    [
+      1,
+      13,
+      0.648,
+      1
+    ],
+    [
+      7,
+      6,
+      0.617,
+      1
+    ],
+    [
+      1,
+      21,
+      0.617,
+      1
+    ],
+    [
+      1,
+      15,
+      0.617,
+      1
+    ],
+    [
+      1,
+      16,
+      0.617,
+      1
+    ],
+    [
+      1,
+      11,
+      0.617,
+      1
+    ],
+    [
+      12,
+      15,
+      0.581,
+      1
+    ],
+    [
+      12,
+      13,
+      0.581,
+      1
+    ],
+    [
+      9,
+      26,
+      0.581,
+      1
+    ],
+    [
+      1,
+      12,
+      0.581,
+      1
+    ],
+    [
+      1,
+      28,
+      0.536,
+      1
+    ],
+    [
+      29,
+      38,
+      0.802,
+      1
+    ],
+    [
+      40,
+      52,
+      0.759,
+      1
+    ],
+    [
+      43,
+      33,
+      0.682,
+      1
+    ],
+    [
+      31,
+      30,
+      0.682,
+      1
+    ],
+    [
+      70,
+      59,
+      0.657,
+      1
+    ],
+    [
+      73,
+      60,
+      0.657,
+      1
+    ],
+    [
+      69,
+      63,
+      0.657,
+      1
+    ],
+    [
+      46,
+      29,
+      0.657,
+      1
+    ],
+    [
+      39,
+      32,
+      0.657,
+      1
+    ],
+    [
+      67,
+      34,
+      0.657,
+      1
+    ],
+    [
+      58,
+      29,
+      0.629,
+      1
+    ],
+    [
+      36,
+      54,
+      0.629,
+      1
+    ],
+    [
+      56,
+      46,
+      0.596,
+      1
+    ],
+    [
+      76,
+      58,
+      0.596,
+      1
+    ],
+    [
+      66,
+      103,
+      0.596,
+      1
+    ],
+    [
+      33,
+      64,
+      0.596,
+      1
+    ],
+    [
+      31,
+      50,
+      0.596,
+      1
+    ],
+    [
+      71,
+      55,
+      0.596,
+      1
+    ],
+    [
+      41,
+      30,
+      0.596,
+      1
+    ],
+    [
+      51,
+      34,
+      0.596,
+      1
+    ],
+    [
+      36,
+      57,
+      0.596,
+      1
+    ],
+    [
+      36,
+      104,
+      0.558,
+      1
+    ],
+    [
+      33,
+      100,
+      0.558,
+      1
+    ],
+    [
+      33,
+      101,
+      0.558,
+      1
+    ],
+    [
+      57,
+      102,
+      0.558,
+      1
+    ],
+    [
+      65,
+      55,
+      0.558,
+      1
+    ],
+    [
+      91,
+      30,
+      0.558,
+      1
+    ],
+    [
+      114,
+      30,
+      0.558,
+      1
+    ],
+    [
+      92,
+      30,
+      0.558,
+      1
+    ],
+    [
+      65,
+      72,
+      0.558,
+      1
+    ],
+    [
+      78,
+      57,
+      0.558,
+      1
+    ],
+    [
+      31,
+      75,
+      0.558,
+      1
+    ],
+    [
+      31,
+      62,
+      0.558,
+      1
+    ],
+    [
+      33,
+      88,
+      0.558,
+      1
+    ],
+    [
+      41,
+      82,
+      0.558,
+      1
+    ],
+    [
+      66,
+      44,
+      0.558,
+      1
+    ],
+    [
+      31,
+      87,
+      0.558,
+      1
+    ],
+    [
+      156,
+      36,
+      0.558,
+      1
+    ],
+    [
+      36,
+      37,
+      0.558,
+      1
+    ],
+    [
+      40,
+      86,
+      0.558,
+      1
+    ],
+    [
+      36,
+      136,
+      0.511,
+      1
+    ],
+    [
+      133,
+      128,
+      0.511,
+      1
+    ],
+    [
+      45,
+      73,
+      0.511,
+      1
+    ],
+    [
+      45,
+      89,
+      0.511,
+      1
+    ],
+    [
+      33,
+      81,
+      0.511,
+      1
+    ],
+    [
+      54,
+      112,
+      0.511,
+      1
+    ],
+    [
+      50,
+      111,
+      0.511,
+      1
+    ],
+    [
+      50,
+      113,
+      0.511,
+      1
+    ],
+    [
+      85,
+      90,
+      0.511,
+      1
+    ],
+    [
+      98,
+      56,
+      0.511,
+      1
+    ],
+    [
+      36,
+      79,
+      0.511,
+      1
+    ],
+    [
+      36,
+      129,
+      0.511,
+      1
+    ],
+    [
+      36,
+      122,
+      0.511,
+      1
+    ],
+    [
+      68,
+      115,
+      0.511,
+      1
+    ],
+    [
+      56,
+      77,
+      0.451,
+      1
+    ],
+    [
+      134,
+      85,
+      0.451,
+      1
+    ],
+    [
+      37,
+      84,
+      0.451,
+      1
+    ],
+    [
+      37,
+      80,
+      0.451,
+      1
+    ],
+    [
+      37,
+      105,
+      0.451,
+      1
+    ],
+    [
+      37,
+      83,
+      0.451,
+      1
+    ],
+    [
+      37,
+      97,
+      0.451,
+      1
+    ],
+    [
+      37,
+      53,
+      0.451,
+      1
+    ],
+    [
+      37,
+      42,
+      0.451,
+      1
+    ],
+    [
+      37,
+      48,
+      0.451,
+      1
+    ],
+    [
+      37,
+      35,
+      0.451,
+      1
+    ],
+    [
+      135,
+      53,
+      0.451,
+      1
+    ],
+    [
+      53,
+      74,
+      0.451,
+      1
+    ],
+    [
+      53,
+      61,
+      0.451,
+      1
+    ],
+    [
+      69,
+      47,
+      0.451,
+      1
+    ],
+    [
+      158,
+      98,
+      0.366,
+      1
+    ],
+    [
+      157,
+      147,
+      0.366,
+      1
+    ],
+    [
+      148,
+      98,
+      0.366,
+      1
+    ],
+    [
+      145,
+      151,
+      0.366,
+      1
+    ],
+    [
+      132,
+      45,
+      0.366,
+      1
+    ],
+    [
+      139,
+      144,
+      0.366,
+      1
+    ],
+    [
+      32,
+      30,
+      0.657,
+      1
+    ],
+    [
+      32,
+      31,
+      0.629,
+      1
+    ],
+    [
+      30,
+      34,
+      0.629,
+      1
+    ],
+    [
+      59,
+      29,
+      0.596,
+      1
+    ],
+    [
+      63,
+      29,
+      0.596,
+      1
+    ],
+    [
+      60,
+      29,
+      0.596,
+      1
+    ],
+    [
+      39,
+      43,
+      0.596,
+      1
+    ],
+    [
+      55,
+      30,
+      0.596,
+      1
+    ],
+    [
+      39,
+      41,
+      0.558,
+      1
+    ],
+    [
+      39,
+      51,
+      0.558,
+      1
+    ],
+    [
+      67,
+      30,
+      0.558,
+      1
+    ],
+    [
+      67,
+      51,
+      0.558,
+      1
+    ],
+    [
+      46,
+      38,
+      0.558,
+      1
+    ],
+    [
+      57,
+      50,
+      0.558,
+      1
+    ],
+    [
+      32,
+      54,
+      0.558,
+      1
+    ],
+    [
+      32,
+      34,
+      0.558,
+      1
+    ],
+    [
+      31,
+      34,
+      0.558,
+      1
+    ],
+    [
+      64,
+      31,
+      0.558,
+      1
+    ],
+    [
+      54,
+      62,
+      0.558,
+      1
+    ],
+    [
+      66,
+      30,
+      0.558,
+      1
+    ],
+    [
+      44,
+      72,
+      0.558,
+      1
+    ],
+    [
+      31,
+      44,
+      0.558,
+      1
+    ],
+    [
+      64,
+      44,
+      0.558,
+      1
+    ],
+    [
+      30,
+      72,
+      0.558,
+      1
+    ],
+    [
+      36,
+      33,
+      0.558,
+      1
+    ],
+    [
+      36,
+      75,
+      0.558,
+      1
+    ],
+    [
+      45,
+      56,
+      0.511,
+      1
+    ],
+    [
+      45,
+      76,
+      0.511,
+      1
+    ],
+    [
+      45,
+      69,
+      0.511,
+      1
+    ],
+    [
+      45,
+      70,
+      0.511,
+      1
+    ],
+    [
+      45,
+      29,
+      0.511,
+      1
+    ],
+    [
+      56,
+      29,
+      0.511,
+      1
+    ],
+    [
+      70,
+      29,
+      0.511,
+      1
+    ],
+    [
+      73,
+      29,
+      0.511,
+      1
+    ],
+    [
+      76,
+      29,
+      0.511,
+      1
+    ],
+    [
+      89,
+      29,
+      0.511,
+      1
+    ],
+    [
+      69,
+      29,
+      0.511,
+      1
+    ],
+    [
+      39,
+      78,
+      0.511,
+      1
+    ],
+    [
+      39,
+      71,
+      0.511,
+      1
+    ],
+    [
+      81,
+      75,
+      0.511,
+      1
+    ],
+    [
+      58,
+      38,
+      0.511,
+      1
+    ],
+    [
+      32,
+      62,
+      0.511,
+      1
+    ],
+    [
+      33,
+      31,
+      0.511,
+      1
+    ],
+    [
+      31,
+      65,
+      0.511,
+      1
+    ],
+    [
+      65,
+      41,
+      0.511,
+      1
+    ],
+    [
+      91,
+      34,
+      0.511,
+      1
+    ],
+    [
+      92,
+      34,
+      0.511,
+      1
+    ],
+    [
+      36,
+      50,
+      0.511,
+      1
+    ],
+    [
+      36,
+      55,
+      0.511,
+      1
+    ],
+    [
+      36,
+      82,
+      0.511,
+      1
+    ],
+    [
+      36,
+      30,
+      0.511,
+      1
+    ],
+    [
+      36,
+      34,
+      0.511,
+      1
+    ],
+    [
+      36,
+      44,
+      0.511,
+      1
+    ],
+    [
+      46,
+      77,
+      0.451,
+      1
+    ],
+    [
+      59,
+      77,
+      0.451,
+      1
+    ],
+    [
+      59,
+      38,
+      0.451,
+      1
+    ],
+    [
+      63,
+      77,
+      0.451,
+      1
+    ],
+    [
+      58,
+      77,
+      0.451,
+      1
+    ],
+    [
+      60,
+      77,
+      0.451,
+      1
+    ],
+    [
+      60,
+      38,
+      0.451,
+      1
+    ],
+    [
+      134,
+      90,
+      0.451,
+      1
+    ],
+    [
+      37,
+      79,
+      0.451,
+      1
+    ],
+    [
+      37,
+      88,
+      0.451,
+      1
+    ],
+    [
+      85,
+      37,
+      0.451,
+      1
+    ],
+    [
+      37,
+      90,
+      0.451,
+      1
+    ],
+    [
+      39,
+      61,
+      0.451,
+      1
+    ],
+    [
+      74,
+      43,
+      0.451,
+      1
+    ],
+    [
+      61,
+      43,
+      0.451,
+      1
+    ],
+    [
+      43,
+      48,
+      0.451,
+      1
+    ],
+    [
+      48,
+      33,
+      0.451,
+      1
+    ],
+    [
+      48,
+      64,
+      0.451,
+      1
+    ],
+    [
+      48,
+      101,
+      0.451,
+      1
+    ],
+    [
+      48,
+      100,
+      0.451,
+      1
+    ],
+    [
+      48,
+      81,
+      0.451,
+      1
+    ],
+    [
+      53,
+      48,
+      0.451,
+      1
+    ],
+    [
+      74,
+      78,
+      0.451,
+      1
+    ],
+    [
+      61,
+      78,
+      0.451,
+      1
+    ],
+    [
+      78,
+      79,
+      0.451,
+      1
+    ],
+    [
+      79,
+      57,
+      0.451,
+      1
+    ],
+    [
+      79,
+      102,
+      0.451,
+      1
+    ],
+    [
+      79,
+      35,
+      0.451,
+      1
+    ],
+    [
+      53,
+      79,
+      0.451,
+      1
+    ],
+    [
+      74,
+      32,
+      0.451,
+      1
+    ],
+    [
+      61,
+      32,
+      0.451,
+      1
+    ],
+    [
+      81,
+      35,
+      0.451,
+      1
+    ],
+    [
+      35,
+      112,
+      0.451,
+      1
+    ],
+    [
+      35,
+      111,
+      0.451,
+      1
+    ],
+    [
+      35,
+      113,
+      0.451,
+      1
+    ],
+    [
+      35,
+      42,
+      0.451,
+      1
+    ],
+    [
+      48,
+      35,
+      0.451,
+      1
+    ],
+    [
+      53,
+      35,
+      0.451,
+      1
+    ],
+    [
+      32,
+      35,
+      0.451,
+      1
+    ],
+    [
+      35,
+      31,
+      0.451,
+      1
+    ],
+    [
+      35,
+      62,
+      0.451,
+      1
+    ],
+    [
+      35,
+      75,
+      0.451,
+      1
+    ],
+    [
+      35,
+      54,
+      0.451,
+      1
+    ],
+    [
+      35,
+      50,
+      0.451,
+      1
+    ],
+    [
+      35,
+      65,
+      0.451,
+      1
+    ],
+    [
+      74,
+      71,
+      0.451,
+      1
+    ],
+    [
+      61,
+      71,
+      0.451,
+      1
+    ],
+    [
+      71,
+      83,
+      0.451,
+      1
+    ],
+    [
+      83,
+      55,
+      0.451,
+      1
+    ],
+    [
+      83,
+      42,
+      0.451,
+      1
+    ],
+    [
+      53,
+      83,
+      0.451,
+      1
+    ],
+    [
+      74,
+      41,
+      0.451,
+      1
+    ],
+    [
+      61,
+      41,
+      0.451,
+      1
+    ],
+    [
+      82,
+      84,
+      0.451,
+      1
+    ],
+    [
+      41,
+      84,
+      0.451,
+      1
+    ],
+    [
+      84,
+      42,
+      0.451,
+      1
+    ],
+    [
+      53,
+      84,
+      0.451,
+      1
+    ],
+    [
+      37,
+      129,
+      0.451,
+      1
+    ],
+    [
+      97,
+      104,
+      0.451,
+      1
+    ],
+    [
+      122,
+      97,
+      0.451,
+      1
+    ],
+    [
+      74,
+      51,
+      0.451,
+      1
+    ],
+    [
+      61,
+      51,
+      0.451,
+      1
+    ],
+    [
+      51,
+      42,
+      0.451,
+      1
+    ],
+    [
+      42,
+      34,
+      0.451,
+      1
+    ],
+    [
+      30,
+      42,
+      0.451,
+      1
+    ],
+    [
+      66,
+      42,
+      0.451,
+      1
+    ],
+    [
+      67,
+      42,
+      0.451,
+      1
+    ],
+    [
+      53,
+      42,
+      0.451,
+      1
+    ],
+    [
+      44,
+      80,
+      0.451,
+      1
+    ],
+    [
+      80,
+      72,
+      0.451,
+      1
+    ],
+    [
+      42,
+      80,
+      0.451,
+      1
+    ],
+    [
+      35,
+      80,
+      0.451,
+      1
+    ],
+    [
+      48,
+      80,
+      0.451,
+      1
+    ],
+    [
+      87,
+      105,
+      0.451,
+      1
+    ],
+    [
+      35,
+      105,
+      0.451,
+      1
+    ],
+    [
+      37,
+      136,
+      0.451,
+      1
+    ],
+    [
+      98,
+      89,
+      0.451,
+      1
+    ],
+    [
+      98,
+      128,
+      0.451,
+      1
+    ],
+    [
+      36,
+      135,
+      0.451,
+      1
+    ],
+    [
+      36,
+      74,
+      0.451,
+      1
+    ],
+    [
+      36,
+      61,
+      0.451,
+      1
+    ],
+    [
+      36,
+      43,
+      0.451,
+      1
+    ],
+    [
+      36,
+      48,
+      0.451,
+      1
+    ],
+    [
+      36,
+      35,
+      0.451,
+      1
+    ],
+    [
+      36,
+      88,
+      0.451,
+      1
+    ],
+    [
+      36,
+      97,
+      0.451,
+      1
+    ],
+    [
+      36,
+      42,
+      0.451,
+      1
+    ],
+    [
+      36,
+      72,
+      0.451,
+      1
+    ],
+    [
+      36,
+      87,
+      0.451,
+      1
+    ],
+    [
+      56,
+      47,
+      0.451,
+      1
+    ],
+    [
+      86,
+      52,
+      0.451,
+      1
+    ],
+    [
+      98,
+      133,
+      0.366,
+      1
+    ],
+    [
+      98,
+      45,
+      0.366,
+      1
+    ],
+    [
+      98,
+      70,
+      0.366,
+      1
+    ],
+    [
+      98,
+      73,
+      0.366,
+      1
+    ],
+    [
+      98,
+      76,
+      0.366,
+      1
+    ],
+    [
+      98,
+      69,
+      0.366,
+      1
+    ],
+    [
+      98,
+      46,
+      0.366,
+      1
+    ],
+    [
+      98,
+      59,
+      0.366,
+      1
+    ],
+    [
+      98,
+      63,
+      0.366,
+      1
+    ],
+    [
+      98,
+      58,
+      0.366,
+      1
+    ],
+    [
+      98,
+      60,
+      0.366,
+      1
+    ],
+    [
+      77,
+      36,
+      0.366,
+      1
+    ],
+    [
+      98,
+      29,
+      0.366,
+      1
+    ],
+    [
+      36,
+      85,
+      0.366,
+      1
+    ],
+    [
+      36,
+      134,
+      0.366,
+      1
+    ],
+    [
+      36,
+      90,
+      0.366,
+      1
+    ],
+    [
+      36,
+      53,
+      0.366,
+      1
+    ],
+    [
+      36,
+      39,
+      0.366,
+      1
+    ],
+    [
+      36,
+      64,
+      0.366,
+      1
+    ],
+    [
+      36,
+      100,
+      0.366,
+      1
+    ],
+    [
+      36,
+      101,
+      0.366,
+      1
+    ],
+    [
+      36,
+      81,
+      0.366,
+      1
+    ],
+    [
+      36,
+      78,
+      0.366,
+      1
+    ],
+    [
+      36,
+      102,
+      0.366,
+      1
+    ],
+    [
+      36,
+      32,
+      0.366,
+      1
+    ],
+    [
+      36,
+      31,
+      0.366,
+      1
+    ],
+    [
+      36,
+      62,
+      0.366,
+      1
+    ],
+    [
+      36,
+      111,
+      0.366,
+      1
+    ],
+    [
+      36,
+      65,
+      0.366,
+      1
+    ],
+    [
+      36,
+      112,
+      0.366,
+      1
+    ],
+    [
+      36,
+      113,
+      0.366,
+      1
+    ],
+    [
+      36,
+      71,
+      0.366,
+      1
+    ],
+    [
+      36,
+      83,
+      0.366,
+      1
+    ],
+    [
+      36,
+      41,
+      0.366,
+      1
+    ],
+    [
+      36,
+      84,
+      0.366,
+      1
+    ],
+    [
+      36,
+      66,
+      0.366,
+      1
+    ],
+    [
+      36,
+      91,
+      0.366,
+      1
+    ],
+    [
+      36,
+      103,
+      0.366,
+      1
+    ],
+    [
+      36,
+      114,
+      0.366,
+      1
+    ],
+    [
+      36,
+      92,
+      0.366,
+      1
+    ],
+    [
+      36,
+      67,
+      0.366,
+      1
+    ],
+    [
+      36,
+      51,
+      0.366,
+      1
+    ],
+    [
+      36,
+      80,
+      0.366,
+      1
+    ],
+    [
+      36,
+      105,
+      0.366,
+      1
+    ],
+    [
+      29,
+      68,
+      0.366,
+      1
+    ],
+    [
+      38,
+      68,
+      0.366,
+      1
+    ],
+    [
+      77,
+      68,
+      0.366,
+      1
+    ],
+    [
+      46,
+      68,
+      0.366,
+      1
+    ],
+    [
+      58,
+      68,
+      0.366,
+      1
+    ],
+    [
+      63,
+      68,
+      0.366,
+      1
+    ],
+    [
+      59,
+      68,
+      0.366,
+      1
+    ],
+    [
+      60,
+      68,
+      0.366,
+      1
+    ],
+    [
+      56,
+      68,
+      0.366,
+      1
+    ]
+  ]
+}

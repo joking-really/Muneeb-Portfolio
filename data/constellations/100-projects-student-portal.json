@@ -1,0 +1,5813 @@
+{
+  "slug": "100-projects-student-portal",
+  "name": "100 Projects Student Portal",
+  "galaxy": "institutions",
+  "domain": "University & EdTech",
+  "status": "Live",
+  "graphSource": "100 Projrcts app.json",
+  "graphSharedWith": "ptut-100-projects",
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 178,
+    "links": 269,
+    "communities": 17,
+    "files": 18
+  },
+  "counts": {
+    "dirs": 10,
+    "files": 18,
+    "symbols": 177,
+    "hierarchyEdges": 205,
+    "dependencyEdges": 288
+  },
+  "stars": [
+    {
+      "id": "100-projects-student-portal-repo",
+      "kind": "repo",
+      "label": "100 Projects Student Portal",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "src/db/database.js",
+      "nodeCount": 178,
+      "dirCount": 10,
+      "fileCount": 18,
+      "linkCount": 269
+    },
+    {
+      "id": "100-projects-student-portal-dir-0",
+      "kind": "dir",
+      "label": "src/controllers",
+      "dir": "src/controllers",
+      "parentIdx": 0,
+      "orbitRadius": 4.437,
+      "orbitAngle": 5.655,
+      "orbitTilt": 0.437,
+      "orbitSpeed": 0.036,
+      "x": 3.59,
+      "y": -2.363,
+      "z": -1.104,
+      "weight": 0.797,
+      "file": "src/controllers/studentController.js",
+      "fileCount": 2,
+      "nodeCount": 22
+    },
+    {
+      "id": "100-projects-student-portal-dir-1",
+      "kind": "dir",
+      "label": "public/js",
+      "dir": "public/js",
+      "parentIdx": 0,
+      "orbitRadius": 4.353,
+      "orbitAngle": 1.772,
+      "orbitTilt": -0.699,
+      "orbitSpeed": -0.048,
+      "x": -0.868,
+      "y": 3.264,
+      "z": -2.745,
+      "weight": 0.84,
+      "file": "public/js/common.js",
+      "fileCount": 3,
+      "nodeCount": 33
+    },
+    {
+      "id": "100-projects-student-portal-dir-2",
+      "kind": "dir",
+      "label": "src/middleware",
+      "dir": "src/middleware",
+      "parentIdx": 0,
+      "orbitRadius": 5.209,
+      "orbitAngle": 4.172,
+      "orbitTilt": 0.479,
+      "orbitSpeed": 0.041,
+      "x": -2.682,
+      "y": -3.963,
+      "z": -2.06,
+      "weight": 0.775,
+      "file": "src/middleware/validation.js",
+      "fileCount": 2,
+      "nodeCount": 17
+    },
+    {
+      "id": "100-projects-student-portal-dir-3",
+      "kind": "dir",
+      "label": "src/services",
+      "dir": "src/services",
+      "parentIdx": 0,
+      "orbitRadius": 5.208,
+      "orbitAngle": 0.288,
+      "orbitTilt": -0.404,
+      "orbitSpeed": -0.034,
+      "x": 4.993,
+      "y": 1.362,
+      "z": -0.582,
+      "weight": 0.785,
+      "file": "src/services/auditService.js",
+      "fileCount": 2,
+      "nodeCount": 19
+    },
+    {
+      "id": "100-projects-student-portal-dir-4",
+      "kind": "dir",
+      "label": "public",
+      "dir": "public",
+      "parentIdx": 0,
+      "orbitRadius": 5.727,
+      "orbitAngle": 2.688,
+      "orbitTilt": 0.734,
+      "orbitSpeed": 0.035,
+      "x": -5.149,
+      "y": 1.861,
+      "z": 1.681,
+      "weight": 0.709,
+      "file": "public/PTUT-Logo.jpg",
+      "fileCount": 3,
+      "nodeCount": 5
+    },
+    {
+      "id": "100-projects-student-portal-dir-5",
+      "kind": "dir",
+      "label": "src/db",
+      "dir": "src/db",
+      "parentIdx": 0,
+      "orbitRadius": 5.92,
+      "orbitAngle": 5.088,
+      "orbitTilt": -0.348,
+      "orbitSpeed": -0.061,
+      "x": 2.174,
+      "y": -5.177,
+      "z": 1.877,
+      "weight": 0.805,
+      "file": "src/db/database.js",
+      "fileCount": 1,
+      "nodeCount": 26
+    },
+    {
+      "id": "100-projects-student-portal-dir-6",
+      "kind": "dir",
+      "label": "public/js/student",
+      "dir": "public/js/student",
+      "parentIdx": 0,
+      "orbitRadius": 6.519,
+      "orbitAngle": 1.205,
+      "orbitTilt": 0.247,
+      "orbitSpeed": 0.04,
+      "x": 2.331,
+      "y": 5.903,
+      "z": 1.487,
+      "weight": 0.816,
+      "file": "public/js/student/dashboard.js",
+      "fileCount": 1,
+      "nodeCount": 29
+    },
+    {
+      "id": "100-projects-student-portal-dir-7",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 6.555,
+      "orbitAngle": 3.605,
+      "orbitTilt": -0.418,
+      "orbitSpeed": -0.039,
+      "x": -5.864,
+      "y": -2.678,
+      "z": 1.19,
+      "weight": 0.665,
+      "file": "package.json",
+      "fileCount": 2,
+      "nodeCount": 3
+    },
+    {
+      "id": "100-projects-student-portal-dir-8",
+      "kind": "dir",
+      "label": "public/js/admin",
+      "dir": "public/js/admin",
+      "parentIdx": 0,
+      "orbitRadius": 6.662,
+      "orbitAngle": 6.005,
+      "orbitTilt": 0.643,
+      "orbitSpeed": 0.03,
+      "x": 6.406,
+      "y": -1.464,
+      "z": -1.096,
+      "weight": 0.793,
+      "file": "public/js/admin/dashboard.js",
+      "fileCount": 1,
+      "nodeCount": 23
+    },
+    {
+      "id": "100-projects-student-portal-dir-9",
+      "kind": "dir",
+      "label": "public/student",
+      "dir": "public/student",
+      "parentIdx": 0,
+      "orbitRadius": 7.026,
+      "orbitAngle": 2.122,
+      "orbitTilt": -0.639,
+      "orbitSpeed": -0.046,
+      "x": -3.678,
+      "y": 4.806,
+      "z": -3.568,
+      "weight": 0.59,
+      "file": "public/student/dashboard.html",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-file-0",
+      "kind": "file",
+      "label": "Db / Database",
+      "dir": "src/db",
+      "parentIdx": 6,
+      "file": "src/db/database.js",
+      "symbols": [
+        "DatabaseWrapper",
+        "getDb()"
+      ],
+      "orbitRadius": 1.942,
+      "orbitSpeed": 0.132,
+      "x": 2.877,
+      "y": -3.858,
+      "z": 0.638,
+      "weight": 0.52,
+      "nodeCount": 26
+    },
+    {
+      "id": "100-projects-student-portal-file-1",
+      "kind": "file",
+      "label": "Controllers / StudentController",
+      "dir": "src/controllers",
+      "parentIdx": 1,
+      "file": "src/controllers/studentController.js",
+      "symbols": [
+        "checkMilestoneCongratulations()",
+        "{ getDb, getNextProjectCode }"
+      ],
+      "orbitRadius": 1.836,
+      "orbitSpeed": -0.101,
+      "x": 1.846,
+      "y": -1.806,
+      "z": -0.964,
+      "weight": 0.494,
+      "nodeCount": 15
+    },
+    {
+      "id": "100-projects-student-portal-file-2",
+      "kind": "file",
+      "label": "Js / Common",
+      "dir": "public/js",
+      "parentIdx": 2,
+      "file": "public/js/common.js",
+      "symbols": [
+        "escapeHtml()",
+        "setupSidebar()"
+      ],
+      "orbitRadius": 1.681,
+      "orbitSpeed": 0.109,
+      "x": -0.97,
+      "y": 4.928,
+      "z": -2.967,
+      "weight": 0.497,
+      "nodeCount": 31
+    },
+    {
+      "id": "100-projects-student-portal-file-3",
+      "kind": "file",
+      "label": "Student / Dashboard",
+      "dir": "public/js/student",
+      "parentIdx": 7,
+      "file": "public/js/student/dashboard.js",
+      "symbols": [
+        "student/dashboard.js",
+        "loadDashboard()"
+      ],
+      "orbitRadius": 1.641,
+      "orbitSpeed": -0.106,
+      "x": 3.671,
+      "y": 6.826,
+      "z": 1.706,
+      "weight": 0.491,
+      "nodeCount": 29
+    },
+    {
+      "id": "100-projects-student-portal-file-4",
+      "kind": "file",
+      "label": "Middleware / Validation",
+      "dir": "src/middleware",
+      "parentIdx": 3,
+      "file": "src/middleware/validation.js",
+      "symbols": [
+        "validate()",
+        "loginRules"
+      ],
+      "orbitRadius": 1.859,
+      "orbitSpeed": 0.068,
+      "x": -1.442,
+      "y": -2.62,
+      "z": -1.721,
+      "weight": 0.459,
+      "nodeCount": 11
+    },
+    {
+      "id": "100-projects-student-portal-file-5",
+      "kind": "file",
+      "label": "Middleware / Auth",
+      "dir": "src/middleware",
+      "parentIdx": 3,
+      "file": "src/middleware/auth.js",
+      "symbols": [
+        "checkArchived()",
+        "requireVerified()"
+      ],
+      "orbitRadius": 1.97,
+      "orbitSpeed": -0.141,
+      "x": -0.937,
+      "y": -4.619,
+      "z": -1.424,
+      "weight": 0.445,
+      "nodeCount": 6
+    },
+    {
+      "id": "100-projects-student-portal-file-6",
+      "kind": "file",
+      "label": "Admin / Dashboard",
+      "dir": "public/js/admin",
+      "parentIdx": 9,
+      "file": "public/js/admin/dashboard.js",
+      "symbols": [
+        "loadSubmissions()",
+        "sendChatMessage()"
+      ],
+      "orbitRadius": 1.658,
+      "orbitSpeed": 0.103,
+      "x": 8.057,
+      "y": -1.321,
+      "z": -1.16,
+      "weight": 0.471,
+      "nodeCount": 23
+    },
+    {
+      "id": "100-projects-student-portal-file-7",
+      "kind": "file",
+      "label": "Controllers / AuthController",
+      "dir": "src/controllers",
+      "parentIdx": 1,
+      "file": "src/controllers/authController.js",
+      "symbols": [
+        "{ getDb }",
+        "{ loginRules, registerRules, validate }"
+      ],
+      "orbitRadius": 1.797,
+      "orbitSpeed": -0.125,
+      "x": 2.293,
+      "y": -3.605,
+      "z": -1.014,
+      "weight": 0.428,
+      "nodeCount": 7
+    },
+    {
+      "id": "100-projects-student-portal-file-8",
+      "kind": "file",
+      "label": "Services / AuditService",
+      "dir": "src/services",
+      "parentIdx": 4,
+      "file": "src/services/auditService.js",
+      "symbols": [
+        "runAudit()",
+        "buildUserPrompt()"
+      ],
+      "orbitRadius": 1.083,
+      "orbitSpeed": 0.098,
+      "x": 5.452,
+      "y": 2.253,
+      "z": -0.172,
+      "weight": 0.408,
+      "nodeCount": 7
+    },
+    {
+      "id": "100-projects-student-portal-file-9",
+      "kind": "file",
+      "label": "Services / EmailService",
+      "dir": "src/services",
+      "parentIdx": 4,
+      "file": "src/services/emailService.js",
+      "symbols": [
+        "sendEmail()",
+        "wrapTemplate()"
+      ],
+      "orbitRadius": 1.638,
+      "orbitSpeed": -0.083,
+      "x": 5.521,
+      "y": -0.186,
+      "z": -0.67,
+      "weight": 0.422,
+      "nodeCount": 12
+    },
+    {
+      "id": "100-projects-student-portal-file-10",
+      "kind": "file",
+      "label": "Public / Login",
+      "dir": "public",
+      "parentIdx": 5,
+      "file": "public/login.html",
+      "symbols": [
+        "PTUT Project Manager Login Page"
+      ],
+      "orbitRadius": 1.59,
+      "orbitSpeed": 0.113,
+      "x": -5.803,
+      "y": 3.303,
+      "z": 1.828,
+      "weight": 0.281,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-file-11",
+      "kind": "file",
+      "label": "Public / PTUT Logo.jpg",
+      "dir": "public",
+      "parentIdx": 5,
+      "file": "public/PTUT-Logo.jpg",
+      "symbols": [
+        "PTUT University Logo",
+        "Bilingual Red-Blue Gear Emblem with Three..."
+      ],
+      "orbitRadius": 1.652,
+      "orbitSpeed": -0.098,
+      "x": -6.554,
+      "y": 2.068,
+      "z": 2.525,
+      "weight": 0.307,
+      "nodeCount": 3
+    },
+    {
+      "id": "100-projects-student-portal-file-12",
+      "kind": "file",
+      "label": "Public / Register",
+      "dir": "public",
+      "parentIdx": 5,
+      "file": "public/register.html",
+      "symbols": [
+        "PTUT Project Manager Registration Page"
+      ],
+      "orbitRadius": 1.589,
+      "orbitSpeed": 0.128,
+      "x": -5.807,
+      "y": 0.423,
+      "z": 1.829,
+      "weight": 0.281,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-file-13",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 8,
+      "file": "package.json",
+      "symbols": [
+        "express",
+        "express-validator"
+      ],
+      "orbitRadius": 1.831,
+      "orbitSpeed": -0.139,
+      "x": -4.609,
+      "y": -1.465,
+      "z": 0.638,
+      "weight": 0.344,
+      "nodeCount": 2
+    },
+    {
+      "id": "100-projects-student-portal-file-14",
+      "kind": "file",
+      "label": "Gemini Code 1788610510670",
+      "dir": "(root)",
+      "parentIdx": 8,
+      "file": "gemini-code-1788610510670.md",
+      "symbols": [
+        "Faculty Advisor Persona"
+      ],
+      "orbitRadius": 1.647,
+      "orbitSpeed": 0.087,
+      "x": -6.461,
+      "y": -4.21,
+      "z": 1.274,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-file-15",
+      "kind": "file",
+      "label": "Js / Login",
+      "dir": "public/js",
+      "parentIdx": 2,
+      "file": "public/js/login.js",
+      "symbols": [],
+      "orbitRadius": 1.653,
+      "orbitSpeed": -0.119,
+      "x": -2.395,
+      "y": 3.738,
+      "z": -2.325,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-file-16",
+      "kind": "file",
+      "label": "Js / Register",
+      "dir": "public/js",
+      "parentIdx": 2,
+      "file": "public/js/register.js",
+      "symbols": [],
+      "orbitRadius": 1.614,
+      "orbitSpeed": 0.106,
+      "x": -1.064,
+      "y": 1.72,
+      "z": -3.173,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-file-17",
+      "kind": "file",
+      "label": "Student / Dashboard",
+      "dir": "public/student",
+      "parentIdx": 10,
+      "file": "public/student/dashboard.html",
+      "symbols": [
+        "PTUT Student Dashboard Portal"
+      ],
+      "orbitRadius": 1.628,
+      "orbitSpeed": -0.135,
+      "x": -2.464,
+      "y": 5.794,
+      "z": -4.016,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-0",
+      "kind": "symbol",
+      "label": "database.js",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.877,
+      "y": -3.246,
+      "z": 0.638,
+      "weight": 0.254,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-1",
+      "kind": "symbol",
+      "label": "studentController.js",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.267,
+      "y": -1.104,
+      "z": -0.566,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-2",
+      "kind": "symbol",
+      "label": "common.js",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.913,
+      "y": 5.16,
+      "z": -3.458,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-3",
+      "kind": "symbol",
+      "label": "student/dashboard.js",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 4.01,
+      "y": 6.826,
+      "z": 2.038,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-4",
+      "kind": "symbol",
+      "label": "validation.js",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -2.182,
+      "y": -2.886,
+      "z": -1.819,
+      "weight": 0.214,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-5",
+      "kind": "symbol",
+      "label": "auth.js",
+      "dir": "src/middleware",
+      "parentIdx": 16,
+      "file": "src/middleware/auth.js",
+      "x": -0.487,
+      "y": -5.096,
+      "z": -1.639,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-6",
+      "kind": "symbol",
+      "label": "loadSubmissions()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -2.214,
+      "z": -1.16,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-7",
+      "kind": "symbol",
+      "label": "authController.js",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 2.293,
+      "y": -2.944,
+      "z": -1.014,
+      "weight": 0.214,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-8",
+      "kind": "symbol",
+      "label": "auditService.js",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 6.001,
+      "y": 2.776,
+      "z": -0.022,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-9",
+      "kind": "symbol",
+      "label": "emailService.js",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 4.731,
+      "y": 0.116,
+      "z": -0.425,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-10",
+      "kind": "symbol",
+      "label": "PTUT Project Manager Login Page",
+      "dir": "public",
+      "parentIdx": 21,
+      "file": "public/login.html",
+      "x": -5.49,
+      "y": 3.303,
+      "z": 1.327,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-11",
+      "kind": "symbol",
+      "label": "PTUT University Logo",
+      "dir": "public",
+      "parentIdx": 22,
+      "file": "public/PTUT-Logo.jpg",
+      "x": -6.405,
+      "y": 1.892,
+      "z": 2.882,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-12",
+      "kind": "symbol",
+      "label": "PTUT Project Manager Registration Page",
+      "dir": "public",
+      "parentIdx": 23,
+      "file": "public/register.html",
+      "x": -6.497,
+      "y": -0.29,
+      "z": 1.529,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-13",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "package.json",
+      "x": -4.609,
+      "y": -1.931,
+      "z": 0.638,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-14",
+      "kind": "symbol",
+      "label": "Faculty Advisor Persona",
+      "dir": "(root)",
+      "parentIdx": 25,
+      "file": "gemini-code-1788610510670.md",
+      "x": -6.461,
+      "y": -3.272,
+      "z": 1.274,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-15",
+      "kind": "symbol",
+      "label": "login.js",
+      "dir": "public/js",
+      "parentIdx": 26,
+      "file": "public/js/login.js",
+      "x": -2.453,
+      "y": 4.14,
+      "z": -2.659,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-16",
+      "kind": "symbol",
+      "label": "register.js",
+      "dir": "public/js",
+      "parentIdx": 27,
+      "file": "public/js/register.js",
+      "x": -0.356,
+      "y": 2.047,
+      "z": -2.725,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-17",
+      "kind": "symbol",
+      "label": "PTUT Student Dashboard Portal",
+      "dir": "public/student",
+      "parentIdx": 28,
+      "file": "public/student/dashboard.html",
+      "x": -3.098,
+      "y": 5.794,
+      "z": -3.996,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-18",
+      "kind": "symbol",
+      "label": "DatabaseWrapper",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 3.605,
+      "y": -4.221,
+      "z": 0.095,
+      "weight": 0.203,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-19",
+      "kind": "symbol",
+      "label": "checkMilestoneCongratulations()",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.824,
+      "y": -2.239,
+      "z": -0.601,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-20",
+      "kind": "symbol",
+      "label": "escapeHtml()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 3.923,
+      "z": -2.967,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-21",
+      "kind": "symbol",
+      "label": "loadDashboard()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 7.692,
+      "z": 1.706,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-22",
+      "kind": "symbol",
+      "label": "validate()",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -2.026,
+      "y": -1.984,
+      "z": -1.416,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-23",
+      "kind": "symbol",
+      "label": "checkArchived()",
+      "dir": "src/middleware",
+      "parentIdx": 16,
+      "file": "src/middleware/auth.js",
+      "x": -0.71,
+      "y": -4.254,
+      "z": -2.18,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-24",
+      "kind": "symbol",
+      "label": "sendChatMessage()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.495,
+      "y": -1.321,
+      "z": -0.587,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-25",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 1.708,
+      "y": -3.822,
+      "z": -1.154,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-26",
+      "kind": "symbol",
+      "label": "runAudit()",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 5.893,
+      "y": 1.818,
+      "z": -0.325,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-27",
+      "kind": "symbol",
+      "label": "sendEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.521,
+      "y": -0.766,
+      "z": -0.67,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-28",
+      "kind": "symbol",
+      "label": "Bilingual Red-Blue Gear Emblem with Three Green S...",
+      "dir": "public",
+      "parentIdx": 22,
+      "file": "public/PTUT-Logo.jpg",
+      "x": -6.554,
+      "y": 2.605,
+      "z": 2.525,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-29",
+      "kind": "symbol",
+      "label": "express-validator",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "package.json",
+      "x": -4.3,
+      "y": -1.152,
+      "z": 0.76,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-30",
+      "kind": "symbol",
+      "label": "getDb()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.467,
+      "y": -3.708,
+      "z": 0.719,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-31",
+      "kind": "symbol",
+      "label": "{ getDb, getNextProjectCode }",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 2.181,
+      "y": -1.806,
+      "z": -1.355,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-32",
+      "kind": "symbol",
+      "label": "setupSidebar()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.838,
+      "y": 4.652,
+      "z": -2.391,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-33",
+      "kind": "symbol",
+      "label": "showSection()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.049,
+      "y": 6.122,
+      "z": 1.345,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-34",
+      "kind": "symbol",
+      "label": "loginRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.442,
+      "y": -3.191,
+      "z": -1.721,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-35",
+      "kind": "symbol",
+      "label": "requireVerified()",
+      "dir": "src/middleware",
+      "parentIdx": 16,
+      "file": "src/middleware/auth.js",
+      "x": -0.937,
+      "y": -3.835,
+      "z": -1.424,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-36",
+      "kind": "symbol",
+      "label": "loadProfile()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.061,
+      "y": -0.671,
+      "z": -1.705,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-37",
+      "kind": "symbol",
+      "label": "{ loginRules, registerRules, validate }",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 2.726,
+      "y": -3.377,
+      "z": -0.656,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-38",
+      "kind": "symbol",
+      "label": "buildUserPrompt()",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 4.64,
+      "y": 2.253,
+      "z": -0.228,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-39",
+      "kind": "symbol",
+      "label": "wrapTemplate()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.956,
+      "y": -0.379,
+      "z": -0.918,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-40",
+      "kind": "symbol",
+      "label": "Punjab Tianjin University of Technology (PTUT)",
+      "dir": "public",
+      "parentIdx": 22,
+      "file": "public/PTUT-Logo.jpg",
+      "x": -6.692,
+      "y": 1.379,
+      "z": 3.094,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-41",
+      "kind": "symbol",
+      "label": "initDb()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.877,
+      "y": -4.701,
+      "z": 0.638,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-42",
+      "kind": "symbol",
+      "label": "{ requireAuth, requireRole, requireVerified, chec...",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.846,
+      "y": -0.925,
+      "z": -0.964,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-43",
+      "kind": "symbol",
+      "label": "showConfirmModal()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.488,
+      "y": 5.449,
+      "z": -2.768,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-44",
+      "kind": "symbol",
+      "label": "renderOverview()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.928,
+      "y": 7.087,
+      "z": 1.186,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-45",
+      "kind": "symbol",
+      "label": "registerRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.056,
+      "y": -2.62,
+      "z": -1.01,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-46",
+      "kind": "symbol",
+      "label": "attachUser()",
+      "dir": "src/middleware",
+      "parentIdx": 16,
+      "file": "src/middleware/auth.js",
+      "x": -1.574,
+      "y": -4.868,
+      "z": -1.65,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-47",
+      "kind": "symbol",
+      "label": "loadSwitchRequests()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.464,
+      "y": -1.702,
+      "z": -1.254,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-48",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 2.293,
+      "y": -4.654,
+      "z": -1.014,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-49",
+      "kind": "symbol",
+      "label": "parseLlmJson()",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 5.452,
+      "y": 3.127,
+      "z": -0.172,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-50",
+      "kind": "symbol",
+      "label": "sendAccountVerifiedEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 6.087,
+      "y": 0.435,
+      "z": -0.368,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-51",
+      "kind": "symbol",
+      "label": "initializeSchema()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.219,
+      "y": -3.623,
+      "z": 0.7,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-52",
+      "kind": "symbol",
+      "label": "{ submissionRules, switchRequestRules, validate }",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 2.525,
+      "y": -1.806,
+      "z": -1.562,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-53",
+      "kind": "symbol",
+      "label": "cleanMarkdownText()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.952,
+      "y": 4.754,
+      "z": -2.597,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-54",
+      "kind": "symbol",
+      "label": "handleWeeklySubmit()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.337,
+      "y": 6.401,
+      "z": 1.452,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-55",
+      "kind": "symbol",
+      "label": "submissionRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.442,
+      "y": -3.427,
+      "z": -1.721,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-56",
+      "kind": "symbol",
+      "label": "requireAuth()",
+      "dir": "src/middleware",
+      "parentIdx": 16,
+      "file": "src/middleware/auth.js",
+      "x": -0.937,
+      "y": -3.584,
+      "z": -1.424,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-57",
+      "kind": "symbol",
+      "label": "parseStudentCsvFile()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.121,
+      "y": -0.909,
+      "z": -1.503,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-58",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 2.625,
+      "y": -3.398,
+      "z": -0.652,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-59",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 4.598,
+      "y": 2.253,
+      "z": -0.319,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-60",
+      "kind": "symbol",
+      "label": "sendAuditAlertEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.989,
+      "y": -0.376,
+      "z": -0.869,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-61",
+      "kind": "symbol",
+      "label": "StatementWrapper",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.746,
+      "y": -4.238,
+      "z": 0.941,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-62",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.846,
+      "y": -2.801,
+      "z": -0.964,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-63",
+      "kind": "symbol",
+      "label": "api()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 5.528,
+      "z": -2.967,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-64",
+      "kind": "symbol",
+      "label": "renderSubmissions()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 2.967,
+      "y": 7.494,
+      "z": 1.893,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-65",
+      "kind": "symbol",
+      "label": "switchRequestRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -0.973,
+      "y": -2.267,
+      "z": -2.382,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-66",
+      "kind": "symbol",
+      "label": "requireRole()",
+      "dir": "src/middleware",
+      "parentIdx": 16,
+      "file": "src/middleware/auth.js",
+      "x": -0.699,
+      "y": -4.619,
+      "z": -0.733,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-67",
+      "kind": "symbol",
+      "label": "showSection()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 7.318,
+      "y": -1.633,
+      "z": -1.52,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-68",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 3.012,
+      "y": -4.257,
+      "z": -1.104,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-69",
+      "kind": "symbol",
+      "label": "dns",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 5.452,
+      "y": 1.193,
+      "z": -0.172,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-70",
+      "kind": "symbol",
+      "label": "sendFacultyInactivityAlert()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.521,
+      "y": 0.379,
+      "z": -0.67,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-71",
+      "kind": "symbol",
+      "label": "Database._save()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 3.449,
+      "y": -3.158,
+      "z": 1.039,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-72",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.315,
+      "y": -1.618,
+      "z": -0.968,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-73",
+      "kind": "symbol",
+      "label": "checkAuth()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.225,
+      "y": 4.928,
+      "z": -3.469,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-74",
+      "kind": "symbol",
+      "label": "updateNotificationBadges()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.619,
+      "y": 6.637,
+      "z": 2.105,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-75",
+      "kind": "symbol",
+      "label": "{ body, param, query }",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.768,
+      "y": -3.106,
+      "z": -2.046,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-76",
+      "kind": "symbol",
+      "label": "autoResizeChatInput()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -1.837,
+      "z": -1.16,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-77",
+      "kind": "symbol",
+      "label": "router",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/authController.js",
+      "x": 2.293,
+      "y": -2.804,
+      "z": -1.014,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-78",
+      "kind": "symbol",
+      "label": "FALLBACK_MODELS",
+      "dir": "src/services",
+      "parentIdx": 19,
+      "file": "src/services/auditService.js",
+      "x": 5.611,
+      "y": 2.781,
+      "z": -0.598,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-79",
+      "kind": "symbol",
+      "label": "sendInactivityWarningEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.814,
+      "y": 0.043,
+      "z": -0.237,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-80",
+      "kind": "symbol",
+      "label": "Database.prepare()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 1.935,
+      "y": -3.858,
+      "z": 0.372,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-81",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 2.536,
+      "y": -2.069,
+      "z": -1.172,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-82",
+      "kind": "symbol",
+      "label": "closeModal()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.212,
+      "y": 4.427,
+      "z": -2.588,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-83",
+      "kind": "symbol",
+      "label": "executeTakeProject()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 5.727,
+      "z": 1.706,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-84",
+      "kind": "symbol",
+      "label": "{ validationResult }",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.442,
+      "y": -1.772,
+      "z": -1.721,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-85",
+      "kind": "symbol",
+      "label": "handleChatSubmit()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 7.476,
+      "y": -0.79,
+      "z": -1.069,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-86",
+      "kind": "symbol",
+      "label": "sendMidtermCongratulationsEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.87,
+      "y": 0.026,
+      "z": -1.035,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-87",
+      "kind": "symbol",
+      "label": "seedDefaultAdmin()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.996,
+      "y": -3.858,
+      "z": 1.385,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-88",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.067,
+      "y": -2.169,
+      "z": -1.466,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-89",
+      "kind": "symbol",
+      "label": "getTheme()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.538,
+      "y": 4.542,
+      "z": -2.977,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-90",
+      "kind": "symbol",
+      "label": "loadProjects()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 6.346,
+      "z": 1.706,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-91",
+      "kind": "symbol",
+      "label": "milestoneRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.442,
+      "y": -1.646,
+      "z": -1.721,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-92",
+      "kind": "symbol",
+      "label": "renderSwitchRequestsTable()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.469,
+      "y": -0.74,
+      "z": -0.783,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-93",
+      "kind": "symbol",
+      "label": "sendProjectCompletedEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 4.597,
+      "y": 0.144,
+      "z": -0.77,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-94",
+      "kind": "symbol",
+      "label": "Database.run()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 3.71,
+      "y": -3.858,
+      "z": 0.212,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-95",
+      "kind": "symbol",
+      "label": "multer",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.707,
+      "y": -2.021,
+      "z": -0.52,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-96",
+      "kind": "symbol",
+      "label": "renderCleanProjectSummary()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.322,
+      "y": 4.283,
+      "z": -3.439,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-97",
+      "kind": "symbol",
+      "label": "markAllNotificationsAsRead()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 6.115,
+      "z": 1.706,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-98",
+      "kind": "symbol",
+      "label": "projectRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.442,
+      "y": -1.576,
+      "z": -1.721,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-99",
+      "kind": "symbol",
+      "label": "sendChatSuggestion()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.321,
+      "y": -0.724,
+      "z": -1.62,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-100",
+      "kind": "symbol",
+      "label": "sendResubmissionRequestEmail()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.806,
+      "y": 0.12,
+      "z": -0.057,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-101",
+      "kind": "symbol",
+      "label": "Database.close()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.116,
+      "y": -3.858,
+      "z": 0.331,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-102",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 2.365,
+      "y": -1.995,
+      "z": -1.063,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-103",
+      "kind": "symbol",
+      "label": "renderPhaseGroupedRoadmap()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.283,
+      "y": 4.419,
+      "z": -2.61,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-104",
+      "kind": "symbol",
+      "label": "markNotificationAsRead()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 5.923,
+      "z": 1.706,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-105",
+      "kind": "symbol",
+      "label": "remarksRules",
+      "dir": "src/middleware",
+      "parentIdx": 15,
+      "file": "src/middleware/validation.js",
+      "x": -1.442,
+      "y": -2.104,
+      "z": -1.721,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-106",
+      "kind": "symbol",
+      "label": "triggerAdminAudit()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 7.553,
+      "y": -0.869,
+      "z": -1.132,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-107",
+      "kind": "symbol",
+      "label": "getTransporter()",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.825,
+      "y": -0.029,
+      "z": -0.912,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-108",
+      "kind": "symbol",
+      "label": "Database.get()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.863,
+      "y": -3.858,
+      "z": 1.34,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-109",
+      "kind": "symbol",
+      "label": "router",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.485,
+      "y": -1.998,
+      "z": -1.268,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-110",
+      "kind": "symbol",
+      "label": "renderStructuredProjectSpecs()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.383,
+      "y": 4.401,
+      "z": -2.922,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-111",
+      "kind": "symbol",
+      "label": "openNotificationsModal()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 6.224,
+      "z": 1.706,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-112",
+      "kind": "symbol",
+      "label": "filterAndRenderSubmissions()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -0.416,
+      "z": -1.16,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-113",
+      "kind": "symbol",
+      "label": "nodemailer",
+      "dir": "src/services",
+      "parentIdx": 20,
+      "file": "src/services/emailService.js",
+      "x": 5.911,
+      "y": 0.479,
+      "z": -0.195,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-114",
+      "kind": "symbol",
+      "label": "getNextProjectCode()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 1.986,
+      "y": -3.531,
+      "z": 0.448,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-115",
+      "kind": "symbol",
+      "label": "storage",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 2.436,
+      "y": -1.806,
+      "z": -1.186,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-116",
+      "kind": "symbol",
+      "label": "setTheme()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.314,
+      "y": 4.587,
+      "z": -2.292,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-117",
+      "kind": "symbol",
+      "label": "cancelPendingSwitchRequest()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.458,
+      "y": 6.309,
+      "z": 1.303,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-118",
+      "kind": "symbol",
+      "label": "filterSwitchRequestsTable()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -2.267,
+      "z": -1.16,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-119",
+      "kind": "symbol",
+      "label": "closeDb()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.877,
+      "y": -3.277,
+      "z": 0.638,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-120",
+      "kind": "symbol",
+      "label": "upload",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 2.185,
+      "y": -1.216,
+      "z": -1.388,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-121",
+      "kind": "symbol",
+      "label": "showModal()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.792,
+      "y": 5.241,
+      "z": -2.316,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-122",
+      "kind": "symbol",
+      "label": "filterAndRenderProjects()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.258,
+      "y": 6.826,
+      "z": 1.481,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-123",
+      "kind": "symbol",
+      "label": "formatChatMarkdown()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.553,
+      "y": -1.497,
+      "z": -1.203,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-124",
+      "kind": "symbol",
+      "label": "Database.exec()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.51,
+      "y": -4.359,
+      "z": 0.955,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-125",
+      "kind": "symbol",
+      "label": "uploadsDir",
+      "dir": "src/controllers",
+      "parentIdx": 12,
+      "file": "src/controllers/studentController.js",
+      "x": 1.846,
+      "y": -2.359,
+      "z": -0.964,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-126",
+      "kind": "symbol",
+      "label": "showToast()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 5.73,
+      "z": -2.967,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-127",
+      "kind": "symbol",
+      "label": "handleSwitchRequestSubmit()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 2.864,
+      "y": 7.549,
+      "z": 1.669,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-128",
+      "kind": "symbol",
+      "label": "handleStudentCsvDrop()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.821,
+      "y": -0.973,
+      "z": -1.624,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-129",
+      "kind": "symbol",
+      "label": "Database.pragma()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.757,
+      "y": -3.858,
+      "z": 1.239,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-130",
+      "kind": "symbol",
+      "label": "toggleTheme()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.524,
+      "y": 4.577,
+      "z": -3.583,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-131",
+      "kind": "symbol",
+      "label": "loadStudentProfile()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 4.068,
+      "y": 6.461,
+      "z": 1.778,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-132",
+      "kind": "symbol",
+      "label": "handleStudentCsvFileSelect()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -1.856,
+      "z": -1.16,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-133",
+      "kind": "symbol",
+      "label": "Database.transaction()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.877,
+      "y": -3.008,
+      "z": 0.638,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-134",
+      "kind": "symbol",
+      "label": "logout()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.833,
+      "y": 5.229,
+      "z": -2.736,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-135",
+      "kind": "symbol",
+      "label": "renderRoadmapItems()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 2.929,
+      "y": 7.112,
+      "z": 1.464,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-136",
+      "kind": "symbol",
+      "label": "loadAdminAccountProfile()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.884,
+      "y": -1.321,
+      "z": -1.373,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-137",
+      "kind": "symbol",
+      "label": "Database.all()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.672,
+      "y": -4.01,
+      "z": 0.921,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-138",
+      "kind": "symbol",
+      "label": "renderMarkdownAsHtml()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.072,
+      "y": 4.547,
+      "z": -3.277,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-139",
+      "kind": "symbol",
+      "label": "exportMilestoneDossier()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 5.896,
+      "z": 1.706,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-140",
+      "kind": "symbol",
+      "label": "loadAiSettings()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -0.343,
+      "z": -1.16,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-141",
+      "kind": "symbol",
+      "label": "Database.constructor()",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 3.215,
+      "y": -3.373,
+      "z": 0.32,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-142",
+      "kind": "symbol",
+      "label": "updateThemeToggleButtons()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.927,
+      "y": 5.151,
+      "z": -2.495,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-143",
+      "kind": "symbol",
+      "label": "formatProjectScope()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 2.974,
+      "y": 6.826,
+      "z": 1.208,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-144",
+      "kind": "symbol",
+      "label": "openReviewModal()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 9.047,
+      "y": -1.671,
+      "z": -1.146,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-145",
+      "kind": "symbol",
+      "label": "initSqlJs",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.29,
+      "y": -4.558,
+      "z": 1.026,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-146",
+      "kind": "symbol",
+      "label": "buildTimeline()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 4.411,
+      "z": -2.967,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-147",
+      "kind": "symbol",
+      "label": "handleReportFileSelect()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 7.414,
+      "z": 1.706,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-148",
+      "kind": "symbol",
+      "label": "parseStudentCsvText()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 7.295,
+      "y": -0.626,
+      "z": -1.273,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-149",
+      "kind": "symbol",
+      "label": "dataDir",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 3.578,
+      "y": -3.568,
+      "z": 0.318,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-150",
+      "kind": "symbol",
+      "label": "closeSidebarMobile()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.186,
+      "y": 4.928,
+      "z": -2.408,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-151",
+      "kind": "symbol",
+      "label": "handleReportInputStats()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.253,
+      "y": 6.493,
+      "z": 1.073,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-152",
+      "kind": "symbol",
+      "label": "rejectSwitchRequest()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.689,
+      "y": -1.928,
+      "z": -0.976,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-153",
+      "kind": "symbol",
+      "label": "dbDir",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.877,
+      "y": -4.8,
+      "z": 0.638,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-154",
+      "kind": "symbol",
+      "label": "debounce()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 5.711,
+      "z": -2.967,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-155",
+      "kind": "symbol",
+      "label": "handleStudentProfileUpdate()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.843,
+      "y": 7.374,
+      "z": 2.147,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-156",
+      "kind": "symbol",
+      "label": "saveSubmissionReview()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 7.292,
+      "y": -1.005,
+      "z": -1.508,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-157",
+      "kind": "symbol",
+      "label": "dbPath",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 3.505,
+      "y": -3.858,
+      "z": 0.544,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-158",
+      "kind": "symbol",
+      "label": "formatDate()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.503,
+      "y": 4.609,
+      "z": -2.421,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-159",
+      "kind": "symbol",
+      "label": "insertReportTemplate()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.593,
+      "y": 6.183,
+      "z": 1.17,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-160",
+      "kind": "symbol",
+      "label": "scrollChatToBottom()",
+      "dir": "public/js/admin",
+      "parentIdx": 17,
+      "file": "public/js/admin/dashboard.js",
+      "x": 8.057,
+      "y": -2.353,
+      "z": -1.16,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-161",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.877,
+      "y": -3.029,
+      "z": 0.638,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-162",
+      "kind": "symbol",
+      "label": "formatDateTime()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.676,
+      "y": 5.291,
+      "z": -3.178,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-163",
+      "kind": "symbol",
+      "label": "openProjectDetailsModal()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.61,
+      "y": 7.155,
+      "z": 2.402,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-164",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src/db",
+      "parentIdx": 11,
+      "file": "src/db/database.js",
+      "x": 2.566,
+      "y": -3.858,
+      "z": 0.347,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-165",
+      "kind": "symbol",
+      "label": "openSidebarMobile()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.174,
+      "y": 4.643,
+      "z": -2.875,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-166",
+      "kind": "symbol",
+      "label": "openSwitchRequestModal()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.047,
+      "y": 6.155,
+      "z": 2.018,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-167",
+      "kind": "symbol",
+      "label": "riskBadge()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 3.844,
+      "z": -2.967,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-168",
+      "kind": "symbol",
+      "label": "toggleReportEditorTab()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 7.368,
+      "z": 1.706,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-169",
+      "kind": "symbol",
+      "label": "scoreDisplay()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.731,
+      "y": 5.647,
+      "z": -3.162,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-170",
+      "kind": "symbol",
+      "label": "triggerRoadmapRefresh()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 4.09,
+      "y": 6.988,
+      "z": 1.568,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-171",
+      "kind": "symbol",
+      "label": "setLoading()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -1.386,
+      "y": 4.928,
+      "z": -2.261,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-172",
+      "kind": "symbol",
+      "label": "viewSubmissionReport()",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.471,
+      "y": 6.606,
+      "z": 1.263,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-173",
+      "kind": "symbol",
+      "label": "setupTabs()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.656,
+      "y": 4.608,
+      "z": -2.837,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-174",
+      "kind": "symbol",
+      "label": "allProjects",
+      "dir": "public/js/student",
+      "parentIdx": 14,
+      "file": "public/js/student/dashboard.js",
+      "x": 3.671,
+      "y": 5.902,
+      "z": 1.706,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-175",
+      "kind": "symbol",
+      "label": "statusBadge()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.97,
+      "y": 5.787,
+      "z": -2.967,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "100-projects-student-portal-sym-176",
+      "kind": "symbol",
+      "label": "toggleAccordion()",
+      "dir": "public/js",
+      "parentIdx": 13,
+      "file": "public/js/common.js",
+      "x": -0.906,
+      "y": 5.307,
+      "z": -2.652,
+      "weight": 0.151,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.54,
+      0
+    ],
+    [
+      0,
+      2,
+      0.57,
+      0
+    ],
+    [
+      0,
+      3,
+      0.54,
+      0
+    ],
+    [
+      0,
+      4,
+      0.54,
+      0
+    ],
+    [
+      0,
+      5,
+      0.57,
+      0
+    ],
+    [
+      0,
+      6,
+      0.51,
+      0
+    ],
+    [
+      0,
+      7,
+      0.51,
+      0
+    ],
+    [
+      0,
+      8,
+      0.54,
+      0
+    ],
+    [
+      0,
+      9,
+      0.51,
+      0
+    ],
+    [
+      0,
+      10,
+      0.51,
+      0
+    ],
+    [
+      6,
+      11,
+      0.78,
+      0
+    ],
+    [
+      1,
+      12,
+      0.64,
+      0
+    ],
+    [
+      2,
+      13,
+      0.78,
+      0
+    ],
+    [
+      7,
+      14,
+      0.78,
+      0
+    ],
+    [
+      3,
+      15,
+      0.56,
+      0
+    ],
+    [
+      3,
+      16,
+      0.46,
+      0
+    ],
+    [
+      9,
+      17,
+      0.78,
+      0
+    ],
+    [
+      1,
+      18,
+      0.48,
+      0
+    ],
+    [
+      4,
+      19,
+      0.48,
+      0
+    ],
+    [
+      4,
+      20,
+      0.58,
+      0
+    ],
+    [
+      5,
+      21,
+      0.36,
+      0
+    ],
+    [
+      5,
+      22,
+      0.4,
+      0
+    ],
+    [
+      5,
+      23,
+      0.36,
+      0
+    ],
+    [
+      8,
+      24,
+      0.38,
+      0
+    ],
+    [
+      8,
+      25,
+      0.36,
+      0
+    ],
+    [
+      2,
+      26,
+      0.36,
+      0
+    ],
+    [
+      2,
+      27,
+      0.36,
+      0
+    ],
+    [
+      10,
+      28,
+      0.36,
+      0
+    ],
+    [
+      11,
+      29,
+      0.28,
+      0
+    ],
+    [
+      12,
+      30,
+      0.28,
+      0
+    ],
+    [
+      13,
+      31,
+      0.28,
+      0
+    ],
+    [
+      14,
+      32,
+      0.28,
+      0
+    ],
+    [
+      15,
+      33,
+      0.28,
+      0
+    ],
+    [
+      16,
+      34,
+      0.28,
+      0
+    ],
+    [
+      17,
+      35,
+      0.28,
+      0
+    ],
+    [
+      18,
+      36,
+      0.28,
+      0
+    ],
+    [
+      19,
+      37,
+      0.28,
+      0
+    ],
+    [
+      20,
+      38,
+      0.28,
+      0
+    ],
+    [
+      21,
+      39,
+      0.28,
+      0
+    ],
+    [
+      22,
+      40,
+      0.28,
+      0
+    ],
+    [
+      23,
+      41,
+      0.28,
+      0
+    ],
+    [
+      24,
+      42,
+      0.28,
+      0
+    ],
+    [
+      25,
+      43,
+      0.28,
+      0
+    ],
+    [
+      26,
+      44,
+      0.28,
+      0
+    ],
+    [
+      27,
+      45,
+      0.28,
+      0
+    ],
+    [
+      28,
+      46,
+      0.28,
+      0
+    ],
+    [
+      11,
+      47,
+      0.28,
+      0
+    ],
+    [
+      12,
+      48,
+      0.28,
+      0
+    ],
+    [
+      13,
+      49,
+      0.28,
+      0
+    ],
+    [
+      14,
+      50,
+      0.28,
+      0
+    ],
+    [
+      15,
+      51,
+      0.28,
+      0
+    ],
+    [
+      16,
+      52,
+      0.28,
+      0
+    ],
+    [
+      17,
+      53,
+      0.28,
+      0
+    ],
+    [
+      18,
+      54,
+      0.28,
+      0
+    ],
+    [
+      19,
+      55,
+      0.28,
+      0
+    ],
+    [
+      20,
+      56,
+      0.28,
+      0
+    ],
+    [
+      22,
+      57,
+      0.28,
+      0
+    ],
+    [
+      24,
+      58,
+      0.28,
+      0
+    ],
+    [
+      11,
+      59,
+      0.28,
+      0
+    ],
+    [
+      12,
+      60,
+      0.28,
+      0
+    ],
+    [
+      13,
+      61,
+      0.28,
+      0
+    ],
+    [
+      14,
+      62,
+      0.28,
+      0
+    ],
+    [
+      15,
+      63,
+      0.28,
+      0
+    ],
+    [
+      16,
+      64,
+      0.28,
+      0
+    ],
+    [
+      17,
+      65,
+      0.28,
+      0
+    ],
+    [
+      18,
+      66,
+      0.28,
+      0
+    ],
+    [
+      19,
+      67,
+      0.28,
+      0
+    ],
+    [
+      20,
+      68,
+      0.28,
+      0
+    ],
+    [
+      22,
+      69,
+      0.28,
+      0
+    ],
+    [
+      11,
+      70,
+      0.28,
+      0
+    ],
+    [
+      12,
+      71,
+      0.28,
+      0
+    ],
+    [
+      13,
+      72,
+      0.28,
+      0
+    ],
+    [
+      14,
+      73,
+      0.28,
+      0
+    ],
+    [
+      15,
+      74,
+      0.28,
+      0
+    ],
+    [
+      16,
+      75,
+      0.28,
+      0
+    ],
+    [
+      17,
+      76,
+      0.28,
+      0
+    ],
+    [
+      18,
+      77,
+      0.28,
+      0
+    ],
+    [
+      19,
+      78,
+      0.28,
+      0
+    ],
+    [
+      20,
+      79,
+      0.28,
+      0
+    ],
+    [
+      11,
+      80,
+      0.28,
+      0
+    ],
+    [
+      12,
+      81,
+      0.28,
+      0
+    ],
+    [
+      13,
+      82,
+      0.28,
+      0
+    ],
+    [
+      14,
+      83,
+      0.28,
+      0
+    ],
+    [
+      15,
+      84,
+      0.28,
+      0
+    ],
+    [
+      16,
+      85,
+      0.28,
+      0
+    ],
+    [
+      17,
+      86,
+      0.28,
+      0
+    ],
+    [
+      18,
+      87,
+      0.28,
+      0
+    ],
+    [
+      19,
+      88,
+      0.28,
+      0
+    ],
+    [
+      20,
+      89,
+      0.28,
+      0
+    ],
+    [
+      11,
+      90,
+      0.28,
+      0
+    ],
+    [
+      12,
+      91,
+      0.28,
+      0
+    ],
+    [
+      13,
+      92,
+      0.28,
+      0
+    ],
+    [
+      14,
+      93,
+      0.28,
+      0
+    ],
+    [
+      15,
+      94,
+      0.28,
+      0
+    ],
+    [
+      16,
+      95,
+      0.28,
+      0
+    ],
+    [
+      17,
+      96,
+      0.28,
+      0
+    ],
+    [
+      18,
+      97,
+      0.28,
+      0
+    ],
+    [
+      19,
+      98,
+      0.28,
+      0
+    ],
+    [
+      20,
+      99,
+      0.28,
+      0
+    ],
+    [
+      11,
+      100,
+      0.28,
+      0
+    ],
+    [
+      12,
+      101,
+      0.28,
+      0
+    ],
+    [
+      13,
+      102,
+      0.28,
+      0
+    ],
+    [
+      14,
+      103,
+      0.28,
+      0
+    ],
+    [
+      15,
+      104,
+      0.28,
+      0
+    ],
+    [
+      17,
+      105,
+      0.28,
+      0
+    ],
+    [
+      18,
+      106,
+      0.28,
+      0
+    ],
+    [
+      19,
+      107,
+      0.28,
+      0
+    ],
+    [
+      20,
+      108,
+      0.28,
+      0
+    ],
+    [
+      11,
+      109,
+      0.28,
+      0
+    ],
+    [
+      12,
+      110,
+      0.28,
+      0
+    ],
+    [
+      13,
+      111,
+      0.28,
+      0
+    ],
+    [
+      14,
+      112,
+      0.28,
+      0
+    ],
+    [
+      15,
+      113,
+      0.28,
+      0
+    ],
+    [
+      17,
+      114,
+      0.28,
+      0
+    ],
+    [
+      20,
+      115,
+      0.28,
+      0
+    ],
+    [
+      11,
+      116,
+      0.28,
+      0
+    ],
+    [
+      12,
+      117,
+      0.28,
+      0
+    ],
+    [
+      13,
+      118,
+      0.28,
+      0
+    ],
+    [
+      14,
+      119,
+      0.28,
+      0
+    ],
+    [
+      15,
+      120,
+      0.28,
+      0
+    ],
+    [
+      17,
+      121,
+      0.28,
+      0
+    ],
+    [
+      20,
+      122,
+      0.28,
+      0
+    ],
+    [
+      11,
+      123,
+      0.28,
+      0
+    ],
+    [
+      12,
+      124,
+      0.28,
+      0
+    ],
+    [
+      13,
+      125,
+      0.28,
+      0
+    ],
+    [
+      14,
+      126,
+      0.28,
+      0
+    ],
+    [
+      15,
+      127,
+      0.28,
+      0
+    ],
+    [
+      17,
+      128,
+      0.28,
+      0
+    ],
+    [
+      20,
+      129,
+      0.28,
+      0
+    ],
+    [
+      11,
+      130,
+      0.28,
+      0
+    ],
+    [
+      12,
+      131,
+      0.28,
+      0
+    ],
+    [
+      13,
+      132,
+      0.28,
+      0
+    ],
+    [
+      14,
+      133,
+      0.28,
+      0
+    ],
+    [
+      15,
+      134,
+      0.28,
+      0
+    ],
+    [
+      17,
+      135,
+      0.28,
+      0
+    ],
+    [
+      20,
+      136,
+      0.28,
+      0
+    ],
+    [
+      11,
+      137,
+      0.28,
+      0
+    ],
+    [
+      12,
+      138,
+      0.28,
+      0
+    ],
+    [
+      13,
+      139,
+      0.28,
+      0
+    ],
+    [
+      14,
+      140,
+      0.28,
+      0
+    ],
+    [
+      17,
+      141,
+      0.28,
+      0
+    ],
+    [
+      20,
+      142,
+      0.28,
+      0
+    ],
+    [
+      11,
+      143,
+      0.28,
+      0
+    ],
+    [
+      12,
+      144,
+      0.28,
+      0
+    ],
+    [
+      13,
+      145,
+      0.28,
+      0
+    ],
+    [
+      14,
+      146,
+      0.28,
+      0
+    ],
+    [
+      17,
+      147,
+      0.28,
+      0
+    ],
+    [
+      11,
+      148,
+      0.28,
+      0
+    ],
+    [
+      12,
+      149,
+      0.28,
+      0
+    ],
+    [
+      13,
+      150,
+      0.28,
+      0
+    ],
+    [
+      14,
+      151,
+      0.28,
+      0
+    ],
+    [
+      17,
+      152,
+      0.28,
+      0
+    ],
+    [
+      11,
+      153,
+      0.28,
+      0
+    ],
+    [
+      12,
+      154,
+      0.28,
+      0
+    ],
+    [
+      13,
+      155,
+      0.28,
+      0
+    ],
+    [
+      14,
+      156,
+      0.28,
+      0
+    ],
+    [
+      17,
+      157,
+      0.28,
+      0
+    ],
+    [
+      11,
+      158,
+      0.28,
+      0
+    ],
+    [
+      13,
+      159,
+      0.28,
+      0
+    ],
+    [
+      14,
+      160,
+      0.28,
+      0
+    ],
+    [
+      17,
+      161,
+      0.28,
+      0
+    ],
+    [
+      11,
+      162,
+      0.28,
+      0
+    ],
+    [
+      13,
+      163,
+      0.28,
+      0
+    ],
+    [
+      14,
+      164,
+      0.28,
+      0
+    ],
+    [
+      17,
+      165,
+      0.28,
+      0
+    ],
+    [
+      11,
+      166,
+      0.28,
+      0
+    ],
+    [
+      13,
+      167,
+      0.28,
+      0
+    ],
+    [
+      14,
+      168,
+      0.28,
+      0
+    ],
+    [
+      17,
+      169,
+      0.28,
+      0
+    ],
+    [
+      11,
+      170,
+      0.28,
+      0
+    ],
+    [
+      13,
+      171,
+      0.28,
+      0
+    ],
+    [
+      14,
+      172,
+      0.28,
+      0
+    ],
+    [
+      17,
+      173,
+      0.28,
+      0
+    ],
+    [
+      11,
+      174,
+      0.28,
+      0
+    ],
+    [
+      13,
+      175,
+      0.28,
+      0
+    ],
+    [
+      14,
+      176,
+      0.28,
+      0
+    ],
+    [
+      17,
+      177,
+      0.28,
+      0
+    ],
+    [
+      11,
+      178,
+      0.28,
+      0
+    ],
+    [
+      13,
+      179,
+      0.28,
+      0
+    ],
+    [
+      14,
+      180,
+      0.28,
+      0
+    ],
+    [
+      17,
+      181,
+      0.28,
+      0
+    ],
+    [
+      11,
+      182,
+      0.28,
+      0
+    ],
+    [
+      13,
+      183,
+      0.28,
+      0
+    ],
+    [
+      14,
+      184,
+      0.28,
+      0
+    ],
+    [
+      17,
+      185,
+      0.28,
+      0
+    ],
+    [
+      11,
+      186,
+      0.28,
+      0
+    ],
+    [
+      13,
+      187,
+      0.28,
+      0
+    ],
+    [
+      14,
+      188,
+      0.28,
+      0
+    ],
+    [
+      17,
+      189,
+      0.28,
+      0
+    ],
+    [
+      11,
+      190,
+      0.28,
+      0
+    ],
+    [
+      13,
+      191,
+      0.28,
+      0
+    ],
+    [
+      14,
+      192,
+      0.28,
+      0
+    ],
+    [
+      11,
+      193,
+      0.28,
+      0
+    ],
+    [
+      13,
+      194,
+      0.28,
+      0
+    ],
+    [
+      14,
+      195,
+      0.28,
+      0
+    ],
+    [
+      13,
+      196,
+      0.28,
+      0
+    ],
+    [
+      14,
+      197,
+      0.28,
+      0
+    ],
+    [
+      13,
+      198,
+      0.28,
+      0
+    ],
+    [
+      14,
+      199,
+      0.28,
+      0
+    ],
+    [
+      13,
+      200,
+      0.28,
+      0
+    ],
+    [
+      14,
+      201,
+      0.28,
+      0
+    ],
+    [
+      13,
+      202,
+      0.28,
+      0
+    ],
+    [
+      14,
+      203,
+      0.28,
+      0
+    ],
+    [
+      13,
+      204,
+      0.28,
+      0
+    ],
+    [
+      13,
+      205,
+      0.28,
+      0
+    ],
+    [
+      1,
+      3,
+      1,
+      1
+    ],
+    [
+      6,
+      3,
+      0.806,
+      1
+    ],
+    [
+      1,
+      6,
+      0.762,
+      1
+    ],
+    [
+      6,
+      4,
+      0.649,
+      1
+    ],
+    [
+      8,
+      1,
+      0.568,
+      1
+    ],
+    [
+      1,
+      4,
+      0.568,
+      1
+    ],
+    [
+      8,
+      3,
+      0.454,
+      1
+    ],
+    [
+      11,
+      16,
+      0.795,
+      1
+    ],
+    [
+      12,
+      16,
+      0.75,
+      1
+    ],
+    [
+      18,
+      15,
+      0.696,
+      1
+    ],
+    [
+      11,
+      19,
+      0.63,
+      1
+    ],
+    [
+      24,
+      18,
+      0.425,
+      1
+    ],
+    [
+      12,
+      20,
+      0.425,
+      1
+    ],
+    [
+      21,
+      23,
+      0.425,
+      1
+    ],
+    [
+      12,
+      15,
+      0.696,
+      1
+    ],
+    [
+      12,
+      11,
+      0.63,
+      1
+    ],
+    [
+      18,
+      11,
+      0.545,
+      1
+    ],
+    [
+      24,
+      12,
+      0.425,
+      1
+    ],
+    [
+      12,
+      19,
+      0.425,
+      1
+    ],
+    [
+      24,
+      15,
+      0.425,
+      1
+    ],
+    [
+      121,
+      147,
+      0.8,
+      1
+    ],
+    [
+      105,
+      114,
+      0.8,
+      1
+    ],
+    [
+      53,
+      114,
+      0.8,
+      1
+    ],
+    [
+      86,
+      157,
+      0.8,
+      1
+    ],
+    [
+      86,
+      161,
+      0.8,
+      1
+    ],
+    [
+      65,
+      165,
+      0.8,
+      1
+    ],
+    [
+      65,
+      169,
+      0.8,
+      1
+    ],
+    [
+      35,
+      141,
+      0.8,
+      1
+    ],
+    [
+      76,
+      121,
+      0.8,
+      1
+    ],
+    [
+      86,
+      177,
+      0.8,
+      1
+    ],
+    [
+      76,
+      181,
+      0.8,
+      1
+    ],
+    [
+      35,
+      185,
+      0.8,
+      1
+    ],
+    [
+      53,
+      189,
+      0.8,
+      1
+    ],
+    [
+      53,
+      152,
+      0.8,
+      1
+    ],
+    [
+      105,
+      128,
+      0.8,
+      1
+    ],
+    [
+      53,
+      128,
+      0.8,
+      1
+    ],
+    [
+      35,
+      96,
+      0.8,
+      1
+    ],
+    [
+      76,
+      96,
+      0.8,
+      1
+    ],
+    [
+      65,
+      96,
+      0.8,
+      1
+    ],
+    [
+      35,
+      135,
+      0.8,
+      1
+    ],
+    [
+      135,
+      173,
+      0.8,
+      1
+    ],
+    [
+      92,
+      102,
+      0.8,
+      1
+    ],
+    [
+      49,
+      102,
+      0.8,
+      1
+    ],
+    [
+      92,
+      163,
+      0.8,
+      1
+    ],
+    [
+      82,
+      125,
+      0.8,
+      1
+    ],
+    [
+      49,
+      125,
+      0.8,
+      1
+    ],
+    [
+      49,
+      167,
+      0.8,
+      1
+    ],
+    [
+      49,
+      132,
+      0.8,
+      1
+    ],
+    [
+      82,
+      132,
+      0.8,
+      1
+    ],
+    [
+      82,
+      139,
+      0.8,
+      1
+    ],
+    [
+      49,
+      139,
+      0.8,
+      1
+    ],
+    [
+      145,
+      171,
+      0.8,
+      1
+    ],
+    [
+      49,
+      61,
+      0.8,
+      1
+    ],
+    [
+      61,
+      118,
+      0.8,
+      1
+    ],
+    [
+      49,
+      72,
+      0.8,
+      1
+    ],
+    [
+      72,
+      150,
+      0.8,
+      1
+    ],
+    [
+      72,
+      111,
+      0.8,
+      1
+    ],
+    [
+      72,
+      155,
+      0.8,
+      1
+    ],
+    [
+      111,
+      150,
+      0.8,
+      1
+    ],
+    [
+      49,
+      155,
+      0.8,
+      1
+    ],
+    [
+      118,
+      159,
+      0.8,
+      1
+    ],
+    [
+      145,
+      159,
+      0.8,
+      1
+    ],
+    [
+      50,
+      146,
+      0.8,
+      1
+    ],
+    [
+      50,
+      112,
+      0.8,
+      1
+    ],
+    [
+      62,
+      112,
+      0.8,
+      1
+    ],
+    [
+      50,
+      156,
+      0.8,
+      1
+    ],
+    [
+      50,
+      83,
+      0.8,
+      1
+    ],
+    [
+      83,
+      93,
+      0.8,
+      1
+    ],
+    [
+      73,
+      83,
+      0.8,
+      1
+    ],
+    [
+      50,
+      103,
+      0.8,
+      1
+    ],
+    [
+      50,
+      73,
+      0.8,
+      1
+    ],
+    [
+      50,
+      93,
+      0.8,
+      1
+    ],
+    [
+      62,
+      119,
+      0.8,
+      1
+    ],
+    [
+      119,
+      151,
+      0.8,
+      1
+    ],
+    [
+      103,
+      126,
+      0.8,
+      1
+    ],
+    [
+      126,
+      140,
+      0.8,
+      1
+    ],
+    [
+      103,
+      133,
+      0.8,
+      1
+    ],
+    [
+      133,
+      140,
+      0.8,
+      1
+    ],
+    [
+      73,
+      164,
+      0.8,
+      1
+    ],
+    [
+      62,
+      73,
+      0.8,
+      1
+    ],
+    [
+      62,
+      93,
+      0.8,
+      1
+    ],
+    [
+      62,
+      160,
+      0.8,
+      1
+    ],
+    [
+      130,
+      148,
+      0.8,
+      1
+    ],
+    [
+      100,
+      130,
+      0.8,
+      1
+    ],
+    [
+      90,
+      109,
+      0.8,
+      1
+    ],
+    [
+      100,
+      162,
+      0.8,
+      1
+    ],
+    [
+      109,
+      143,
+      0.8,
+      1
+    ],
+    [
+      70,
+      174,
+      0.8,
+      1
+    ],
+    [
+      47,
+      70,
+      0.8,
+      1
+    ],
+    [
+      70,
+      158,
+      0.8,
+      1
+    ],
+    [
+      70,
+      80,
+      0.8,
+      1
+    ],
+    [
+      70,
+      116,
+      0.8,
+      1
+    ],
+    [
+      70,
+      100,
+      0.8,
+      1
+    ],
+    [
+      80,
+      153,
+      0.8,
+      1
+    ],
+    [
+      80,
+      109,
+      0.8,
+      1
+    ],
+    [
+      80,
+      100,
+      0.8,
+      1
+    ],
+    [
+      80,
+      137,
+      0.8,
+      1
+    ],
+    [
+      80,
+      123,
+      0.8,
+      1
+    ],
+    [
+      109,
+      116,
+      0.8,
+      1
+    ],
+    [
+      116,
+      137,
+      0.8,
+      1
+    ],
+    [
+      116,
+      123,
+      0.8,
+      1
+    ],
+    [
+      100,
+      123,
+      0.8,
+      1
+    ],
+    [
+      55,
+      59,
+      0.8,
+      1
+    ],
+    [
+      55,
+      67,
+      0.8,
+      1
+    ],
+    [
+      55,
+      78,
+      0.8,
+      1
+    ],
+    [
+      68,
+      79,
+      0.8,
+      1
+    ],
+    [
+      56,
+      79,
+      0.8,
+      1
+    ],
+    [
+      68,
+      89,
+      0.8,
+      1
+    ],
+    [
+      56,
+      89,
+      0.8,
+      1
+    ],
+    [
+      56,
+      136,
+      0.8,
+      1
+    ],
+    [
+      68,
+      99,
+      0.8,
+      1
+    ],
+    [
+      56,
+      99,
+      0.8,
+      1
+    ],
+    [
+      68,
+      108,
+      0.8,
+      1
+    ],
+    [
+      56,
+      108,
+      0.8,
+      1
+    ],
+    [
+      68,
+      115,
+      0.8,
+      1
+    ],
+    [
+      56,
+      115,
+      0.8,
+      1
+    ],
+    [
+      68,
+      122,
+      0.8,
+      1
+    ],
+    [
+      56,
+      122,
+      0.8,
+      1
+    ],
+    [
+      68,
+      129,
+      0.8,
+      1
+    ],
+    [
+      56,
+      129,
+      0.8,
+      1
+    ],
+    [
+      31,
+      171,
+      0.8,
+      1
+    ],
+    [
+      31,
+      118,
+      0.8,
+      1
+    ],
+    [
+      61,
+      194,
+      0.8,
+      1
+    ],
+    [
+      61,
+      179,
+      0.8,
+      1
+    ],
+    [
+      32,
+      62,
+      0.8,
+      1
+    ],
+    [
+      32,
+      50,
+      0.8,
+      1
+    ],
+    [
+      30,
+      48,
+      0.8,
+      1
+    ],
+    [
+      36,
+      59,
+      0.8,
+      1
+    ],
+    [
+      36,
+      63,
+      0.8,
+      1
+    ],
+    [
+      36,
+      74,
+      0.8,
+      1
+    ],
+    [
+      36,
+      51,
+      0.8,
+      1
+    ],
+    [
+      30,
+      59,
+      0.8,
+      1
+    ],
+    [
+      30,
+      143,
+      0.8,
+      1
+    ],
+    [
+      30,
+      52,
+      0.8,
+      1
+    ],
+    [
+      30,
+      85,
+      0.8,
+      1
+    ],
+    [
+      30,
+      95,
+      0.8,
+      1
+    ],
+    [
+      30,
+      64,
+      0.8,
+      1
+    ],
+    [
+      30,
+      84,
+      0.8,
+      1
+    ],
+    [
+      30,
+      94,
+      0.8,
+      1
+    ],
+    [
+      30,
+      51,
+      0.8,
+      1
+    ],
+    [
+      59,
+      75,
+      0.8,
+      1
+    ],
+    [
+      52,
+      59,
+      0.8,
+      1
+    ],
+    [
+      59,
+      64,
+      0.8,
+      1
+    ],
+    [
+      37,
+      59,
+      0.8,
+      1
+    ],
+    [
+      36,
+      42,
+      0.8,
+      1
+    ],
+    [
+      29,
+      36,
+      0.8,
+      1
+    ],
+    [
+      33,
+      36,
+      0.8,
+      1
+    ],
+    [
+      29,
+      30,
+      0.8,
+      1
+    ],
+    [
+      30,
+      34,
+      0.8,
+      1
+    ],
+    [
+      30,
+      33,
+      0.8,
+      1
+    ],
+    [
+      30,
+      42,
+      0.8,
+      1
+    ],
+    [
+      30,
+      37,
+      0.8,
+      1
+    ],
+    [
+      38,
+      48,
+      0.8,
+      1
+    ],
+    [
+      29,
+      75,
+      0.8,
+      1
+    ],
+    [
+      29,
+      52,
+      0.8,
+      1
+    ],
+    [
+      29,
+      64,
+      0.8,
+      1
+    ],
+    [
+      33,
+      58,
+      0.8,
+      1
+    ],
+    [
+      29,
+      37,
+      0.8,
+      1
+    ],
+    [
+      31,
+      145,
+      0.8,
+      1
+    ],
+    [
+      31,
+      102,
+      0.8,
+      1
+    ],
+    [
+      31,
+      163,
+      0.8,
+      1
+    ],
+    [
+      31,
+      150,
+      0.8,
+      1
+    ],
+    [
+      31,
+      159,
+      0.8,
+      1
+    ],
+    [
+      31,
+      111,
+      0.8,
+      1
+    ],
+    [
+      31,
+      72,
+      0.8,
+      1
+    ],
+    [
+      31,
+      205,
+      0.8,
+      1
+    ],
+    [
+      31,
+      82,
+      0.8,
+      1
+    ],
+    [
+      31,
+      125,
+      0.8,
+      1
+    ],
+    [
+      31,
+      167,
+      0.8,
+      1
+    ],
+    [
+      31,
+      139,
+      0.8,
+      1
+    ],
+    [
+      31,
+      132,
+      0.8,
+      1
+    ],
+    [
+      31,
+      92,
+      0.8,
+      1
+    ],
+    [
+      31,
+      196,
+      0.8,
+      1
+    ],
+    [
+      31,
+      204,
+      0.8,
+      1
+    ],
+    [
+      31,
+      198,
+      0.8,
+      1
+    ],
+    [
+      31,
+      61,
+      0.8,
+      1
+    ],
+    [
+      31,
+      175,
+      0.8,
+      1
+    ],
+    [
+      31,
+      49,
+      0.8,
+      1
+    ],
+    [
+      31,
+      187,
+      0.8,
+      1
+    ],
+    [
+      31,
+      191,
+      0.8,
+      1
+    ],
+    [
+      31,
+      183,
+      0.8,
+      1
+    ],
+    [
+      31,
+      202,
+      0.8,
+      1
+    ],
+    [
+      31,
+      200,
+      0.8,
+      1
+    ],
+    [
+      31,
+      155,
+      0.8,
+      1
+    ],
+    [
+      32,
+      195,
+      0.8,
+      1
+    ],
+    [
+      32,
+      156,
+      0.8,
+      1
+    ],
+    [
+      32,
+      146,
+      0.8,
+      1
+    ],
+    [
+      32,
+      197,
+      0.8,
+      1
+    ],
+    [
+      32,
+      180,
+      0.8,
+      1
+    ],
+    [
+      32,
+      160,
+      0.8,
+      1
+    ],
+    [
+      32,
+      184,
+      0.8,
+      1
+    ],
+    [
+      32,
+      168,
+      0.8,
+      1
+    ],
+    [
+      32,
+      103,
+      0.8,
+      1
+    ],
+    [
+      32,
+      140,
+      0.8,
+      1
+    ],
+    [
+      32,
+      133,
+      0.8,
+      1
+    ],
+    [
+      32,
+      126,
+      0.8,
+      1
+    ],
+    [
+      32,
+      164,
+      0.8,
+      1
+    ],
+    [
+      32,
+      119,
+      0.8,
+      1
+    ],
+    [
+      32,
+      172,
+      0.8,
+      1
+    ],
+    [
+      32,
+      192,
+      0.8,
+      1
+    ],
+    [
+      32,
+      199,
+      0.8,
+      1
+    ],
+    [
+      32,
+      203,
+      0.8,
+      1
+    ],
+    [
+      32,
+      112,
+      0.8,
+      1
+    ],
+    [
+      32,
+      93,
+      0.8,
+      1
+    ],
+    [
+      32,
+      73,
+      0.8,
+      1
+    ],
+    [
+      32,
+      188,
+      0.8,
+      1
+    ],
+    [
+      32,
+      176,
+      0.8,
+      1
+    ],
+    [
+      32,
+      83,
+      0.8,
+      1
+    ],
+    [
+      32,
+      201,
+      0.8,
+      1
+    ],
+    [
+      36,
+      106,
+      0.8,
+      1
+    ],
+    [
+      36,
+      97,
+      0.8,
+      1
+    ],
+    [
+      36,
+      87,
+      0.8,
+      1
+    ],
+    [
+      36,
+      77,
+      0.8,
+      1
+    ],
+    [
+      36,
+      54,
+      0.8,
+      1
+    ],
+    [
+      36,
+      66,
+      0.8,
+      1
+    ],
+    [
+      30,
+      60,
+      0.8,
+      1
+    ],
+    [
+      30,
+      71,
+      0.8,
+      1
+    ],
+    [
+      30,
+      81,
+      0.8,
+      1
+    ],
+    [
+      30,
+      138,
+      0.8,
+      1
+    ],
+    [
+      30,
+      154,
+      0.8,
+      1
+    ],
+    [
+      30,
+      144,
+      0.8,
+      1
+    ],
+    [
+      30,
+      149,
+      0.8,
+      1
+    ],
+    [
+      30,
+      110,
+      0.8,
+      1
+    ],
+    [
+      30,
+      91,
+      0.8,
+      1
+    ],
+    [
+      30,
+      124,
+      0.8,
+      1
+    ],
+    [
+      30,
+      131,
+      0.8,
+      1
+    ],
+    [
+      30,
+      117,
+      0.8,
+      1
+    ],
+    [
+      30,
+      101,
+      0.8,
+      1
+    ],
+    [
+      29,
+      178,
+      0.8,
+      1
+    ],
+    [
+      29,
+      90,
+      0.8,
+      1
+    ],
+    [
+      29,
+      186,
+      0.8,
+      1
+    ],
+    [
+      29,
+      182,
+      0.8,
+      1
+    ],
+    [
+      29,
+      80,
+      0.8,
+      1
+    ],
+    [
+      29,
+      47,
+      0.8,
+      1
+    ],
+    [
+      29,
+      116,
+      0.8,
+      1
+    ],
+    [
+      29,
+      174,
+      0.8,
+      1
+    ],
+    [
+      29,
+      193,
+      0.8,
+      1
+    ],
+    [
+      29,
+      190,
+      0.8,
+      1
+    ],
+    [
+      33,
+      74,
+      0.8,
+      1
+    ],
+    [
+      33,
+      104,
+      0.8,
+      1
+    ],
+    [
+      33,
+      63,
+      0.8,
+      1
+    ],
+    [
+      33,
+      84,
+      0.8,
+      1
+    ],
+    [
+      33,
+      113,
+      0.8,
+      1
+    ],
+    [
+      33,
+      134,
+      0.8,
+      1
+    ],
+    [
+      33,
+      94,
+      0.8,
+      1
+    ],
+    [
+      33,
+      127,
+      0.8,
+      1
+    ],
+    [
+      33,
+      120,
+      0.8,
+      1
+    ],
+    [
+      37,
+      88,
+      0.8,
+      1
+    ],
+    [
+      37,
+      67,
+      0.8,
+      1
+    ],
+    [
+      37,
+      107,
+      0.8,
+      1
+    ],
+    [
+      37,
+      98,
+      0.8,
+      1
+    ],
+    [
+      37,
+      78,
+      0.8,
+      1
+    ],
+    [
+      38,
+      142,
+      0.8,
+      1
+    ],
+    [
+      38,
+      68,
+      0.8,
+      1
+    ],
+    [
+      38,
+      136,
+      0.8,
+      1
+    ],
+    [
+      47,
+      170,
+      0.8,
+      1
+    ],
+    [
+      47,
+      153,
+      0.8,
+      1
+    ],
+    [
+      47,
+      109,
+      0.8,
+      1
+    ],
+    [
+      47,
+      162,
+      0.8,
+      1
+    ],
+    [
+      47,
+      158,
+      0.8,
+      1
+    ],
+    [
+      47,
+      100,
+      0.8,
+      1
+    ],
+    [
+      47,
+      130,
+      0.8,
+      1
+    ],
+    [
+      90,
+      123,
+      0.8,
+      1
+    ],
+    [
+      90,
+      137,
+      0.8,
+      1
+    ],
+    [
+      90,
+      166,
+      0.8,
+      1
+    ],
+    [
+      32,
+      151,
+      0.8,
+      1
+    ],
+    [
+      29,
+      148,
+      0.8,
+      1
+    ],
+    [
+      29,
+      59,
+      0.8,
+      1
+    ],
+    [
+      29,
+      143,
+      0.8,
+      1
+    ],
+    [
+      29,
+      70,
+      0.8,
+      1
+    ],
+    [
+      34,
+      75,
+      0.8,
+      1
+    ],
+    [
+      34,
+      52,
+      0.8,
+      1
+    ],
+    [
+      34,
+      85,
+      0.8,
+      1
+    ],
+    [
+      34,
+      95,
+      0.8,
+      1
+    ],
+    [
+      34,
+      64,
+      0.8,
+      1
+    ],
+    [
+      33,
+      51,
+      0.8,
+      1
+    ],
+    [
+      37,
+      55,
+      0.8,
+      1
+    ],
+    [
+      38,
+      56,
+      0.8,
+      1
+    ],
+    [
+      38,
+      79,
+      0.8,
+      1
+    ],
+    [
+      38,
+      108,
+      0.8,
+      1
+    ],
+    [
+      38,
+      99,
+      0.8,
+      1
+    ],
+    [
+      38,
+      129,
+      0.8,
+      1
+    ],
+    [
+      38,
+      89,
+      0.8,
+      1
+    ],
+    [
+      38,
+      115,
+      0.8,
+      1
+    ],
+    [
+      38,
+      122,
+      0.8,
+      1
+    ],
+    [
+      40,
+      57,
+      0.8,
+      1
+    ],
+    [
+      39,
+      41,
+      0.8,
+      1
+    ],
+    [
+      40,
+      69,
+      0.8,
+      1
+    ]
+  ]
+}

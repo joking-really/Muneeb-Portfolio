@@ -1,0 +1,1288 @@
+{
+  "slug": "marketintel-report",
+  "name": "MarketIntel: 3D Infinity Mirror Report",
+  "galaxy": "systems",
+  "domain": "Web & Logistics",
+  "status": "Live",
+  "graphSource": "3graph.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 40,
+    "links": 50,
+    "communities": 7,
+    "files": 6
+  },
+  "counts": {
+    "dirs": 1,
+    "files": 6,
+    "symbols": 40,
+    "hierarchyEdges": 47,
+    "dependencyEdges": 52
+  },
+  "stars": [
+    {
+      "id": "marketintel-report-repo",
+      "kind": "repo",
+      "label": "MarketIntel: 3D Infinity Mirror Report",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "index.html",
+      "nodeCount": 40,
+      "dirCount": 1,
+      "fileCount": 6,
+      "linkCount": 50
+    },
+    {
+      "id": "marketintel-report-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.2,
+      "orbitAngle": 5.306,
+      "orbitTilt": 0.589,
+      "orbitSpeed": 0.042,
+      "x": 2.349,
+      "y": -2.895,
+      "z": -1.935,
+      "weight": 0.84,
+      "file": "report.js",
+      "fileCount": 6,
+      "nodeCount": 40
+    },
+    {
+      "id": "marketintel-report-file-0",
+      "kind": "file",
+      "label": "Report",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "report.js",
+      "symbols": [
+        "setupCalculator()",
+        "calculateProfit()"
+      ],
+      "orbitRadius": 1.629,
+      "orbitSpeed": 0.129,
+      "x": 2.663,
+      "y": -1.305,
+      "z": -2.1,
+      "weight": 0.52,
+      "nodeCount": 9
+    },
+    {
+      "id": "marketintel-report-file-1",
+      "kind": "file",
+      "label": "Data",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "data.js",
+      "symbols": [
+        "costBreakdown",
+        "marketGrowth"
+      ],
+      "orbitRadius": 1.61,
+      "orbitSpeed": -0.117,
+      "x": 1.408,
+      "y": -1.876,
+      "z": -1.117,
+      "weight": 0.481,
+      "nodeCount": 5
+    },
+    {
+      "id": "marketintel-report-file-2",
+      "kind": "file",
+      "label": "Report",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "report.html",
+      "symbols": [
+        "Pakistan 3D Infinity Mirror Market Report...",
+        "MarketIntel Sidebar Navigation"
+      ],
+      "orbitRadius": 1.6,
+      "orbitSpeed": 0.085,
+      "x": 3.215,
+      "y": -3.092,
+      "z": -3.266,
+      "weight": 0.492,
+      "nodeCount": 8
+    },
+    {
+      "id": "marketintel-report-file-3",
+      "kind": "file",
+      "label": "Changelog",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "changelog.md",
+      "symbols": [
+        "Pakistan 3D Infinity Mirror Market Report...",
+        "data.js Market Datasets Specification"
+      ],
+      "orbitRadius": 1.592,
+      "orbitSpeed": -0.128,
+      "x": 3.506,
+      "y": -3.716,
+      "z": -1.213,
+      "weight": 0.469,
+      "nodeCount": 6
+    },
+    {
+      "id": "marketintel-report-file-4",
+      "kind": "file",
+      "label": "Script",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "script.js",
+      "symbols": [
+        "createRipple()",
+        "setActiveLink()"
+      ],
+      "orbitRadius": 1.664,
+      "orbitSpeed": 0.075,
+      "x": 1.396,
+      "y": -4.25,
+      "z": -2.095,
+      "weight": 0.469,
+      "nodeCount": 9
+    },
+    {
+      "id": "marketintel-report-file-5",
+      "kind": "file",
+      "label": "Index",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "index.html",
+      "symbols": [
+        "ModernApp Landing Page",
+        "ModernApp Features Grid"
+      ],
+      "orbitRadius": 1.668,
+      "orbitSpeed": -0.1,
+      "x": 2.66,
+      "y": -4.524,
+      "z": -2.113,
+      "weight": 0.354,
+      "nodeCount": 3
+    },
+    {
+      "id": "marketintel-report-sym-0",
+      "kind": "symbol",
+      "label": "report.js",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.663,
+      "y": -0.848,
+      "z": -2.1,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-1",
+      "kind": "symbol",
+      "label": "data.js",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "data.js",
+      "x": 1.132,
+      "y": -1.541,
+      "z": -0.927,
+      "weight": 0.207,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-2",
+      "kind": "symbol",
+      "label": "Pakistan 3D Infinity Mirror Market Report Dashboard",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 3.301,
+      "y": -2.746,
+      "z": -3.997,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-3",
+      "kind": "symbol",
+      "label": "Pakistan 3D Infinity Mirror Market Report Changelog",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "changelog.md",
+      "x": 3.807,
+      "y": -3.716,
+      "z": -0.918,
+      "weight": 0.207,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-4",
+      "kind": "symbol",
+      "label": "script.js",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 0.782,
+      "y": -4.471,
+      "z": -2.176,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-5",
+      "kind": "symbol",
+      "label": "ModernApp Landing Page",
+      "dir": "(root)",
+      "parentIdx": 7,
+      "file": "index.html",
+      "x": 3.22,
+      "y": -5.118,
+      "z": -2.38,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-6",
+      "kind": "symbol",
+      "label": "setupCalculator()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.663,
+      "y": -2.312,
+      "z": -2.1,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-7",
+      "kind": "symbol",
+      "label": "costBreakdown",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "data.js",
+      "x": 1.408,
+      "y": -1.4,
+      "z": -1.117,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-8",
+      "kind": "symbol",
+      "label": "MarketIntel Sidebar Navigation",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 3.712,
+      "y": -2.619,
+      "z": -3.13,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-9",
+      "kind": "symbol",
+      "label": "data.js Market Datasets Specification",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "changelog.md",
+      "x": 2.65,
+      "y": -3.389,
+      "z": -0.948,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-10",
+      "kind": "symbol",
+      "label": "createRipple()",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 1.726,
+      "y": -4.25,
+      "z": -2.624,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-11",
+      "kind": "symbol",
+      "label": "ModernApp Features Grid",
+      "dir": "(root)",
+      "parentIdx": 7,
+      "file": "index.html",
+      "x": 2.859,
+      "y": -4.759,
+      "z": -1.637,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-12",
+      "kind": "symbol",
+      "label": "calculateProfit()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2,
+      "y": -1.991,
+      "z": -2.388,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-13",
+      "kind": "symbol",
+      "label": "marketGrowth",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "data.js",
+      "x": 1.408,
+      "y": -2.47,
+      "z": -1.117,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-14",
+      "kind": "symbol",
+      "label": "Cost Structure and Price Comparison Charts",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 3.215,
+      "y": -2.333,
+      "z": -3.266,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-15",
+      "kind": "symbol",
+      "label": "report.js Visualization and Calculator Logic",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "changelog.md",
+      "x": 3.458,
+      "y": -3.383,
+      "z": -1.49,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-16",
+      "kind": "symbol",
+      "label": "setActiveLink()",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 2.168,
+      "y": -3.893,
+      "z": -1.607,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-17",
+      "kind": "symbol",
+      "label": "ModernApp Hero Section",
+      "dir": "(root)",
+      "parentIdx": 7,
+      "file": "index.html",
+      "x": 1.674,
+      "y": -4.524,
+      "z": -2.082,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-18",
+      "kind": "symbol",
+      "label": "populateSellerTable()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 3.266,
+      "y": -1.606,
+      "z": -2.55,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-19",
+      "kind": "symbol",
+      "label": "priceComparison",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "data.js",
+      "x": 1.37,
+      "y": -2.608,
+      "z": -0.504,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-20",
+      "kind": "symbol",
+      "label": "Interactive Profit Calculator",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 3.215,
+      "y": -3.814,
+      "z": -3.266,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-21",
+      "kind": "symbol",
+      "label": "report.html Component Specification",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "changelog.md",
+      "x": 3.506,
+      "y": -2.637,
+      "z": -1.213,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-22",
+      "kind": "symbol",
+      "label": "buttons",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 0.88,
+      "y": -3.688,
+      "z": -1.826,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-23",
+      "kind": "symbol",
+      "label": "renderCostChart()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.79,
+      "y": -1.1,
+      "z": -2.524,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-24",
+      "kind": "symbol",
+      "label": "sellerData",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "data.js",
+      "x": 1.642,
+      "y": -1.876,
+      "z": -0.811,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-25",
+      "kind": "symbol",
+      "label": "Pakistan 3D Infinity Mirror Executive Summary",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 2.387,
+      "y": -3.399,
+      "z": -3.464,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-26",
+      "kind": "symbol",
+      "label": "Aggregated Market Data Sources",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "changelog.md",
+      "x": 3.875,
+      "y": -4.079,
+      "z": -1.341,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-27",
+      "kind": "symbol",
+      "label": "navLinks",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 1.396,
+      "y": -5.263,
+      "z": -2.095,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-28",
+      "kind": "symbol",
+      "label": "renderGrowthChart()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.663,
+      "y": -0.369,
+      "z": -2.1,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-29",
+      "kind": "symbol",
+      "label": "Seller Profiles Vendor Table",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 3.579,
+      "y": -2.724,
+      "z": -3.123,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-30",
+      "kind": "symbol",
+      "label": "style.css Styling Specification",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "changelog.md",
+      "x": 3.09,
+      "y": -3.564,
+      "z": -1.131,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-31",
+      "kind": "symbol",
+      "label": "observer",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 1.971,
+      "y": -4.25,
+      "z": -2.765,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-32",
+      "kind": "symbol",
+      "label": "renderPriceChart()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.786,
+      "y": -1.561,
+      "z": -1.564,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-33",
+      "kind": "symbol",
+      "label": "Market Growth Projections Chart",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 2.602,
+      "y": -3.785,
+      "z": -3.622,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-34",
+      "kind": "symbol",
+      "label": "observerOptions",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 1.396,
+      "y": -5.229,
+      "z": -2.095,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-35",
+      "kind": "symbol",
+      "label": "setupActiveNav()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.663,
+      "y": -0.489,
+      "z": -2.1,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-36",
+      "kind": "symbol",
+      "label": "Strategic Recommendations for Local Fabrication",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "report.html",
+      "x": 3.219,
+      "y": -2.423,
+      "z": -3.827,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-37",
+      "kind": "symbol",
+      "label": "sections",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 1.731,
+      "y": -4.074,
+      "z": -1.818,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-38",
+      "kind": "symbol",
+      "label": "setupSmoothScroll()",
+      "dir": "(root)",
+      "parentIdx": 2,
+      "file": "report.js",
+      "x": 2.088,
+      "y": -1.305,
+      "z": -2.14,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "marketintel-report-sym-39",
+      "kind": "symbol",
+      "label": "style",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "script.js",
+      "x": 1.764,
+      "y": -4.413,
+      "z": -2.304,
+      "weight": 0.153,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.66,
+      0
+    ],
+    [
+      1,
+      2,
+      0.52,
+      0
+    ],
+    [
+      1,
+      3,
+      0.44,
+      0
+    ],
+    [
+      1,
+      4,
+      0.5,
+      0
+    ],
+    [
+      1,
+      5,
+      0.46,
+      0
+    ],
+    [
+      1,
+      6,
+      0.52,
+      0
+    ],
+    [
+      1,
+      7,
+      0.4,
+      0
+    ],
+    [
+      2,
+      8,
+      0.28,
+      0
+    ],
+    [
+      3,
+      9,
+      0.28,
+      0
+    ],
+    [
+      4,
+      10,
+      0.28,
+      0
+    ],
+    [
+      5,
+      11,
+      0.28,
+      0
+    ],
+    [
+      6,
+      12,
+      0.28,
+      0
+    ],
+    [
+      7,
+      13,
+      0.28,
+      0
+    ],
+    [
+      2,
+      14,
+      0.28,
+      0
+    ],
+    [
+      3,
+      15,
+      0.28,
+      0
+    ],
+    [
+      4,
+      16,
+      0.28,
+      0
+    ],
+    [
+      5,
+      17,
+      0.28,
+      0
+    ],
+    [
+      6,
+      18,
+      0.28,
+      0
+    ],
+    [
+      7,
+      19,
+      0.28,
+      0
+    ],
+    [
+      2,
+      20,
+      0.28,
+      0
+    ],
+    [
+      3,
+      21,
+      0.28,
+      0
+    ],
+    [
+      4,
+      22,
+      0.28,
+      0
+    ],
+    [
+      5,
+      23,
+      0.28,
+      0
+    ],
+    [
+      6,
+      24,
+      0.28,
+      0
+    ],
+    [
+      7,
+      25,
+      0.28,
+      0
+    ],
+    [
+      2,
+      26,
+      0.28,
+      0
+    ],
+    [
+      3,
+      27,
+      0.28,
+      0
+    ],
+    [
+      4,
+      28,
+      0.28,
+      0
+    ],
+    [
+      5,
+      29,
+      0.28,
+      0
+    ],
+    [
+      6,
+      30,
+      0.28,
+      0
+    ],
+    [
+      2,
+      31,
+      0.28,
+      0
+    ],
+    [
+      3,
+      32,
+      0.28,
+      0
+    ],
+    [
+      4,
+      33,
+      0.28,
+      0
+    ],
+    [
+      5,
+      34,
+      0.28,
+      0
+    ],
+    [
+      6,
+      35,
+      0.28,
+      0
+    ],
+    [
+      2,
+      36,
+      0.28,
+      0
+    ],
+    [
+      4,
+      37,
+      0.28,
+      0
+    ],
+    [
+      5,
+      38,
+      0.28,
+      0
+    ],
+    [
+      6,
+      39,
+      0.28,
+      0
+    ],
+    [
+      2,
+      40,
+      0.28,
+      0
+    ],
+    [
+      4,
+      41,
+      0.28,
+      0
+    ],
+    [
+      6,
+      42,
+      0.28,
+      0
+    ],
+    [
+      2,
+      43,
+      0.28,
+      0
+    ],
+    [
+      4,
+      44,
+      0.28,
+      0
+    ],
+    [
+      6,
+      45,
+      0.28,
+      0
+    ],
+    [
+      2,
+      46,
+      0.28,
+      0
+    ],
+    [
+      6,
+      47,
+      0.28,
+      0
+    ],
+    [
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      4,
+      0.823,
+      1
+    ],
+    [
+      8,
+      36,
+      0.8,
+      1
+    ],
+    [
+      8,
+      31,
+      0.8,
+      1
+    ],
+    [
+      8,
+      14,
+      0.8,
+      1
+    ],
+    [
+      8,
+      46,
+      0.8,
+      1
+    ],
+    [
+      8,
+      43,
+      0.8,
+      1
+    ],
+    [
+      8,
+      26,
+      0.8,
+      1
+    ],
+    [
+      8,
+      40,
+      0.8,
+      1
+    ],
+    [
+      8,
+      15,
+      0.8,
+      1
+    ],
+    [
+      8,
+      21,
+      0.8,
+      1
+    ],
+    [
+      8,
+      27,
+      0.8,
+      1
+    ],
+    [
+      8,
+      32,
+      0.8,
+      1
+    ],
+    [
+      8,
+      9,
+      0.8,
+      1
+    ],
+    [
+      9,
+      32,
+      0.8,
+      1
+    ],
+    [
+      9,
+      15,
+      0.8,
+      1
+    ],
+    [
+      9,
+      21,
+      0.8,
+      1
+    ],
+    [
+      9,
+      27,
+      0.8,
+      1
+    ],
+    [
+      12,
+      45,
+      0.8,
+      1
+    ],
+    [
+      12,
+      35,
+      0.8,
+      1
+    ],
+    [
+      12,
+      30,
+      0.8,
+      1
+    ],
+    [
+      12,
+      47,
+      0.8,
+      1
+    ],
+    [
+      12,
+      42,
+      0.8,
+      1
+    ],
+    [
+      12,
+      39,
+      0.8,
+      1
+    ],
+    [
+      14,
+      20,
+      0.8,
+      1
+    ],
+    [
+      12,
+      24,
+      0.8,
+      1
+    ],
+    [
+      12,
+      18,
+      0.8,
+      1
+    ],
+    [
+      11,
+      34,
+      0.8,
+      1
+    ],
+    [
+      11,
+      38,
+      0.8,
+      1
+    ],
+    [
+      11,
+      17,
+      0.8,
+      1
+    ],
+    [
+      11,
+      23,
+      0.8,
+      1
+    ],
+    [
+      11,
+      29,
+      0.8,
+      1
+    ],
+    [
+      10,
+      29,
+      0.8,
+      1
+    ],
+    [
+      13,
+      25,
+      0.8,
+      1
+    ],
+    [
+      13,
+      19,
+      0.8,
+      1
+    ],
+    [
+      10,
+      37,
+      0.8,
+      1
+    ],
+    [
+      10,
+      22,
+      0.8,
+      1
+    ],
+    [
+      10,
+      16,
+      0.8,
+      1
+    ],
+    [
+      10,
+      41,
+      0.8,
+      1
+    ],
+    [
+      10,
+      28,
+      0.8,
+      1
+    ],
+    [
+      10,
+      44,
+      0.8,
+      1
+    ],
+    [
+      10,
+      33,
+      0.8,
+      1
+    ],
+    [
+      16,
+      33,
+      0.8,
+      1
+    ],
+    [
+      16,
+      37,
+      0.8,
+      1
+    ],
+    [
+      16,
+      22,
+      0.8,
+      1
+    ],
+    [
+      16,
+      41,
+      0.8,
+      1
+    ],
+    [
+      16,
+      28,
+      0.8,
+      1
+    ],
+    [
+      22,
+      28,
+      0.8,
+      1
+    ],
+    [
+      33,
+      44,
+      0.8,
+      1
+    ],
+    [
+      23,
+      37,
+      0.8,
+      1
+    ],
+    [
+      17,
+      23,
+      0.8,
+      1
+    ],
+    [
+      17,
+      22,
+      0.8,
+      1
+    ]
+  ]
+}

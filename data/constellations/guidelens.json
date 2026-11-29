@@ -1,0 +1,8287 @@
+{
+  "slug": "guidelens",
+  "name": "GuideLens",
+  "galaxy": "systems",
+  "domain": "Desktop & ERP",
+  "status": "In Development",
+  "graphSource": "Guidelens.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 2996,
+    "links": 7017,
+    "communities": 139,
+    "files": 161
+  },
+  "counts": {
+    "dirs": 20,
+    "files": 161,
+    "symbols": 98,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "guidelens-repo",
+      "kind": "repo",
+      "label": "GuideLens",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "apps/desktop/src/lib/ipc.ts",
+      "nodeCount": 2996,
+      "dirCount": 20,
+      "fileCount": 161,
+      "linkCount": 7017
+    },
+    {
+      "id": "guidelens-dir-0",
+      "kind": "dir",
+      "label": "apps/desktop/src",
+      "dir": "apps/desktop/src",
+      "parentIdx": 0,
+      "orbitRadius": 4.304,
+      "orbitAngle": 0.611,
+      "orbitTilt": 0.644,
+      "orbitSpeed": 0.061,
+      "x": 3.525,
+      "y": 1.975,
+      "z": 1.481,
+      "weight": 0.84,
+      "file": "apps/desktop/src/lib/ipc.ts",
+      "fileCount": 53,
+      "nodeCount": 940
+    },
+    {
+      "id": "guidelens-dir-1",
+      "kind": "dir",
+      "label": "apps/desktop/src-tauri",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 0,
+      "orbitRadius": 4.738,
+      "orbitAngle": 3.011,
+      "orbitTilt": -0.587,
+      "orbitSpeed": -0.057,
+      "x": -4.698,
+      "y": 0.514,
+      "z": -0.342,
+      "weight": 0.833,
+      "file": "apps/desktop/src-tauri/src/db/mod.rs",
+      "fileCount": 41,
+      "nodeCount": 852
+    },
+    {
+      "id": "guidelens-dir-2",
+      "kind": "dir",
+      "label": "services/cloud/app",
+      "dir": "services/cloud/app",
+      "parentIdx": 0,
+      "orbitRadius": 4.862,
+      "orbitAngle": 5.411,
+      "orbitTilt": 0.502,
+      "orbitSpeed": 0.033,
+      "x": 3.126,
+      "y": -3.265,
+      "z": -1.791,
+      "weight": 0.746,
+      "file": "services/cloud/app/main.py",
+      "fileCount": 9,
+      "nodeCount": 186
+    },
+    {
+      "id": "guidelens-dir-3",
+      "kind": "dir",
+      "label": "packages/guidelens-mcp/src",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 0,
+      "orbitRadius": 5.241,
+      "orbitAngle": 1.528,
+      "orbitTilt": -0.441,
+      "orbitSpeed": -0.042,
+      "x": 0.226,
+      "y": 4.736,
+      "z": -2.233,
+      "weight": 0.699,
+      "file": "packages/guidelens-mcp/src/bridge.ts",
+      "fileCount": 7,
+      "nodeCount": 76
+    },
+    {
+      "id": "guidelens-dir-4",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 5.266,
+      "orbitAngle": 3.928,
+      "orbitTilt": 0.78,
+      "orbitSpeed": 0.04,
+      "x": -3.721,
+      "y": -2.648,
+      "z": -2.621,
+      "weight": 0.707,
+      "file": "decisions.md",
+      "fileCount": 13,
+      "nodeCount": 77
+    },
+    {
+      "id": "guidelens-dir-5",
+      "kind": "dir",
+      "label": "services/cloud/tests",
+      "dir": "services/cloud/tests",
+      "parentIdx": 0,
+      "orbitRadius": 5.529,
+      "orbitAngle": 0.044,
+      "orbitTilt": -0.782,
+      "orbitSpeed": -0.037,
+      "x": 5.523,
+      "y": 0.174,
+      "z": -0.173,
+      "weight": 0.668,
+      "file": "services/cloud/tests/test_cloud.py",
+      "fileCount": 3,
+      "nodeCount": 46
+    },
+    {
+      "id": "guidelens-dir-6",
+      "kind": "dir",
+      "label": "apps/desktop",
+      "dir": "apps/desktop",
+      "parentIdx": 0,
+      "orbitRadius": 5.826,
+      "orbitAngle": 2.444,
+      "orbitTilt": 0.619,
+      "orbitSpeed": 0.066,
+      "x": -4.466,
+      "y": 3.048,
+      "z": 2.17,
+      "weight": 0.707,
+      "file": "apps/desktop/package.json",
+      "fileCount": 7,
+      "nodeCount": 89
+    },
+    {
+      "id": "guidelens-dir-7",
+      "kind": "dir",
+      "label": "brag-output",
+      "dir": "brag-output",
+      "parentIdx": 0,
+      "orbitRadius": 6.556,
+      "orbitAngle": 4.844,
+      "orbitTilt": -0.436,
+      "orbitSpeed": -0.063,
+      "x": 0.862,
+      "y": -5.891,
+      "z": 2.744,
+      "weight": 0.678,
+      "file": "brag-output/composition-brief.md",
+      "fileCount": 4,
+      "nodeCount": 54
+    },
+    {
+      "id": "guidelens-dir-8",
+      "kind": "dir",
+      "label": "docs",
+      "dir": "docs",
+      "parentIdx": 0,
+      "orbitRadius": 6.885,
+      "orbitAngle": 0.961,
+      "orbitTilt": 0.487,
+      "orbitSpeed": 0.061,
+      "x": 3.943,
+      "y": 4.988,
+      "z": 2.64,
+      "weight": 0.66,
+      "file": "docs/cloud-deploy.md",
+      "fileCount": 5,
+      "nodeCount": 35
+    },
+    {
+      "id": "guidelens-dir-9",
+      "kind": "dir",
+      "label": "packages/guidelens-mcp",
+      "dir": "packages/guidelens-mcp",
+      "parentIdx": 0,
+      "orbitRadius": 6.888,
+      "orbitAngle": 3.361,
+      "orbitTilt": -0.304,
+      "orbitSpeed": -0.044,
+      "x": -6.723,
+      "y": -1.43,
+      "z": 0.449,
+      "weight": 0.679,
+      "file": "packages/guidelens-mcp/package.json",
+      "fileCount": 3,
+      "nodeCount": 57
+    },
+    {
+      "id": "guidelens-dir-10",
+      "kind": "dir",
+      "label": ".github/workflows",
+      "dir": ".github/workflows",
+      "parentIdx": 0,
+      "orbitRadius": 6.854,
+      "orbitAngle": 5.761,
+      "orbitTilt": 0.404,
+      "orbitSpeed": 0.03,
+      "x": 5.941,
+      "y": -3.144,
+      "z": -1.344,
+      "weight": 0.715,
+      "file": ".github/workflows/ci.yml",
+      "fileCount": 2,
+      "nodeCount": 114
+    },
+    {
+      "id": "guidelens-dir-11",
+      "kind": "dir",
+      "label": "benchmarks",
+      "dir": "benchmarks",
+      "parentIdx": 0,
+      "orbitRadius": 7.62,
+      "orbitAngle": 1.878,
+      "orbitTilt": -0.242,
+      "orbitSpeed": -0.03,
+      "x": -2.302,
+      "y": 7.052,
+      "z": -1.743,
+      "weight": 0.658,
+      "file": "benchmarks/run_benchmark.py",
+      "fileCount": 2,
+      "nodeCount": 39
+    },
+    {
+      "id": "guidelens-dir-12",
+      "kind": "dir",
+      "label": "services/cloud",
+      "dir": "services/cloud",
+      "parentIdx": 0,
+      "orbitRadius": 7.526,
+      "orbitAngle": 4.278,
+      "orbitTilt": 0.486,
+      "orbitSpeed": 0.054,
+      "x": -3.17,
+      "y": -6.035,
+      "z": -3.19,
+      "weight": 0.618,
+      "file": "services/cloud/requirements.txt",
+      "fileCount": 3,
+      "nodeCount": 15
+    },
+    {
+      "id": "guidelens-dir-13",
+      "kind": "dir",
+      "label": "benchmarks/cases/images",
+      "dir": "benchmarks/cases/images",
+      "parentIdx": 0,
+      "orbitRadius": 8.239,
+      "orbitAngle": 0.394,
+      "orbitTilt": -0.474,
+      "orbitSpeed": -0.043,
+      "x": 7.606,
+      "y": 2.817,
+      "z": -1.445,
+      "weight": 0.572,
+      "file": "benchmarks/cases/images/excel_autosum_ribbon_01.png",
+      "fileCount": 3,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-dir-14",
+      "kind": "dir",
+      "label": "brag-output/composition",
+      "dir": "brag-output/composition",
+      "parentIdx": 0,
+      "orbitRadius": 8.208,
+      "orbitAngle": 2.794,
+      "orbitTilt": 0.612,
+      "orbitSpeed": 0.042,
+      "x": -7.718,
+      "y": 2.286,
+      "z": 1.603,
+      "weight": 0.648,
+      "file": "brag-output/composition/index.html",
+      "fileCount": 1,
+      "nodeCount": 34
+    },
+    {
+      "id": "guidelens-dir-15",
+      "kind": "dir",
+      "label": "benchmarks/tests",
+      "dir": "benchmarks/tests",
+      "parentIdx": 0,
+      "orbitRadius": 8.826,
+      "orbitAngle": 5.194,
+      "orbitTilt": -0.693,
+      "orbitSpeed": -0.048,
+      "x": 4.091,
+      "y": -6.014,
+      "z": 4.998,
+      "weight": 0.588,
+      "file": "benchmarks/tests/test_benchmark.py",
+      "fileCount": 1,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-dir-16",
+      "kind": "dir",
+      "label": "packages/guidelens-mcp/tests",
+      "dir": "packages/guidelens-mcp/tests",
+      "parentIdx": 0,
+      "orbitRadius": 8.674,
+      "orbitAngle": 1.311,
+      "orbitTilt": 0.381,
+      "orbitSpeed": 0.029,
+      "x": 2.227,
+      "y": 7.782,
+      "z": 3.116,
+      "weight": 0.543,
+      "file": "packages/guidelens-mcp/tests/bridge-mcp.test.ts",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-dir-17",
+      "kind": "dir",
+      "label": ".github",
+      "dir": ".github",
+      "parentIdx": 0,
+      "orbitRadius": 9.345,
+      "orbitAngle": 3.711,
+      "orbitTilt": -0.556,
+      "orbitSpeed": -0.04,
+      "x": -7.87,
+      "y": -4.279,
+      "z": 2.661,
+      "weight": 0.588,
+      "file": ".github/dependabot.yml",
+      "fileCount": 1,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-dir-18",
+      "kind": "dir",
+      "label": "packages/guidelens-mcp/skills",
+      "dir": "packages/guidelens-mcp/skills",
+      "parentIdx": 0,
+      "orbitRadius": 9.71,
+      "orbitAngle": 6.111,
+      "orbitTilt": 0.447,
+      "orbitSpeed": 0.031,
+      "x": 9.567,
+      "y": -1.5,
+      "z": -0.719,
+      "weight": 0.56,
+      "file": "packages/guidelens-mcp/skills/guidelens/SKILL.md",
+      "fileCount": 1,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-dir-19",
+      "kind": "dir",
+      "label": "@tauri-apps",
+      "dir": "@tauri-apps",
+      "parentIdx": 0,
+      "orbitRadius": 9.478,
+      "orbitAngle": 2.228,
+      "orbitTilt": -0.365,
+      "orbitSpeed": -0.04,
+      "x": -5.789,
+      "y": 7.009,
+      "z": -2.682,
+      "weight": 0.52,
+      "file": "@tauri-apps/plugin-opener",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-detail-s0",
+      "kind": "file",
+      "label": "Lib / Ipc",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/lib/ipc.ts",
+      "symbols": [
+        "isRecord()",
+        "getSettings()"
+      ],
+      "orbitRadius": 1.588,
+      "orbitSpeed": 0.075,
+      "x": 3.303,
+      "y": 3.531,
+      "z": 1.708,
+      "weight": 0.52,
+      "nodeCount": 93
+    },
+    {
+      "id": "guidelens-file-1",
+      "kind": "file",
+      "label": "Desktop / Types",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/types.ts",
+      "symbols": [
+        "desktop/src/types.ts",
+        "Settings"
+      ],
+      "orbitRadius": 0.945,
+      "orbitSpeed": -0.073,
+      "x": 3.468,
+      "y": 2.748,
+      "z": 2.022,
+      "weight": 0.509,
+      "nodeCount": 62
+    },
+    {
+      "id": "guidelens-file-2",
+      "kind": "file",
+      "label": "Dizione / Normalize",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/normalize.js",
+      "symbols": [
+        "Normalizer",
+        "Normalize._figures()"
+      ],
+      "orbitRadius": 1.871,
+      "orbitSpeed": 0.072,
+      "x": 3.635,
+      "y": 3.783,
+      "z": 1.015,
+      "weight": 0.513,
+      "nodeCount": 152
+    },
+    {
+      "id": "guidelens-file-3",
+      "kind": "file",
+      "label": "Dizione / Pyre",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/pyre.js",
+      "symbols": [
+        "match()",
+        "Pattern"
+      ],
+      "orbitRadius": 1.917,
+      "orbitSpeed": -0.109,
+      "x": 4.135,
+      "y": 3.78,
+      "z": 1.686,
+      "weight": 0.499,
+      "nodeCount": 100
+    },
+    {
+      "id": "guidelens-file-4",
+      "kind": "file",
+      "label": "Tests / Test Cloud",
+      "dir": "services/cloud/tests",
+      "parentIdx": 6,
+      "file": "services/cloud/tests/test_cloud.py",
+      "symbols": [
+        "test_groq_http_client_repairs_via_reasoni...",
+        "test_guide_returns_504_on_groq_timeout()"
+      ],
+      "orbitRadius": 2.196,
+      "orbitSpeed": 0.096,
+      "x": 4.423,
+      "y": -1.364,
+      "z": -1.288,
+      "weight": 0.464,
+      "nodeCount": 37
+    },
+    {
+      "id": "guidelens-file-5",
+      "kind": "file",
+      "label": "Hub / HubIcons",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/HubIcons.tsx",
+      "symbols": [
+        "EyeIcon()",
+        "CheckIcon()"
+      ],
+      "orbitRadius": 1.861,
+      "orbitSpeed": -0.083,
+      "x": 2.81,
+      "y": 3.688,
+      "z": 1.363,
+      "weight": 0.459,
+      "nodeCount": 27
+    },
+    {
+      "id": "guidelens-file-6",
+      "kind": "file",
+      "label": "Cloud / Main",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/main.py",
+      "symbols": [
+        "guide_endpoint()",
+        "create_app()"
+      ],
+      "orbitRadius": 1.382,
+      "orbitSpeed": 0.132,
+      "x": 3.849,
+      "y": -2.088,
+      "z": -1.748,
+      "weight": 0.457,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-7",
+      "kind": "file",
+      "label": "Components / FloatingBar",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/FloatingBar.tsx",
+      "symbols": [
+        "FloatingBar()",
+        "FloatingBarProps"
+      ],
+      "orbitRadius": 1.088,
+      "orbitSpeed": -0.147,
+      "x": 3.935,
+      "y": 2.98,
+      "z": 1.559,
+      "weight": 0.45,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-8",
+      "kind": "file",
+      "label": "Hub / AdminHub",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/AdminHub.tsx",
+      "symbols": [
+        "AdminHub()",
+        "AdminHubProps"
+      ],
+      "orbitRadius": 1.723,
+      "orbitSpeed": 0.14,
+      "x": 3.47,
+      "y": 3.395,
+      "z": 2.456,
+      "weight": 0.448,
+      "nodeCount": 9
+    },
+    {
+      "id": "guidelens-detail-s3",
+      "kind": "file",
+      "label": "Db / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/db/mod.rs",
+      "symbols": [
+        "DbState",
+        "db/mod.rs"
+      ],
+      "orbitRadius": 1.236,
+      "orbitSpeed": -0.067,
+      "x": -5.217,
+      "y": 1.635,
+      "z": -0.307,
+      "weight": 0.457,
+      "nodeCount": 55
+    },
+    {
+      "id": "guidelens-file-10",
+      "kind": "file",
+      "label": "Cloud / Supabase Client",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/supabase_client.py",
+      "symbols": [
+        "UserProfile",
+        "InMemorySupabaseStore"
+      ],
+      "orbitRadius": 1.608,
+      "orbitSpeed": 0.141,
+      "x": 3.325,
+      "y": -1.838,
+      "z": -1.076,
+      "weight": 0.45,
+      "nodeCount": 42
+    },
+    {
+      "id": "guidelens-file-11",
+      "kind": "file",
+      "label": "Cloud / Schemas",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/schemas.py",
+      "symbols": [
+        "GuideRequest",
+        "StepPlan"
+      ],
+      "orbitRadius": 1.544,
+      "orbitSpeed": -0.125,
+      "x": 3.713,
+      "y": -2.204,
+      "z": -2.747,
+      "weight": 0.441,
+      "nodeCount": 30
+    },
+    {
+      "id": "guidelens-file-12",
+      "kind": "file",
+      "label": "Dizione / Engine",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/engine.js",
+      "symbols": [
+        "Phonemizer",
+        "Engine.constructor()"
+      ],
+      "orbitRadius": 1.139,
+      "orbitSpeed": 0.067,
+      "x": 3.691,
+      "y": 2.957,
+      "z": 0.93,
+      "weight": 0.438,
+      "nodeCount": 21
+    },
+    {
+      "id": "guidelens-detail-s5",
+      "kind": "file",
+      "label": "Brain / Commands",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/commands.rs",
+      "symbols": [
+        "ask()",
+        "save_raw_capture_async()"
+      ],
+      "orbitRadius": 1.922,
+      "orbitSpeed": -0.07,
+      "x": -5.284,
+      "y": 2.342,
+      "z": -0.23,
+      "weight": 0.437,
+      "nodeCount": 19
+    },
+    {
+      "id": "guidelens-file-14",
+      "kind": "file",
+      "label": "Brain / Provider",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/provider.rs",
+      "symbols": [
+        "BrainError",
+        "BrainRequest"
+      ],
+      "orbitRadius": 1.92,
+      "orbitSpeed": 0.086,
+      "x": -5.032,
+      "y": 2.305,
+      "z": -0.948,
+      "weight": 0.434,
+      "nodeCount": 22
+    },
+    {
+      "id": "guidelens-file-15",
+      "kind": "file",
+      "label": "Brain / Router",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/router.rs",
+      "symbols": [
+        "route_and_execute()",
+        "resolve_brain_order()"
+      ],
+      "orbitRadius": 1.722,
+      "orbitSpeed": -0.069,
+      "x": -4.636,
+      "y": 2.145,
+      "z": 0.208,
+      "weight": 0.432,
+      "nodeCount": 18
+    },
+    {
+      "id": "guidelens-file-16",
+      "kind": "file",
+      "label": "Brain / Byo Api",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/byo_api.rs",
+      "symbols": [
+        "ByoProviderId",
+        "ByoApiProvider"
+      ],
+      "orbitRadius": 1.741,
+      "orbitSpeed": 0.073,
+      "x": -5.722,
+      "y": 1.869,
+      "z": -0.726,
+      "weight": 0.438,
+      "nodeCount": 39
+    },
+    {
+      "id": "guidelens-file-17",
+      "kind": "file",
+      "label": "Session / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/session/mod.rs",
+      "symbols": [
+        "session/mod.rs",
+        "execute_live_step()"
+      ],
+      "orbitRadius": 1.457,
+      "orbitSpeed": -0.14,
+      "x": -4.556,
+      "y": 1.939,
+      "z": -0.616,
+      "weight": 0.434,
+      "nodeCount": 33
+    },
+    {
+      "id": "guidelens-file-18",
+      "kind": "file",
+      "label": "Components / OverlayCanvas",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/OverlayCanvas.tsx",
+      "symbols": [
+        "OverlayCanvas()",
+        "OverlayCanvasProps"
+      ],
+      "orbitRadius": 0.994,
+      "orbitSpeed": 0.117,
+      "x": 4.37,
+      "y": 2.32,
+      "z": 1.876,
+      "weight": 0.422,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-19",
+      "kind": "file",
+      "label": "Memory / Graph Md",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/memory/graph_md.rs",
+      "symbols": [
+        "write_session_graph_md_in()",
+        "today_day_key()"
+      ],
+      "orbitRadius": 1.699,
+      "orbitSpeed": -0.092,
+      "x": -5.435,
+      "y": 1.856,
+      "z": 0.394,
+      "weight": 0.434,
+      "nodeCount": 36
+    },
+    {
+      "id": "guidelens-file-20",
+      "kind": "file",
+      "label": "Guidelens Mcp / Bridge",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/bridge.ts",
+      "symbols": [
+        "BridgeClient",
+        "GuideLensNotRunningError"
+      ],
+      "orbitRadius": 1.738,
+      "orbitSpeed": 0.121,
+      "x": 0.642,
+      "y": 6.325,
+      "z": -1.665,
+      "weight": 0.427,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-21",
+      "kind": "file",
+      "label": "Lib / TinyVocaClient",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/lib/tinyVocaClient.ts",
+      "symbols": [
+        "Tinyvocaclient.setState()",
+        "Tinyvocaclient.handleWorkerMessage()"
+      ],
+      "orbitRadius": 1.344,
+      "orbitSpeed": -0.106,
+      "x": 2.756,
+      "y": 3.027,
+      "z": 1.808,
+      "weight": 0.43,
+      "nodeCount": 31
+    },
+    {
+      "id": "guidelens-file-22",
+      "kind": "file",
+      "label": "Hub / OverviewTab",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/OverviewTab.tsx",
+      "symbols": [
+        "OverviewTab()",
+        "OverviewTabProps"
+      ],
+      "orbitRadius": 1.801,
+      "orbitSpeed": 0.068,
+      "x": 4.292,
+      "y": 3.489,
+      "z": 0.88,
+      "weight": 0.422,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-23",
+      "kind": "file",
+      "label": "Guidelens Mcp / Types",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/types.ts",
+      "symbols": [
+        "guidelens-mcp/src/types.ts",
+        "OkResponse"
+      ],
+      "orbitRadius": 1.573,
+      "orbitSpeed": -0.084,
+      "x": -0.932,
+      "y": 5.63,
+      "z": -1.658,
+      "weight": 0.43,
+      "nodeCount": 32
+    },
+    {
+      "id": "guidelens-file-24",
+      "kind": "file",
+      "label": "Brain / Groq Pro",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/groq_pro.rs",
+      "symbols": [
+        "CloudEndpoints",
+        "GroqProProvider"
+      ],
+      "orbitRadius": 1.644,
+      "orbitSpeed": 0.115,
+      "x": -5.242,
+      "y": 1.716,
+      "z": -1.324,
+      "weight": 0.428,
+      "nodeCount": 31
+    },
+    {
+      "id": "guidelens-file-25",
+      "kind": "file",
+      "label": "Cloud / Stripe Service",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/stripe_service.py",
+      "symbols": [
+        "StripeService",
+        "Stripe_service.handle_webhook_event()"
+      ],
+      "orbitRadius": 1.595,
+      "orbitSpeed": -0.095,
+      "x": 4.512,
+      "y": -2.739,
+      "z": -1.2,
+      "weight": 0.424,
+      "nodeCount": 21
+    },
+    {
+      "id": "guidelens-detail-s6",
+      "kind": "file",
+      "label": "Cloud / Groq Service",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/groq_service.py",
+      "symbols": [
+        "GroqHttpClient",
+        "GroqProvider"
+      ],
+      "orbitRadius": 1.332,
+      "orbitSpeed": 0.1,
+      "x": 2.216,
+      "y": -2.322,
+      "z": -2.03,
+      "weight": 0.423,
+      "nodeCount": 23
+    },
+    {
+      "id": "guidelens-file-27",
+      "kind": "file",
+      "label": "Dizione / Convert",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/convert.js",
+      "symbols": [
+        "convert()",
+        "Word"
+      ],
+      "orbitRadius": 1.647,
+      "orbitSpeed": -0.135,
+      "x": 4.317,
+      "y": 3.242,
+      "z": 2.173,
+      "weight": 0.428,
+      "nodeCount": 39
+    },
+    {
+      "id": "guidelens-file-28",
+      "kind": "file",
+      "label": "Screenday / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/screenday/mod.rs",
+      "symbols": [
+        "screenday/mod.rs",
+        "capture_and_record_frame()"
+      ],
+      "orbitRadius": 1.474,
+      "orbitSpeed": 0.105,
+      "x": -3.984,
+      "y": 1.776,
+      "z": -0.075,
+      "weight": 0.42,
+      "nodeCount": 23
+    },
+    {
+      "id": "guidelens-file-29",
+      "kind": "file",
+      "label": "Src Tauri / Types",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/types.rs",
+      "symbols": [
+        "BrainKind",
+        "LiveSessionStatus"
+      ],
+      "orbitRadius": 1.954,
+      "orbitSpeed": -0.093,
+      "x": -6.279,
+      "y": 1.65,
+      "z": -0.178,
+      "weight": 0.446,
+      "nodeCount": 99
+    },
+    {
+      "id": "guidelens-file-30",
+      "kind": "file",
+      "label": "Capture / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/capture/mod.rs",
+      "symbols": [
+        "capture/mod.rs",
+        "normalized_to_physical()"
+      ],
+      "orbitRadius": 1.564,
+      "orbitSpeed": 0.147,
+      "x": -4.421,
+      "y": 1.681,
+      "z": -1.346,
+      "weight": 0.422,
+      "nodeCount": 34
+    },
+    {
+      "id": "guidelens-file-31",
+      "kind": "file",
+      "label": "Hub / ScreenDayTab",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/ScreenDayTab.tsx",
+      "symbols": [
+        "ScreenDayTab()",
+        "formatTime()"
+      ],
+      "orbitRadius": 1.751,
+      "orbitSpeed": -0.105,
+      "x": 2.306,
+      "y": 3.161,
+      "z": 1.065,
+      "weight": 0.408,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-32",
+      "kind": "file",
+      "label": "Brain / Agent Cli",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/agent_cli.rs",
+      "symbols": [
+        "AgentId",
+        "AgentCliProvider"
+      ],
+      "orbitRadius": 1.478,
+      "orbitSpeed": 0.102,
+      "x": -4.77,
+      "y": 1.554,
+      "z": 0.705,
+      "weight": 0.423,
+      "nodeCount": 43
+    },
+    {
+      "id": "guidelens-file-33",
+      "kind": "file",
+      "label": "Hub / BrainsAgentsTab",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/BrainsAgentsTab.tsx",
+      "symbols": [
+        "BrainsAgentsTab()",
+        "BrainsAgentsTabProps"
+      ],
+      "orbitRadius": 1.751,
+      "orbitSpeed": -0.112,
+      "x": 4.736,
+      "y": 3.24,
+      "z": 1.511,
+      "weight": 0.406,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-34",
+      "kind": "file",
+      "label": "Hub / KnowledgeGraphTab",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/KnowledgeGraphTab.tsx",
+      "symbols": [
+        "KnowledgeGraphTab()",
+        "PositionedNode"
+      ],
+      "orbitRadius": 1.922,
+      "orbitSpeed": 0.148,
+      "x": 2.579,
+      "y": 3.321,
+      "z": 2.474,
+      "weight": 0.403,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-35",
+      "kind": "file",
+      "label": "Cloud / Config",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/config.py",
+      "symbols": [
+        "Settings",
+        "get_settings()"
+      ],
+      "orbitRadius": 1.52,
+      "orbitSpeed": -0.116,
+      "x": 4.592,
+      "y": -2.935,
+      "z": -2.022,
+      "weight": 0.403,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-36",
+      "kind": "file",
+      "label": "Tests / Conftest",
+      "dir": "services/cloud/tests",
+      "parentIdx": 6,
+      "file": "services/cloud/tests/conftest.py",
+      "symbols": [
+        "make_jwt()",
+        "client()"
+      ],
+      "orbitRadius": 1.888,
+      "orbitSpeed": 0.066,
+      "x": 4.186,
+      "y": -1.148,
+      "z": -0.342,
+      "weight": 0.401,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-37",
+      "kind": "file",
+      "label": "Screenday / Packager",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/screenday/packager.rs",
+      "symbols": [
+        "build_day_graph_md()",
+        "refresh_day_package_from_db_in()"
+      ],
+      "orbitRadius": 1.713,
+      "orbitSpeed": -0.1,
+      "x": -6.136,
+      "y": 1.285,
+      "z": -0.865,
+      "weight": 0.404,
+      "nodeCount": 17
+    },
+    {
+      "id": "guidelens-file-38",
+      "kind": "file",
+      "label": "Dizione / Symbols",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/symbols.js",
+      "symbols": [
+        "ValueError",
+        "tokenize()"
+      ],
+      "orbitRadius": 1.666,
+      "orbitSpeed": 0.142,
+      "x": 3.961,
+      "y": 3.022,
+      "z": 0.261,
+      "weight": 0.406,
+      "nodeCount": 19
+    },
+    {
+      "id": "guidelens-file-39",
+      "kind": "file",
+      "label": "Brain / Ollama",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/ollama.rs",
+      "symbols": [
+        "OllamaProvider",
+        "Ollama.generate_plan()"
+      ],
+      "orbitRadius": 1.587,
+      "orbitSpeed": -0.083,
+      "x": -3.735,
+      "y": 1.655,
+      "z": -0.882,
+      "weight": 0.407,
+      "nodeCount": 22
+    },
+    {
+      "id": "guidelens-file-40",
+      "kind": "file",
+      "label": "Brain / Secrets",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/secrets.rs",
+      "symbols": [
+        "SecretStore",
+        "SecretBackend"
+      ],
+      "orbitRadius": 1.697,
+      "orbitSpeed": 0.076,
+      "x": -5.986,
+      "y": 1.317,
+      "z": 0.417,
+      "weight": 0.418,
+      "nodeCount": 44
+    },
+    {
+      "id": "guidelens-file-41",
+      "kind": "file",
+      "label": "Brain / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/mod.rs",
+      "symbols": [
+        "BrainState",
+        "brain/mod.rs"
+      ],
+      "orbitRadius": 1.583,
+      "orbitSpeed": -0.094,
+      "x": -5.575,
+      "y": 1.171,
+      "z": -1.485,
+      "weight": 0.399,
+      "nodeCount": 14
+    },
+    {
+      "id": "guidelens-file-42",
+      "kind": "file",
+      "label": "Grounding / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/grounding/mod.rs",
+      "symbols": [
+        "grounding/mod.rs",
+        "GroundingCandidate"
+      ],
+      "orbitRadius": 1.263,
+      "orbitSpeed": 0.08,
+      "x": -4.042,
+      "y": 1.128,
+      "z": 0.547,
+      "weight": 0.397,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-43",
+      "kind": "file",
+      "label": "Overlay / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/overlay/mod.rs",
+      "symbols": [
+        "overlay/mod.rs",
+        "start_guidance()"
+      ],
+      "orbitRadius": 1.737,
+      "orbitSpeed": -0.147,
+      "x": -6.39,
+      "y": 0.869,
+      "z": -0.178,
+      "weight": 0.404,
+      "nodeCount": 22
+    },
+    {
+      "id": "guidelens-file-44",
+      "kind": "file",
+      "label": "Components / OnboardingView",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/OnboardingView.tsx",
+      "symbols": [
+        "OnboardingView()",
+        "OnboardingViewProps"
+      ],
+      "orbitRadius": 1.744,
+      "orbitSpeed": 0.135,
+      "x": 4.443,
+      "y": 2.811,
+      "z": 2.706,
+      "weight": 0.391,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-45",
+      "kind": "file",
+      "label": "Cloud / Rate Limit",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/rate_limit.py",
+      "symbols": [
+        "InMemoryRateLimiter",
+        "RateLimiterBackend"
+      ],
+      "orbitRadius": 1.483,
+      "orbitSpeed": -0.147,
+      "x": 3.765,
+      "y": -3.481,
+      "z": -0.47,
+      "weight": 0.407,
+      "nodeCount": 27
+    },
+    {
+      "id": "guidelens-file-46",
+      "kind": "file",
+      "label": "Test / TinyVoca.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/tinyVoca.test.ts",
+      "symbols": [
+        "constructor()",
+        "createMockAudioContext()"
+      ],
+      "orbitRadius": 1.678,
+      "orbitSpeed": 0.128,
+      "x": 2.131,
+      "y": 2.843,
+      "z": 1.824,
+      "weight": 0.395,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-47",
+      "kind": "file",
+      "label": "Memory / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/memory/mod.rs",
+      "symbols": [
+        "memory/mod.rs",
+        "record_session_and_write_graph_in()"
+      ],
+      "orbitRadius": 1.405,
+      "orbitSpeed": -0.096,
+      "x": -4.48,
+      "y": 0.996,
+      "z": -1.644,
+      "weight": 0.395,
+      "nodeCount": 13
+    },
+    {
+      "id": "guidelens-file-48",
+      "kind": "file",
+      "label": "Workers / TinyVoca.worker",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/workers/tinyVoca.worker.ts",
+      "symbols": [
+        "ensureLoaded()",
+        "runSpeak()"
+      ],
+      "orbitRadius": 1.373,
+      "orbitSpeed": 0.088,
+      "x": 4.498,
+      "y": 2.752,
+      "z": 0.905,
+      "weight": 0.398,
+      "nodeCount": 17
+    },
+    {
+      "id": "guidelens-file-49",
+      "kind": "file",
+      "label": "Companions / CompanionSprite",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/companions/CompanionSprite.tsx",
+      "symbols": [
+        "CompanionSprite()",
+        "normalizeCompanionEmotion()"
+      ],
+      "orbitRadius": 1.612,
+      "orbitSpeed": -0.119,
+      "x": 3.669,
+      "y": 2.774,
+      "z": 2.873,
+      "weight": 0.394,
+      "nodeCount": 12
+    },
+    {
+      "id": "guidelens-file-50",
+      "kind": "file",
+      "label": "Dizione / Tables",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/tables.js",
+      "symbols": [
+        "names()",
+        "rows()"
+      ],
+      "orbitRadius": 1.61,
+      "orbitSpeed": 0.101,
+      "x": 3.077,
+      "y": 3.103,
+      "z": 0.425,
+      "weight": 0.394,
+      "nodeCount": 12
+    },
+    {
+      "id": "guidelens-file-51",
+      "kind": "file",
+      "label": "Desktop / App",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/App.tsx",
+      "symbols": [
+        "App()",
+        "SettingsWindowHost()"
+      ],
+      "orbitRadius": 1.655,
+      "orbitSpeed": -0.138,
+      "x": 4.954,
+      "y": 2.61,
+      "z": 2.021,
+      "weight": 0.39,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-52",
+      "kind": "file",
+      "label": "Hub / CompanionsVoiceTab",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/CompanionsVoiceTab.tsx",
+      "symbols": [
+        "CompanionsVoiceTab()",
+        "CompanionsVoiceTabProps"
+      ],
+      "orbitRadius": 1.674,
+      "orbitSpeed": 0.067,
+      "x": 2.374,
+      "y": 2.588,
+      "z": 2.531,
+      "weight": 0.387,
+      "nodeCount": 4
+    },
+    {
+      "id": "guidelens-file-53",
+      "kind": "file",
+      "label": "Lib / OverlayGeometry",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/lib/overlayGeometry.ts",
+      "symbols": [
+        "isValidHighlightTarget()",
+        "computeMagnifierGeometry()"
+      ],
+      "orbitRadius": 1.522,
+      "orbitSpeed": -0.109,
+      "x": 4.311,
+      "y": 2.344,
+      "z": 0.232,
+      "weight": 0.394,
+      "nodeCount": 14
+    },
+    {
+      "id": "guidelens-file-54",
+      "kind": "file",
+      "label": "Src Tauri / Lib",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/lib.rs",
+      "symbols": [
+        "setup_tray()",
+        "run()"
+      ],
+      "orbitRadius": 1.518,
+      "orbitSpeed": 0.111,
+      "x": -5.431,
+      "y": 0.979,
+      "z": 0.903,
+      "weight": 0.391,
+      "nodeCount": 13
+    },
+    {
+      "id": "guidelens-file-55",
+      "kind": "file",
+      "label": "Workflows / Ci",
+      "dir": ".github/workflows",
+      "parentIdx": 11,
+      "file": ".github/workflows/ci.yml",
+      "symbols": [
+        "with",
+        "jobs"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": -0.131,
+      "x": 6.693,
+      "y": -1.711,
+      "z": -1.461,
+      "weight": 0.417,
+      "nodeCount": 60
+    },
+    {
+      "id": "guidelens-file-56",
+      "kind": "file",
+      "label": "Guidelens Mcp / Cli",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/cli.ts",
+      "symbols": [
+        "runCli()",
+        "CliIo"
+      ],
+      "orbitRadius": 1.399,
+      "orbitSpeed": 0.095,
+      "x": 0.397,
+      "y": 5.949,
+      "z": -2.909,
+      "weight": 0.385,
+      "nodeCount": 8
+    },
+    {
+      "id": "guidelens-detail-s16",
+      "kind": "file",
+      "label": "Bridge / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/bridge/mod.rs",
+      "symbols": [
+        "bridge/mod.rs",
+        "highlight_handler()"
+      ],
+      "orbitRadius": 1.697,
+      "orbitSpeed": -0.138,
+      "x": -6.088,
+      "y": 0.666,
+      "z": -1.303,
+      "weight": 0.401,
+      "nodeCount": 31
+    },
+    {
+      "id": "guidelens-file-58",
+      "kind": "file",
+      "label": "Companions / Personas",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/companions/personas.ts",
+      "symbols": [
+        "getCompanionPersona()",
+        "CompanionPersonaMeta"
+      ],
+      "orbitRadius": 1.421,
+      "orbitSpeed": 0.079,
+      "x": 4.42,
+      "y": 2.158,
+      "z": 2.57,
+      "weight": 0.383,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-59",
+      "kind": "file",
+      "label": "Lib / LivePlayer",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/lib/livePlayer.ts",
+      "symbols": [
+        "AudioContextLike",
+        "Liveplayer.stop()"
+      ],
+      "orbitRadius": 1.774,
+      "orbitSpeed": -0.149,
+      "x": 1.84,
+      "y": 2.461,
+      "z": 1.213,
+      "weight": 0.395,
+      "nodeCount": 23
+    },
+    {
+      "id": "guidelens-file-60",
+      "kind": "file",
+      "label": "Tiny Voca / Tiny Voca",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/tiny-voca.js",
+      "symbols": [
+        "Tiny-voca.synthesize()",
+        "now()"
+      ],
+      "orbitRadius": 1.709,
+      "orbitSpeed": 0.074,
+      "x": 5.131,
+      "y": 2.404,
+      "z": 1.081,
+      "weight": 0.403,
+      "nodeCount": 36
+    },
+    {
+      "id": "guidelens-file-61",
+      "kind": "file",
+      "label": "Hub / PrivacySystemTab",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/PrivacySystemTab.tsx",
+      "symbols": [
+        "PrivacySystemTab()",
+        "PrivacySystemTabProps"
+      ],
+      "orbitRadius": 1.699,
+      "orbitSpeed": -0.13,
+      "x": 2.991,
+      "y": 2.506,
+      "z": 3.004,
+      "weight": 0.378,
+      "nodeCount": 4
+    },
+    {
+      "id": "guidelens-file-62",
+      "kind": "file",
+      "label": "Guidelens Mcp / Server",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/server.ts",
+      "symbols": [
+        "handleToolCall()",
+        "createGuideLensMcpServer()"
+      ],
+      "orbitRadius": 1.544,
+      "orbitSpeed": 0.085,
+      "x": 0.35,
+      "y": 5.031,
+      "z": -0.723,
+      "weight": 0.38,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-63",
+      "kind": "file",
+      "label": "Workflows / Release",
+      "dir": ".github/workflows",
+      "parentIdx": 11,
+      "file": ".github/workflows/release.yml",
+      "symbols": [
+        "with",
+        "env"
+      ],
+      "orbitRadius": 1.641,
+      "orbitSpeed": -0.136,
+      "x": 6.552,
+      "y": -4.664,
+      "z": -1.439,
+      "weight": 0.411,
+      "nodeCount": 54
+    },
+    {
+      "id": "guidelens-file-64",
+      "kind": "file",
+      "label": "Cloud / Auth",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/auth.py",
+      "symbols": [
+        "JWTVerifier",
+        "AuthenticatedUser"
+      ],
+      "orbitRadius": 1.34,
+      "orbitSpeed": 0.14,
+      "x": 3.582,
+      "y": -4.162,
+      "z": -2.675,
+      "weight": 0.382,
+      "nodeCount": 11
+    },
+    {
+      "id": "guidelens-file-65",
+      "kind": "file",
+      "label": "Grounding / Som Renderer",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/grounding/som_renderer.rs",
+      "symbols": [
+        "render_som_overlay_and_encode()",
+        "merge_and_number_candidates()"
+      ],
+      "orbitRadius": 1.639,
+      "orbitSpeed": -0.112,
+      "x": -3.061,
+      "y": 0.599,
+      "z": -0.303,
+      "weight": 0.39,
+      "nodeCount": 23
+    },
+    {
+      "id": "guidelens-file-66",
+      "kind": "file",
+      "label": "Brag Output / Composition Brief",
+      "dir": "brag-output",
+      "parentIdx": 8,
+      "file": "brag-output/composition-brief.md",
+      "symbols": [
+        "Hyperframes Composition Brief: GuideLens",
+        "Floating Command Bar (.gl-glass-bar)"
+      ],
+      "orbitRadius": 2.088,
+      "orbitSpeed": 0.139,
+      "x": 1.478,
+      "y": -3.897,
+      "z": 2.681,
+      "weight": 0.387,
+      "nodeCount": 19
+    },
+    {
+      "id": "guidelens-file-67",
+      "kind": "file",
+      "label": "Brag Output / Brag Plan",
+      "dir": "brag-output",
+      "parentIdx": 8,
+      "file": "brag-output/brag-plan.md",
+      "symbols": [
+        "GuideLens",
+        "Brag Plan: GuideLens"
+      ],
+      "orbitRadius": 1.456,
+      "orbitSpeed": -0.109,
+      "x": -0.315,
+      "y": -5.703,
+      "z": 3.58,
+      "weight": 0.391,
+      "nodeCount": 26
+    },
+    {
+      "id": "guidelens-file-68",
+      "kind": "file",
+      "label": "Components / ResponseBlock",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/ResponseBlock.tsx",
+      "symbols": [
+        "ResponseBlockProps",
+        "ResponseBlock()"
+      ],
+      "orbitRadius": 1.514,
+      "orbitSpeed": 0.095,
+      "x": 3.104,
+      "y": 2.342,
+      "z": 0.075,
+      "weight": 0.37,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-69",
+      "kind": "file",
+      "label": "Companions / CompanionPhysics",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/companions/companionPhysics.ts",
+      "symbols": [
+        "computeLandingSpot()",
+        "computeWanderWaypoint()"
+      ],
+      "orbitRadius": 1.775,
+      "orbitSpeed": -0.138,
+      "x": 5.062,
+      "y": 1.819,
+      "z": 2.356,
+      "weight": 0.38,
+      "nodeCount": 14
+    },
+    {
+      "id": "guidelens-file-70",
+      "kind": "file",
+      "label": "Lib / SpeechText",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/lib/speechText.ts",
+      "symbols": [
+        "formatStepForSpeech()",
+        "cleanTextForSpeech()"
+      ],
+      "orbitRadius": 1.604,
+      "orbitSpeed": 0.067,
+      "x": 2.04,
+      "y": 2.013,
+      "z": 2.086,
+      "weight": 0.383,
+      "nodeCount": 19
+    },
+    {
+      "id": "guidelens-file-71",
+      "kind": "file",
+      "label": "Locator / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/locator/mod.rs",
+      "symbols": [
+        "locator/mod.rs",
+        "resolve_single_step()"
+      ],
+      "orbitRadius": 1.45,
+      "orbitSpeed": -0.103,
+      "x": -5.974,
+      "y": 0.478,
+      "z": 0.345,
+      "weight": 0.38,
+      "nodeCount": 18
+    },
+    {
+      "id": "guidelens-file-72",
+      "kind": "file",
+      "label": "Dizione / Homographs",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/homographs.js",
+      "symbols": [
+        "tag()",
+        "features()"
+      ],
+      "orbitRadius": 1.86,
+      "orbitSpeed": 0.084,
+      "x": 4.946,
+      "y": 2.023,
+      "z": 0.282,
+      "weight": 0.383,
+      "nodeCount": 23
+    },
+    {
+      "id": "guidelens-file-73",
+      "kind": "file",
+      "label": "Benchmarks / Run Benchmark",
+      "dir": "benchmarks",
+      "parentIdx": 12,
+      "file": "benchmarks/run_benchmark.py",
+      "symbols": [
+        "evaluate_suite()",
+        "load_and_prepare_cases()"
+      ],
+      "orbitRadius": 2.68,
+      "orbitSpeed": -0.092,
+      "x": -0.738,
+      "y": 5.447,
+      "z": -0.274,
+      "weight": 0.382,
+      "nodeCount": 22
+    },
+    {
+      "id": "guidelens-file-74",
+      "kind": "file",
+      "label": "Brain / Json Repair",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/json_repair.rs",
+      "symbols": [
+        "parse_and_repair_step_plan()",
+        "repair_value_to_step_plan()"
+      ],
+      "orbitRadius": 1.565,
+      "orbitSpeed": 0.114,
+      "x": -5.121,
+      "y": 0.572,
+      "z": -1.848,
+      "weight": 0.376,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-75",
+      "kind": "file",
+      "label": "Brain / Prompts",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/prompts.rs",
+      "symbols": [
+        "build_grounded_user_prompt()",
+        "build_grounded_system_prompt()"
+      ],
+      "orbitRadius": 1.612,
+      "orbitSpeed": -0.066,
+      "x": -3.827,
+      "y": 0.399,
+      "z": 1.009,
+      "weight": 0.376,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-76",
+      "kind": "file",
+      "label": "Dizione / Morphology",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/morphology.js",
+      "symbols": [
+        "derive()",
+        "plural()"
+      ],
+      "orbitRadius": 1.688,
+      "orbitSpeed": 0.124,
+      "x": 3.927,
+      "y": 2.089,
+      "z": 3.116,
+      "weight": 0.376,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-77",
+      "kind": "file",
+      "label": "Input / Mod",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/input/mod.rs",
+      "symbols": [
+        "input/mod.rs",
+        "release_overlay_hooks_if_idle()"
+      ],
+      "orbitRadius": 1.735,
+      "orbitSpeed": -0.136,
+      "x": -6.38,
+      "y": 0.349,
+      "z": -0.733,
+      "weight": 0.368,
+      "nodeCount": 13
+    },
+    {
+      "id": "guidelens-file-78",
+      "kind": "file",
+      "label": "Components / VoiceStudio",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/VoiceStudio.tsx",
+      "symbols": [
+        "VoiceStudio()",
+        "VoiceStudioProps"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": 0.143,
+      "x": 2.046,
+      "y": 1.883,
+      "z": 0.785,
+      "weight": 0.361,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-79",
+      "kind": "file",
+      "label": "Dizione / Sentence",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/sentence.js",
+      "symbols": [
+        "Unit",
+        "promote()"
+      ],
+      "orbitRadius": 1.761,
+      "orbitSpeed": -0.087,
+      "x": 5.274,
+      "y": 1.787,
+      "z": 1.563,
+      "weight": 0.366,
+      "nodeCount": 14
+    },
+    {
+      "id": "guidelens-file-80",
+      "kind": "file",
+      "label": "Composition / Index",
+      "dir": "brag-output/composition",
+      "parentIdx": 15,
+      "file": "brag-output/composition/index.html",
+      "symbols": [
+        "Master GSAP Timeline (window.__timelines....",
+        "Root HyperFrames Composition (root, 18s @..."
+      ],
+      "orbitRadius": 1.592,
+      "orbitSpeed": 0.132,
+      "x": -6.619,
+      "y": 3.397,
+      "z": 1.911,
+      "weight": 0.385,
+      "nodeCount": 34
+    },
+    {
+      "id": "guidelens-file-81",
+      "kind": "file",
+      "label": "Components / VoiceIndicator",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/VoiceIndicator.tsx",
+      "symbols": [
+        "VoiceIndicator()",
+        "VoiceIndicatorProps"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": -0.148,
+      "x": 2.551,
+      "y": 1.855,
+      "z": 2.802,
+      "weight": 0.363,
+      "nodeCount": 13
+    },
+    {
+      "id": "guidelens-file-82",
+      "kind": "file",
+      "label": "Brain / Http Client",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/brain/http_client.rs",
+      "symbols": [
+        "shared_http_client()",
+        "SHARED_HTTP_CLIENT"
+      ],
+      "orbitRadius": 1.481,
+      "orbitSpeed": 0.147,
+      "x": -3.576,
+      "y": 0.352,
+      "z": -1.295,
+      "weight": 0.35,
+      "nodeCount": 4
+    },
+    {
+      "id": "guidelens-file-83",
+      "kind": "file",
+      "label": "Companions / CompanionSpeechBubble",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/companions/CompanionSpeechBubble.tsx",
+      "symbols": [
+        "CompanionSpeechBubble()",
+        "CompanionSpeechBubbleProps"
+      ],
+      "orbitRadius": 1.348,
+      "orbitSpeed": -0.071,
+      "x": 3.841,
+      "y": 1.601,
+      "z": 0.226,
+      "weight": 0.35,
+      "nodeCount": 4
+    },
+    {
+      "id": "guidelens-file-84",
+      "kind": "file",
+      "label": "Components / SettingsView",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/components/SettingsView.tsx",
+      "symbols": [
+        "SettingsView()",
+        "SettingsViewProps"
+      ],
+      "orbitRadius": 1.562,
+      "orbitSpeed": 0.115,
+      "x": 4.28,
+      "y": 1.474,
+      "z": 2.754,
+      "weight": 0.347,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-85",
+      "kind": "file",
+      "label": "Tiny Voca / Text",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/text.js",
+      "symbols": [
+        "utterancesOf()",
+        "limited()"
+      ],
+      "orbitRadius": 1.505,
+      "orbitSpeed": -0.103,
+      "x": 2.13,
+      "y": 1.412,
+      "z": 1.485,
+      "weight": 0.35,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-86",
+      "kind": "file",
+      "label": "Tests / Test Benchmark",
+      "dir": "benchmarks/tests",
+      "parentIdx": 16,
+      "file": "benchmarks/tests/test_benchmark.py",
+      "symbols": [
+        "TestIoUBenchmark",
+        "Test_benchmark.test_custom_cases_dir_reso..."
+      ],
+      "orbitRadius": 2.838,
+      "orbitSpeed": 0.096,
+      "x": 3.66,
+      "y": -3.411,
+      "z": 3.956,
+      "weight": 0.356,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-87",
+      "kind": "file",
+      "label": "Src Tauri / Tauri.conf",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/tauri.conf.json",
+      "symbols": [
+        "build",
+        "bundle"
+      ],
+      "orbitRadius": 1.754,
+      "orbitSpeed": -0.147,
+      "x": -5.813,
+      "y": -0.18,
+      "z": 0.819,
+      "weight": 0.376,
+      "nodeCount": 29
+    },
+    {
+      "id": "guidelens-file-88",
+      "kind": "file",
+      "label": "Dizione / Lexicon",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/lexicon.js",
+      "symbols": [
+        "code()",
+        "unpackLexicon()"
+      ],
+      "orbitRadius": 1.539,
+      "orbitSpeed": 0.128,
+      "x": 4.903,
+      "y": 1.61,
+      "z": 0.901,
+      "weight": 0.353,
+      "nodeCount": 9
+    },
+    {
+      "id": "guidelens-file-89",
+      "kind": "file",
+      "label": "Grounding / Winrt Ocr",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/grounding/winrt_ocr.rs",
+      "symbols": [
+        "run_winrt_ocr()",
+        "extract_ocr_text_only()"
+      ],
+      "orbitRadius": 1.63,
+      "orbitSpeed": -0.132,
+      "x": -5.669,
+      "y": 0.036,
+      "z": -1.56,
+      "weight": 0.361,
+      "nodeCount": 17
+    },
+    {
+      "id": "guidelens-file-90",
+      "kind": "file",
+      "label": "Guidelens Mcp / Install",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/install.ts",
+      "symbols": [
+        "getAgentConfigInfo()",
+        "writeAgentConfig()"
+      ],
+      "orbitRadius": 1.543,
+      "orbitSpeed": 0.1,
+      "x": -1.265,
+      "y": 4.859,
+      "z": -2.61,
+      "weight": 0.347,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-91",
+      "kind": "file",
+      "label": "Desktop / Package",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/package.json",
+      "symbols": [
+        "desktop/package.json",
+        "react"
+      ],
+      "orbitRadius": 4.401,
+      "orbitSpeed": -0.116,
+      "x": -0.094,
+      "y": 2.574,
+      "z": 1.985,
+      "weight": 0.441,
+      "nodeCount": 55
+    },
+    {
+      "id": "guidelens-file-92",
+      "kind": "file",
+      "label": "Locator / Uia",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/locator/uia.rs",
+      "symbols": [
+        "walk_hwnd_controls()",
+        "with_uia_session()"
+      ],
+      "orbitRadius": 1.527,
+      "orbitSpeed": 0.106,
+      "x": -3.732,
+      "y": -0.505,
+      "z": 0.257,
+      "weight": 0.356,
+      "nodeCount": 15
+    },
+    {
+      "id": "guidelens-file-93",
+      "kind": "file",
+      "label": "Tests / Bridge Mcp.test",
+      "dir": "packages/guidelens-mcp/tests",
+      "parentIdx": 17,
+      "file": "packages/guidelens-mcp/tests/bridge-mcp.test.ts",
+      "symbols": [
+        "RecordedRequest",
+        "createTestIo()"
+      ],
+      "orbitRadius": 2.152,
+      "orbitSpeed": -0.131,
+      "x": 1.881,
+      "y": 6.989,
+      "z": 1.145,
+      "weight": 0.336,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-94",
+      "kind": "file",
+      "label": "Decisions",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "decisions.md",
+      "symbols": [
+        "StepPlan Standard JSON Schema",
+        "Local Bridge HTTP Control Protocol Specif..."
+      ],
+      "orbitRadius": 1.519,
+      "orbitSpeed": 0.114,
+      "x": -4.178,
+      "y": -1.212,
+      "z": -2.813,
+      "weight": 0.34,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-95",
+      "kind": "file",
+      "label": "Test / AppRouting.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/AppRouting.test.tsx",
+      "symbols": [
+        "getByLabel()",
+        "mocks"
+      ],
+      "orbitRadius": 1.507,
+      "orbitSpeed": -0.104,
+      "x": 3.312,
+      "y": 1.547,
+      "z": 2.911,
+      "weight": 0.332,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-96",
+      "kind": "file",
+      "label": "Test / FloatingBar.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/FloatingBar.test.tsx",
+      "symbols": [
+        "FakeMediaRecorder",
+        "FakeSpeechRecognition"
+      ],
+      "orbitRadius": 1.533,
+      "orbitSpeed": 0.071,
+      "x": 2.536,
+      "y": 1.272,
+      "z": 0.544,
+      "weight": 0.347,
+      "nodeCount": 11
+    },
+    {
+      "id": "guidelens-file-97",
+      "kind": "file",
+      "label": "Prd",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "prd.md",
+      "symbols": [
+        "FR-1 Summon & Input Requirement",
+        "FR-2 Visual Highlight & Magnification Req..."
+      ],
+      "orbitRadius": 1.596,
+      "orbitSpeed": -0.088,
+      "x": -4.81,
+      "y": -1.513,
+      "z": -2.349,
+      "weight": 0.34,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-98",
+      "kind": "file",
+      "label": "Memory",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "memory.md",
+      "symbols": [
+        "Brains Agent Multi-Brain & Locator Ledger...",
+        "Cloud Agent FastAPI & Supabase Ledger Entry"
+      ],
+      "orbitRadius": 1.583,
+      "orbitSpeed": 0.096,
+      "x": -4.068,
+      "y": -1.743,
+      "z": -3.873,
+      "weight": 0.34,
+      "nodeCount": 8
+    },
+    {
+      "id": "guidelens-file-99",
+      "kind": "file",
+      "label": "Hub / AdminHub.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/hub/AdminHub.test.tsx",
+      "symbols": [
+        "getByLabel()",
+        "mocks"
+      ],
+      "orbitRadius": 1.317,
+      "orbitSpeed": -0.121,
+      "x": 4.59,
+      "y": 1.363,
+      "z": 1.958,
+      "weight": 0.328,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-100",
+      "kind": "file",
+      "label": "Test / SettingsAndOnboarding.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/SettingsAndOnboarding.test.tsx",
+      "symbols": [
+        "getByLabel()",
+        "mocks"
+      ],
+      "orbitRadius": 1.578,
+      "orbitSpeed": 0.15,
+      "x": 2.398,
+      "y": 1.245,
+      "z": 2.31,
+      "weight": 0.328,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-101",
+      "kind": "file",
+      "label": "Memory / Retriever",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/memory/retriever.rs",
+      "symbols": [
+        "retrieve_memory_hints()",
+        "score_edge()"
+      ],
+      "orbitRadius": 1.675,
+      "orbitSpeed": -0.105,
+      "x": -6.214,
+      "y": -0.179,
+      "z": -0.19,
+      "weight": 0.34,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-102",
+      "kind": "file",
+      "label": "Dizione / Align",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/align.js",
+      "symbols": [
+        "Aligner",
+        "Align.align()"
+      ],
+      "orbitRadius": 1.618,
+      "orbitSpeed": 0.077,
+      "x": 4.443,
+      "y": 1.052,
+      "z": 0.521,
+      "weight": 0.332,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-103",
+      "kind": "file",
+      "label": "Tiny Voca / Types.d",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/types.d.ts",
+      "symbols": [
+        "Phonemizer",
+        "TinyVoca"
+      ],
+      "orbitRadius": 1.893,
+      "orbitSpeed": -0.067,
+      "x": 4.502,
+      "y": 0.767,
+      "z": 2.563,
+      "weight": 0.356,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-104",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "README.md",
+      "symbols": [
+        "GuideLens Desktop Copilot & Agent Visual ...",
+        "Hybrid UIA + VLM Target Locator"
+      ],
+      "orbitRadius": 1.47,
+      "orbitSpeed": 0.146,
+      "x": -3.15,
+      "y": -1.75,
+      "z": -1.607,
+      "weight": 0.336,
+      "nodeCount": 8
+    },
+    {
+      "id": "guidelens-file-105",
+      "kind": "file",
+      "label": "Test / CompanionPhysics.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/companionPhysics.test.ts",
+      "symbols": [],
+      "orbitRadius": 1.405,
+      "orbitSpeed": -0.132,
+      "x": 2.855,
+      "y": 0.77,
+      "z": 1.211,
+      "weight": 0.318,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-106",
+      "kind": "file",
+      "label": "Test / OverlayGeometry.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/overlayGeometry.test.ts",
+      "symbols": [],
+      "orbitRadius": 1.675,
+      "orbitSpeed": 0.083,
+      "x": 4.77,
+      "y": 0.868,
+      "z": 1.302,
+      "weight": 0.318,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-107",
+      "kind": "file",
+      "label": "Screenday / Classifier",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/screenday/classifier.rs",
+      "symbols": [
+        "classify_project_and_meeting()",
+        "detect_project()"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": -0.084,
+      "x": -3.882,
+      "y": -0.491,
+      "z": -1.343,
+      "weight": 0.343,
+      "nodeCount": 14
+    },
+    {
+      "id": "guidelens-file-108",
+      "kind": "file",
+      "label": "Architecture",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "architecture.md",
+      "symbols": [
+        "Rust Core Engine and Screen Capture",
+        "FastAPI Cloud Backend Proxy"
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": 0.071,
+      "x": -5.233,
+      "y": -2.389,
+      "z": -3.097,
+      "weight": 0.332,
+      "nodeCount": 8
+    },
+    {
+      "id": "guidelens-file-109",
+      "kind": "file",
+      "label": "Product Design",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "product_design.md",
+      "symbols": [
+        "Floating Command Bar Component Specification",
+        "Product & UI/UX Design Specification"
+      ],
+      "orbitRadius": 1.511,
+      "orbitSpeed": -0.081,
+      "x": -2.84,
+      "y": -1.858,
+      "z": -3.56,
+      "weight": 0.328,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-110",
+      "kind": "file",
+      "label": "Dizione / G2p",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/g2p.js",
+      "symbols": [
+        "Model",
+        "G2p.logits()"
+      ],
+      "orbitRadius": 1.577,
+      "orbitSpeed": 0.129,
+      "x": 3.483,
+      "y": 0.7,
+      "z": 2.41,
+      "weight": 0.336,
+      "nodeCount": 11
+    },
+    {
+      "id": "guidelens-file-111",
+      "kind": "file",
+      "label": "Benchmarks / README",
+      "dir": "benchmarks",
+      "parentIdx": 12,
+      "file": "benchmarks/README.md",
+      "symbols": [
+        "GuideLens Visual Accuracy Benchmark",
+        "Release Gate Criteria"
+      ],
+      "orbitRadius": 1.591,
+      "orbitSpeed": -0.14,
+      "x": -2.755,
+      "y": 5.545,
+      "z": -1.98,
+      "weight": 0.347,
+      "nodeCount": 17
+    },
+    {
+      "id": "guidelens-file-112",
+      "kind": "file",
+      "label": "Database",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "database.md",
+      "symbols": [
+        "Local SQLite steps Table",
+        "Cloud Supabase profiles Table"
+      ],
+      "orbitRadius": 1.595,
+      "orbitSpeed": 0.139,
+      "x": -4.786,
+      "y": -2.907,
+      "z": -1.461,
+      "weight": 0.328,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-113",
+      "kind": "file",
+      "label": "Grounding / Vision Boxes",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/grounding/vision_boxes.rs",
+      "symbols": [
+        "detect_vision_boxes()",
+        "detects_icon_and_pill_buttons_within_size..."
+      ],
+      "orbitRadius": 1.669,
+      "orbitSpeed": -0.135,
+      "x": -5.025,
+      "y": -0.56,
+      "z": 0.892,
+      "weight": 0.336,
+      "nodeCount": 12
+    },
+    {
+      "id": "guidelens-file-114",
+      "kind": "file",
+      "label": "Grounding / Uia Fast",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/grounding/uia_fast.rs",
+      "symbols": [
+        "collect_fast_uia_and_taskbar()",
+        "fast_uia_zero_hwnd_does_not_panic_and_fil..."
+      ],
+      "orbitRadius": 1.52,
+      "orbitSpeed": 0.118,
+      "x": -5.774,
+      "y": -0.393,
+      "z": -0.915,
+      "weight": 0.318,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-115",
+      "kind": "file",
+      "label": "Brag Output / Share Copy.txt",
+      "dir": "brag-output",
+      "parentIdx": 8,
+      "file": "brag-output/share-copy.txt",
+      "symbols": [
+        "Click-Through Spotlight",
+        "Ctrl+Shift+Space"
+      ],
+      "orbitRadius": 1.428,
+      "orbitSpeed": -0.145,
+      "x": 0.984,
+      "y": -6.959,
+      "z": 1.804,
+      "weight": 0.313,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-116",
+      "kind": "file",
+      "label": "Test / OverlayCanvas.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/OverlayCanvas.test.tsx",
+      "symbols": [
+        "getByLabel()",
+        "mocks"
+      ],
+      "orbitRadius": 1.55,
+      "orbitSpeed": 0.105,
+      "x": 3.502,
+      "y": 0.619,
+      "z": 0.729,
+      "weight": 0.307,
+      "nodeCount": 3
+    },
+    {
+      "id": "guidelens-file-117",
+      "kind": "file",
+      "label": "Conversation",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "conversation.md",
+      "symbols": [
+        "Automatic Voice-and-Text Multi-Modal Input",
+        "Solo Professionals & Creators Target Persona"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": -0.118,
+      "x": -4.951,
+      "y": -3.072,
+      "z": -3.615,
+      "weight": 0.313,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-118",
+      "kind": "file",
+      "label": "Development",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "development.md",
+      "symbols": [
+        "Phased Development Roadmap",
+        "Milestone 1 Core Tauri Shell and Windows ..."
+      ],
+      "orbitRadius": 1.529,
+      "orbitSpeed": 0.101,
+      "x": -2.534,
+      "y": -3.58,
+      "z": -2.374,
+      "weight": 0.318,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-119",
+      "kind": "file",
+      "label": "Guidelens Mcp / Index",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/index.ts",
+      "symbols": [],
+      "orbitRadius": 1.427,
+      "orbitSpeed": -0.128,
+      "x": 1.593,
+      "y": 4.621,
+      "z": -2.627,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-120",
+      "kind": "file",
+      "label": "Non Functional Requirements",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "non_functional_requirements.md",
+      "symbols": [
+        "DPI Normalization & Multi-Monitor Offset ...",
+        "Graceful Degradation and Overlay Cleanup ..."
+      ],
+      "orbitRadius": 1.589,
+      "orbitSpeed": 0.138,
+      "x": -5.11,
+      "y": -3.397,
+      "z": -2.429,
+      "weight": 0.307,
+      "nodeCount": 4
+    },
+    {
+      "id": "guidelens-file-121",
+      "kind": "file",
+      "label": "Test / CompanionSprite.test",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/CompanionSprite.test.tsx",
+      "symbols": [],
+      "orbitRadius": 1.561,
+      "orbitSpeed": -0.118,
+      "x": 4.158,
+      "y": 0.602,
+      "z": 1.876,
+      "weight": 0.292,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-122",
+      "kind": "file",
+      "label": "Docs / Cloud Deploy",
+      "dir": "docs",
+      "parentIdx": 9,
+      "file": "docs/cloud-deploy.md",
+      "symbols": [
+        "Deploying GuideLens Cloud Proxy Guide",
+        "FastAPI Cloud Service"
+      ],
+      "orbitRadius": 1.404,
+      "orbitSpeed": 0.085,
+      "x": 3.476,
+      "y": 6.215,
+      "z": 2.142,
+      "weight": 0.318,
+      "nodeCount": 9
+    },
+    {
+      "id": "guidelens-file-123",
+      "kind": "file",
+      "label": ".github / Dependabot",
+      "dir": ".github",
+      "parentIdx": 18,
+      "file": ".github/dependabot.yml",
+      "symbols": [
+        "updates",
+        "schedule"
+      ],
+      "orbitRadius": 1.583,
+      "orbitSpeed": -0.087,
+      "x": -6.399,
+      "y": -4.326,
+      "z": 3.246,
+      "weight": 0.318,
+      "nodeCount": 10
+    },
+    {
+      "id": "guidelens-file-124",
+      "kind": "file",
+      "label": "Guidelens Mcp / Mcp Bin",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 4,
+      "file": "packages/guidelens-mcp/src/mcp-bin.ts",
+      "symbols": [
+        "args"
+      ],
+      "orbitRadius": 1.502,
+      "orbitSpeed": 0.096,
+      "x": 0.322,
+      "y": 3.249,
+      "z": -2.426,
+      "weight": 0.292,
+      "nodeCount": 2
+    },
+    {
+      "id": "guidelens-file-125",
+      "kind": "file",
+      "label": "Cloud / README",
+      "dir": "services/cloud",
+      "parentIdx": 13,
+      "file": "services/cloud/README.md",
+      "symbols": [
+        "GuideLens Cloud Proxy Service README",
+        "Groq Vision + Reasoning Proxy"
+      ],
+      "orbitRadius": 1.937,
+      "orbitSpeed": -0.078,
+      "x": -2.918,
+      "y": -4.149,
+      "z": -2.823,
+      "weight": 0.307,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-126",
+      "kind": "file",
+      "label": "Cloud / Requirements.txt",
+      "dir": "services/cloud",
+      "parentIdx": 13,
+      "file": "services/cloud/requirements.txt",
+      "symbols": [
+        "Cloud Service Python Dependencies",
+        "FastAPI & Uvicorn Framework"
+      ],
+      "orbitRadius": 1.587,
+      "orbitSpeed": 0.119,
+      "x": -4.628,
+      "y": -6.569,
+      "z": -2.859,
+      "weight": 0.313,
+      "nodeCount": 8
+    },
+    {
+      "id": "guidelens-file-127",
+      "kind": "file",
+      "label": "Desktop / Main",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/main.tsx",
+      "symbols": [],
+      "orbitRadius": 1.708,
+      "orbitSpeed": -0.079,
+      "x": 2.738,
+      "y": 0.544,
+      "z": 1.981,
+      "weight": 0.283,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-128",
+      "kind": "file",
+      "label": "Docs / Getting Started",
+      "dir": "docs",
+      "parentIdx": 9,
+      "file": "docs/getting-started.md",
+      "symbols": [
+        "Getting Started with GuideLens Guide",
+        "Local Bridge HTTP Server & Token"
+      ],
+      "orbitRadius": 1.627,
+      "orbitSpeed": 0.125,
+      "x": 3.252,
+      "y": 6.214,
+      "z": 3.457,
+      "weight": 0.307,
+      "nodeCount": 7
+    },
+    {
+      "id": "guidelens-file-129",
+      "kind": "file",
+      "label": "Docs / Mcp Setup",
+      "dir": "docs",
+      "parentIdx": 9,
+      "file": "docs/mcp-setup.md",
+      "symbols": [
+        "Setting Up guidelens-mcp Guide",
+        "GuideLens MCP Tools Specification"
+      ],
+      "orbitRadius": 1.524,
+      "orbitSpeed": -0.071,
+      "x": 3.865,
+      "y": 5.212,
+      "z": 1.135,
+      "weight": 0.3,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-130",
+      "kind": "file",
+      "label": "Guidelens Mcp / README",
+      "dir": "packages/guidelens-mcp",
+      "parentIdx": 10,
+      "file": "packages/guidelens-mcp/README.md",
+      "symbols": [
+        "guidelens-mcp README",
+        "GuideLens Agent Skill Specification"
+      ],
+      "orbitRadius": 2.288,
+      "orbitSpeed": 0.073,
+      "x": -4.882,
+      "y": -0.093,
+      "z": 0.207,
+      "weight": 0.3,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-131",
+      "kind": "file",
+      "label": "Product",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "product.md",
+      "symbols": [
+        "Product Strategy & Vision Document",
+        "Freemium SaaS Pricing and Monetization St..."
+      ],
+      "orbitRadius": 1.683,
+      "orbitSpeed": -0.095,
+      "x": -3.529,
+      "y": -3.918,
+      "z": -3.707,
+      "weight": 0.3,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-132",
+      "kind": "file",
+      "label": "Security",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "security.md",
+      "symbols": [
+        "Security & Privacy Blueprint",
+        "Supabase Auth RBAC and JWT Verification"
+      ],
+      "orbitRadius": 1.617,
+      "orbitSpeed": 0.074,
+      "x": -3.816,
+      "y": -4.087,
+      "z": -1.89,
+      "weight": 0.3,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-133",
+      "kind": "file",
+      "label": "Docs / Configuring Brains",
+      "dir": "docs",
+      "parentIdx": 9,
+      "file": "docs/configuring-brains.md",
+      "symbols": [
+        "Configuring GuideLens Brains Guide",
+        "Bring-Your-Own API Keys Backend"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.068,
+      "x": 5.032,
+      "y": 4.742,
+      "z": 3.835,
+      "weight": 0.307,
+      "nodeCount": 8
+    },
+    {
+      "id": "guidelens-file-134",
+      "kind": "file",
+      "label": "Guidelens Mcp / Package",
+      "dir": "packages/guidelens-mcp",
+      "parentIdx": 10,
+      "file": "packages/guidelens-mcp/package.json",
+      "symbols": [
+        "guidelens-mcp/package.json",
+        "@modelcontextprotocol/sdk"
+      ],
+      "orbitRadius": 2.252,
+      "orbitSpeed": 0.107,
+      "x": -5.92,
+      "y": 0.574,
+      "z": 1.089,
+      "weight": 0.388,
+      "nodeCount": 32
+    },
+    {
+      "id": "guidelens-file-135",
+      "kind": "file",
+      "label": "Guidelens / SKILL",
+      "dir": "packages/guidelens-mcp/skills",
+      "parentIdx": 19,
+      "file": "packages/guidelens-mcp/skills/guidelens/SKILL.md",
+      "symbols": [
+        "Capture-Reason-Highlight Workflow",
+        "GuideLens On-Screen Visual Copilot Skill ..."
+      ],
+      "orbitRadius": 1.137,
+      "orbitSpeed": -0.142,
+      "x": 10.443,
+      "y": -0.867,
+      "z": -0.365,
+      "weight": 0.292,
+      "nodeCount": 5
+    },
+    {
+      "id": "guidelens-file-136",
+      "kind": "file",
+      "label": "Capabilities / Default",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/capabilities/default.json",
+      "symbols": [
+        "$schema",
+        "description"
+      ],
+      "orbitRadius": 1.7,
+      "orbitSpeed": 0.141,
+      "x": -3.711,
+      "y": -0.855,
+      "z": -0.55,
+      "weight": 0.292,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-137",
+      "kind": "file",
+      "label": "Brag Output / Brag.jpg",
+      "dir": "brag-output",
+      "parentIdx": 8,
+      "file": "brag-output/brag.jpg",
+      "symbols": [
+        "AutoSum Target Highlight Reticle",
+        "GuideLens AutoSum Demo Visual (brag.jpg)"
+      ],
+      "orbitRadius": 1.669,
+      "orbitSpeed": -0.07,
+      "x": 0.935,
+      "y": -7.551,
+      "z": 2.905,
+      "weight": 0.292,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-138",
+      "kind": "file",
+      "label": "Docs / Code Signing And Updater",
+      "dir": "docs",
+      "parentIdx": 9,
+      "file": "docs/code-signing-and-updater.md",
+      "symbols": [
+        "Windows Code Signing & Tauri Auto-Updater...",
+        "Windows Authenticode Certificate"
+      ],
+      "orbitRadius": 1.566,
+      "orbitSpeed": 0.105,
+      "x": 4.149,
+      "y": 3.494,
+      "z": 3.063,
+      "weight": 0.292,
+      "nodeCount": 6
+    },
+    {
+      "id": "guidelens-file-139",
+      "kind": "file",
+      "label": "Test / Setup",
+      "dir": "apps/desktop/src",
+      "parentIdx": 1,
+      "file": "apps/desktop/src/test/setup.ts",
+      "symbols": [],
+      "orbitRadius": 1.633,
+      "orbitSpeed": -0.095,
+      "x": 3.452,
+      "y": 0.345,
+      "z": 1.572,
+      "weight": 0.26,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-140",
+      "kind": "file",
+      "label": "Desktop / Vite.config",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/vite.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.508,
+      "orbitSpeed": 0.114,
+      "x": -5.225,
+      "y": 4.21,
+      "z": 2.758,
+      "weight": 0.26,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-141",
+      "kind": "file",
+      "label": "Desktop / Index",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/index.html",
+      "symbols": [
+        "React DOM Root Mount Point (#root)",
+        "Desktop WebView2 Root HTML Document"
+      ],
+      "orbitRadius": 1.675,
+      "orbitSpeed": -0.102,
+      "x": -4.662,
+      "y": 3.504,
+      "z": 0.571,
+      "weight": 0.26,
+      "nodeCount": 2
+    },
+    {
+      "id": "guidelens-file-142",
+      "kind": "file",
+      "label": "Desktop / Tsconfig",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/tsconfig.json",
+      "symbols": [
+        "desktop/tsconfig.json",
+        "allowImportingTsExtensions"
+      ],
+      "orbitRadius": 1.634,
+      "orbitSpeed": 0.086,
+      "x": -3.54,
+      "y": 3.449,
+      "z": 3.454,
+      "weight": 0.356,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-143",
+      "kind": "file",
+      "label": "Guidelens Mcp / Tsconfig",
+      "dir": "packages/guidelens-mcp",
+      "parentIdx": 10,
+      "file": "packages/guidelens-mcp/tsconfig.json",
+      "symbols": [
+        "guidelens-mcp/tsconfig.json",
+        "declaration"
+      ],
+      "orbitRadius": 1.659,
+      "orbitSpeed": -0.114,
+      "x": -7.307,
+      "y": -2.983,
+      "z": 0.476,
+      "weight": 0.356,
+      "nodeCount": 20
+    },
+    {
+      "id": "guidelens-file-144",
+      "kind": "file",
+      "label": "Cloud / Init",
+      "dir": "services/cloud/app",
+      "parentIdx": 3,
+      "file": "services/cloud/app/__init__.py",
+      "symbols": [
+        "app/__init__.py",
+        "GuideLens Cloud Proxy package."
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.087,
+      "x": 3.433,
+      "y": -4.882,
+      "z": -1.9,
+      "weight": 0.26,
+      "nodeCount": 2
+    },
+    {
+      "id": "guidelens-file-145",
+      "kind": "file",
+      "label": "@tauri Apps / Plugin Opener",
+      "dir": "@tauri-apps",
+      "parentIdx": 20,
+      "file": "@tauri-apps/plugin-opener",
+      "symbols": [
+        "@tauri-apps/plugin-opener"
+      ],
+      "orbitRadius": 1.808,
+      "orbitSpeed": -0.076,
+      "x": -4.087,
+      "y": 7.565,
+      "z": -2.432,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-146",
+      "kind": "file",
+      "label": "Src Tauri / Build",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/build.rs",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.776,
+      "orbitSpeed": 0.083,
+      "x": -5.705,
+      "y": -0.78,
+      "z": 0.339,
+      "weight": 0.243,
+      "nodeCount": 2
+    },
+    {
+      "id": "guidelens-file-147",
+      "kind": "file",
+      "label": "Src Tauri / Main",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/src/main.rs",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.736,
+      "orbitSpeed": -0.083,
+      "x": -5.163,
+      "y": -0.905,
+      "z": -1.226,
+      "weight": 0.243,
+      "nodeCount": 2
+    },
+    {
+      "id": "guidelens-file-148",
+      "kind": "file",
+      "label": "Tests / Init",
+      "dir": "services/cloud/tests",
+      "parentIdx": 6,
+      "file": "services/cloud/tests/__init__.py",
+      "symbols": [
+        "Tests for GuideLens Cloud Proxy.",
+        "tests/__init__.py"
+      ],
+      "orbitRadius": 1.648,
+      "orbitSpeed": 0.122,
+      "x": 6.186,
+      "y": -1.335,
+      "z": -0.187,
+      "weight": 0.243,
+      "nodeCount": 2
+    },
+    {
+      "id": "guidelens-file-149",
+      "kind": "file",
+      "label": "Desktop / Tsconfig.node",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/tsconfig.node.json",
+      "symbols": [
+        "allowSyntheticDefaultImports",
+        "composite"
+      ],
+      "orbitRadius": 1.683,
+      "orbitSpeed": -0.124,
+      "x": -6.118,
+      "y": 2.781,
+      "z": 2.349,
+      "weight": 0.313,
+      "nodeCount": 9
+    },
+    {
+      "id": "guidelens-file-150",
+      "kind": "file",
+      "label": "Src Tauri / Cargo.toml",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/Cargo.toml",
+      "symbols": [
+        "guidelens-desktop"
+      ],
+      "orbitRadius": 1.7,
+      "orbitSpeed": 0.125,
+      "x": -4.531,
+      "y": -1.04,
+      "z": 0.326,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-151",
+      "kind": "file",
+      "label": "Icons / 128x128.png",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/icons/128x128.png",
+      "symbols": [
+        "GuideLens 128x128 Desktop Icon"
+      ],
+      "orbitRadius": 1.887,
+      "orbitSpeed": -0.091,
+      "x": -5.896,
+      "y": -0.94,
+      "z": -0.427,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-152",
+      "kind": "file",
+      "label": "Icons / 128x128@2x.png",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/icons/128x128@2x.png",
+      "symbols": [
+        "GuideLens High-DPI 128x128@2x Desktop Icon"
+      ],
+      "orbitRadius": 1.731,
+      "orbitSpeed": 0.1,
+      "x": -4.489,
+      "y": -1.155,
+      "z": -0.748,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-153",
+      "kind": "file",
+      "label": "Icons / 32x32.png",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 2,
+      "file": "apps/desktop/src-tauri/icons/32x32.png",
+      "symbols": [
+        "GuideLens 32x32 Desktop Icon"
+      ],
+      "orbitRadius": 1.744,
+      "orbitSpeed": -0.095,
+      "x": -5.154,
+      "y": -1.165,
+      "z": -0.228,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-154",
+      "kind": "file",
+      "label": "Images / Excel Autosum Ribbon 01.png",
+      "dir": "benchmarks/cases/images",
+      "parentIdx": 14,
+      "file": "benchmarks/cases/images/excel_autosum_ribbon_01.png",
+      "symbols": [
+        "Excel AutoSum Ribbon Benchmark UI Screenshot"
+      ],
+      "orbitRadius": 1.668,
+      "orbitSpeed": 0.125,
+      "x": 8.122,
+      "y": 4.402,
+      "z": -1.513,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-155",
+      "kind": "file",
+      "label": "Images / Photoshop Object Selection 01.png",
+      "dir": "benchmarks/cases/images",
+      "parentIdx": 14,
+      "file": "benchmarks/cases/images/photoshop_object_selection_01.png",
+      "symbols": [
+        "Photoshop Object Selection Tool Benchmark..."
+      ],
+      "orbitRadius": 1.591,
+      "orbitSpeed": -0.108,
+      "x": 6.827,
+      "y": 3.324,
+      "z": -0.154,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-156",
+      "kind": "file",
+      "label": "Images / Vscode Extensions Sidebar 01.png",
+      "dir": "benchmarks/cases/images",
+      "parentIdx": 14,
+      "file": "benchmarks/cases/images/vscode_extensions_sidebar_01.png",
+      "symbols": [
+        "VS Code Extensions Sidebar Benchmark Scre..."
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": 0.098,
+      "x": 8.303,
+      "y": 1.341,
+      "z": -1.537,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-157",
+      "kind": "file",
+      "label": "Cloud / Pyproject.toml",
+      "dir": "services/cloud",
+      "parentIdx": 13,
+      "file": "services/cloud/pyproject.toml",
+      "symbols": [
+        "guidelens-cloud"
+      ],
+      "orbitRadius": 1.668,
+      "orbitSpeed": -0.072,
+      "x": -3.406,
+      "y": -7.678,
+      "z": -3.354,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-158",
+      "kind": "file",
+      "label": "Desktop / Tailwind.config",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/tailwind.config.js",
+      "symbols": [],
+      "orbitRadius": 1.833,
+      "orbitSpeed": 0.103,
+      "x": -3.766,
+      "y": 1.552,
+      "z": 1.375,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-159",
+      "kind": "file",
+      "label": "Tailwindcss",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "tailwindcss",
+      "symbols": [],
+      "orbitRadius": 1.543,
+      "orbitSpeed": -0.081,
+      "x": -4.102,
+      "y": -4.142,
+      "z": -2.67,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-file-160",
+      "kind": "file",
+      "label": "Desktop / Postcss.config",
+      "dir": "apps/desktop",
+      "parentIdx": 7,
+      "file": "apps/desktop/postcss.config.js",
+      "symbols": [],
+      "orbitRadius": 1.634,
+      "orbitSpeed": 0.13,
+      "x": -5.051,
+      "y": 1.535,
+      "z": 2.367,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-0",
+      "kind": "symbol",
+      "label": "ipc.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 21,
+      "file": "apps/desktop/src/lib/ipc.ts",
+      "x": 3.303,
+      "y": 4.61,
+      "z": 1.708,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-1",
+      "kind": "symbol",
+      "label": "desktop/src/types.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 22,
+      "file": "apps/desktop/src/types.ts",
+      "x": 2.881,
+      "y": 3.46,
+      "z": 2.425,
+      "weight": 0.233,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-2",
+      "kind": "symbol",
+      "label": "normalize.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 23,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/normalize.js",
+      "x": 3.693,
+      "y": 4.018,
+      "z": 0.518,
+      "weight": 0.281,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-3",
+      "kind": "symbol",
+      "label": "pyre.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 24,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/pyre.js",
+      "x": 4.565,
+      "y": 3.78,
+      "z": 2.107,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-4",
+      "kind": "symbol",
+      "label": "test_cloud.py",
+      "dir": "services/cloud/tests",
+      "parentIdx": 25,
+      "file": "services/cloud/tests/test_cloud.py",
+      "x": 3.674,
+      "y": -1.633,
+      "z": -1.387,
+      "weight": 0.208,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-5",
+      "kind": "symbol",
+      "label": "HubIcons.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 26,
+      "file": "apps/desktop/src/hub/HubIcons.tsx",
+      "x": 3.168,
+      "y": 3.309,
+      "z": 1.192,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-6",
+      "kind": "symbol",
+      "label": "main.py",
+      "dir": "services/cloud/app",
+      "parentIdx": 27,
+      "file": "services/cloud/app/main.py",
+      "x": 3.849,
+      "y": -2.697,
+      "z": -1.748,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-7",
+      "kind": "symbol",
+      "label": "FloatingBar.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 28,
+      "file": "apps/desktop/src/components/FloatingBar.tsx",
+      "x": 3.935,
+      "y": 3.567,
+      "z": 1.559,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-8",
+      "kind": "symbol",
+      "label": "AdminHub.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 29,
+      "file": "apps/desktop/src/hub/AdminHub.tsx",
+      "x": 3.812,
+      "y": 3.721,
+      "z": 2.55,
+      "weight": 0.208,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-9",
+      "kind": "symbol",
+      "label": "DbState",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 30,
+      "file": "apps/desktop/src-tauri/src/db/mod.rs",
+      "x": -5.717,
+      "y": 1.826,
+      "z": -0.152,
+      "weight": 0.221,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-10",
+      "kind": "symbol",
+      "label": "UserProfile",
+      "dir": "services/cloud/app",
+      "parentIdx": 31,
+      "file": "services/cloud/app/supabase_client.py",
+      "x": 3.523,
+      "y": -1.838,
+      "z": -1.393,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-11",
+      "kind": "symbol",
+      "label": "schemas.py",
+      "dir": "services/cloud/app",
+      "parentIdx": 32,
+      "file": "services/cloud/app/schemas.py",
+      "x": 3.84,
+      "y": -2.355,
+      "z": -2.442,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-12",
+      "kind": "symbol",
+      "label": "engine.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 33,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/engine.js",
+      "x": 3.077,
+      "y": 2.323,
+      "z": 0.663,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-13",
+      "kind": "symbol",
+      "label": "commands.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 34,
+      "file": "apps/desktop/src-tauri/src/brain/commands.rs",
+      "x": -5.284,
+      "y": 1.877,
+      "z": -0.23,
+      "weight": 0.198,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-14",
+      "kind": "symbol",
+      "label": "BrainError",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 35,
+      "file": "apps/desktop/src-tauri/src/brain/provider.rs",
+      "x": -5.032,
+      "y": 3.306,
+      "z": -0.948,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-15",
+      "kind": "symbol",
+      "label": "router.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 36,
+      "file": "apps/desktop/src-tauri/src/brain/router.rs",
+      "x": -4.69,
+      "y": 2.523,
+      "z": -0.106,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-16",
+      "kind": "symbol",
+      "label": "byo_api.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 37,
+      "file": "apps/desktop/src-tauri/src/brain/byo_api.rs",
+      "x": -5.185,
+      "y": 2.117,
+      "z": -0.387,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-17",
+      "kind": "symbol",
+      "label": "session/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 38,
+      "file": "apps/desktop/src-tauri/src/session/mod.rs",
+      "x": -5.459,
+      "y": 1.939,
+      "z": -0.588,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-18",
+      "kind": "symbol",
+      "label": "OverlayCanvas.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 39,
+      "file": "apps/desktop/src/components/OverlayCanvas.tsx",
+      "x": 4.708,
+      "y": 2.151,
+      "z": 1.624,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-19",
+      "kind": "symbol",
+      "label": "graph_md.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 40,
+      "file": "apps/desktop/src-tauri/src/memory/graph_md.rs",
+      "x": -5.47,
+      "y": 1.185,
+      "z": 0.956,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-20",
+      "kind": "symbol",
+      "label": "bridge.ts",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 41,
+      "file": "packages/guidelens-mcp/src/bridge.ts",
+      "x": 0.642,
+      "y": 5.455,
+      "z": -1.665,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-21",
+      "kind": "symbol",
+      "label": "tinyVocaClient.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 42,
+      "file": "apps/desktop/src/lib/tinyVocaClient.ts",
+      "x": 2.756,
+      "y": 3.591,
+      "z": 1.808,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-22",
+      "kind": "symbol",
+      "label": "OverviewTab.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 43,
+      "file": "apps/desktop/src/hub/OverviewTab.tsx",
+      "x": 3.868,
+      "y": 3.951,
+      "z": 1.101,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-23",
+      "kind": "symbol",
+      "label": "guidelens-mcp/src/types.ts",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 44,
+      "file": "packages/guidelens-mcp/src/types.ts",
+      "x": -0.804,
+      "y": 5.836,
+      "z": -2.083,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-24",
+      "kind": "symbol",
+      "label": "groq_pro.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 45,
+      "file": "apps/desktop/src-tauri/src/brain/groq_pro.rs",
+      "x": -4.713,
+      "y": 1.716,
+      "z": -0.632,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-25",
+      "kind": "symbol",
+      "label": "stripe_service.py",
+      "dir": "services/cloud/app",
+      "parentIdx": 46,
+      "file": "services/cloud/app/stripe_service.py",
+      "x": 3.612,
+      "y": -3.073,
+      "z": -1.415,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-26",
+      "kind": "symbol",
+      "label": "groq_service.py",
+      "dir": "services/cloud/app",
+      "parentIdx": 47,
+      "file": "services/cloud/app/groq_service.py",
+      "x": 2.584,
+      "y": -2.684,
+      "z": -2.157,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-27",
+      "kind": "symbol",
+      "label": "convert.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 48,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/convert.js",
+      "x": 4.317,
+      "y": 2.626,
+      "z": 2.173,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-28",
+      "kind": "symbol",
+      "label": "screenday/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 49,
+      "file": "apps/desktop/src-tauri/src/screenday/mod.rs",
+      "x": -3.984,
+      "y": 2.322,
+      "z": -0.075,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-29",
+      "kind": "symbol",
+      "label": "types.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 50,
+      "file": "apps/desktop/src-tauri/src/types.rs",
+      "x": -5.736,
+      "y": 2.198,
+      "z": 0.036,
+      "weight": 0.207,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-30",
+      "kind": "symbol",
+      "label": "capture/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 51,
+      "file": "apps/desktop/src-tauri/src/capture/mod.rs",
+      "x": -5.309,
+      "y": 2.006,
+      "z": -1.17,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-31",
+      "kind": "symbol",
+      "label": "ScreenDayTab.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 52,
+      "file": "apps/desktop/src/hub/ScreenDayTab.tsx",
+      "x": 2.726,
+      "y": 3.161,
+      "z": 0.575,
+      "weight": 0.172,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-32",
+      "kind": "symbol",
+      "label": "agent_cli.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 53,
+      "file": "apps/desktop/src-tauri/src/brain/agent_cli.rs",
+      "x": -4.639,
+      "y": 1.28,
+      "z": 1.278,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-33",
+      "kind": "symbol",
+      "label": "BrainsAgentsTab.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 54,
+      "file": "apps/desktop/src/hub/BrainsAgentsTab.tsx",
+      "x": 4.349,
+      "y": 2.802,
+      "z": 1.286,
+      "weight": 0.172,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-34",
+      "kind": "symbol",
+      "label": "KnowledgeGraphTab.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 55,
+      "file": "apps/desktop/src/hub/KnowledgeGraphTab.tsx",
+      "x": 2.579,
+      "y": 2.539,
+      "z": 2.474,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-35",
+      "kind": "symbol",
+      "label": "Settings",
+      "dir": "services/cloud/app",
+      "parentIdx": 56,
+      "file": "services/cloud/app/config.py",
+      "x": 4.592,
+      "y": -1.889,
+      "z": -2.022,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-36",
+      "kind": "symbol",
+      "label": "conftest.py",
+      "dir": "services/cloud/tests",
+      "parentIdx": 57,
+      "file": "services/cloud/tests/conftest.py",
+      "x": 4.188,
+      "y": -0.828,
+      "z": -0.61,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-37",
+      "kind": "symbol",
+      "label": "packager.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 58,
+      "file": "apps/desktop/src-tauri/src/screenday/packager.rs",
+      "x": -5.531,
+      "y": 1.603,
+      "z": -0.365,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-38",
+      "kind": "symbol",
+      "label": "symbols.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 59,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/symbols.js",
+      "x": 3.068,
+      "y": 3.022,
+      "z": 0.199,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-39",
+      "kind": "symbol",
+      "label": "ollama.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 60,
+      "file": "apps/desktop/src-tauri/src/brain/ollama.rs",
+      "x": -3.078,
+      "y": 1.363,
+      "z": -1.256,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-40",
+      "kind": "symbol",
+      "label": "SecretStore",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 61,
+      "file": "apps/desktop/src-tauri/src/brain/secrets.rs",
+      "x": -6.068,
+      "y": 0.909,
+      "z": 0.753,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-41",
+      "kind": "symbol",
+      "label": "BrainState",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 62,
+      "file": "apps/desktop/src-tauri/src/brain/mod.rs",
+      "x": -5.575,
+      "y": 0.677,
+      "z": -1.485,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-42",
+      "kind": "symbol",
+      "label": "grounding/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 63,
+      "file": "apps/desktop/src-tauri/src/grounding/mod.rs",
+      "x": -4.042,
+      "y": 1.631,
+      "z": 0.547,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-43",
+      "kind": "symbol",
+      "label": "overlay/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 64,
+      "file": "apps/desktop/src-tauri/src/overlay/mod.rs",
+      "x": -6.731,
+      "y": 1.212,
+      "z": -0.047,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-44",
+      "kind": "symbol",
+      "label": "OnboardingView.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 65,
+      "file": "apps/desktop/src/components/OnboardingView.tsx",
+      "x": 4.67,
+      "y": 3.042,
+      "z": 2.247,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-45",
+      "kind": "symbol",
+      "label": "rate_limit.py",
+      "dir": "services/cloud/app",
+      "parentIdx": 66,
+      "file": "services/cloud/app/rate_limit.py",
+      "x": 3.942,
+      "y": -3.481,
+      "z": -0.144,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-46",
+      "kind": "symbol",
+      "label": "tinyVoca.test.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 67,
+      "file": "apps/desktop/src/test/tinyVoca.test.ts",
+      "x": 1.617,
+      "y": 2.642,
+      "z": 1.641,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-47",
+      "kind": "symbol",
+      "label": "memory/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 68,
+      "file": "apps/desktop/src-tauri/src/memory/mod.rs",
+      "x": -3.987,
+      "y": 0.535,
+      "z": -1.758,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-48",
+      "kind": "symbol",
+      "label": "tinyVoca.worker.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 69,
+      "file": "apps/desktop/src/workers/tinyVoca.worker.ts",
+      "x": 4.498,
+      "y": 2.242,
+      "z": 0.905,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-49",
+      "kind": "symbol",
+      "label": "CompanionSprite.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 70,
+      "file": "apps/desktop/src/companions/CompanionSprite.tsx",
+      "x": 3.669,
+      "y": 3.723,
+      "z": 2.873,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-50",
+      "kind": "symbol",
+      "label": "tables.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 71,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/tables.js",
+      "x": 3.526,
+      "y": 3.595,
+      "z": 0.664,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-51",
+      "kind": "symbol",
+      "label": "App.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 72,
+      "file": "apps/desktop/src/App.tsx",
+      "x": 4.258,
+      "y": 2.858,
+      "z": 2.086,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-52",
+      "kind": "symbol",
+      "label": "CompanionsVoiceTab.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 73,
+      "file": "apps/desktop/src/hub/CompanionsVoiceTab.tsx",
+      "x": 3.065,
+      "y": 2.588,
+      "z": 1.922,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-53",
+      "kind": "symbol",
+      "label": "overlayGeometry.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 74,
+      "file": "apps/desktop/src/lib/overlayGeometry.ts",
+      "x": 4.33,
+      "y": 2.163,
+      "z": 0.616,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-54",
+      "kind": "symbol",
+      "label": "lib.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 75,
+      "file": "apps/desktop/src-tauri/src/lib.rs",
+      "x": -5.85,
+      "y": 0.445,
+      "z": 0.584,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-55",
+      "kind": "symbol",
+      "label": "with",
+      "dir": ".github/workflows",
+      "parentIdx": 76,
+      "file": ".github/workflows/ci.yml",
+      "x": 6.693,
+      "y": -2.311,
+      "z": -1.461,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-56",
+      "kind": "symbol",
+      "label": "cli.ts",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 77,
+      "file": "packages/guidelens-mcp/src/cli.ts",
+      "x": 0.397,
+      "y": 6.781,
+      "z": -2.909,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-57",
+      "kind": "symbol",
+      "label": "bridge/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 78,
+      "file": "apps/desktop/src-tauri/src/bridge/mod.rs",
+      "x": -5.995,
+      "y": 1.268,
+      "z": -1.803,
+      "weight": 0.205,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-58",
+      "kind": "symbol",
+      "label": "personas.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 79,
+      "file": "apps/desktop/src/companions/personas.ts",
+      "x": 4.696,
+      "y": 2.33,
+      "z": 2.87,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-59",
+      "kind": "symbol",
+      "label": "LivePlayer",
+      "dir": "apps/desktop/src",
+      "parentIdx": 80,
+      "file": "apps/desktop/src/lib/livePlayer.ts",
+      "x": 0.814,
+      "y": 2.461,
+      "z": 1.036,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-60",
+      "kind": "symbol",
+      "label": "tiny-voca.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 81,
+      "file": "apps/desktop/src/vendor/tiny-voca/tiny-voca.js",
+      "x": 5.548,
+      "y": 2.235,
+      "z": 0.904,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-61",
+      "kind": "symbol",
+      "label": "PrivacySystemTab.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 82,
+      "file": "apps/desktop/src/hub/PrivacySystemTab.tsx",
+      "x": 2.87,
+      "y": 2.155,
+      "z": 3.284,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-62",
+      "kind": "symbol",
+      "label": "server.ts",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 83,
+      "file": "packages/guidelens-mcp/src/server.ts",
+      "x": 0.35,
+      "y": 4.239,
+      "z": -0.723,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-63",
+      "kind": "symbol",
+      "label": "with",
+      "dir": ".github/workflows",
+      "parentIdx": 84,
+      "file": ".github/workflows/release.yml",
+      "x": 6.552,
+      "y": -3.856,
+      "z": -1.439,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-64",
+      "kind": "symbol",
+      "label": "auth.py",
+      "dir": "services/cloud/app",
+      "parentIdx": 85,
+      "file": "services/cloud/app/auth.py",
+      "x": 3.227,
+      "y": -3.825,
+      "z": -2.581,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-65",
+      "kind": "symbol",
+      "label": "som_renderer.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 86,
+      "file": "apps/desktop/src-tauri/src/grounding/som_renderer.rs",
+      "x": -2.825,
+      "y": 0.777,
+      "z": -0.636,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-66",
+      "kind": "symbol",
+      "label": "Hyperframes Composition Brief: GuideLens",
+      "dir": "brag-output",
+      "parentIdx": 87,
+      "file": "brag-output/composition-brief.md",
+      "x": 1.664,
+      "y": -3.897,
+      "z": 3.221,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-67",
+      "kind": "symbol",
+      "label": "GuideLens",
+      "dir": "brag-output",
+      "parentIdx": 88,
+      "file": "brag-output/brag-plan.md",
+      "x": -0.684,
+      "y": -5.859,
+      "z": 3.4,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-68",
+      "kind": "symbol",
+      "label": "ResponseBlock.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 89,
+      "file": "apps/desktop/src/components/ResponseBlock.tsx",
+      "x": 3.712,
+      "y": 1.79,
+      "z": -0.001,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-69",
+      "kind": "symbol",
+      "label": "companionPhysics.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 90,
+      "file": "apps/desktop/src/companions/companionPhysics.ts",
+      "x": 5.062,
+      "y": 1.248,
+      "z": 2.356,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-70",
+      "kind": "symbol",
+      "label": "speechText.ts",
+      "dir": "apps/desktop/src",
+      "parentIdx": 91,
+      "file": "apps/desktop/src/lib/speechText.ts",
+      "x": 2.04,
+      "y": 2.948,
+      "z": 2.086,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-71",
+      "kind": "symbol",
+      "label": "locator/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 92,
+      "file": "apps/desktop/src-tauri/src/locator/mod.rs",
+      "x": -5.613,
+      "y": 0.92,
+      "z": 0.598,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-72",
+      "kind": "symbol",
+      "label": "homographs.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 93,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/homographs.js",
+      "x": 4.298,
+      "y": 2.252,
+      "z": 0.277,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-73",
+      "kind": "symbol",
+      "label": "run_benchmark.py",
+      "dir": "benchmarks",
+      "parentIdx": 94,
+      "file": "benchmarks/run_benchmark.py",
+      "x": 0.042,
+      "y": 5.447,
+      "z": -0.8,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-74",
+      "kind": "symbol",
+      "label": "json_repair.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 95,
+      "file": "apps/desktop/src-tauri/src/brain/json_repair.rs",
+      "x": -5.18,
+      "y": 0.359,
+      "z": -1.398,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-75",
+      "kind": "symbol",
+      "label": "prompts.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 96,
+      "file": "apps/desktop/src-tauri/src/brain/prompts.rs",
+      "x": -4.3,
+      "y": -0.305,
+      "z": 0.537,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-76",
+      "kind": "symbol",
+      "label": "morphology.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 97,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/morphology.js",
+      "x": 3.927,
+      "y": 1.354,
+      "z": 3.116,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-77",
+      "kind": "symbol",
+      "label": "input/mod.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 98,
+      "file": "apps/desktop/src-tauri/src/input/mod.rs",
+      "x": -6.38,
+      "y": 0.938,
+      "z": -0.733,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-78",
+      "kind": "symbol",
+      "label": "VoiceStudio.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 99,
+      "file": "apps/desktop/src/components/VoiceStudio.tsx",
+      "x": 2.234,
+      "y": 2.509,
+      "z": 0.279,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-79",
+      "kind": "symbol",
+      "label": "sentence.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 100,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/sentence.js",
+      "x": 5.704,
+      "y": 2.124,
+      "z": 2.2,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-80",
+      "kind": "symbol",
+      "label": "Master GSAP Timeline (window.__timelines.root)",
+      "dir": "brag-output/composition",
+      "parentIdx": 101,
+      "file": "brag-output/composition/index.html",
+      "x": -7.377,
+      "y": 3.397,
+      "z": 1.697,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-81",
+      "kind": "symbol",
+      "label": "VoiceIndicator.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 102,
+      "file": "apps/desktop/src/components/VoiceIndicator.tsx",
+      "x": 3.242,
+      "y": 1.592,
+      "z": 2.594,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-82",
+      "kind": "symbol",
+      "label": "shared_http_client()",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 103,
+      "file": "apps/desktop/src-tauri/src/brain/http_client.rs",
+      "x": -3.823,
+      "y": -0.159,
+      "z": -0.908,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-83",
+      "kind": "symbol",
+      "label": "CompanionSpeechBubble.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 104,
+      "file": "apps/desktop/src/companions/CompanionSpeechBubble.tsx",
+      "x": 3.841,
+      "y": 0.783,
+      "z": 0.226,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-84",
+      "kind": "symbol",
+      "label": "SettingsView.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 105,
+      "file": "apps/desktop/src/components/SettingsView.tsx",
+      "x": 4.28,
+      "y": 2.573,
+      "z": 2.754,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-85",
+      "kind": "symbol",
+      "label": "text.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 106,
+      "file": "apps/desktop/src/vendor/tiny-voca/text.js",
+      "x": 1.776,
+      "y": 1.735,
+      "z": 1.541,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-86",
+      "kind": "symbol",
+      "label": "TestIoUBenchmark",
+      "dir": "benchmarks/tests",
+      "parentIdx": 107,
+      "file": "benchmarks/tests/test_benchmark.py",
+      "x": 3.975,
+      "y": -3.22,
+      "z": 3.627,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-87",
+      "kind": "symbol",
+      "label": "tauri.conf.json",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 108,
+      "file": "apps/desktop/src-tauri/tauri.conf.json",
+      "x": -5.693,
+      "y": -0.18,
+      "z": 1.57,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-88",
+      "kind": "symbol",
+      "label": "lexicon.js",
+      "dir": "apps/desktop/src",
+      "parentIdx": 109,
+      "file": "apps/desktop/src/vendor/tiny-voca/dizione/lexicon.js",
+      "x": 4.53,
+      "y": 1.436,
+      "z": 0.66,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-89",
+      "kind": "symbol",
+      "label": "winrt_ocr.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 110,
+      "file": "apps/desktop/src-tauri/src/grounding/winrt_ocr.rs",
+      "x": -5.074,
+      "y": -0.497,
+      "z": -1.574,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-90",
+      "kind": "symbol",
+      "label": "install.ts",
+      "dir": "packages/guidelens-mcp/src",
+      "parentIdx": 111,
+      "file": "packages/guidelens-mcp/src/install.ts",
+      "x": -1.265,
+      "y": 4.34,
+      "z": -2.61,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-91",
+      "kind": "symbol",
+      "label": "desktop/package.json",
+      "dir": "apps/desktop",
+      "parentIdx": 112,
+      "file": "apps/desktop/package.json",
+      "x": -0.094,
+      "y": 3.491,
+      "z": 1.985,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-92",
+      "kind": "symbol",
+      "label": "uia.rs",
+      "dir": "apps/desktop/src-tauri",
+      "parentIdx": 113,
+      "file": "apps/desktop/src-tauri/src/locator/uia.rs",
+      "x": -3.289,
+      "y": 0.12,
+      "z": 0.663,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-93",
+      "kind": "symbol",
+      "label": "bridge-mcp.test.ts",
+      "dir": "packages/guidelens-mcp/tests",
+      "parentIdx": 114,
+      "file": "packages/guidelens-mcp/tests/bridge-mcp.test.ts",
+      "x": 1.215,
+      "y": 7.227,
+      "z": 1.073,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-94",
+      "kind": "symbol",
+      "label": "StepPlan Standard JSON Schema",
+      "dir": "(root)",
+      "parentIdx": 115,
+      "file": "decisions.md",
+      "x": -3.327,
+      "y": -1.212,
+      "z": -3.248,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-95",
+      "kind": "symbol",
+      "label": "AppRouting.test.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 116,
+      "file": "apps/desktop/src/test/AppRouting.test.tsx",
+      "x": 3.125,
+      "y": 1.258,
+      "z": 3.508,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-96",
+      "kind": "symbol",
+      "label": "FloatingBar.test.tsx",
+      "dir": "apps/desktop/src",
+      "parentIdx": 117,
+      "file": "apps/desktop/src/test/FloatingBar.test.tsx",
+      "x": 2.277,
+      "y": 0.798,
+      "z": 0.197,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "guidelens-sym-97",
+      "kind": "symbol",
+      "label": "FR-1 Summon & Input Requirement",
+      "dir": "(root)",
+      "parentIdx": 118,
+      "file": "prd.md",
+      "x": -4.81,
+      "y": -2.148,
+      "z": -2.349,
+      "weight": 0.142,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.94,
+      0
+    ],
+    [
+      0,
+      3,
+      0.75,
+      0
+    ],
+    [
+      0,
+      4,
+      0.69,
+      0
+    ],
+    [
+      0,
+      5,
+      0.87,
+      0
+    ],
+    [
+      0,
+      6,
+      0.57,
+      0
+    ],
+    [
+      0,
+      7,
+      0.69,
+      0
+    ],
+    [
+      0,
+      8,
+      0.6,
+      0
+    ],
+    [
+      0,
+      9,
+      0.63,
+      0
+    ],
+    [
+      0,
+      10,
+      0.57,
+      0
+    ],
+    [
+      0,
+      11,
+      0.54,
+      0
+    ],
+    [
+      0,
+      12,
+      0.54,
+      0
+    ],
+    [
+      0,
+      13,
+      0.57,
+      0
+    ],
+    [
+      0,
+      14,
+      0.57,
+      0
+    ],
+    [
+      0,
+      15,
+      0.51,
+      0
+    ],
+    [
+      0,
+      16,
+      0.51,
+      0
+    ],
+    [
+      0,
+      17,
+      0.51,
+      0
+    ],
+    [
+      0,
+      18,
+      0.51,
+      0
+    ],
+    [
+      0,
+      19,
+      0.51,
+      0
+    ],
+    [
+      0,
+      20,
+      0.51,
+      0
+    ],
+    [
+      1,
+      21,
+      0.78,
+      0
+    ],
+    [
+      1,
+      22,
+      0.78,
+      0
+    ],
+    [
+      1,
+      23,
+      0.78,
+      0
+    ],
+    [
+      1,
+      24,
+      0.78,
+      0
+    ],
+    [
+      6,
+      25,
+      0.78,
+      0
+    ],
+    [
+      1,
+      26,
+      0.78,
+      0
+    ],
+    [
+      3,
+      27,
+      0.74,
+      0
+    ],
+    [
+      1,
+      28,
+      0.44,
+      0
+    ],
+    [
+      1,
+      29,
+      0.52,
+      0
+    ],
+    [
+      2,
+      30,
+      0.78,
+      0
+    ],
+    [
+      3,
+      31,
+      0.78,
+      0
+    ],
+    [
+      3,
+      32,
+      0.78,
+      0
+    ],
+    [
+      1,
+      33,
+      0.76,
+      0
+    ],
+    [
+      2,
+      34,
+      0.72,
+      0
+    ],
+    [
+      2,
+      35,
+      0.78,
+      0
+    ],
+    [
+      2,
+      36,
+      0.7,
+      0
+    ],
+    [
+      2,
+      37,
+      0.78,
+      0
+    ],
+    [
+      2,
+      38,
+      0.78,
+      0
+    ],
+    [
+      1,
+      39,
+      0.4,
+      0
+    ],
+    [
+      2,
+      40,
+      0.78,
+      0
+    ],
+    [
+      4,
+      41,
+      0.74,
+      0
+    ],
+    [
+      1,
+      42,
+      0.78,
+      0
+    ],
+    [
+      1,
+      43,
+      0.54,
+      0
+    ],
+    [
+      4,
+      44,
+      0.78,
+      0
+    ],
+    [
+      2,
+      45,
+      0.78,
+      0
+    ],
+    [
+      3,
+      46,
+      0.76,
+      0
+    ],
+    [
+      3,
+      47,
+      0.78,
+      0
+    ],
+    [
+      1,
+      48,
+      0.78,
+      0
+    ],
+    [
+      2,
+      49,
+      0.78,
+      0
+    ],
+    [
+      2,
+      50,
+      0.78,
+      0
+    ],
+    [
+      2,
+      51,
+      0.78,
+      0
+    ],
+    [
+      1,
+      52,
+      0.46,
+      0
+    ],
+    [
+      2,
+      53,
+      0.78,
+      0
+    ],
+    [
+      1,
+      54,
+      0.48,
+      0
+    ],
+    [
+      1,
+      55,
+      0.48,
+      0
+    ],
+    [
+      3,
+      56,
+      0.54,
+      0
+    ],
+    [
+      6,
+      57,
+      0.48,
+      0
+    ],
+    [
+      2,
+      58,
+      0.68,
+      0
+    ],
+    [
+      1,
+      59,
+      0.72,
+      0
+    ],
+    [
+      2,
+      60,
+      0.78,
+      0
+    ],
+    [
+      2,
+      61,
+      0.78,
+      0
+    ],
+    [
+      2,
+      62,
+      0.62,
+      0
+    ],
+    [
+      2,
+      63,
+      0.54,
+      0
+    ],
+    [
+      2,
+      64,
+      0.78,
+      0
+    ],
+    [
+      1,
+      65,
+      0.4,
+      0
+    ],
+    [
+      3,
+      66,
+      0.78,
+      0
+    ],
+    [
+      1,
+      67,
+      0.54,
+      0
+    ],
+    [
+      2,
+      68,
+      0.6,
+      0
+    ],
+    [
+      1,
+      69,
+      0.68,
+      0
+    ],
+    [
+      1,
+      70,
+      0.58,
+      0
+    ],
+    [
+      1,
+      71,
+      0.58,
+      0
+    ],
+    [
+      1,
+      72,
+      0.48,
+      0
+    ],
+    [
+      1,
+      73,
+      0.42,
+      0
+    ],
+    [
+      1,
+      74,
+      0.62,
+      0
+    ],
+    [
+      2,
+      75,
+      0.6,
+      0
+    ],
+    [
+      11,
+      76,
+      0.78,
+      0
+    ],
+    [
+      4,
+      77,
+      0.5,
+      0
+    ],
+    [
+      2,
+      78,
+      0.78,
+      0
+    ],
+    [
+      1,
+      79,
+      0.48,
+      0
+    ],
+    [
+      1,
+      80,
+      0.78,
+      0
+    ],
+    [
+      1,
+      81,
+      0.78,
+      0
+    ],
+    [
+      1,
+      82,
+      0.42,
+      0
+    ],
+    [
+      4,
+      83,
+      0.46,
+      0
+    ],
+    [
+      11,
+      84,
+      0.78,
+      0
+    ],
+    [
+      3,
+      85,
+      0.56,
+      0
+    ],
+    [
+      2,
+      86,
+      0.78,
+      0
+    ],
+    [
+      8,
+      87,
+      0.72,
+      0
+    ],
+    [
+      8,
+      88,
+      0.78,
+      0
+    ],
+    [
+      1,
+      89,
+      0.4,
+      0
+    ],
+    [
+      1,
+      90,
+      0.62,
+      0
+    ],
+    [
+      1,
+      91,
+      0.72,
+      0
+    ],
+    [
+      2,
+      92,
+      0.7,
+      0
+    ],
+    [
+      1,
+      93,
+      0.78,
+      0
+    ],
+    [
+      12,
+      94,
+      0.78,
+      0
+    ],
+    [
+      2,
+      95,
+      0.74,
+      0
+    ],
+    [
+      2,
+      96,
+      0.74,
+      0
+    ],
+    [
+      1,
+      97,
+      0.74,
+      0
+    ],
+    [
+      2,
+      98,
+      0.6,
+      0
+    ],
+    [
+      1,
+      99,
+      0.48,
+      0
+    ],
+    [
+      1,
+      100,
+      0.62,
+      0
+    ],
+    [
+      15,
+      101,
+      0.78,
+      0
+    ],
+    [
+      1,
+      102,
+      0.6,
+      0
+    ],
+    [
+      2,
+      103,
+      0.42,
+      0
+    ],
+    [
+      1,
+      104,
+      0.42,
+      0
+    ],
+    [
+      1,
+      105,
+      0.4,
+      0
+    ],
+    [
+      1,
+      106,
+      0.46,
+      0
+    ],
+    [
+      16,
+      107,
+      0.54,
+      0
+    ],
+    [
+      2,
+      108,
+      0.78,
+      0
+    ],
+    [
+      1,
+      109,
+      0.52,
+      0
+    ],
+    [
+      2,
+      110,
+      0.68,
+      0
+    ],
+    [
+      4,
+      111,
+      0.48,
+      0
+    ],
+    [
+      7,
+      112,
+      0.78,
+      0
+    ],
+    [
+      2,
+      113,
+      0.64,
+      0
+    ],
+    [
+      17,
+      114,
+      0.4,
+      0
+    ],
+    [
+      5,
+      115,
+      0.46,
+      0
+    ],
+    [
+      1,
+      116,
+      0.4,
+      0
+    ],
+    [
+      1,
+      117,
+      0.56,
+      0
+    ],
+    [
+      5,
+      118,
+      0.48,
+      0
+    ],
+    [
+      5,
+      119,
+      0.5,
+      0
+    ],
+    [
+      1,
+      120,
+      0.4,
+      0
+    ],
+    [
+      1,
+      121,
+      0.4,
+      0
+    ],
+    [
+      2,
+      122,
+      0.54,
+      0
+    ],
+    [
+      1,
+      123,
+      0.46,
+      0
+    ],
+    [
+      1,
+      124,
+      0.74,
+      0
+    ],
+    [
+      5,
+      125,
+      0.5,
+      0
+    ],
+    [
+      1,
+      126,
+      0.36,
+      0
+    ],
+    [
+      1,
+      127,
+      0.36,
+      0
+    ],
+    [
+      2,
+      128,
+      0.62,
+      0
+    ],
+    [
+      5,
+      129,
+      0.5,
+      0
+    ],
+    [
+      5,
+      130,
+      0.46,
+      0
+    ],
+    [
+      1,
+      131,
+      0.56,
+      0
+    ],
+    [
+      12,
+      132,
+      0.68,
+      0
+    ],
+    [
+      5,
+      133,
+      0.48,
+      0
+    ],
+    [
+      2,
+      134,
+      0.58,
+      0
+    ],
+    [
+      2,
+      135,
+      0.44,
+      0
+    ],
+    [
+      8,
+      136,
+      0.4,
+      0
+    ],
+    [
+      1,
+      137,
+      0.4,
+      0
+    ],
+    [
+      5,
+      138,
+      0.44,
+      0
+    ],
+    [
+      5,
+      139,
+      0.48,
+      0
+    ],
+    [
+      4,
+      140,
+      0.36,
+      0
+    ],
+    [
+      5,
+      141,
+      0.42,
+      0
+    ],
+    [
+      1,
+      142,
+      0.36,
+      0
+    ],
+    [
+      9,
+      143,
+      0.52,
+      0
+    ],
+    [
+      18,
+      144,
+      0.54,
+      0
+    ],
+    [
+      4,
+      145,
+      0.38,
+      0
+    ],
+    [
+      13,
+      146,
+      0.46,
+      0
+    ],
+    [
+      13,
+      147,
+      0.5,
+      0
+    ],
+    [
+      1,
+      148,
+      0.36,
+      0
+    ],
+    [
+      9,
+      149,
+      0.48,
+      0
+    ],
+    [
+      9,
+      150,
+      0.44,
+      0
+    ],
+    [
+      10,
+      151,
+      0.44,
+      0
+    ],
+    [
+      5,
+      152,
+      0.44,
+      0
+    ],
+    [
+      5,
+      153,
+      0.44,
+      0
+    ],
+    [
+      9,
+      154,
+      0.5,
+      0
+    ],
+    [
+      10,
+      155,
+      0.78,
+      0
+    ],
+    [
+      19,
+      156,
+      0.44,
+      0
+    ],
+    [
+      2,
+      157,
+      0.46,
+      0
+    ],
+    [
+      8,
+      158,
+      0.46,
+      0
+    ],
+    [
+      9,
+      159,
+      0.46,
+      0
+    ],
+    [
+      1,
+      160,
+      0.36,
+      0
+    ],
+    [
+      7,
+      161,
+      0.36,
+      0
+    ],
+    [
+      7,
+      162,
+      0.38,
+      0
+    ],
+    [
+      7,
+      163,
+      0.74,
+      0
+    ],
+    [
+      10,
+      164,
+      0.74,
+      0
+    ],
+    [
+      3,
+      165,
+      0.38,
+      0
+    ],
+    [
+      20,
+      166,
+      0.36,
+      0
+    ],
+    [
+      2,
+      167,
+      0.38,
+      0
+    ],
+    [
+      2,
+      168,
+      0.38,
+      0
+    ],
+    [
+      6,
+      169,
+      0.38,
+      0
+    ],
+    [
+      7,
+      170,
+      0.52,
+      0
+    ],
+    [
+      2,
+      171,
+      0.36,
+      0
+    ],
+    [
+      2,
+      172,
+      0.36,
+      0
+    ],
+    [
+      2,
+      173,
+      0.36,
+      0
+    ],
+    [
+      2,
+      174,
+      0.36,
+      0
+    ],
+    [
+      14,
+      175,
+      0.36,
+      0
+    ],
+    [
+      14,
+      176,
+      0.36,
+      0
+    ],
+    [
+      14,
+      177,
+      0.36,
+      0
+    ],
+    [
+      13,
+      178,
+      0.36,
+      0
+    ],
+    [
+      7,
+      179,
+      0.36,
+      0
+    ],
+    [
+      5,
+      180,
+      0.36,
+      0
+    ],
+    [
+      7,
+      181,
+      0.36,
+      0
+    ],
+    [
+      21,
+      182,
+      0.28,
+      0
+    ],
+    [
+      22,
+      183,
+      0.28,
+      0
+    ],
+    [
+      23,
+      184,
+      0.28,
+      0
+    ],
+    [
+      24,
+      185,
+      0.28,
+      0
+    ],
+    [
+      25,
+      186,
+      0.28,
+      0
+    ],
+    [
+      26,
+      187,
+      0.28,
+      0
+    ],
+    [
+      27,
+      188,
+      0.28,
+      0
+    ],
+    [
+      28,
+      189,
+      0.28,
+      0
+    ],
+    [
+      29,
+      190,
+      0.28,
+      0
+    ],
+    [
+      30,
+      191,
+      0.28,
+      0
+    ],
+    [
+      31,
+      192,
+      0.28,
+      0
+    ],
+    [
+      32,
+      193,
+      0.28,
+      0
+    ],
+    [
+      33,
+      194,
+      0.28,
+      0
+    ],
+    [
+      34,
+      195,
+      0.28,
+      0
+    ],
+    [
+      35,
+      196,
+      0.28,
+      0
+    ],
+    [
+      36,
+      197,
+      0.28,
+      0
+    ],
+    [
+      37,
+      198,
+      0.28,
+      0
+    ],
+    [
+      38,
+      199,
+      0.28,
+      0
+    ],
+    [
+      39,
+      200,
+      0.28,
+      0
+    ],
+    [
+      40,
+      201,
+      0.28,
+      0
+    ],
+    [
+      41,
+      202,
+      0.28,
+      0
+    ],
+    [
+      42,
+      203,
+      0.28,
+      0
+    ],
+    [
+      43,
+      204,
+      0.28,
+      0
+    ],
+    [
+      44,
+      205,
+      0.28,
+      0
+    ],
+    [
+      45,
+      206,
+      0.28,
+      0
+    ],
+    [
+      46,
+      207,
+      0.28,
+      0
+    ],
+    [
+      47,
+      208,
+      0.28,
+      0
+    ],
+    [
+      48,
+      209,
+      0.28,
+      0
+    ],
+    [
+      49,
+      210,
+      0.28,
+      0
+    ],
+    [
+      50,
+      211,
+      0.28,
+      0
+    ],
+    [
+      51,
+      212,
+      0.28,
+      0
+    ],
+    [
+      52,
+      213,
+      0.28,
+      0
+    ],
+    [
+      53,
+      214,
+      0.28,
+      0
+    ],
+    [
+      54,
+      215,
+      0.28,
+      0
+    ],
+    [
+      55,
+      216,
+      0.28,
+      0
+    ],
+    [
+      56,
+      217,
+      0.28,
+      0
+    ],
+    [
+      57,
+      218,
+      0.28,
+      0
+    ],
+    [
+      58,
+      219,
+      0.28,
+      0
+    ],
+    [
+      59,
+      220,
+      0.28,
+      0
+    ],
+    [
+      60,
+      221,
+      0.28,
+      0
+    ],
+    [
+      61,
+      222,
+      0.28,
+      0
+    ],
+    [
+      62,
+      223,
+      0.28,
+      0
+    ],
+    [
+      63,
+      224,
+      0.28,
+      0
+    ],
+    [
+      64,
+      225,
+      0.28,
+      0
+    ],
+    [
+      65,
+      226,
+      0.28,
+      0
+    ],
+    [
+      66,
+      227,
+      0.28,
+      0
+    ],
+    [
+      67,
+      228,
+      0.28,
+      0
+    ],
+    [
+      68,
+      229,
+      0.28,
+      0
+    ],
+    [
+      69,
+      230,
+      0.28,
+      0
+    ],
+    [
+      70,
+      231,
+      0.28,
+      0
+    ],
+    [
+      71,
+      232,
+      0.28,
+      0
+    ],
+    [
+      72,
+      233,
+      0.28,
+      0
+    ],
+    [
+      73,
+      234,
+      0.28,
+      0
+    ],
+    [
+      74,
+      235,
+      0.28,
+      0
+    ],
+    [
+      75,
+      236,
+      0.28,
+      0
+    ],
+    [
+      76,
+      237,
+      0.28,
+      0
+    ],
+    [
+      77,
+      238,
+      0.28,
+      0
+    ],
+    [
+      78,
+      239,
+      0.28,
+      0
+    ],
+    [
+      79,
+      240,
+      0.28,
+      0
+    ],
+    [
+      80,
+      241,
+      0.28,
+      0
+    ],
+    [
+      81,
+      242,
+      0.28,
+      0
+    ],
+    [
+      82,
+      243,
+      0.28,
+      0
+    ],
+    [
+      83,
+      244,
+      0.28,
+      0
+    ],
+    [
+      84,
+      245,
+      0.28,
+      0
+    ],
+    [
+      85,
+      246,
+      0.28,
+      0
+    ],
+    [
+      86,
+      247,
+      0.28,
+      0
+    ],
+    [
+      87,
+      248,
+      0.28,
+      0
+    ],
+    [
+      88,
+      249,
+      0.28,
+      0
+    ],
+    [
+      89,
+      250,
+      0.28,
+      0
+    ],
+    [
+      90,
+      251,
+      0.28,
+      0
+    ],
+    [
+      91,
+      252,
+      0.28,
+      0
+    ],
+    [
+      92,
+      253,
+      0.28,
+      0
+    ],
+    [
+      93,
+      254,
+      0.28,
+      0
+    ],
+    [
+      94,
+      255,
+      0.28,
+      0
+    ],
+    [
+      95,
+      256,
+      0.28,
+      0
+    ],
+    [
+      96,
+      257,
+      0.28,
+      0
+    ],
+    [
+      97,
+      258,
+      0.28,
+      0
+    ],
+    [
+      98,
+      259,
+      0.28,
+      0
+    ],
+    [
+      99,
+      260,
+      0.28,
+      0
+    ],
+    [
+      100,
+      261,
+      0.28,
+      0
+    ],
+    [
+      101,
+      262,
+      0.28,
+      0
+    ],
+    [
+      102,
+      263,
+      0.28,
+      0
+    ],
+    [
+      103,
+      264,
+      0.28,
+      0
+    ],
+    [
+      104,
+      265,
+      0.28,
+      0
+    ],
+    [
+      105,
+      266,
+      0.28,
+      0
+    ],
+    [
+      106,
+      267,
+      0.28,
+      0
+    ],
+    [
+      107,
+      268,
+      0.28,
+      0
+    ],
+    [
+      108,
+      269,
+      0.28,
+      0
+    ],
+    [
+      109,
+      270,
+      0.28,
+      0
+    ],
+    [
+      110,
+      271,
+      0.28,
+      0
+    ],
+    [
+      111,
+      272,
+      0.28,
+      0
+    ],
+    [
+      112,
+      273,
+      0.28,
+      0
+    ],
+    [
+      113,
+      274,
+      0.28,
+      0
+    ],
+    [
+      114,
+      275,
+      0.28,
+      0
+    ],
+    [
+      115,
+      276,
+      0.28,
+      0
+    ],
+    [
+      116,
+      277,
+      0.28,
+      0
+    ],
+    [
+      117,
+      278,
+      0.28,
+      0
+    ],
+    [
+      118,
+      279,
+      0.28,
+      0
+    ],
+    [
+      3,
+      6,
+      0.938,
+      1
+    ],
+    [
+      7,
+      1,
+      0.784,
+      1
+    ],
+    [
+      12,
+      16,
+      0.613,
+      1
+    ],
+    [
+      4,
+      17,
+      0.613,
+      1
+    ],
+    [
+      1,
+      8,
+      0.497,
+      1
+    ],
+    [
+      10,
+      4,
+      0.464,
+      1
+    ],
+    [
+      5,
+      7,
+      0.422,
+      1
+    ],
+    [
+      10,
+      17,
+      0.362,
+      1
+    ],
+    [
+      20,
+      1,
+      0.362,
+      1
+    ],
+    [
+      9,
+      13,
+      0.362,
+      1
+    ],
+    [
+      10,
+      19,
+      0.362,
+      1
+    ],
+    [
+      9,
+      10,
+      0.362,
+      1
+    ],
+    [
+      23,
+      24,
+      1,
+      1
+    ],
+    [
+      21,
+      22,
+      0.842,
+      1
+    ],
+    [
+      28,
+      21,
+      0.839,
+      1
+    ],
+    [
+      29,
+      21,
+      0.776,
+      1
+    ],
+    [
+      41,
+      44,
+      0.737,
+      1
+    ],
+    [
+      26,
+      43,
+      0.726,
+      1
+    ],
+    [
+      27,
+      31,
+      0.704,
+      1
+    ],
+    [
+      31,
+      25,
+      0.704,
+      1
+    ],
+    [
+      39,
+      21,
+      0.7,
+      1
+    ],
+    [
+      26,
+      55,
+      0.685,
+      1
+    ],
+    [
+      40,
+      58,
+      0.685,
+      1
+    ],
+    [
+      65,
+      21,
+      0.669,
+      1
+    ],
+    [
+      26,
+      52,
+      0.669,
+      1
+    ],
+    [
+      57,
+      25,
+      0.669,
+      1
+    ],
+    [
+      37,
+      35,
+      0.669,
+      1
+    ],
+    [
+      47,
+      32,
+      0.665,
+      1
+    ],
+    [
+      54,
+      22,
+      0.66,
+      1
+    ],
+    [
+      89,
+      22,
+      0.64,
+      1
+    ],
+    [
+      40,
+      68,
+      0.64,
+      1
+    ],
+    [
+      27,
+      66,
+      0.634,
+      1
+    ],
+    [
+      32,
+      46,
+      0.632,
+      1
+    ],
+    [
+      34,
+      30,
+      0.63,
+      1
+    ],
+    [
+      30,
+      38,
+      0.63,
+      1
+    ],
+    [
+      80,
+      42,
+      0.63,
+      1
+    ],
+    [
+      34,
+      62,
+      0.63,
+      1
+    ],
+    [
+      30,
+      49,
+      0.618,
+      1
+    ],
+    [
+      75,
+      64,
+      0.606,
+      1
+    ],
+    [
+      48,
+      33,
+      0.606,
+      1
+    ],
+    [
+      45,
+      35,
+      0.606,
+      1
+    ],
+    [
+      35,
+      36,
+      0.606,
+      1
+    ],
+    [
+      90,
+      39,
+      0.592,
+      1
+    ],
+    [
+      94,
+      107,
+      0.592,
+      1
+    ],
+    [
+      53,
+      35,
+      0.592,
+      1
+    ],
+    [
+      60,
+      35,
+      0.592,
+      1
+    ],
+    [
+      56,
+      25,
+      0.587,
+      1
+    ],
+    [
+      82,
+      21,
+      0.577,
+      1
+    ],
+    [
+      41,
+      77,
+      0.577,
+      1
+    ],
+    [
+      41,
+      83,
+      0.577,
+      1
+    ],
+    [
+      96,
+      36,
+      0.577,
+      1
+    ],
+    [
+      88,
+      87,
+      0.577,
+      1
+    ],
+    [
+      85,
+      27,
+      0.565,
+      1
+    ],
+    [
+      33,
+      100,
+      0.561,
+      1
+    ],
+    [
+      72,
+      21,
+      0.561,
+      1
+    ],
+    [
+      63,
+      92,
+      0.561,
+      1
+    ],
+    [
+      33,
+      71,
+      0.561,
+      1
+    ],
+    [
+      81,
+      69,
+      0.561,
+      1
+    ],
+    [
+      45,
+      61,
+      0.561,
+      1
+    ],
+    [
+      39,
+      74,
+      0.561,
+      1
+    ],
+    [
+      99,
+      42,
+      0.543,
+      1
+    ],
+    [
+      73,
+      26,
+      0.543,
+      1
+    ],
+    [
+      63,
+      86,
+      0.543,
+      1
+    ],
+    [
+      48,
+      59,
+      0.543,
+      1
+    ],
+    [
+      33,
+      97,
+      0.543,
+      1
+    ],
+    [
+      74,
+      127,
+      0.543,
+      1
+    ],
+    [
+      45,
+      103,
+      0.543,
+      1
+    ],
+    [
+      51,
+      86,
+      0.543,
+      1
+    ],
+    [
+      70,
+      28,
+      0.522,
+      1
+    ],
+    [
+      33,
+      109,
+      0.522,
+      1
+    ],
+    [
+      91,
+      22,
+      0.522,
+      1
+    ],
+    [
+      21,
+      67,
+      0.522,
+      1
+    ],
+    [
+      104,
+      22,
+      0.498,
+      1
+    ],
+    [
+      79,
+      73,
+      0.498,
+      1
+    ],
+    [
+      42,
+      106,
+      0.498,
+      1
+    ],
+    [
+      78,
+      64,
+      0.498,
+      1
+    ],
+    [
+      123,
+      33,
+      0.498,
+      1
+    ],
+    [
+      77,
+      111,
+      0.498,
+      1
+    ],
+    [
+      105,
+      22,
+      0.498,
+      1
+    ],
+    [
+      90,
+      126,
+      0.498,
+      1
+    ],
+    [
+      41,
+      114,
+      0.498,
+      1
+    ],
+    [
+      98,
+      64,
+      0.47,
+      1
+    ],
+    [
+      93,
+      59,
+      0.47,
+      1
+    ],
+    [
+      63,
+      110,
+      0.47,
+      1
+    ],
+    [
+      92,
+      113,
+      0.435,
+      1
+    ],
+    [
+      116,
+      22,
+      0.435,
+      1
+    ],
+    [
+      28,
+      102,
+      0.435,
+      1
+    ],
+    [
+      33,
+      131,
+      0.435,
+      1
+    ],
+    [
+      30,
+      122,
+      0.435,
+      1
+    ],
+    [
+      88,
+      136,
+      0.435,
+      1
+    ],
+    [
+      118,
+      130,
+      0.435,
+      1
+    ],
+    [
+      63,
+      135,
+      0.391,
+      1
+    ],
+    [
+      112,
+      21,
+      0.391,
+      1
+    ],
+    [
+      155,
+      83,
+      0.391,
+      1
+    ],
+    [
+      128,
+      49,
+      0.391,
+      1
+    ],
+    [
+      63,
+      134,
+      0.391,
+      1
+    ],
+    [
+      72,
+      120,
+      0.391,
+      1
+    ],
+    [
+      72,
+      148,
+      0.391,
+      1
+    ],
+    [
+      104,
+      142,
+      0.391,
+      1
+    ],
+    [
+      28,
+      117,
+      0.391,
+      1
+    ],
+    [
+      137,
+      22,
+      0.391,
+      1
+    ],
+    [
+      65,
+      121,
+      0.391,
+      1
+    ],
+    [
+      77,
+      145,
+      0.391,
+      1
+    ],
+    [
+      53,
+      95,
+      0.391,
+      1
+    ],
+    [
+      112,
+      160,
+      0.391,
+      1
+    ],
+    [
+      112,
+      161,
+      0.391,
+      1
+    ],
+    [
+      125,
+      115,
+      0.391,
+      1
+    ],
+    [
+      115,
+      119,
+      0.391,
+      1
+    ],
+    [
+      129,
+      119,
+      0.391,
+      1
+    ],
+    [
+      139,
+      119,
+      0.391,
+      1
+    ],
+    [
+      138,
+      118,
+      0.391,
+      1
+    ],
+    [
+      125,
+      141,
+      0.391,
+      1
+    ],
+    [
+      138,
+      152,
+      0.391,
+      1
+    ],
+    [
+      140,
+      44,
+      0.328,
+      1
+    ],
+    [
+      95,
+      50,
+      0.328,
+      1
+    ],
+    [
+      165,
+      27,
+      0.328,
+      1
+    ],
+    [
+      166,
+      21,
+      0.328,
+      1
+    ],
+    [
+      179,
+      180,
+      0.328,
+      1
+    ],
+    [
+      146,
+      147,
+      0.328,
+      1
+    ],
+    [
+      115,
+      153,
+      0.328,
+      1
+    ],
+    [
+      149,
+      150,
+      0.328,
+      1
+    ],
+    [
+      162,
+      130,
+      0.328,
+      1
+    ],
+    [
+      133,
+      141,
+      0.328,
+      1
+    ],
+    [
+      143,
+      146,
+      0.328,
+      1
+    ],
+    [
+      151,
+      156,
+      0.328,
+      1
+    ],
+    [
+      28,
+      22,
+      0.66,
+      1
+    ],
+    [
+      29,
+      22,
+      0.66,
+      1
+    ],
+    [
+      43,
+      22,
+      0.65,
+      1
+    ],
+    [
+      52,
+      21,
+      0.65,
+      1
+    ],
+    [
+      29,
+      26,
+      0.64,
+      1
+    ],
+    [
+      27,
+      32,
+      0.638,
+      1
+    ],
+    [
+      32,
+      25,
+      0.63,
+      1
+    ],
+    [
+      54,
+      21,
+      0.63,
+      1
+    ],
+    [
+      40,
+      49,
+      0.618,
+      1
+    ],
+    [
+      47,
+      27,
+      0.606,
+      1
+    ],
+    [
+      55,
+      21,
+      0.606,
+      1
+    ],
+    [
+      43,
+      21,
+      0.606,
+      1
+    ],
+    [
+      65,
+      22,
+      0.606,
+      1
+    ],
+    [
+      27,
+      46,
+      0.595,
+      1
+    ],
+    [
+      34,
+      36,
+      0.592,
+      1
+    ],
+    [
+      36,
+      38,
+      0.592,
+      1
+    ],
+    [
+      47,
+      25,
+      0.589,
+      1
+    ],
+    [
+      54,
+      26,
+      0.577,
+      1
+    ],
+    [
+      46,
+      25,
+      0.577,
+      1
+    ],
+    [
+      52,
+      22,
+      0.577,
+      1
+    ],
+    [
+      46,
+      31,
+      0.571,
+      1
+    ],
+    [
+      34,
+      45,
+      0.561,
+      1
+    ],
+    [
+      30,
+      68,
+      0.561,
+      1
+    ],
+    [
+      56,
+      27,
+      0.547,
+      1
+    ],
+    [
+      26,
+      82,
+      0.543,
+      1
+    ],
+    [
+      48,
+      23,
+      0.543,
+      1
+    ],
+    [
+      48,
+      71,
+      0.543,
+      1
+    ],
+    [
+      39,
+      22,
+      0.543,
+      1
+    ],
+    [
+      36,
+      61,
+      0.543,
+      1
+    ],
+    [
+      31,
+      57,
+      0.539,
+      1
+    ],
+    [
+      82,
+      22,
+      0.522,
+      1
+    ],
+    [
+      70,
+      39,
+      0.522,
+      1
+    ],
+    [
+      34,
+      60,
+      0.522,
+      1
+    ],
+    [
+      49,
+      58,
+      0.522,
+      1
+    ],
+    [
+      59,
+      71,
+      0.522,
+      1
+    ],
+    [
+      85,
+      25,
+      0.522,
+      1
+    ],
+    [
+      55,
+      22,
+      0.522,
+      1
+    ],
+    [
+      42,
+      69,
+      0.522,
+      1
+    ],
+    [
+      85,
+      56,
+      0.513,
+      1
+    ],
+    [
+      99,
+      22,
+      0.498,
+      1
+    ],
+    [
+      78,
+      51,
+      0.498,
+      1
+    ],
+    [
+      51,
+      63,
+      0.498,
+      1
+    ],
+    [
+      51,
+      49,
+      0.498,
+      1
+    ],
+    [
+      33,
+      59,
+      0.498,
+      1
+    ],
+    [
+      106,
+      69,
+      0.498,
+      1
+    ],
+    [
+      27,
+      25,
+      0.498,
+      1
+    ],
+    [
+      79,
+      22,
+      0.498,
+      1
+    ],
+    [
+      37,
+      62,
+      0.498,
+      1
+    ],
+    [
+      30,
+      75,
+      0.498,
+      1
+    ],
+    [
+      62,
+      38,
+      0.498,
+      1
+    ],
+    [
+      74,
+      22,
+      0.498,
+      1
+    ],
+    [
+      42,
+      67,
+      0.498,
+      1
+    ],
+    [
+      80,
+      67,
+      0.498,
+      1
+    ],
+    [
+      77,
+      44,
+      0.498,
+      1
+    ],
+    [
+      83,
+      44,
+      0.498,
+      1
+    ],
+    [
+      37,
+      34,
+      0.498,
+      1
+    ],
+    [
+      53,
+      36,
+      0.498,
+      1
+    ],
+    [
+      30,
+      58,
+      0.498,
+      1
+    ],
+    [
+      66,
+      25,
+      0.482,
+      1
+    ],
+    [
+      73,
+      22,
+      0.47,
+      1
+    ],
+    [
+      70,
+      73,
+      0.47,
+      1
+    ],
+    [
+      37,
+      60,
+      0.47,
+      1
+    ],
+    [
+      53,
+      62,
+      0.47,
+      1
+    ],
+    [
+      64,
+      38,
+      0.47,
+      1
+    ],
+    [
+      98,
+      38,
+      0.47,
+      1
+    ],
+    [
+      33,
+      23,
+      0.47,
+      1
+    ],
+    [
+      23,
+      71,
+      0.47,
+      1
+    ],
+    [
+      33,
+      69,
+      0.47,
+      1
+    ],
+    [
+      111,
+      44,
+      0.47,
+      1
+    ],
+    [
+      72,
+      22,
+      0.47,
+      1
+    ],
+    [
+      28,
+      91,
+      0.47,
+      1
+    ],
+    [
+      79,
+      126,
+      0.47,
+      1
+    ],
+    [
+      91,
+      67,
+      0.47,
+      1
+    ],
+    [
+      103,
+      60,
+      0.47,
+      1
+    ],
+    [
+      34,
+      38,
+      0.47,
+      1
+    ],
+    [
+      66,
+      57,
+      0.464,
+      1
+    ],
+    [
+      56,
+      57,
+      0.464,
+      1
+    ],
+    [
+      56,
+      46,
+      0.464,
+      1
+    ],
+    [
+      72,
+      39,
+      0.435,
+      1
+    ],
+    [
+      72,
+      28,
+      0.435,
+      1
+    ],
+    [
+      72,
+      105,
+      0.435,
+      1
+    ],
+    [
+      104,
+      79,
+      0.435,
+      1
+    ],
+    [
+      70,
+      79,
+      0.435,
+      1
+    ],
+    [
+      28,
+      89,
+      0.435,
+      1
+    ],
+    [
+      79,
+      28,
+      0.435,
+      1
+    ],
+    [
+      104,
+      39,
+      0.435,
+      1
+    ],
+    [
+      89,
+      21,
+      0.435,
+      1
+    ],
+    [
+      105,
+      29,
+      0.435,
+      1
+    ],
+    [
+      102,
+      21,
+      0.435,
+      1
+    ],
+    [
+      79,
+      29,
+      0.435,
+      1
+    ],
+    [
+      70,
+      29,
+      0.435,
+      1
+    ],
+    [
+      29,
+      43,
+      0.435,
+      1
+    ],
+    [
+      29,
+      52,
+      0.435,
+      1
+    ],
+    [
+      29,
+      55,
+      0.435,
+      1
+    ],
+    [
+      29,
+      73,
+      0.435,
+      1
+    ],
+    [
+      29,
+      54,
+      0.435,
+      1
+    ],
+    [
+      29,
+      82,
+      0.435,
+      1
+    ],
+    [
+      73,
+      21,
+      0.435,
+      1
+    ],
+    [
+      53,
+      37,
+      0.435,
+      1
+    ],
+    [
+      37,
+      45,
+      0.435,
+      1
+    ],
+    [
+      34,
+      51,
+      0.435,
+      1
+    ],
+    [
+      98,
+      75,
+      0.435,
+      1
+    ],
+    [
+      33,
+      93,
+      0.435,
+      1
+    ],
+    [
+      93,
+      71,
+      0.435,
+      1
+    ],
+    [
+      77,
+      83,
+      0.435,
+      1
+    ],
+    [
+      27,
+      57,
+      0.435,
+      1
+    ],
+    [
+      47,
+      57,
+      0.435,
+      1
+    ],
+    [
+      70,
+      22,
+      0.435,
+      1
+    ],
+    [
+      102,
+      22,
+      0.435,
+      1
+    ],
+    [
+      37,
+      30,
+      0.435,
+      1
+    ],
+    [
+      45,
+      36,
+      0.435,
+      1
+    ],
+    [
+      37,
+      36,
+      0.435,
+      1
+    ],
+    [
+      28,
+      42,
+      0.435,
+      1
+    ],
+    [
+      21,
+      116,
+      0.435,
+      1
+    ],
+    [
+      67,
+      22,
+      0.435,
+      1
+    ],
+    [
+      67,
+      81,
+      0.435,
+      1
+    ],
+    [
+      83,
+      114,
+      0.435,
+      1
+    ],
+    [
+      37,
+      103,
+      0.435,
+      1
+    ],
+    [
+      87,
+      136,
+      0.435,
+      1
+    ],
+    [
+      56,
+      31,
+      0.427,
+      1
+    ],
+    [
+      34,
+      63,
+      0.391,
+      1
+    ],
+    [
+      78,
+      30,
+      0.391,
+      1
+    ],
+    [
+      78,
+      75,
+      0.391,
+      1
+    ],
+    [
+      75,
+      49,
+      0.391,
+      1
+    ],
+    [
+      75,
+      38,
+      0.391,
+      1
+    ],
+    [
+      68,
+      38,
+      0.391,
+      1
+    ],
+    [
+      63,
+      38,
+      0.391,
+      1
+    ],
+    [
+      51,
+      38,
+      0.391,
+      1
+    ],
+    [
+      42,
+      22,
+      0.391,
+      1
+    ],
+    [
+      62,
+      61,
+      0.391,
+      1
+    ],
+    [
+      72,
+      65,
+      0.391,
+      1
+    ],
+    [
+      90,
+      22,
+      0.391,
+      1
+    ],
+    [
+      28,
+      74,
+      0.391,
+      1
+    ],
+    [
+      28,
+      65,
+      0.391,
+      1
+    ],
+    [
+      89,
+      74,
+      0.391,
+      1
+    ],
+    [
+      120,
+      29,
+      0.391,
+      1
+    ],
+    [
+      120,
+      22,
+      0.391,
+      1
+    ],
+    [
+      99,
+      73,
+      0.391,
+      1
+    ],
+    [
+      73,
+      42,
+      0.391,
+      1
+    ],
+    [
+      21,
+      74,
+      0.391,
+      1
+    ],
+    [
+      72,
+      116,
+      0.391,
+      1
+    ],
+    [
+      70,
+      142,
+      0.391,
+      1
+    ],
+    [
+      117,
+      22,
+      0.391,
+      1
+    ],
+    [
+      39,
+      137,
+      0.391,
+      1
+    ],
+    [
+      127,
+      22,
+      0.391,
+      1
+    ],
+    [
+      105,
+      121,
+      0.391,
+      1
+    ],
+    [
+      121,
+      22,
+      0.391,
+      1
+    ],
+    [
+      67,
+      33,
+      0.391,
+      1
+    ],
+    [
+      67,
+      106,
+      0.391,
+      1
+    ],
+    [
+      123,
+      48,
+      0.391,
+      1
+    ],
+    [
+      109,
+      59,
+      0.391,
+      1
+    ],
+    [
+      97,
+      59,
+      0.391,
+      1
+    ],
+    [
+      23,
+      59,
+      0.391,
+      1
+    ],
+    [
+      100,
+      59,
+      0.391,
+      1
+    ],
+    [
+      22,
+      69,
+      0.391,
+      1
+    ],
+    [
+      145,
+      83,
+      0.391,
+      1
+    ],
+    [
+      112,
+      120,
+      0.391,
+      1
+    ],
+    [
+      112,
+      148,
+      0.391,
+      1
+    ],
+    [
+      37,
+      95,
+      0.391,
+      1
+    ],
+    [
+      45,
+      95,
+      0.391,
+      1
+    ],
+    [
+      95,
+      60,
+      0.391,
+      1
+    ],
+    [
+      60,
+      36,
+      0.391,
+      1
+    ],
+    [
+      51,
+      30,
+      0.391,
+      1
+    ],
+    [
+      51,
+      92,
+      0.391,
+      1
+    ],
+    [
+      68,
+      122,
+      0.391,
+      1
+    ],
+    [
+      112,
+      116,
+      0.391,
+      1
+    ],
+    [
+      112,
+      117,
+      0.391,
+      1
+    ],
+    [
+      112,
+      121,
+      0.391,
+      1
+    ],
+    [
+      135,
+      113,
+      0.391,
+      1
+    ],
+    [
+      28,
+      87,
+      0.391,
+      1
+    ],
+    [
+      39,
+      87,
+      0.391,
+      1
+    ],
+    [
+      155,
+      114,
+      0.328,
+      1
+    ],
+    [
+      34,
+      64,
+      0.328,
+      1
+    ],
+    [
+      34,
+      68,
+      0.328,
+      1
+    ],
+    [
+      135,
+      110,
+      0.328,
+      1
+    ],
+    [
+      51,
+      98,
+      0.328,
+      1
+    ],
+    [
+      68,
+      58,
+      0.328,
+      1
+    ],
+    [
+      41,
+      140,
+      0.328,
+      1
+    ],
+    [
+      140,
+      83,
+      0.328,
+      1
+    ],
+    [
+      140,
+      111,
+      0.328,
+      1
+    ],
+    [
+      77,
+      140,
+      0.328,
+      1
+    ],
+    [
+      120,
+      42,
+      0.328,
+      1
+    ],
+    [
+      42,
+      121,
+      0.328,
+      1
+    ],
+    [
+      67,
+      69,
+      0.328,
+      1
+    ],
+    [
+      77,
+      114,
+      0.328,
+      1
+    ],
+    [
+      112,
+      72,
+      0.328,
+      1
+    ],
+    [
+      112,
+      104,
+      0.328,
+      1
+    ],
+    [
+      112,
+      70,
+      0.328,
+      1
+    ],
+    [
+      112,
+      28,
+      0.328,
+      1
+    ],
+    [
+      112,
+      65,
+      0.328,
+      1
+    ],
+    [
+      112,
+      39,
+      0.328,
+      1
+    ],
+    [
+      112,
+      89,
+      0.328,
+      1
+    ],
+    [
+      112,
+      105,
+      0.328,
+      1
+    ],
+    [
+      112,
+      102,
+      0.328,
+      1
+    ],
+    [
+      112,
+      99,
+      0.328,
+      1
+    ]
+  ]
+}

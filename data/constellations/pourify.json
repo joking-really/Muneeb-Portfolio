@@ -1,0 +1,1397 @@
+{
+  "slug": "pourify",
+  "name": "Pourify E-Commerce & Ops",
+  "galaxy": "systems",
+  "domain": "Web & Logistics",
+  "status": "Live",
+  "graphSource": "Pourify.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 40,
+    "links": 34,
+    "communities": 18,
+    "files": 14
+  },
+  "counts": {
+    "dirs": 3,
+    "files": 14,
+    "symbols": 40,
+    "hierarchyEdges": 57,
+    "dependencyEdges": 34
+  },
+  "stars": [
+    {
+      "id": "pourify-repo",
+      "kind": "repo",
+      "label": "Pourify E-Commerce & Ops",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "index.php",
+      "nodeCount": 40,
+      "dirCount": 3,
+      "fileCount": 14,
+      "linkCount": 34
+    },
+    {
+      "id": "pourify-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.934,
+      "orbitAngle": 5.428,
+      "orbitTilt": 0.671,
+      "orbitSpeed": 0.049,
+      "x": 3.237,
+      "y": -2.917,
+      "z": -2.314,
+      "weight": 0.84,
+      "file": "orders.php",
+      "fileCount": 10,
+      "nodeCount": 28
+    },
+    {
+      "id": "pourify-dir-1",
+      "kind": "dir",
+      "label": "includes",
+      "dir": "includes",
+      "parentIdx": 0,
+      "orbitRadius": 5.538,
+      "orbitAngle": 1.545,
+      "orbitTilt": -0.794,
+      "orbitSpeed": -0.065,
+      "x": 0.144,
+      "y": 3.88,
+      "z": -3.949,
+      "weight": 0.725,
+      "file": "includes/auth.php",
+      "fileCount": 3,
+      "nodeCount": 9
+    },
+    {
+      "id": "pourify-dir-2",
+      "kind": "dir",
+      "label": "config",
+      "dir": "config",
+      "parentIdx": 0,
+      "orbitRadius": 6.462,
+      "orbitAngle": 3.945,
+      "orbitTilt": 0.592,
+      "orbitSpeed": 0.036,
+      "x": -4.488,
+      "y": -3.858,
+      "z": -2.595,
+      "weight": 0.624,
+      "file": "config/database.php",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "pourify-file-0",
+      "kind": "file",
+      "label": "Orders",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "orders.php",
+      "symbols": [
+        "handleCreateOrder()",
+        "handleEditOrder()"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": 0.137,
+      "x": 3.681,
+      "y": -1.348,
+      "z": -2.534,
+      "weight": 0.52,
+      "nodeCount": 13
+    },
+    {
+      "id": "pourify-file-1",
+      "kind": "file",
+      "label": "Customers",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "customers.php",
+      "symbols": [
+        "showCustomerForm()",
+        "handleCreateCustomer()"
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": -0.111,
+      "x": 2.916,
+      "y": -1.491,
+      "z": -1.649,
+      "weight": 0.448,
+      "nodeCount": 7
+    },
+    {
+      "id": "pourify-file-2",
+      "kind": "file",
+      "label": "Includes / Auth",
+      "dir": "includes",
+      "parentIdx": 2,
+      "file": "includes/auth.php",
+      "symbols": [
+        "isLoggedIn()",
+        "redirectIfNotLoggedIn()"
+      ],
+      "orbitRadius": 1.68,
+      "orbitSpeed": 0.128,
+      "x": 0.158,
+      "y": 5.541,
+      "z": -4.201,
+      "weight": 0.448,
+      "nodeCount": 7
+    },
+    {
+      "id": "pourify-file-3",
+      "kind": "file",
+      "label": "Config / Database",
+      "dir": "config",
+      "parentIdx": 3,
+      "file": "config/database.php",
+      "symbols": [
+        "Database.getConnection()"
+      ],
+      "orbitRadius": 1.6,
+      "orbitSpeed": -0.111,
+      "x": -2.891,
+      "y": -3.953,
+      "z": -2.639,
+      "weight": 0.359,
+      "nodeCount": 3
+    },
+    {
+      "id": "pourify-file-4",
+      "kind": "file",
+      "label": "Dashboard",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "dashboard.php",
+      "symbols": [],
+      "orbitRadius": 1.664,
+      "orbitSpeed": 0.142,
+      "x": 3.749,
+      "y": -2.205,
+      "z": -3.728,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-5",
+      "kind": "file",
+      "label": "Generate Hash",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "generate_hash.php",
+      "symbols": [],
+      "orbitRadius": 1.656,
+      "orbitSpeed": -0.134,
+      "x": 4.474,
+      "y": -2.637,
+      "z": -1.249,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-6",
+      "kind": "file",
+      "label": "Includes / Footer",
+      "dir": "includes",
+      "parentIdx": 2,
+      "file": "includes/footer.php",
+      "symbols": [],
+      "orbitRadius": 1.618,
+      "orbitSpeed": 0.105,
+      "x": -1.167,
+      "y": 4.531,
+      "z": -3.259,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-7",
+      "kind": "file",
+      "label": "Includes / Header",
+      "dir": "includes",
+      "parentIdx": 2,
+      "file": "includes/header.php",
+      "symbols": [],
+      "orbitRadius": 1.61,
+      "orbitSpeed": -0.096,
+      "x": 0.171,
+      "y": 2.355,
+      "z": -4.463,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-8",
+      "kind": "file",
+      "label": "Index",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "index.php",
+      "symbols": [],
+      "orbitRadius": 1.648,
+      "orbitSpeed": 0.086,
+      "x": 1.762,
+      "y": -3.082,
+      "z": -3.032,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-9",
+      "kind": "file",
+      "label": "Invoices",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "invoices.php",
+      "symbols": [],
+      "orbitRadius": 1.684,
+      "orbitSpeed": -0.107,
+      "x": 4.73,
+      "y": -3.359,
+      "z": -2.955,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-10",
+      "kind": "file",
+      "label": "Login",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "login.php",
+      "symbols": [],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.09,
+      "x": 3.465,
+      "y": -3.967,
+      "z": -1.061,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-11",
+      "kind": "file",
+      "label": "Logout",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "logout.php",
+      "symbols": [],
+      "orbitRadius": 1.657,
+      "orbitSpeed": -0.114,
+      "x": 3.056,
+      "y": -4.143,
+      "z": -3.414,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-12",
+      "kind": "file",
+      "label": "Reports",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "reports.php",
+      "symbols": [],
+      "orbitRadius": 1.674,
+      "orbitSpeed": 0.076,
+      "x": 4.324,
+      "y": -4.19,
+      "z": -2.347,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-file-13",
+      "kind": "file",
+      "label": "Setup",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "setup.php",
+      "symbols": [],
+      "orbitRadius": 1.714,
+      "orbitSpeed": -0.105,
+      "x": 3.515,
+      "y": -4.604,
+      "z": -2.445,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-0",
+      "kind": "symbol",
+      "label": "orders.php",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.681,
+      "y": -0.825,
+      "z": -2.534,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-1",
+      "kind": "symbol",
+      "label": "customers.php",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 2.451,
+      "y": -0.927,
+      "z": -1.33,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-2",
+      "kind": "symbol",
+      "label": "auth.php",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": 0.221,
+      "y": 5.794,
+      "z": -4.736,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-3",
+      "kind": "symbol",
+      "label": "Database",
+      "dir": "config",
+      "parentIdx": 7,
+      "file": "config/database.php",
+      "x": -2.313,
+      "y": -3.953,
+      "z": -2.074,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-4",
+      "kind": "symbol",
+      "label": "dashboard.php",
+      "dir": "(root)",
+      "parentIdx": 8,
+      "file": "dashboard.php",
+      "x": 3.26,
+      "y": -2.381,
+      "z": -3.793,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-5",
+      "kind": "symbol",
+      "label": "generate_hash.php",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "generate_hash.php",
+      "x": 4.821,
+      "y": -3.005,
+      "z": -1.414,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-6",
+      "kind": "symbol",
+      "label": "footer.php",
+      "dir": "includes",
+      "parentIdx": 10,
+      "file": "includes/footer.php",
+      "x": -1.167,
+      "y": 3.939,
+      "z": -3.259,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-7",
+      "kind": "symbol",
+      "label": "header.php",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/header.php",
+      "x": 0.171,
+      "y": 2.833,
+      "z": -4.463,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-8",
+      "kind": "symbol",
+      "label": "index.php",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "index.php",
+      "x": 2.202,
+      "y": -2.663,
+      "z": -2.911,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-9",
+      "kind": "symbol",
+      "label": "invoices.php",
+      "dir": "(root)",
+      "parentIdx": 13,
+      "file": "invoices.php",
+      "x": 4.234,
+      "y": -3.169,
+      "z": -2.801,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-10",
+      "kind": "symbol",
+      "label": "login.php",
+      "dir": "(root)",
+      "parentIdx": 14,
+      "file": "login.php",
+      "x": 3.808,
+      "y": -3.967,
+      "z": -1.611,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-11",
+      "kind": "symbol",
+      "label": "logout.php",
+      "dir": "(root)",
+      "parentIdx": 15,
+      "file": "logout.php",
+      "x": 3.257,
+      "y": -4.38,
+      "z": -2.935,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-12",
+      "kind": "symbol",
+      "label": "reports.php",
+      "dir": "(root)",
+      "parentIdx": 16,
+      "file": "reports.php",
+      "x": 3.672,
+      "y": -4.864,
+      "z": -2.63,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-13",
+      "kind": "symbol",
+      "label": "setup.php",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "setup.php",
+      "x": 3.515,
+      "y": -5.165,
+      "z": -2.445,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-14",
+      "kind": "symbol",
+      "label": "handleCreateOrder()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.681,
+      "y": -0.603,
+      "z": -2.534,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-15",
+      "kind": "symbol",
+      "label": "showCustomerForm()",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 2.842,
+      "y": -0.973,
+      "z": -2.08,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-16",
+      "kind": "symbol",
+      "label": "isLoggedIn()",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": 0.934,
+      "y": 5.9,
+      "z": -3.71,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-17",
+      "kind": "symbol",
+      "label": "Database.getConnection()",
+      "dir": "config",
+      "parentIdx": 7,
+      "file": "config/database.php",
+      "x": -3.367,
+      "y": -3.953,
+      "z": -2.624,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-18",
+      "kind": "symbol",
+      "label": "handleEditOrder()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 4.029,
+      "y": -1.522,
+      "z": -2.794,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-19",
+      "kind": "symbol",
+      "label": "handleCreateCustomer()",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 2.88,
+      "y": -2.182,
+      "z": -1.07,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-20",
+      "kind": "symbol",
+      "label": "redirectIfNotLoggedIn()",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": 0.158,
+      "y": 4.592,
+      "z": -4.201,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-21",
+      "kind": "symbol",
+      "label": "database.php",
+      "dir": "config",
+      "parentIdx": 7,
+      "file": "config/database.php",
+      "x": -2.891,
+      "y": -3.309,
+      "z": -2.639,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-22",
+      "kind": "symbol",
+      "label": "handleListOrders()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.035,
+      "y": -0.644,
+      "z": -2.197,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-23",
+      "kind": "symbol",
+      "label": "handleEditCustomer()",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 3.13,
+      "y": -1.146,
+      "z": -2.364,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-24",
+      "kind": "symbol",
+      "label": "hashPassword()",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": 0.612,
+      "y": 5.541,
+      "z": -3.606,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-25",
+      "kind": "symbol",
+      "label": "handleViewOrder()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 2.945,
+      "y": -1.621,
+      "z": -2.71,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-26",
+      "kind": "symbol",
+      "label": "handleListCustomers()",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 3.482,
+      "y": -2.049,
+      "z": -1.845,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-27",
+      "kind": "symbol",
+      "label": "loginUser()",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": 0.158,
+      "y": 4.641,
+      "z": -4.201,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-28",
+      "kind": "symbol",
+      "label": "showOrderEdit()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.681,
+      "y": -0.425,
+      "z": -2.534,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-29",
+      "kind": "symbol",
+      "label": "showCustomerList()",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 3.304,
+      "y": -1.099,
+      "z": -1.496,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-30",
+      "kind": "symbol",
+      "label": "logoutUser()",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": -0.824,
+      "y": 5.9,
+      "z": -4.007,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-31",
+      "kind": "symbol",
+      "label": "showOrderForm()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 4.035,
+      "y": -1.348,
+      "z": -2.947,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-32",
+      "kind": "symbol",
+      "label": "handleDeleteCustomer()",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "customers.php",
+      "x": 3.016,
+      "y": -1.7,
+      "z": -1.213,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-33",
+      "kind": "symbol",
+      "label": "verifyPassword()",
+      "dir": "includes",
+      "parentIdx": 6,
+      "file": "includes/auth.php",
+      "x": -0.489,
+      "y": 4.809,
+      "z": -4.577,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-34",
+      "kind": "symbol",
+      "label": "showOrderList()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.681,
+      "y": -2.202,
+      "z": -2.534,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-35",
+      "kind": "symbol",
+      "label": "showOrderView()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.681,
+      "y": -0.551,
+      "z": -2.534,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-36",
+      "kind": "symbol",
+      "label": "addProduct()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 3.684,
+      "y": -0.837,
+      "z": -2.962,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-37",
+      "kind": "symbol",
+      "label": "handleDeleteOrder()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 4.111,
+      "y": -1.122,
+      "z": -2.179,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-38",
+      "kind": "symbol",
+      "label": "handleDeliverOrder()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 2.868,
+      "y": -1.348,
+      "z": -2.59,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "pourify-sym-39",
+      "kind": "symbol",
+      "label": "removeProduct()",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "orders.php",
+      "x": 4.244,
+      "y": -1.598,
+      "z": -2.855,
+      "weight": 0.167,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.78,
+      0
+    ],
+    [
+      0,
+      2,
+      0.57,
+      0
+    ],
+    [
+      0,
+      3,
+      0.51,
+      0
+    ],
+    [
+      1,
+      4,
+      0.6,
+      0
+    ],
+    [
+      1,
+      5,
+      0.48,
+      0
+    ],
+    [
+      2,
+      6,
+      0.48,
+      0
+    ],
+    [
+      3,
+      7,
+      0.4,
+      0
+    ],
+    [
+      1,
+      8,
+      0.36,
+      0
+    ],
+    [
+      1,
+      9,
+      0.36,
+      0
+    ],
+    [
+      2,
+      10,
+      0.36,
+      0
+    ],
+    [
+      2,
+      11,
+      0.36,
+      0
+    ],
+    [
+      1,
+      12,
+      0.36,
+      0
+    ],
+    [
+      1,
+      13,
+      0.36,
+      0
+    ],
+    [
+      1,
+      14,
+      0.36,
+      0
+    ],
+    [
+      1,
+      15,
+      0.36,
+      0
+    ],
+    [
+      1,
+      16,
+      0.36,
+      0
+    ],
+    [
+      1,
+      17,
+      0.36,
+      0
+    ],
+    [
+      4,
+      18,
+      0.28,
+      0
+    ],
+    [
+      5,
+      19,
+      0.28,
+      0
+    ],
+    [
+      6,
+      20,
+      0.28,
+      0
+    ],
+    [
+      7,
+      21,
+      0.28,
+      0
+    ],
+    [
+      8,
+      22,
+      0.28,
+      0
+    ],
+    [
+      9,
+      23,
+      0.28,
+      0
+    ],
+    [
+      10,
+      24,
+      0.28,
+      0
+    ],
+    [
+      11,
+      25,
+      0.28,
+      0
+    ],
+    [
+      12,
+      26,
+      0.28,
+      0
+    ],
+    [
+      13,
+      27,
+      0.28,
+      0
+    ],
+    [
+      14,
+      28,
+      0.28,
+      0
+    ],
+    [
+      15,
+      29,
+      0.28,
+      0
+    ],
+    [
+      16,
+      30,
+      0.28,
+      0
+    ],
+    [
+      17,
+      31,
+      0.28,
+      0
+    ],
+    [
+      4,
+      32,
+      0.28,
+      0
+    ],
+    [
+      5,
+      33,
+      0.28,
+      0
+    ],
+    [
+      6,
+      34,
+      0.28,
+      0
+    ],
+    [
+      7,
+      35,
+      0.28,
+      0
+    ],
+    [
+      4,
+      36,
+      0.28,
+      0
+    ],
+    [
+      5,
+      37,
+      0.28,
+      0
+    ],
+    [
+      6,
+      38,
+      0.28,
+      0
+    ],
+    [
+      7,
+      39,
+      0.28,
+      0
+    ],
+    [
+      4,
+      40,
+      0.28,
+      0
+    ],
+    [
+      5,
+      41,
+      0.28,
+      0
+    ],
+    [
+      6,
+      42,
+      0.28,
+      0
+    ],
+    [
+      4,
+      43,
+      0.28,
+      0
+    ],
+    [
+      5,
+      44,
+      0.28,
+      0
+    ],
+    [
+      6,
+      45,
+      0.28,
+      0
+    ],
+    [
+      4,
+      46,
+      0.28,
+      0
+    ],
+    [
+      5,
+      47,
+      0.28,
+      0
+    ],
+    [
+      6,
+      48,
+      0.28,
+      0
+    ],
+    [
+      4,
+      49,
+      0.28,
+      0
+    ],
+    [
+      5,
+      50,
+      0.28,
+      0
+    ],
+    [
+      6,
+      51,
+      0.28,
+      0
+    ],
+    [
+      4,
+      52,
+      0.28,
+      0
+    ],
+    [
+      4,
+      53,
+      0.28,
+      0
+    ],
+    [
+      4,
+      54,
+      0.28,
+      0
+    ],
+    [
+      4,
+      55,
+      0.28,
+      0
+    ],
+    [
+      4,
+      56,
+      0.28,
+      0
+    ],
+    [
+      4,
+      57,
+      0.28,
+      0
+    ],
+    [
+      33,
+      37,
+      0.8,
+      1
+    ],
+    [
+      33,
+      41,
+      0.8,
+      1
+    ],
+    [
+      44,
+      47,
+      0.8,
+      1
+    ],
+    [
+      34,
+      38,
+      0.8,
+      1
+    ],
+    [
+      32,
+      49,
+      0.8,
+      1
+    ],
+    [
+      36,
+      46,
+      0.8,
+      1
+    ],
+    [
+      40,
+      52,
+      0.8,
+      1
+    ],
+    [
+      43,
+      53,
+      0.8,
+      1
+    ],
+    [
+      21,
+      39,
+      0.8,
+      1
+    ],
+    [
+      19,
+      50,
+      0.8,
+      1
+    ],
+    [
+      19,
+      47,
+      0.8,
+      1
+    ],
+    [
+      19,
+      33,
+      0.8,
+      1
+    ],
+    [
+      19,
+      44,
+      0.8,
+      1
+    ],
+    [
+      19,
+      37,
+      0.8,
+      1
+    ],
+    [
+      19,
+      41,
+      0.8,
+      1
+    ],
+    [
+      20,
+      45,
+      0.8,
+      1
+    ],
+    [
+      20,
+      48,
+      0.8,
+      1
+    ],
+    [
+      20,
+      51,
+      0.8,
+      1
+    ],
+    [
+      20,
+      42,
+      0.8,
+      1
+    ],
+    [
+      20,
+      34,
+      0.8,
+      1
+    ],
+    [
+      20,
+      38,
+      0.8,
+      1
+    ],
+    [
+      18,
+      40,
+      0.8,
+      1
+    ],
+    [
+      18,
+      43,
+      0.8,
+      1
+    ],
+    [
+      18,
+      36,
+      0.8,
+      1
+    ],
+    [
+      18,
+      55,
+      0.8,
+      1
+    ],
+    [
+      18,
+      56,
+      0.8,
+      1
+    ],
+    [
+      18,
+      49,
+      0.8,
+      1
+    ],
+    [
+      18,
+      54,
+      0.8,
+      1
+    ],
+    [
+      18,
+      32,
+      0.8,
+      1
+    ],
+    [
+      18,
+      57,
+      0.8,
+      1
+    ],
+    [
+      18,
+      52,
+      0.8,
+      1
+    ],
+    [
+      18,
+      53,
+      0.8,
+      1
+    ],
+    [
+      18,
+      46,
+      0.8,
+      1
+    ],
+    [
+      21,
+      35,
+      0.8,
+      1
+    ]
+  ]
+}

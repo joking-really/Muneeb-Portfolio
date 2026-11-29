@@ -1,0 +1,7597 @@
+{
+  "slug": "automation-analyzer",
+  "name": "AI Business Automation Analyzer",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "In Development",
+  "graphSource": "6graph.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 411,
+    "links": 729,
+    "communities": 18,
+    "files": 55
+  },
+  "counts": {
+    "dirs": 5,
+    "files": 55,
+    "symbols": 219,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "automation-analyzer-repo",
+      "kind": "repo",
+      "label": "AI Business Automation Analyzer",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "automation-analyzer/apps/api/src/index.ts",
+      "nodeCount": 411,
+      "dirCount": 5,
+      "fileCount": 55,
+      "linkCount": 729
+    },
+    {
+      "id": "automation-analyzer-dir-0",
+      "kind": "dir",
+      "label": "automation-analyzer/apps/api",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 0,
+      "orbitRadius": 4.51,
+      "orbitAngle": 2.985,
+      "orbitTilt": 0.391,
+      "orbitSpeed": 0.061,
+      "x": -4.455,
+      "y": 0.652,
+      "z": 0.269,
+      "weight": 0.84,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "fileCount": 24,
+      "nodeCount": 203
+    },
+    {
+      "id": "automation-analyzer-dir-1",
+      "kind": "dir",
+      "label": "automation-analyzer/apps/web",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 0,
+      "orbitRadius": 5.746,
+      "orbitAngle": 5.384,
+      "orbitTilt": -0.462,
+      "orbitSpeed": -0.043,
+      "x": 3.577,
+      "y": -4.026,
+      "z": 2.002,
+      "weight": 0.785,
+      "file": "automation-analyzer/apps/web/package.json",
+      "fileCount": 13,
+      "nodeCount": 91
+    },
+    {
+      "id": "automation-analyzer-dir-2",
+      "kind": "dir",
+      "label": "automation-analyzer/apps/remotion",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 0,
+      "orbitRadius": 6.581,
+      "orbitAngle": 1.501,
+      "orbitTilt": 0.694,
+      "orbitSpeed": 0.056,
+      "x": 0.457,
+      "y": 5.048,
+      "z": 4.198,
+      "weight": 0.764,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "fileCount": 11,
+      "nodeCount": 65
+    },
+    {
+      "id": "automation-analyzer-dir-3",
+      "kind": "dir",
+      "label": "automation-analyzer",
+      "dir": "automation-analyzer",
+      "parentIdx": 0,
+      "orbitRadius": 6.941,
+      "orbitAngle": 3.901,
+      "orbitTilt": -0.744,
+      "orbitSpeed": -0.032,
+      "x": -5.033,
+      "y": -3.518,
+      "z": 3.236,
+      "weight": 0.686,
+      "file": "automation-analyzer/package.json",
+      "fileCount": 4,
+      "nodeCount": 21
+    },
+    {
+      "id": "automation-analyzer-dir-4",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 8.178,
+      "orbitAngle": 0.018,
+      "orbitTilt": 0.272,
+      "orbitSpeed": 0.04,
+      "x": 8.177,
+      "y": 0.142,
+      "z": 0.04,
+      "weight": 0.688,
+      "file": "product_brief.md",
+      "fileCount": 3,
+      "nodeCount": 24
+    },
+    {
+      "id": "automation-analyzer-file-0",
+      "kind": "file",
+      "label": "Jobs / Pipeline",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "symbols": [
+        "runPipeline()",
+        "PipelineError"
+      ],
+      "orbitRadius": 1.592,
+      "orbitSpeed": 0.072,
+      "x": -4.792,
+      "y": 2.209,
+      "z": 0.279,
+      "weight": 0.494,
+      "nodeCount": 5
+    },
+    {
+      "id": "automation-analyzer-file-1",
+      "kind": "file",
+      "label": "Routes / Analyze",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "symbols": [
+        "registerTestRoutes()",
+        "ScriptInput"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": -0.149,
+      "x": -5.449,
+      "y": 1.871,
+      "z": 0.668,
+      "weight": 0.484,
+      "nodeCount": 10
+    },
+    {
+      "id": "automation-analyzer-file-2",
+      "kind": "file",
+      "label": "Services / Analyzer",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "symbols": [
+        "services/analyzer.ts",
+        "analyzeBusiness()"
+      ],
+      "orbitRadius": 1.442,
+      "orbitSpeed": 0.083,
+      "x": -5.013,
+      "y": 1.788,
+      "z": -0.423,
+      "weight": 0.473,
+      "nodeCount": 9
+    },
+    {
+      "id": "automation-analyzer-file-3",
+      "kind": "file",
+      "label": "Config / Env",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "symbols": [
+        "loadEnv()",
+        "__dirname"
+      ],
+      "orbitRadius": 1.499,
+      "orbitSpeed": -0.088,
+      "x": -4.339,
+      "y": 1.987,
+      "z": 0.942,
+      "weight": 0.466,
+      "nodeCount": 6
+    },
+    {
+      "id": "automation-analyzer-file-4",
+      "kind": "file",
+      "label": "Jobs / Progress",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "symbols": [
+        "readProgress()",
+        "writeProgress()"
+      ],
+      "orbitRadius": 1.535,
+      "orbitSpeed": 0.066,
+      "x": -5.673,
+      "y": 1.543,
+      "z": -0.011,
+      "weight": 0.463,
+      "nodeCount": 8
+    },
+    {
+      "id": "automation-analyzer-file-5",
+      "kind": "file",
+      "label": "Jobs / Queue",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "symbols": [
+        "enqueueJob()",
+        "startWorker()"
+      ],
+      "orbitRadius": 1.411,
+      "orbitSpeed": -0.115,
+      "x": -4.135,
+      "y": 1.877,
+      "z": -0.356,
+      "weight": 0.457,
+      "nodeCount": 6
+    },
+    {
+      "id": "automation-analyzer-file-6",
+      "kind": "file",
+      "label": "Lib / Logger",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/lib/logger.ts",
+      "symbols": [
+        "loggerOptions"
+      ],
+      "orbitRadius": 1.512,
+      "orbitSpeed": 0.149,
+      "x": -5.241,
+      "y": 1.44,
+      "z": 1.292,
+      "weight": 0.452,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-7",
+      "kind": "file",
+      "label": "Services / Renderer",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "symbols": [
+        "renderExplainerVideo()",
+        "RendererError"
+      ],
+      "orbitRadius": 1.648,
+      "orbitSpeed": -0.135,
+      "x": -5.601,
+      "y": 1.264,
+      "z": -0.746,
+      "weight": 0.46,
+      "nodeCount": 11
+    },
+    {
+      "id": "automation-analyzer-file-8",
+      "kind": "file",
+      "label": "Services / Social",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "symbols": [
+        "services/social.ts",
+        "scrapeSocials()"
+      ],
+      "orbitRadius": 1.421,
+      "orbitSpeed": 0.071,
+      "x": -3.825,
+      "y": 1.413,
+      "z": 1.29,
+      "weight": 0.457,
+      "nodeCount": 9
+    },
+    {
+      "id": "automation-analyzer-file-9",
+      "kind": "file",
+      "label": "Services / Voiceover",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "symbols": [
+        "services/voiceover.ts",
+        "generateVoiceover()"
+      ],
+      "orbitRadius": 1.664,
+      "orbitSpeed": -0.102,
+      "x": -6.015,
+      "y": 1.112,
+      "z": 0.619,
+      "weight": 0.457,
+      "nodeCount": 9
+    },
+    {
+      "id": "automation-analyzer-file-10",
+      "kind": "file",
+      "label": "Services / Crawler",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "symbols": [
+        "crawlWebsite()",
+        "CrawlError"
+      ],
+      "orbitRadius": 1.414,
+      "orbitSpeed": 0.123,
+      "x": -4.52,
+      "y": 1.364,
+      "z": -0.951,
+      "weight": 0.457,
+      "nodeCount": 10
+    },
+    {
+      "id": "automation-analyzer-file-11",
+      "kind": "file",
+      "label": "Compositions / ExplainerVideo",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "symbols": [
+        "ExplainerVideo()",
+        "computeDurations()"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.099,
+      "x": 0.591,
+      "y": 6.652,
+      "z": 4.367,
+      "weight": 0.445,
+      "nodeCount": 6
+    },
+    {
+      "id": "automation-analyzer-file-12",
+      "kind": "file",
+      "label": "Api / Index",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/index.ts",
+      "symbols": [
+        "api/src/index.ts",
+        "shutdown()"
+      ],
+      "orbitRadius": 1.397,
+      "orbitSpeed": 0.108,
+      "x": -4.661,
+      "y": 0.872,
+      "z": 1.633,
+      "weight": 0.438,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-13",
+      "kind": "file",
+      "label": "Schemas / Job",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "symbols": [
+        "JobStage",
+        "JobInput"
+      ],
+      "orbitRadius": 1.628,
+      "orbitSpeed": -0.091,
+      "x": -6.005,
+      "y": 0.766,
+      "z": -0.213,
+      "weight": 0.438,
+      "nodeCount": 9
+    },
+    {
+      "id": "automation-analyzer-file-14",
+      "kind": "file",
+      "label": "Components / JobStatusView",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "symbols": [
+        "JobStatusView()",
+        "StageList()"
+      ],
+      "orbitRadius": 1.6,
+      "orbitSpeed": 0.103,
+      "x": 4.191,
+      "y": -2.556,
+      "z": 2.148,
+      "weight": 0.438,
+      "nodeCount": 10
+    },
+    {
+      "id": "automation-analyzer-file-15",
+      "kind": "file",
+      "label": "Lib / Redis",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/lib/redis.ts",
+      "symbols": [
+        "getRedis()",
+        "closeRedis()"
+      ],
+      "orbitRadius": 1.384,
+      "orbitSpeed": -0.14,
+      "x": -3.082,
+      "y": 0.741,
+      "z": 0.12,
+      "weight": 0.423,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-16",
+      "kind": "file",
+      "label": "Schemas / Scraped",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "symbols": [
+        "ScrapedSite",
+        "SocialLinks"
+      ],
+      "orbitRadius": 1.526,
+      "orbitSpeed": 0.091,
+      "x": -5.658,
+      "y": 0.638,
+      "z": 1.208,
+      "weight": 0.423,
+      "nodeCount": 7
+    },
+    {
+      "id": "automation-analyzer-file-17",
+      "kind": "file",
+      "label": "Product Brief",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "product_brief.md",
+      "symbols": [
+        "Gemini 3.1 Pro Analysis Engine",
+        "Apify Parallel Social Scraper"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": -0.129,
+      "x": 7.264,
+      "y": 1.365,
+      "z": 0.632,
+      "weight": 0.435,
+      "nodeCount": 13
+    },
+    {
+      "id": "automation-analyzer-file-18",
+      "kind": "file",
+      "label": "API KEYS AND ENV",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "API_KEYS_AND_ENV.md",
+      "symbols": [
+        "API Keys & Environment Variables Guide",
+        "API Spending Limits and Cost Guardrails"
+      ],
+      "orbitRadius": 2.133,
+      "orbitSpeed": 0.108,
+      "x": 6.275,
+      "y": 0.001,
+      "z": 0.995,
+      "weight": 0.427,
+      "nodeCount": 10
+    },
+    {
+      "id": "automation-analyzer-file-19",
+      "kind": "file",
+      "label": "Remotion / Root",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/Root.tsx",
+      "symbols": [
+        "RemotionRoot()"
+      ],
+      "orbitRadius": 1.586,
+      "orbitSpeed": -0.134,
+      "x": -0.133,
+      "y": 6.395,
+      "z": 4.79,
+      "weight": 0.408,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-20",
+      "kind": "file",
+      "label": "Schemas / Analysis",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/schemas/analysis.ts",
+      "symbols": [
+        "VideoScript",
+        "AutomationOpportunity"
+      ],
+      "orbitRadius": 1.629,
+      "orbitSpeed": 0.093,
+      "x": -5.437,
+      "y": 0.325,
+      "z": -0.988,
+      "weight": 0.427,
+      "nodeCount": 11
+    },
+    {
+      "id": "automation-analyzer-file-21",
+      "kind": "file",
+      "label": "Services / Supabase",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/services/supabase.ts",
+      "symbols": [
+        "StorageError",
+        "uploadVideo()"
+      ],
+      "orbitRadius": 1.463,
+      "orbitSpeed": -0.109,
+      "x": -3.791,
+      "y": 0.274,
+      "z": 1.516,
+      "weight": 0.413,
+      "nodeCount": 6
+    },
+    {
+      "id": "automation-analyzer-file-22",
+      "kind": "file",
+      "label": "Schemas / Social",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/schemas/social.ts",
+      "symbols": [
+        "schemas/social.ts",
+        "SocialProfile"
+      ],
+      "orbitRadius": 1.595,
+      "orbitSpeed": 0.094,
+      "x": -5.984,
+      "y": 0.258,
+      "z": 0.497,
+      "weight": 0.413,
+      "nodeCount": 7
+    },
+    {
+      "id": "automation-analyzer-file-23",
+      "kind": "file",
+      "label": "Lib / Api",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/lib/api.ts",
+      "symbols": [
+        "createJob()",
+        "getJob()"
+      ],
+      "orbitRadius": 1.59,
+      "orbitSpeed": -0.098,
+      "x": 3.194,
+      "y": -2.664,
+      "z": 2.728,
+      "weight": 0.403,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-24",
+      "kind": "file",
+      "label": "Routes / Jobs",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/routes/jobs.ts",
+      "symbols": [
+        "registerJobRoutes()"
+      ],
+      "orbitRadius": 1.401,
+      "orbitSpeed": 0.095,
+      "x": -4.263,
+      "y": -0.262,
+      "z": -0.776,
+      "weight": 0.397,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-25",
+      "kind": "file",
+      "label": "Schemas / Voiceover",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/schemas/voiceover.ts",
+      "symbols": [
+        "schemas/voiceover.ts",
+        "VoiceoverResult"
+      ],
+      "orbitRadius": 1.595,
+      "orbitSpeed": -0.111,
+      "x": -5.416,
+      "y": -0.187,
+      "z": 1.227,
+      "weight": 0.403,
+      "nodeCount": 5
+    },
+    {
+      "id": "automation-analyzer-file-26",
+      "kind": "file",
+      "label": "Remotion / Schema",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/schema.ts",
+      "symbols": [
+        "ExplainerProps",
+        "SceneInput"
+      ],
+      "orbitRadius": 1.621,
+      "orbitSpeed": 0.096,
+      "x": 0.5,
+      "y": 6.494,
+      "z": 3.466,
+      "weight": 0.403,
+      "nodeCount": 5
+    },
+    {
+      "id": "automation-analyzer-file-27",
+      "kind": "file",
+      "label": "Lib / Types",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/lib/types.ts",
+      "symbols": [
+        "JobProgress",
+        "JobInput"
+      ],
+      "orbitRadius": 1.589,
+      "orbitSpeed": -0.148,
+      "x": 4.082,
+      "y": -2.98,
+      "z": 0.917,
+      "weight": 0.408,
+      "nodeCount": 7
+    },
+    {
+      "id": "automation-analyzer-file-28",
+      "kind": "file",
+      "label": "Components / SubmitForm",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/components/SubmitForm.tsx",
+      "symbols": [
+        "SubmitForm()",
+        "onSubmit()"
+      ],
+      "orbitRadius": 1.605,
+      "orbitSpeed": 0.074,
+      "x": 4.496,
+      "y": -3.484,
+      "z": 3.201,
+      "weight": 0.385,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-29",
+      "kind": "file",
+      "label": "Api / Package",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/package.json",
+      "symbols": [
+        "api/package.json",
+        "fastify"
+      ],
+      "orbitRadius": 1.335,
+      "orbitSpeed": -0.148,
+      "x": -5.53,
+      "y": -0.007,
+      "z": -0.169,
+      "weight": 0.52,
+      "nodeCount": 45
+    },
+    {
+      "id": "automation-analyzer-file-30",
+      "kind": "file",
+      "label": "Scenes / SceneCard",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/scenes/SceneCard.tsx",
+      "symbols": [
+        "SceneCard()"
+      ],
+      "orbitRadius": 1.613,
+      "orbitSpeed": 0.103,
+      "x": 1.389,
+      "y": 6.076,
+      "z": 5.02,
+      "weight": 0.361,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-31",
+      "kind": "file",
+      "label": "Prompts / Analyzer",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/src/prompts/analyzer.ts",
+      "symbols": [
+        "buildAnalyzerUserPrompt()",
+        "prompts/analyzer.ts"
+      ],
+      "orbitRadius": 1.517,
+      "orbitSpeed": -0.076,
+      "x": -3.954,
+      "y": -0.775,
+      "z": 0.393,
+      "weight": 0.351,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-32",
+      "kind": "file",
+      "label": "Remotion / Defaults",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/defaults.ts",
+      "symbols": [
+        "DEFAULT_EXPLAINER_PROPS"
+      ],
+      "orbitRadius": 1.64,
+      "orbitSpeed": 0.137,
+      "x": -0.942,
+      "y": 5.876,
+      "z": 4.409,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-33",
+      "kind": "file",
+      "label": "Scenes / Intro",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/scenes/Intro.tsx",
+      "symbols": [
+        "Intro()"
+      ],
+      "orbitRadius": 1.613,
+      "orbitSpeed": -0.1,
+      "x": 1.91,
+      "y": 5.568,
+      "z": 3.729,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-34",
+      "kind": "file",
+      "label": "Scenes / Outro",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/scenes/Outro.tsx",
+      "symbols": [
+        "Outro()"
+      ],
+      "orbitRadius": 1.584,
+      "orbitSpeed": 0.133,
+      "x": -0.104,
+      "y": 5.268,
+      "z": 5.663,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-35",
+      "kind": "file",
+      "label": "Automation Analyzer / RUN",
+      "dir": "automation-analyzer",
+      "parentIdx": 4,
+      "file": "automation-analyzer/RUN.md",
+      "symbols": [
+        "Automation Analyzer Setup & Run Guide",
+        "Local Full-Stack Startup Workflow"
+      ],
+      "orbitRadius": 1.962,
+      "orbitSpeed": -0.136,
+      "x": -3.848,
+      "y": -1.958,
+      "z": 3.127,
+      "weight": 0.351,
+      "nodeCount": 4
+    },
+    {
+      "id": "automation-analyzer-file-36",
+      "kind": "file",
+      "label": "Remotion / Package",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "symbols": [
+        "remotion/package.json",
+        "remotion"
+      ],
+      "orbitRadius": 1.362,
+      "orbitSpeed": 0.076,
+      "x": -0.305,
+      "y": 4.956,
+      "z": 3.074,
+      "weight": 0.477,
+      "nodeCount": 28
+    },
+    {
+      "id": "automation-analyzer-file-37",
+      "kind": "file",
+      "label": "Scripts / Ensure Bucket.mjs",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/scripts/ensure-bucket.mjs",
+      "symbols": [
+        "__dirname",
+        "exists"
+      ],
+      "orbitRadius": 1.735,
+      "orbitSpeed": -0.12,
+      "x": -5.48,
+      "y": -0.718,
+      "z": 0.552,
+      "weight": 0.34,
+      "nodeCount": 4
+    },
+    {
+      "id": "automation-analyzer-file-38",
+      "kind": "file",
+      "label": "Web / Package",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/package.json",
+      "symbols": [
+        "web/package.json",
+        "next"
+      ],
+      "orbitRadius": 1.529,
+      "orbitSpeed": 0.149,
+      "x": 2.056,
+      "y": -3.961,
+      "z": 2.148,
+      "weight": 0.48,
+      "nodeCount": 34
+    },
+    {
+      "id": "automation-analyzer-file-39",
+      "kind": "file",
+      "label": "Id / Page",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/app/analysis/[id]/page.tsx",
+      "symbols": [
+        "[id]/page.tsx",
+        "AnalysisPage()"
+      ],
+      "orbitRadius": 1.63,
+      "orbitSpeed": -0.125,
+      "x": 5.08,
+      "y": -4.085,
+      "z": 1.373,
+      "weight": 0.328,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-40",
+      "kind": "file",
+      "label": "Web / Page",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/app/page.tsx",
+      "symbols": [
+        "app/page.tsx",
+        "HomePage()"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": 0.149,
+      "x": 3.291,
+      "y": -4.422,
+      "z": 3.574,
+      "weight": 0.328,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-41",
+      "kind": "file",
+      "label": "Remotion / Index",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/src/index.ts",
+      "symbols": [
+        "remotion/src/index.ts"
+      ],
+      "orbitRadius": 1.538,
+      "orbitSpeed": -0.11,
+      "x": 1.661,
+      "y": 4.543,
+      "z": 5.011,
+      "weight": 0.313,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-file-42",
+      "kind": "file",
+      "label": "Automation Analyzer / README",
+      "dir": "automation-analyzer",
+      "parentIdx": 4,
+      "file": "automation-analyzer/README.md",
+      "symbols": [
+        "Automation Analyzer pnpm Monorepo",
+        "Automation Analyzer README"
+      ],
+      "orbitRadius": 1.402,
+      "orbitSpeed": 0.104,
+      "x": -5.326,
+      "y": -2.575,
+      "z": 4.231,
+      "weight": 0.328,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-43",
+      "kind": "file",
+      "label": "Web / Layout",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/src/app/layout.tsx",
+      "symbols": [
+        "RootLayout()",
+        "metadata"
+      ],
+      "orbitRadius": 1.651,
+      "orbitSpeed": -0.066,
+      "x": 2.832,
+      "y": -4.783,
+      "z": 0.738,
+      "weight": 0.313,
+      "nodeCount": 3
+    },
+    {
+      "id": "automation-analyzer-file-44",
+      "kind": "file",
+      "label": "Web / Next.config.mjs",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/next.config.mjs",
+      "symbols": [
+        "nextConfig"
+      ],
+      "orbitRadius": 1.741,
+      "orbitSpeed": 0.111,
+      "x": 5.21,
+      "y": -4.525,
+      "z": 2.346,
+      "weight": 0.294,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-45",
+      "kind": "file",
+      "label": "Web / Tsconfig",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/tsconfig.json",
+      "symbols": [
+        "web/tsconfig.json",
+        "allowJs"
+      ],
+      "orbitRadius": 1.699,
+      "orbitSpeed": -0.137,
+      "x": 2.441,
+      "y": -5.202,
+      "z": 2.464,
+      "weight": 0.431,
+      "nodeCount": 20
+    },
+    {
+      "id": "automation-analyzer-file-46",
+      "kind": "file",
+      "label": "Remotion / Remotion.config",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/remotion.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.613,
+      "orbitSpeed": 0.148,
+      "x": -0.654,
+      "y": 4.053,
+      "z": 4.812,
+      "weight": 0.271,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-file-47",
+      "kind": "file",
+      "label": "Next",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "next",
+      "symbols": [],
+      "orbitRadius": 1.725,
+      "orbitSpeed": -0.097,
+      "x": 8.49,
+      "y": -1.543,
+      "z": 0.232,
+      "weight": 0.271,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-file-48",
+      "kind": "file",
+      "label": "Remotion / Tsconfig",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 3,
+      "file": "automation-analyzer/apps/remotion/tsconfig.json",
+      "symbols": [
+        "remotion/tsconfig.json",
+        "allowImportingTsExtensions"
+      ],
+      "orbitRadius": 1.625,
+      "orbitSpeed": 0.078,
+      "x": 0.516,
+      "y": 3.468,
+      "z": 4.573,
+      "weight": 0.403,
+      "nodeCount": 14
+    },
+    {
+      "id": "automation-analyzer-file-49",
+      "kind": "file",
+      "label": "Api / Tsconfig",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 1,
+      "file": "automation-analyzer/apps/api/tsconfig.json",
+      "symbols": [
+        "api/tsconfig.json",
+        "esModuleInterop"
+      ],
+      "orbitRadius": 1.751,
+      "orbitSpeed": -0.122,
+      "x": -4.757,
+      "y": -1.072,
+      "z": 0.251,
+      "weight": 0.391,
+      "nodeCount": 12
+    },
+    {
+      "id": "automation-analyzer-file-50",
+      "kind": "file",
+      "label": "Automation Analyzer / Package",
+      "dir": "automation-analyzer",
+      "parentIdx": 4,
+      "file": "automation-analyzer/package.json",
+      "symbols": [
+        "automation-analyzer/package.json",
+        "overrides"
+      ],
+      "orbitRadius": 1.636,
+      "orbitSpeed": 0.102,
+      "x": -5.389,
+      "y": -4.559,
+      "z": 2.025,
+      "weight": 0.391,
+      "nodeCount": 12
+    },
+    {
+      "id": "automation-analyzer-file-51",
+      "kind": "file",
+      "label": "Web / Next Env.d",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/next-env.d.ts",
+      "symbols": [
+        "NOTE: This file should not be edited"
+      ],
+      "orbitRadius": 1.721,
+      "orbitSpeed": -0.122,
+      "x": 4.493,
+      "y": -5.337,
+      "z": 1.365,
+      "weight": 0.271,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-52",
+      "kind": "file",
+      "label": "Automation Analyzer / Pnpm Workspace",
+      "dir": "automation-analyzer",
+      "parentIdx": 4,
+      "file": "automation-analyzer/pnpm-workspace.yaml",
+      "symbols": [
+        "packages"
+      ],
+      "orbitRadius": 1.679,
+      "orbitSpeed": 0.087,
+      "x": -5.407,
+      "y": -5.146,
+      "z": 3.402,
+      "weight": 0.271,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-53",
+      "kind": "file",
+      "label": "Web / Tailwind.config",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/tailwind.config.ts",
+      "symbols": [
+        "config"
+      ],
+      "orbitRadius": 1.688,
+      "orbitSpeed": -0.111,
+      "x": 4.082,
+      "y": -5.442,
+      "z": 2.771,
+      "weight": 0.294,
+      "nodeCount": 2
+    },
+    {
+      "id": "automation-analyzer-file-54",
+      "kind": "file",
+      "label": "Web / Postcss.config.mjs",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 2,
+      "file": "automation-analyzer/apps/web/postcss.config.mjs",
+      "symbols": [],
+      "orbitRadius": 1.721,
+      "orbitSpeed": 0.086,
+      "x": 3.796,
+      "y": -5.733,
+      "z": 2,
+      "weight": 0.237,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-0",
+      "kind": "symbol",
+      "label": "pipeline.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 6,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "x": -4.792,
+      "y": 2.727,
+      "z": 0.279,
+      "weight": 0.281,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-1",
+      "kind": "symbol",
+      "label": "analyze.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 7,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "x": -5.71,
+      "y": 2.188,
+      "z": 0.847,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-2",
+      "kind": "symbol",
+      "label": "services/analyzer.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 8,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "x": -4.961,
+      "y": 1.997,
+      "z": -0.864,
+      "weight": 0.258,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-3",
+      "kind": "symbol",
+      "label": "env.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 9,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "x": -4.021,
+      "y": 1.987,
+      "z": 1.253,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-4",
+      "kind": "symbol",
+      "label": "progress.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 10,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "x": -6.539,
+      "y": 1.232,
+      "z": -0.126,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-5",
+      "kind": "symbol",
+      "label": "queue.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 11,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "x": -3.67,
+      "y": 1.384,
+      "z": -0.578,
+      "weight": 0.225,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-6",
+      "kind": "symbol",
+      "label": "logger.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 12,
+      "file": "automation-analyzer/apps/api/src/lib/logger.ts",
+      "x": -5.241,
+      "y": 0.468,
+      "z": 1.292,
+      "weight": 0.211,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-7",
+      "kind": "symbol",
+      "label": "renderer.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 13,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "x": -5.601,
+      "y": 1.995,
+      "z": -0.746,
+      "weight": 0.244,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-8",
+      "kind": "symbol",
+      "label": "services/social.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 14,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "x": -3.497,
+      "y": 1.725,
+      "z": 1.38,
+      "weight": 0.248,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-9",
+      "kind": "symbol",
+      "label": "services/voiceover.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 15,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "x": -6.865,
+      "y": 1.437,
+      "z": 0.882,
+      "weight": 0.244,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-10",
+      "kind": "symbol",
+      "label": "crawler.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 16,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "x": -4.26,
+      "y": 1.364,
+      "z": -1.368,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-11",
+      "kind": "symbol",
+      "label": "ExplainerVideo.tsx",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 17,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "x": 0.741,
+      "y": 6.474,
+      "z": 4.727,
+      "weight": 0.211,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-12",
+      "kind": "symbol",
+      "label": "api/src/index.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 18,
+      "file": "automation-analyzer/apps/api/src/index.ts",
+      "x": -5.159,
+      "y": 0.357,
+      "z": 1.417,
+      "weight": 0.229,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-13",
+      "kind": "symbol",
+      "label": "job.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 19,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "x": -6.005,
+      "y": 0.013,
+      "z": -0.213,
+      "weight": 0.201,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-14",
+      "kind": "symbol",
+      "label": "JobStatusView.tsx",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 20,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "x": 4.191,
+      "y": -1.909,
+      "z": 2.148,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-15",
+      "kind": "symbol",
+      "label": "redis.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 21,
+      "file": "automation-analyzer/apps/api/src/lib/redis.ts",
+      "x": -3.184,
+      "y": 1.45,
+      "z": -0.469,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-16",
+      "kind": "symbol",
+      "label": "scraped.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 22,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "x": -4.951,
+      "y": 0.965,
+      "z": 1.655,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-17",
+      "kind": "symbol",
+      "label": "Gemini 3.1 Pro Analysis Engine",
+      "dir": "(root)",
+      "parentIdx": 23,
+      "file": "product_brief.md",
+      "x": 6.529,
+      "y": 1.365,
+      "z": 0.655,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-18",
+      "kind": "symbol",
+      "label": "API Keys & Environment Variables Guide",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "API_KEYS_AND_ENV.md",
+      "x": 6.786,
+      "y": -0.254,
+      "z": 0.614,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-19",
+      "kind": "symbol",
+      "label": "Root.tsx",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 25,
+      "file": "automation-analyzer/apps/remotion/src/Root.tsx",
+      "x": -0.15,
+      "y": 6.072,
+      "z": 5.06,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-20",
+      "kind": "symbol",
+      "label": "analysis.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 26,
+      "file": "automation-analyzer/apps/api/src/schemas/analysis.ts",
+      "x": -5.437,
+      "y": -0.356,
+      "z": -0.988,
+      "weight": 0.206,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-21",
+      "kind": "symbol",
+      "label": "supabase.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 27,
+      "file": "automation-analyzer/apps/api/src/services/supabase.ts",
+      "x": -3.791,
+      "y": 1.107,
+      "z": 1.516,
+      "weight": 0.201,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-22",
+      "kind": "symbol",
+      "label": "schemas/social.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 28,
+      "file": "automation-analyzer/apps/api/src/schemas/social.ts",
+      "x": -6.478,
+      "y": 0.796,
+      "z": 0.755,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-23",
+      "kind": "symbol",
+      "label": "api.ts",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 29,
+      "file": "automation-analyzer/apps/web/src/lib/api.ts",
+      "x": 3.337,
+      "y": -2.433,
+      "z": 2.251,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-24",
+      "kind": "symbol",
+      "label": "jobs.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 30,
+      "file": "automation-analyzer/apps/api/src/routes/jobs.ts",
+      "x": -3.789,
+      "y": -0.262,
+      "z": -0.155,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-25",
+      "kind": "symbol",
+      "label": "schemas/voiceover.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 31,
+      "file": "automation-analyzer/apps/api/src/schemas/voiceover.ts",
+      "x": -5.983,
+      "y": -0.398,
+      "z": 1.091,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-26",
+      "kind": "symbol",
+      "label": "schema.ts",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 32,
+      "file": "automation-analyzer/apps/remotion/src/schema.ts",
+      "x": 0.815,
+      "y": 6.183,
+      "z": 3.357,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-27",
+      "kind": "symbol",
+      "label": "types.ts",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 33,
+      "file": "automation-analyzer/apps/web/src/lib/types.ts",
+      "x": 4.082,
+      "y": -3.569,
+      "z": 0.917,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-28",
+      "kind": "symbol",
+      "label": "SubmitForm.tsx",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 34,
+      "file": "automation-analyzer/apps/web/src/components/SubmitForm.tsx",
+      "x": 4.496,
+      "y": -3.014,
+      "z": 3.201,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-29",
+      "kind": "symbol",
+      "label": "api/package.json",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 35,
+      "file": "automation-analyzer/apps/api/package.json",
+      "x": -5.174,
+      "y": 0.352,
+      "z": -0.029,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-30",
+      "kind": "symbol",
+      "label": "SceneCard.tsx",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 36,
+      "file": "automation-analyzer/apps/remotion/src/scenes/SceneCard.tsx",
+      "x": 0.849,
+      "y": 6.273,
+      "z": 5.127,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-31",
+      "kind": "symbol",
+      "label": "buildAnalyzerUserPrompt()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 37,
+      "file": "automation-analyzer/apps/api/src/prompts/analyzer.ts",
+      "x": -3.363,
+      "y": -0.775,
+      "z": -0.297,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-32",
+      "kind": "symbol",
+      "label": "defaults.ts",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 38,
+      "file": "automation-analyzer/apps/remotion/src/defaults.ts",
+      "x": -0.844,
+      "y": 5.67,
+      "z": 4.839,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-33",
+      "kind": "symbol",
+      "label": "Intro()",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 39,
+      "file": "automation-analyzer/apps/remotion/src/scenes/Intro.tsx",
+      "x": 1.496,
+      "y": 5.1,
+      "z": 3.489,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-34",
+      "kind": "symbol",
+      "label": "Outro()",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 40,
+      "file": "automation-analyzer/apps/remotion/src/scenes/Outro.tsx",
+      "x": -0.104,
+      "y": 4.249,
+      "z": 5.663,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-35",
+      "kind": "symbol",
+      "label": "Automation Analyzer Setup & Run Guide",
+      "dir": "automation-analyzer",
+      "parentIdx": 41,
+      "file": "automation-analyzer/RUN.md",
+      "x": -3.848,
+      "y": -1.167,
+      "z": 3.127,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-36",
+      "kind": "symbol",
+      "label": "remotion/package.json",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 42,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "x": -0.302,
+      "y": 5.495,
+      "z": 2.622,
+      "weight": 0.215,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-37",
+      "kind": "symbol",
+      "label": "ensure-bucket.mjs",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 43,
+      "file": "automation-analyzer/apps/api/scripts/ensure-bucket.mjs",
+      "x": -5.15,
+      "y": -0.545,
+      "z": 0.824,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-38",
+      "kind": "symbol",
+      "label": "web/package.json",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 44,
+      "file": "automation-analyzer/apps/web/package.json",
+      "x": 1.124,
+      "y": -3.961,
+      "z": 2.083,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-39",
+      "kind": "symbol",
+      "label": "[id]/page.tsx",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 45,
+      "file": "automation-analyzer/apps/web/src/app/analysis/[id]/page.tsx",
+      "x": 5.756,
+      "y": -4.385,
+      "z": 0.988,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-40",
+      "kind": "symbol",
+      "label": "app/page.tsx",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 46,
+      "file": "automation-analyzer/apps/web/src/app/page.tsx",
+      "x": 3.178,
+      "y": -4.988,
+      "z": 4.041,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-41",
+      "kind": "symbol",
+      "label": "remotion/src/index.ts",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 47,
+      "file": "automation-analyzer/apps/remotion/src/index.ts",
+      "x": 1.661,
+      "y": 3.976,
+      "z": 5.011,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-42",
+      "kind": "symbol",
+      "label": "Automation Analyzer pnpm Monorepo",
+      "dir": "automation-analyzer",
+      "parentIdx": 48,
+      "file": "automation-analyzer/README.md",
+      "x": -5.326,
+      "y": -1.615,
+      "z": 4.231,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-43",
+      "kind": "symbol",
+      "label": "layout.tsx",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 49,
+      "file": "automation-analyzer/apps/web/src/app/layout.tsx",
+      "x": 2.395,
+      "y": -4.343,
+      "z": 0.906,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-44",
+      "kind": "symbol",
+      "label": "next.config.mjs",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 50,
+      "file": "automation-analyzer/apps/web/next.config.mjs",
+      "x": 5.359,
+      "y": -4.374,
+      "z": 2.045,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-45",
+      "kind": "symbol",
+      "label": "web/tsconfig.json",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 51,
+      "file": "automation-analyzer/apps/web/tsconfig.json",
+      "x": 2.641,
+      "y": -5.202,
+      "z": 2.833,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-46",
+      "kind": "symbol",
+      "label": "remotion.config.ts",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 52,
+      "file": "automation-analyzer/apps/remotion/remotion.config.ts",
+      "x": -1.259,
+      "y": 3.816,
+      "z": 4.597,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-47",
+      "kind": "symbol",
+      "label": "next",
+      "dir": "(root)",
+      "parentIdx": 53,
+      "file": "next",
+      "x": 9.198,
+      "y": -2.206,
+      "z": 0.068,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-48",
+      "kind": "symbol",
+      "label": "remotion/tsconfig.json",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 54,
+      "file": "automation-analyzer/apps/remotion/tsconfig.json",
+      "x": 0.516,
+      "y": 2.621,
+      "z": 4.573,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-49",
+      "kind": "symbol",
+      "label": "api/tsconfig.json",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 55,
+      "file": "automation-analyzer/apps/api/tsconfig.json",
+      "x": -4.757,
+      "y": -0.007,
+      "z": 0.251,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-50",
+      "kind": "symbol",
+      "label": "automation-analyzer/package.json",
+      "dir": "automation-analyzer",
+      "parentIdx": 56,
+      "file": "automation-analyzer/package.json",
+      "x": -4.884,
+      "y": -4.005,
+      "z": 2.294,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-51",
+      "kind": "symbol",
+      "label": "next-env.d.ts",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 57,
+      "file": "automation-analyzer/apps/web/next-env.d.ts",
+      "x": 3.62,
+      "y": -5.026,
+      "z": 1.447,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-52",
+      "kind": "symbol",
+      "label": "packages",
+      "dir": "automation-analyzer",
+      "parentIdx": 58,
+      "file": "automation-analyzer/pnpm-workspace.yaml",
+      "x": -4.929,
+      "y": -5.146,
+      "z": 2.981,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-53",
+      "kind": "symbol",
+      "label": "tailwind.config.ts",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 59,
+      "file": "automation-analyzer/apps/web/tailwind.config.ts",
+      "x": 4.103,
+      "y": -5.647,
+      "z": 3.207,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-54",
+      "kind": "symbol",
+      "label": "postcss.config.mjs",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 60,
+      "file": "automation-analyzer/apps/web/postcss.config.mjs",
+      "x": 3.343,
+      "y": -6.31,
+      "z": 1.655,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-55",
+      "kind": "symbol",
+      "label": "runPipeline()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 6,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "x": -4.792,
+      "y": 1.362,
+      "z": 0.279,
+      "weight": 0.211,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-56",
+      "kind": "symbol",
+      "label": "registerTestRoutes()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 7,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "x": -5.449,
+      "y": 2.647,
+      "z": 0.668,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-57",
+      "kind": "symbol",
+      "label": "analyzeBusiness()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 8,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "x": -4.955,
+      "y": 2.161,
+      "z": -0.733,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-58",
+      "kind": "symbol",
+      "label": "Env",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 9,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "x": -3.853,
+      "y": 2.29,
+      "z": 1.471,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-59",
+      "kind": "symbol",
+      "label": "readProgress()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 10,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "x": -6.286,
+      "y": 1.543,
+      "z": -0.117,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-60",
+      "kind": "symbol",
+      "label": "enqueueJob()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 11,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "x": -3.654,
+      "y": 1.681,
+      "z": -0.56,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-61",
+      "kind": "symbol",
+      "label": "logger",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 12,
+      "file": "automation-analyzer/apps/api/src/lib/logger.ts",
+      "x": -5.354,
+      "y": 1.114,
+      "z": 1.552,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-62",
+      "kind": "symbol",
+      "label": "renderExplainerVideo()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 13,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "x": -5.601,
+      "y": 0.69,
+      "z": -0.746,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-63",
+      "kind": "symbol",
+      "label": "scrapeSocials()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 14,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "x": -3.825,
+      "y": 2.334,
+      "z": 1.29,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-64",
+      "kind": "symbol",
+      "label": "generateVoiceover()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 15,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "x": -6.489,
+      "y": 1.562,
+      "z": 0.745,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-65",
+      "kind": "symbol",
+      "label": "crawlWebsite()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 16,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "x": -4.041,
+      "y": 1.724,
+      "z": -1.626,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-66",
+      "kind": "symbol",
+      "label": "ExplainerVideo()",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 17,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "x": 0.805,
+      "y": 6.652,
+      "z": 4.989,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-67",
+      "kind": "symbol",
+      "label": "shutdown()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 18,
+      "file": "automation-analyzer/apps/api/src/index.ts",
+      "x": -5.203,
+      "y": 0.644,
+      "z": 1.369,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-68",
+      "kind": "symbol",
+      "label": "JobStage",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 19,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "x": -5.672,
+      "y": 0.464,
+      "z": -0.255,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-69",
+      "kind": "symbol",
+      "label": "JobStatusView()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 20,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "x": 4.191,
+      "y": -3.096,
+      "z": 2.148,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-70",
+      "kind": "symbol",
+      "label": "getRedis()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 21,
+      "file": "automation-analyzer/apps/api/src/lib/redis.ts",
+      "x": -3.082,
+      "y": 1.559,
+      "z": 0.12,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-71",
+      "kind": "symbol",
+      "label": "ScrapedSite",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 22,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "x": -5.064,
+      "y": 1.365,
+      "z": 1.624,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-72",
+      "kind": "symbol",
+      "label": "Apify Parallel Social Scraper",
+      "dir": "(root)",
+      "parentIdx": 23,
+      "file": "product_brief.md",
+      "x": 6.668,
+      "y": 1.576,
+      "z": 0.628,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-73",
+      "kind": "symbol",
+      "label": "API Spending Limits and Cost Guardrails",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "API_KEYS_AND_ENV.md",
+      "x": 6.831,
+      "y": 0.001,
+      "z": 0.62,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-74",
+      "kind": "symbol",
+      "label": "RemotionRoot()",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 25,
+      "file": "automation-analyzer/apps/remotion/src/Root.tsx",
+      "x": -0.234,
+      "y": 6.029,
+      "z": 5.563,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-75",
+      "kind": "symbol",
+      "label": "VideoScript",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 26,
+      "file": "automation-analyzer/apps/api/src/schemas/analysis.ts",
+      "x": -5.893,
+      "y": -0.354,
+      "z": -1.443,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-76",
+      "kind": "symbol",
+      "label": "StorageError",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 27,
+      "file": "automation-analyzer/apps/api/src/services/supabase.ts",
+      "x": -3.791,
+      "y": -0.181,
+      "z": 1.516,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-77",
+      "kind": "symbol",
+      "label": "SocialProfile",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 28,
+      "file": "automation-analyzer/apps/api/src/schemas/social.ts",
+      "x": -5.984,
+      "y": 1.051,
+      "z": 0.497,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-78",
+      "kind": "symbol",
+      "label": "createJob()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 29,
+      "file": "automation-analyzer/apps/web/src/lib/api.ts",
+      "x": 3.357,
+      "y": -2.123,
+      "z": 2.291,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-79",
+      "kind": "symbol",
+      "label": "registerJobRoutes()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 30,
+      "file": "automation-analyzer/apps/api/src/routes/jobs.ts",
+      "x": -4.062,
+      "y": -0.105,
+      "z": -0.478,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-80",
+      "kind": "symbol",
+      "label": "VoiceoverResult",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 31,
+      "file": "automation-analyzer/apps/api/src/schemas/voiceover.ts",
+      "x": -5.875,
+      "y": -0.187,
+      "z": 1.097,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-81",
+      "kind": "symbol",
+      "label": "ExplainerProps",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 32,
+      "file": "automation-analyzer/apps/remotion/src/schema.ts",
+      "x": 1.133,
+      "y": 6.253,
+      "z": 3.275,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-82",
+      "kind": "symbol",
+      "label": "JobProgress",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 33,
+      "file": "automation-analyzer/apps/web/src/lib/types.ts",
+      "x": 3.885,
+      "y": -3.387,
+      "z": 1.225,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-83",
+      "kind": "symbol",
+      "label": "SubmitForm()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 34,
+      "file": "automation-analyzer/apps/web/src/components/SubmitForm.tsx",
+      "x": 4.496,
+      "y": -4.322,
+      "z": 3.201,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-84",
+      "kind": "symbol",
+      "label": "fastify",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 35,
+      "file": "automation-analyzer/apps/api/package.json",
+      "x": -5.53,
+      "y": 1.03,
+      "z": -0.169,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-85",
+      "kind": "symbol",
+      "label": "SceneCard()",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 36,
+      "file": "automation-analyzer/apps/remotion/src/scenes/SceneCard.tsx",
+      "x": 0.756,
+      "y": 6.654,
+      "z": 5.119,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-86",
+      "kind": "symbol",
+      "label": "prompts/analyzer.ts",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 37,
+      "file": "automation-analyzer/apps/api/src/prompts/analyzer.ts",
+      "x": -3.457,
+      "y": -0.474,
+      "z": -0.127,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-87",
+      "kind": "symbol",
+      "label": "DEFAULT_EXPLAINER_PROPS",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 38,
+      "file": "automation-analyzer/apps/remotion/src/defaults.ts",
+      "x": -0.867,
+      "y": 5.876,
+      "z": 4.878,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-88",
+      "kind": "symbol",
+      "label": "Intro.tsx",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 39,
+      "file": "automation-analyzer/apps/remotion/src/scenes/Intro.tsx",
+      "x": 1.391,
+      "y": 5.326,
+      "z": 3.395,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-89",
+      "kind": "symbol",
+      "label": "Outro.tsx",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 40,
+      "file": "automation-analyzer/apps/remotion/src/scenes/Outro.tsx",
+      "x": 0.691,
+      "y": 4.556,
+      "z": 5.644,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-90",
+      "kind": "symbol",
+      "label": "Local Full-Stack Startup Workflow",
+      "dir": "automation-analyzer",
+      "parentIdx": 41,
+      "file": "automation-analyzer/RUN.md",
+      "x": -3.848,
+      "y": -2.985,
+      "z": 3.127,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-91",
+      "kind": "symbol",
+      "label": "remotion",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 42,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "x": -0.305,
+      "y": 5.463,
+      "z": 3.074,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-92",
+      "kind": "symbol",
+      "label": "__dirname",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 43,
+      "file": "automation-analyzer/apps/api/scripts/ensure-bucket.mjs",
+      "x": -5.192,
+      "y": -0.311,
+      "z": 0.816,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-93",
+      "kind": "symbol",
+      "label": "next",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 44,
+      "file": "automation-analyzer/apps/web/package.json",
+      "x": 1.535,
+      "y": -3.775,
+      "z": 2.092,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-94",
+      "kind": "symbol",
+      "label": "AnalysisPage()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 45,
+      "file": "automation-analyzer/apps/web/src/app/analysis/[id]/page.tsx",
+      "x": 5.591,
+      "y": -4.085,
+      "z": 1.112,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-95",
+      "kind": "symbol",
+      "label": "HomePage()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 46,
+      "file": "automation-analyzer/apps/web/src/app/page.tsx",
+      "x": 3.112,
+      "y": -4.699,
+      "z": 4.146,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-96",
+      "kind": "symbol",
+      "label": "Automation Analyzer README",
+      "dir": "automation-analyzer",
+      "parentIdx": 48,
+      "file": "automation-analyzer/README.md",
+      "x": -5.524,
+      "y": -2.938,
+      "z": 3.965,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-97",
+      "kind": "symbol",
+      "label": "RootLayout()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 49,
+      "file": "automation-analyzer/apps/web/src/app/layout.tsx",
+      "x": 2.832,
+      "y": -5.416,
+      "z": 0.738,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-98",
+      "kind": "symbol",
+      "label": "nextConfig",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 50,
+      "file": "automation-analyzer/apps/web/next.config.mjs",
+      "x": 5.21,
+      "y": -3.677,
+      "z": 2.346,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-99",
+      "kind": "symbol",
+      "label": "allowJs",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 51,
+      "file": "automation-analyzer/apps/web/tsconfig.json",
+      "x": 2.59,
+      "y": -4.865,
+      "z": 2.204,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-100",
+      "kind": "symbol",
+      "label": "allowImportingTsExtensions",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 54,
+      "file": "automation-analyzer/apps/remotion/tsconfig.json",
+      "x": 0.77,
+      "y": 3.741,
+      "z": 5.12,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-101",
+      "kind": "symbol",
+      "label": "esModuleInterop",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 55,
+      "file": "automation-analyzer/apps/api/tsconfig.json",
+      "x": -5.304,
+      "y": -1.072,
+      "z": 0.03,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-102",
+      "kind": "symbol",
+      "label": "overrides",
+      "dir": "automation-analyzer",
+      "parentIdx": 56,
+      "file": "automation-analyzer/package.json",
+      "x": -4.881,
+      "y": -4.744,
+      "z": 1.928,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-103",
+      "kind": "symbol",
+      "label": "NOTE: This file should not be edited",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 57,
+      "file": "automation-analyzer/apps/web/next-env.d.ts",
+      "x": 4.082,
+      "y": -6.007,
+      "z": 1.834,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-104",
+      "kind": "symbol",
+      "label": "pnpm-workspace.yaml",
+      "dir": "automation-analyzer",
+      "parentIdx": 58,
+      "file": "automation-analyzer/pnpm-workspace.yaml",
+      "x": -5.407,
+      "y": -6.048,
+      "z": 3.402,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-105",
+      "kind": "symbol",
+      "label": "config",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 59,
+      "file": "automation-analyzer/apps/web/tailwind.config.ts",
+      "x": 4.082,
+      "y": -4.702,
+      "z": 2.771,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-106",
+      "kind": "symbol",
+      "label": "PipelineError",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 6,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "x": -5.477,
+      "y": 2.824,
+      "z": 0.317,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-107",
+      "kind": "symbol",
+      "label": "ScriptInput",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 7,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "x": -4.791,
+      "y": 2.21,
+      "z": 0.145,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-108",
+      "kind": "symbol",
+      "label": "AnalyzerError",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 8,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "x": -5.028,
+      "y": 1.788,
+      "z": 0.321,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-109",
+      "kind": "symbol",
+      "label": "env",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 9,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "x": -4.721,
+      "y": 1.784,
+      "z": 0.62,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-110",
+      "kind": "symbol",
+      "label": "writeProgress()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 10,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "x": -5.075,
+      "y": 1.005,
+      "z": 0.035,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-111",
+      "kind": "symbol",
+      "label": "startWorker()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 11,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "x": -4.135,
+      "y": 0.898,
+      "z": -0.356,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-112",
+      "kind": "symbol",
+      "label": "loggerOptions",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 12,
+      "file": "automation-analyzer/apps/api/src/lib/logger.ts",
+      "x": -5.241,
+      "y": 2.515,
+      "z": 1.292,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-113",
+      "kind": "symbol",
+      "label": "RendererError",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 13,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "x": -5.402,
+      "y": 1.604,
+      "z": -0.503,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-114",
+      "kind": "symbol",
+      "label": "scrapeOne()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 14,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "x": -4.588,
+      "y": 1.693,
+      "z": 1.127,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-115",
+      "kind": "symbol",
+      "label": "VoiceoverError",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 15,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "x": -5.037,
+      "y": 1.112,
+      "z": 0.251,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-116",
+      "kind": "symbol",
+      "label": "CrawlError",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 16,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "x": -4.672,
+      "y": 1.214,
+      "z": -0.653,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-117",
+      "kind": "symbol",
+      "label": "computeDurations()",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 17,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "x": 0.366,
+      "y": 6.106,
+      "z": 3.941,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-118",
+      "kind": "symbol",
+      "label": "app",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 18,
+      "file": "automation-analyzer/apps/api/src/index.ts",
+      "x": -4.661,
+      "y": -0.128,
+      "z": 1.633,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-119",
+      "kind": "symbol",
+      "label": "JobInput",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 19,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "x": -6.005,
+      "y": 1.772,
+      "z": -0.213,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-120",
+      "kind": "symbol",
+      "label": "StageList()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 20,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "x": 4.596,
+      "y": -1.851,
+      "z": 1.641,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-121",
+      "kind": "symbol",
+      "label": "closeRedis()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 21,
+      "file": "automation-analyzer/apps/api/src/lib/redis.ts",
+      "x": -2.992,
+      "y": 0.899,
+      "z": 0.449,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-122",
+      "kind": "symbol",
+      "label": "SocialLinks",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 22,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "x": -6.316,
+      "y": 0.638,
+      "z": 0.85,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-123",
+      "kind": "symbol",
+      "label": "Firecrawl Website Crawler",
+      "dir": "(root)",
+      "parentIdx": 23,
+      "file": "product_brief.md",
+      "x": 7.773,
+      "y": 1.184,
+      "z": 0.588,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-124",
+      "kind": "symbol",
+      "label": "Supabase Database and Video Storage",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "API_KEYS_AND_ENV.md",
+      "x": 5.747,
+      "y": -0.72,
+      "z": 1.451,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-125",
+      "kind": "symbol",
+      "label": "Analysis",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 26,
+      "file": "automation-analyzer/apps/api/src/schemas/analysis.ts",
+      "x": -5.437,
+      "y": -0.578,
+      "z": -0.988,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-126",
+      "kind": "symbol",
+      "label": "uploadVideo()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 27,
+      "file": "automation-analyzer/apps/api/src/services/supabase.ts",
+      "x": -3.791,
+      "y": 1.089,
+      "z": 1.516,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-127",
+      "kind": "symbol",
+      "label": "SocialPlatform",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 28,
+      "file": "automation-analyzer/apps/api/src/schemas/social.ts",
+      "x": -6.658,
+      "y": 0.862,
+      "z": 0.466,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-128",
+      "kind": "symbol",
+      "label": "getJob()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 29,
+      "file": "automation-analyzer/apps/web/src/lib/api.ts",
+      "x": 3.579,
+      "y": -2.489,
+      "z": 2.494,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-129",
+      "kind": "symbol",
+      "label": "SceneAudio",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 31,
+      "file": "automation-analyzer/apps/api/src/schemas/voiceover.ts",
+      "x": -5.497,
+      "y": -0.187,
+      "z": 1.634,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-130",
+      "kind": "symbol",
+      "label": "SceneInput",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 32,
+      "file": "automation-analyzer/apps/remotion/src/schema.ts",
+      "x": 0.022,
+      "y": 6.192,
+      "z": 2.934,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-131",
+      "kind": "symbol",
+      "label": "JobInput",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 33,
+      "file": "automation-analyzer/apps/web/src/lib/types.ts",
+      "x": 4.456,
+      "y": -3.324,
+      "z": 0.984,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-132",
+      "kind": "symbol",
+      "label": "onSubmit()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 34,
+      "file": "automation-analyzer/apps/web/src/components/SubmitForm.tsx",
+      "x": 4.496,
+      "y": -4.259,
+      "z": 3.201,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-133",
+      "kind": "symbol",
+      "label": "@supabase/supabase-js",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 35,
+      "file": "automation-analyzer/apps/api/package.json",
+      "x": -5.53,
+      "y": 0.541,
+      "z": -0.169,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-134",
+      "kind": "symbol",
+      "label": "ANALYZER_SYSTEM_PROMPT",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 37,
+      "file": "automation-analyzer/apps/api/src/prompts/analyzer.ts",
+      "x": -3.786,
+      "y": -0.405,
+      "z": 0.676,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-135",
+      "kind": "symbol",
+      "label": "Supabase Video Bucket Initialization",
+      "dir": "automation-analyzer",
+      "parentIdx": 41,
+      "file": "automation-analyzer/RUN.md",
+      "x": -4.745,
+      "y": -1.612,
+      "z": 2.834,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-136",
+      "kind": "symbol",
+      "label": "@remotion/cli",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 42,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "x": 0.374,
+      "y": 4.956,
+      "z": 2.899,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-137",
+      "kind": "symbol",
+      "label": "exists",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 43,
+      "file": "automation-analyzer/apps/api/scripts/ensure-bucket.mjs",
+      "x": -5.709,
+      "y": -0.887,
+      "z": 0.867,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-138",
+      "kind": "symbol",
+      "label": "tailwindcss",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 44,
+      "file": "automation-analyzer/apps/web/package.json",
+      "x": 1.895,
+      "y": -4.558,
+      "z": 1.662,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-139",
+      "kind": "symbol",
+      "label": "Local Runtime Prerequisites",
+      "dir": "automation-analyzer",
+      "parentIdx": 48,
+      "file": "automation-analyzer/README.md",
+      "x": -5.326,
+      "y": -3.355,
+      "z": 4.231,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-140",
+      "kind": "symbol",
+      "label": "metadata",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 49,
+      "file": "automation-analyzer/apps/web/src/app/layout.tsx",
+      "x": 2.832,
+      "y": -4.295,
+      "z": 0.738,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-141",
+      "kind": "symbol",
+      "label": "baseUrl",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 51,
+      "file": "automation-analyzer/apps/web/tsconfig.json",
+      "x": 2.892,
+      "y": -4.556,
+      "z": 2.04,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-142",
+      "kind": "symbol",
+      "label": "esModuleInterop",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 54,
+      "file": "automation-analyzer/apps/remotion/tsconfig.json",
+      "x": 0.559,
+      "y": 3.691,
+      "z": 5.044,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-143",
+      "kind": "symbol",
+      "label": "include",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 55,
+      "file": "automation-analyzer/apps/api/tsconfig.json",
+      "x": -5.504,
+      "y": -1.072,
+      "z": -0.283,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-144",
+      "kind": "symbol",
+      "label": "pnpm",
+      "dir": "automation-analyzer",
+      "parentIdx": 56,
+      "file": "automation-analyzer/package.json",
+      "x": -4.533,
+      "y": -4.862,
+      "z": 2.038,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-145",
+      "kind": "symbol",
+      "label": "describe()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 6,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "x": -5.127,
+      "y": 1.809,
+      "z": 0.501,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-146",
+      "kind": "symbol",
+      "label": "TestAnalyzeBody",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 7,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "x": -5.449,
+      "y": 0.832,
+      "z": 0.668,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-147",
+      "kind": "symbol",
+      "label": "parseAnalysis()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 8,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "x": -5.013,
+      "y": 2.501,
+      "z": -0.423,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-148",
+      "kind": "symbol",
+      "label": "loadEnv()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 9,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "x": -5.009,
+      "y": 2.598,
+      "z": 0.843,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-149",
+      "kind": "symbol",
+      "label": "markCompleted()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 10,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "x": -5.304,
+      "y": 1.696,
+      "z": -0.18,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-150",
+      "kind": "symbol",
+      "label": "getQueue()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 11,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "x": -4.295,
+      "y": 1.877,
+      "z": 0.058,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-151",
+      "kind": "symbol",
+      "label": "RenderInput",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 13,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "x": -6.052,
+      "y": 0.904,
+      "z": -1.43,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-152",
+      "kind": "symbol",
+      "label": "mapItems()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 14,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "x": -3.15,
+      "y": 0.766,
+      "z": 1.486,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-153",
+      "kind": "symbol",
+      "label": "synthesizeScene()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 15,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "x": -6.015,
+      "y": 0.655,
+      "z": 0.619,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-154",
+      "kind": "symbol",
+      "label": "extractSocialLinks()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 16,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "x": -4.52,
+      "y": 1.939,
+      "z": -0.951,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-155",
+      "kind": "symbol",
+      "label": "FPS",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 17,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "x": 0.812,
+      "y": 7.356,
+      "z": 4.934,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-156",
+      "kind": "symbol",
+      "label": "JobProgress",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 19,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "x": -6.733,
+      "y": 1.067,
+      "z": -0.544,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-157",
+      "kind": "symbol",
+      "label": "computeState()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 20,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "x": 4.738,
+      "y": -2.556,
+      "z": 2.066,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-158",
+      "kind": "symbol",
+      "label": "ScrapedPage",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 22,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "x": -5.934,
+      "y": 0.473,
+      "z": 1.49,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-159",
+      "kind": "symbol",
+      "label": "AI Business Automation Analyzer",
+      "dir": "(root)",
+      "parentIdx": 23,
+      "file": "product_brief.md",
+      "x": 7.212,
+      "y": 0.939,
+      "z": 0.277,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-160",
+      "kind": "symbol",
+      "label": "Apify Social Media Scraping API",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "API_KEYS_AND_ENV.md",
+      "x": 6.275,
+      "y": -1.072,
+      "z": 0.995,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-161",
+      "kind": "symbol",
+      "label": "AutomationOpportunity",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 26,
+      "file": "automation-analyzer/apps/api/src/schemas/analysis.ts",
+      "x": -5.437,
+      "y": 1.373,
+      "z": -0.988,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-162",
+      "kind": "symbol",
+      "label": "getClient()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 27,
+      "file": "automation-analyzer/apps/api/src/services/supabase.ts",
+      "x": -3.266,
+      "y": 0.923,
+      "z": 1.14,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-163",
+      "kind": "symbol",
+      "label": "SocialPost",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 28,
+      "file": "automation-analyzer/apps/api/src/schemas/social.ts",
+      "x": -6.014,
+      "y": 0.419,
+      "z": 0.837,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-164",
+      "kind": "symbol",
+      "label": "VoiceoverResultSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 31,
+      "file": "automation-analyzer/apps/api/src/schemas/voiceover.ts",
+      "x": -5.918,
+      "y": -0.187,
+      "z": 0.757,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-165",
+      "kind": "symbol",
+      "label": "ExplainerPropsSchema",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 32,
+      "file": "automation-analyzer/apps/remotion/src/schema.ts",
+      "x": 0.956,
+      "y": 6.331,
+      "z": 3.519,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-166",
+      "kind": "symbol",
+      "label": "JobStage",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 33,
+      "file": "automation-analyzer/apps/web/src/lib/types.ts",
+      "x": 3.641,
+      "y": -3.454,
+      "z": 1.137,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-167",
+      "kind": "symbol",
+      "label": "dotenv",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 35,
+      "file": "automation-analyzer/apps/api/package.json",
+      "x": -5.53,
+      "y": -0.499,
+      "z": -0.169,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-168",
+      "kind": "symbol",
+      "label": "WSL2 Ubuntu Redis Configuration",
+      "dir": "automation-analyzer",
+      "parentIdx": 41,
+      "file": "automation-analyzer/RUN.md",
+      "x": -3.848,
+      "y": -1.147,
+      "z": 3.127,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-169",
+      "kind": "symbol",
+      "label": "@remotion/zod-types",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 42,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "x": -0.994,
+      "y": 5.607,
+      "z": 2.898,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-170",
+      "kind": "symbol",
+      "label": "supabase",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 43,
+      "file": "automation-analyzer/apps/api/scripts/ensure-bucket.mjs",
+      "x": -4.708,
+      "y": -0.42,
+      "z": 0.298,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-171",
+      "kind": "symbol",
+      "label": "@types/node",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 44,
+      "file": "automation-analyzer/apps/web/package.json",
+      "x": 1.627,
+      "y": -3.961,
+      "z": 2.877,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-172",
+      "kind": "symbol",
+      "label": "esModuleInterop",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 51,
+      "file": "automation-analyzer/apps/web/tsconfig.json",
+      "x": 2.269,
+      "y": -5.392,
+      "z": 2.082,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-173",
+      "kind": "symbol",
+      "label": "include",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 54,
+      "file": "automation-analyzer/apps/remotion/tsconfig.json",
+      "x": 0.878,
+      "y": 3.098,
+      "z": 4.723,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-174",
+      "kind": "symbol",
+      "label": "module",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 55,
+      "file": "automation-analyzer/apps/api/tsconfig.json",
+      "x": -4.757,
+      "y": -2.021,
+      "z": 0.251,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-175",
+      "kind": "symbol",
+      "label": "build",
+      "dir": "automation-analyzer",
+      "parentIdx": 56,
+      "file": "automation-analyzer/package.json",
+      "x": -5.389,
+      "y": -3.663,
+      "z": 2.025,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-176",
+      "kind": "symbol",
+      "label": "Pipeline.constructor()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 6,
+      "file": "automation-analyzer/apps/api/src/jobs/pipeline.ts",
+      "x": -4.731,
+      "y": 2.574,
+      "z": 0.582,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-177",
+      "kind": "symbol",
+      "label": "TestCrawlBody",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 7,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "x": -6.036,
+      "y": 2.138,
+      "z": 0.313,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-178",
+      "kind": "symbol",
+      "label": "runGemini()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 8,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "x": -4.352,
+      "y": 1.788,
+      "z": -0.454,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-179",
+      "kind": "symbol",
+      "label": "__dirname",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 9,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "x": -4.771,
+      "y": 1.766,
+      "z": 1.279,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-180",
+      "kind": "symbol",
+      "label": "markFailed()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 10,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "x": -5.654,
+      "y": 0.843,
+      "z": -0.598,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-181",
+      "kind": "symbol",
+      "label": "stopWorker()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 11,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "x": -4.135,
+      "y": 1.094,
+      "z": -0.356,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-182",
+      "kind": "symbol",
+      "label": "buildProps()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 13,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "x": -5.601,
+      "y": 2.159,
+      "z": -0.746,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-183",
+      "kind": "symbol",
+      "label": "buildActorInput()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 14,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "x": -3.35,
+      "y": 1.939,
+      "z": 1.03,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-184",
+      "kind": "symbol",
+      "label": "fetchWithTimeout()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 15,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "x": -6.139,
+      "y": 1.332,
+      "z": 1.077,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-185",
+      "kind": "symbol",
+      "label": "runCrawl()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 16,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "x": -4.968,
+      "y": 1.364,
+      "z": -1.509,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-186",
+      "kind": "symbol",
+      "label": "OUTRO_DURATION_SEC",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 17,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "x": 1.479,
+      "y": 6.324,
+      "z": 4.564,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-187",
+      "kind": "symbol",
+      "label": "JobStatus",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 19,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "x": -6.384,
+      "y": 0.388,
+      "z": -0.074,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-188",
+      "kind": "symbol",
+      "label": "FailureBlock()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 20,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "x": 4.191,
+      "y": -3.449,
+      "z": 2.148,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-189",
+      "kind": "symbol",
+      "label": "ScrapedSiteSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 22,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "x": -5.658,
+      "y": 1.663,
+      "z": 1.208,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-190",
+      "kind": "symbol",
+      "label": "ElevenLabs Voiceover Generator",
+      "dir": "(root)",
+      "parentIdx": 23,
+      "file": "product_brief.md",
+      "x": 6.8,
+      "y": 1.828,
+      "z": 0.459,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-191",
+      "kind": "symbol",
+      "label": "ElevenLabs Voiceover API",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "API_KEYS_AND_ENV.md",
+      "x": 7.037,
+      "y": 0.281,
+      "z": 0.831,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-192",
+      "kind": "symbol",
+      "label": "PainPoint",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 26,
+      "file": "automation-analyzer/apps/api/src/schemas/analysis.ts",
+      "x": -5.974,
+      "y": 0.325,
+      "z": -0.33,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-193",
+      "kind": "symbol",
+      "label": "UploadResult",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 27,
+      "file": "automation-analyzer/apps/api/src/services/supabase.ts",
+      "x": -3.985,
+      "y": -0.085,
+      "z": 0.768,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-194",
+      "kind": "symbol",
+      "label": "SocialProfileSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 28,
+      "file": "automation-analyzer/apps/api/src/schemas/social.ts",
+      "x": -5.66,
+      "y": -0.103,
+      "z": 0.677,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-195",
+      "kind": "symbol",
+      "label": "SceneAudioSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 31,
+      "file": "automation-analyzer/apps/api/src/schemas/voiceover.ts",
+      "x": -5.416,
+      "y": -0.962,
+      "z": 1.227,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-196",
+      "kind": "symbol",
+      "label": "SceneInputSchema",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 32,
+      "file": "automation-analyzer/apps/remotion/src/schema.ts",
+      "x": 0.5,
+      "y": 7.302,
+      "z": 3.466,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-197",
+      "kind": "symbol",
+      "label": "JobStatus",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 33,
+      "file": "automation-analyzer/apps/web/src/lib/types.ts",
+      "x": 4.095,
+      "y": -2.289,
+      "z": 1.496,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-198",
+      "kind": "symbol",
+      "label": "@fastify/cors",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 35,
+      "file": "automation-analyzer/apps/api/package.json",
+      "x": -5.837,
+      "y": 0.151,
+      "z": -0.412,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-199",
+      "kind": "symbol",
+      "label": "@remotion/cli@4.0.240",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 42,
+      "file": "automation-analyzer/apps/remotion/package.json",
+      "x": 0.311,
+      "y": 4.956,
+      "z": 3.107,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-200",
+      "kind": "symbol",
+      "label": "@types/node@20.12.12",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 44,
+      "file": "automation-analyzer/apps/web/package.json",
+      "x": 1.276,
+      "y": -4.313,
+      "z": 2.612,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-201",
+      "kind": "symbol",
+      "label": "exclude",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 51,
+      "file": "automation-analyzer/apps/web/tsconfig.json",
+      "x": 2.556,
+      "y": -5.856,
+      "z": 1.922,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-202",
+      "kind": "symbol",
+      "label": "jsx",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 54,
+      "file": "automation-analyzer/apps/remotion/tsconfig.json",
+      "x": 0.516,
+      "y": 2.489,
+      "z": 4.573,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-203",
+      "kind": "symbol",
+      "label": "moduleResolution",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 55,
+      "file": "automation-analyzer/apps/api/tsconfig.json",
+      "x": -4.757,
+      "y": -0.518,
+      "z": 0.251,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-204",
+      "kind": "symbol",
+      "label": "dev:api",
+      "dir": "automation-analyzer",
+      "parentIdx": 56,
+      "file": "automation-analyzer/package.json",
+      "x": -4.842,
+      "y": -4.003,
+      "z": 1.803,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-205",
+      "kind": "symbol",
+      "label": "TestFullBody",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 7,
+      "file": "automation-analyzer/apps/api/src/routes/analyze.ts",
+      "x": -5.699,
+      "y": 2.141,
+      "z": 1.209,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-206",
+      "kind": "symbol",
+      "label": "summarizeSocial()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 8,
+      "file": "automation-analyzer/apps/api/src/services/analyzer.ts",
+      "x": -5.198,
+      "y": 1.788,
+      "z": -0.744,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-207",
+      "kind": "symbol",
+      "label": "EnvSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 9,
+      "file": "automation-analyzer/apps/api/src/config/env.ts",
+      "x": -3.679,
+      "y": 1.732,
+      "z": 1.163,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-208",
+      "kind": "symbol",
+      "label": "updateStage()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 10,
+      "file": "automation-analyzer/apps/api/src/jobs/progress.ts",
+      "x": -6.279,
+      "y": 0.972,
+      "z": 0.14,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-209",
+      "kind": "symbol",
+      "label": "QUEUE_NAME",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 11,
+      "file": "automation-analyzer/apps/api/src/jobs/queue.ts",
+      "x": -4.135,
+      "y": 0.82,
+      "z": -0.356,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-210",
+      "kind": "symbol",
+      "label": "getBundleUrl()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 13,
+      "file": "automation-analyzer/apps/api/src/services/renderer.ts",
+      "x": -5.601,
+      "y": 2.148,
+      "z": -0.746,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-211",
+      "kind": "symbol",
+      "label": "num()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 14,
+      "file": "automation-analyzer/apps/api/src/services/social.ts",
+      "x": -4.241,
+      "y": 1.862,
+      "z": 1.079,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-212",
+      "kind": "symbol",
+      "label": "sleep()",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 15,
+      "file": "automation-analyzer/apps/api/src/services/voiceover.ts",
+      "x": -5.001,
+      "y": 1.475,
+      "z": 0.507,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-213",
+      "kind": "symbol",
+      "label": "FirecrawlPageDoc",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 16,
+      "file": "automation-analyzer/apps/api/src/services/crawler.ts",
+      "x": -5.125,
+      "y": 1.364,
+      "z": -0.394,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-214",
+      "kind": "symbol",
+      "label": "INTRO_DURATION_SEC",
+      "dir": "automation-analyzer/apps/remotion",
+      "parentIdx": 17,
+      "file": "automation-analyzer/apps/remotion/src/compositions/ExplainerVideo.tsx",
+      "x": 0.543,
+      "y": 6.362,
+      "z": 3.753,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-215",
+      "kind": "symbol",
+      "label": "JobInputSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 19,
+      "file": "automation-analyzer/apps/api/src/schemas/job.ts",
+      "x": -5.565,
+      "y": 0.217,
+      "z": 0.108,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-216",
+      "kind": "symbol",
+      "label": "HeaderBlock()",
+      "dir": "automation-analyzer/apps/web",
+      "parentIdx": 20,
+      "file": "automation-analyzer/apps/web/src/components/JobStatusView.tsx",
+      "x": 4.191,
+      "y": -3.509,
+      "z": 2.148,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-217",
+      "kind": "symbol",
+      "label": "SocialLinksSchema",
+      "dir": "automation-analyzer/apps/api",
+      "parentIdx": 22,
+      "file": "automation-analyzer/apps/api/src/schemas/scraped.ts",
+      "x": -5.658,
+      "y": 1.105,
+      "z": 1.208,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "automation-analyzer-sym-218",
+      "kind": "symbol",
+      "label": "Remotion Video Renderer",
+      "dir": "(root)",
+      "parentIdx": 23,
+      "file": "product_brief.md",
+      "x": 7.182,
+      "y": 1.994,
+      "z": 1.156,
+      "weight": 0.154,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.87,
+      0
+    ],
+    [
+      0,
+      3,
+      0.81,
+      0
+    ],
+    [
+      0,
+      4,
+      0.6,
+      0
+    ],
+    [
+      0,
+      5,
+      0.57,
+      0
+    ],
+    [
+      1,
+      6,
+      0.44,
+      0
+    ],
+    [
+      1,
+      7,
+      0.54,
+      0
+    ],
+    [
+      1,
+      8,
+      0.52,
+      0
+    ],
+    [
+      1,
+      9,
+      0.46,
+      0
+    ],
+    [
+      1,
+      10,
+      0.5,
+      0
+    ],
+    [
+      1,
+      11,
+      0.46,
+      0
+    ],
+    [
+      1,
+      12,
+      0.4,
+      0
+    ],
+    [
+      1,
+      13,
+      0.56,
+      0
+    ],
+    [
+      1,
+      14,
+      0.52,
+      0
+    ],
+    [
+      1,
+      15,
+      0.52,
+      0
+    ],
+    [
+      1,
+      16,
+      0.54,
+      0
+    ],
+    [
+      3,
+      17,
+      0.46,
+      0
+    ],
+    [
+      1,
+      18,
+      0.4,
+      0
+    ],
+    [
+      1,
+      19,
+      0.52,
+      0
+    ],
+    [
+      2,
+      20,
+      0.54,
+      0
+    ],
+    [
+      1,
+      21,
+      0.4,
+      0
+    ],
+    [
+      1,
+      22,
+      0.48,
+      0
+    ],
+    [
+      5,
+      23,
+      0.6,
+      0
+    ],
+    [
+      5,
+      24,
+      0.54,
+      0
+    ],
+    [
+      3,
+      25,
+      0.38,
+      0
+    ],
+    [
+      1,
+      26,
+      0.56,
+      0
+    ],
+    [
+      1,
+      27,
+      0.46,
+      0
+    ],
+    [
+      1,
+      28,
+      0.48,
+      0
+    ],
+    [
+      2,
+      29,
+      0.4,
+      0
+    ],
+    [
+      1,
+      30,
+      0.38,
+      0
+    ],
+    [
+      1,
+      31,
+      0.44,
+      0
+    ],
+    [
+      3,
+      32,
+      0.44,
+      0
+    ],
+    [
+      2,
+      33,
+      0.48,
+      0
+    ],
+    [
+      2,
+      34,
+      0.4,
+      0
+    ],
+    [
+      1,
+      35,
+      0.78,
+      0
+    ],
+    [
+      3,
+      36,
+      0.38,
+      0
+    ],
+    [
+      1,
+      37,
+      0.4,
+      0
+    ],
+    [
+      3,
+      38,
+      0.38,
+      0
+    ],
+    [
+      3,
+      39,
+      0.38,
+      0
+    ],
+    [
+      3,
+      40,
+      0.38,
+      0
+    ],
+    [
+      4,
+      41,
+      0.42,
+      0
+    ],
+    [
+      3,
+      42,
+      0.78,
+      0
+    ],
+    [
+      1,
+      43,
+      0.42,
+      0
+    ],
+    [
+      2,
+      44,
+      0.78,
+      0
+    ],
+    [
+      2,
+      45,
+      0.38,
+      0
+    ],
+    [
+      2,
+      46,
+      0.38,
+      0
+    ],
+    [
+      3,
+      47,
+      0.36,
+      0
+    ],
+    [
+      4,
+      48,
+      0.4,
+      0
+    ],
+    [
+      2,
+      49,
+      0.4,
+      0
+    ],
+    [
+      2,
+      50,
+      0.38,
+      0
+    ],
+    [
+      2,
+      51,
+      0.74,
+      0
+    ],
+    [
+      3,
+      52,
+      0.36,
+      0
+    ],
+    [
+      5,
+      53,
+      0.36,
+      0
+    ],
+    [
+      3,
+      54,
+      0.62,
+      0
+    ],
+    [
+      1,
+      55,
+      0.58,
+      0
+    ],
+    [
+      4,
+      56,
+      0.58,
+      0
+    ],
+    [
+      2,
+      57,
+      0.38,
+      0
+    ],
+    [
+      4,
+      58,
+      0.38,
+      0
+    ],
+    [
+      2,
+      59,
+      0.38,
+      0
+    ],
+    [
+      2,
+      60,
+      0.36,
+      0
+    ],
+    [
+      6,
+      61,
+      0.28,
+      0
+    ],
+    [
+      7,
+      62,
+      0.28,
+      0
+    ],
+    [
+      8,
+      63,
+      0.28,
+      0
+    ],
+    [
+      9,
+      64,
+      0.28,
+      0
+    ],
+    [
+      10,
+      65,
+      0.28,
+      0
+    ],
+    [
+      11,
+      66,
+      0.28,
+      0
+    ],
+    [
+      12,
+      67,
+      0.28,
+      0
+    ],
+    [
+      13,
+      68,
+      0.28,
+      0
+    ],
+    [
+      14,
+      69,
+      0.28,
+      0
+    ],
+    [
+      15,
+      70,
+      0.28,
+      0
+    ],
+    [
+      16,
+      71,
+      0.28,
+      0
+    ],
+    [
+      17,
+      72,
+      0.28,
+      0
+    ],
+    [
+      18,
+      73,
+      0.28,
+      0
+    ],
+    [
+      19,
+      74,
+      0.28,
+      0
+    ],
+    [
+      20,
+      75,
+      0.28,
+      0
+    ],
+    [
+      21,
+      76,
+      0.28,
+      0
+    ],
+    [
+      22,
+      77,
+      0.28,
+      0
+    ],
+    [
+      23,
+      78,
+      0.28,
+      0
+    ],
+    [
+      24,
+      79,
+      0.28,
+      0
+    ],
+    [
+      25,
+      80,
+      0.28,
+      0
+    ],
+    [
+      26,
+      81,
+      0.28,
+      0
+    ],
+    [
+      27,
+      82,
+      0.28,
+      0
+    ],
+    [
+      28,
+      83,
+      0.28,
+      0
+    ],
+    [
+      29,
+      84,
+      0.28,
+      0
+    ],
+    [
+      30,
+      85,
+      0.28,
+      0
+    ],
+    [
+      31,
+      86,
+      0.28,
+      0
+    ],
+    [
+      32,
+      87,
+      0.28,
+      0
+    ],
+    [
+      33,
+      88,
+      0.28,
+      0
+    ],
+    [
+      34,
+      89,
+      0.28,
+      0
+    ],
+    [
+      35,
+      90,
+      0.28,
+      0
+    ],
+    [
+      36,
+      91,
+      0.28,
+      0
+    ],
+    [
+      37,
+      92,
+      0.28,
+      0
+    ],
+    [
+      38,
+      93,
+      0.28,
+      0
+    ],
+    [
+      39,
+      94,
+      0.28,
+      0
+    ],
+    [
+      40,
+      95,
+      0.28,
+      0
+    ],
+    [
+      41,
+      96,
+      0.28,
+      0
+    ],
+    [
+      42,
+      97,
+      0.28,
+      0
+    ],
+    [
+      43,
+      98,
+      0.28,
+      0
+    ],
+    [
+      44,
+      99,
+      0.28,
+      0
+    ],
+    [
+      45,
+      100,
+      0.28,
+      0
+    ],
+    [
+      46,
+      101,
+      0.28,
+      0
+    ],
+    [
+      47,
+      102,
+      0.28,
+      0
+    ],
+    [
+      48,
+      103,
+      0.28,
+      0
+    ],
+    [
+      49,
+      104,
+      0.28,
+      0
+    ],
+    [
+      50,
+      105,
+      0.28,
+      0
+    ],
+    [
+      51,
+      106,
+      0.28,
+      0
+    ],
+    [
+      52,
+      107,
+      0.28,
+      0
+    ],
+    [
+      53,
+      108,
+      0.28,
+      0
+    ],
+    [
+      54,
+      109,
+      0.28,
+      0
+    ],
+    [
+      55,
+      110,
+      0.28,
+      0
+    ],
+    [
+      56,
+      111,
+      0.28,
+      0
+    ],
+    [
+      57,
+      112,
+      0.28,
+      0
+    ],
+    [
+      58,
+      113,
+      0.28,
+      0
+    ],
+    [
+      59,
+      114,
+      0.28,
+      0
+    ],
+    [
+      60,
+      115,
+      0.28,
+      0
+    ],
+    [
+      6,
+      116,
+      0.28,
+      0
+    ],
+    [
+      7,
+      117,
+      0.28,
+      0
+    ],
+    [
+      8,
+      118,
+      0.28,
+      0
+    ],
+    [
+      9,
+      119,
+      0.28,
+      0
+    ],
+    [
+      10,
+      120,
+      0.28,
+      0
+    ],
+    [
+      11,
+      121,
+      0.28,
+      0
+    ],
+    [
+      12,
+      122,
+      0.28,
+      0
+    ],
+    [
+      13,
+      123,
+      0.28,
+      0
+    ],
+    [
+      14,
+      124,
+      0.28,
+      0
+    ],
+    [
+      15,
+      125,
+      0.28,
+      0
+    ],
+    [
+      16,
+      126,
+      0.28,
+      0
+    ],
+    [
+      17,
+      127,
+      0.28,
+      0
+    ],
+    [
+      18,
+      128,
+      0.28,
+      0
+    ],
+    [
+      19,
+      129,
+      0.28,
+      0
+    ],
+    [
+      20,
+      130,
+      0.28,
+      0
+    ],
+    [
+      21,
+      131,
+      0.28,
+      0
+    ],
+    [
+      22,
+      132,
+      0.28,
+      0
+    ],
+    [
+      23,
+      133,
+      0.28,
+      0
+    ],
+    [
+      24,
+      134,
+      0.28,
+      0
+    ],
+    [
+      25,
+      135,
+      0.28,
+      0
+    ],
+    [
+      26,
+      136,
+      0.28,
+      0
+    ],
+    [
+      27,
+      137,
+      0.28,
+      0
+    ],
+    [
+      28,
+      138,
+      0.28,
+      0
+    ],
+    [
+      29,
+      139,
+      0.28,
+      0
+    ],
+    [
+      30,
+      140,
+      0.28,
+      0
+    ],
+    [
+      31,
+      141,
+      0.28,
+      0
+    ],
+    [
+      32,
+      142,
+      0.28,
+      0
+    ],
+    [
+      33,
+      143,
+      0.28,
+      0
+    ],
+    [
+      34,
+      144,
+      0.28,
+      0
+    ],
+    [
+      35,
+      145,
+      0.28,
+      0
+    ],
+    [
+      36,
+      146,
+      0.28,
+      0
+    ],
+    [
+      37,
+      147,
+      0.28,
+      0
+    ],
+    [
+      38,
+      148,
+      0.28,
+      0
+    ],
+    [
+      39,
+      149,
+      0.28,
+      0
+    ],
+    [
+      40,
+      150,
+      0.28,
+      0
+    ],
+    [
+      41,
+      151,
+      0.28,
+      0
+    ],
+    [
+      42,
+      152,
+      0.28,
+      0
+    ],
+    [
+      43,
+      153,
+      0.28,
+      0
+    ],
+    [
+      44,
+      154,
+      0.28,
+      0
+    ],
+    [
+      45,
+      155,
+      0.28,
+      0
+    ],
+    [
+      46,
+      156,
+      0.28,
+      0
+    ],
+    [
+      48,
+      157,
+      0.28,
+      0
+    ],
+    [
+      49,
+      158,
+      0.28,
+      0
+    ],
+    [
+      50,
+      159,
+      0.28,
+      0
+    ],
+    [
+      51,
+      160,
+      0.28,
+      0
+    ],
+    [
+      54,
+      161,
+      0.28,
+      0
+    ],
+    [
+      55,
+      162,
+      0.28,
+      0
+    ],
+    [
+      56,
+      163,
+      0.28,
+      0
+    ],
+    [
+      57,
+      164,
+      0.28,
+      0
+    ],
+    [
+      58,
+      165,
+      0.28,
+      0
+    ],
+    [
+      59,
+      166,
+      0.28,
+      0
+    ],
+    [
+      6,
+      167,
+      0.28,
+      0
+    ],
+    [
+      7,
+      168,
+      0.28,
+      0
+    ],
+    [
+      8,
+      169,
+      0.28,
+      0
+    ],
+    [
+      9,
+      170,
+      0.28,
+      0
+    ],
+    [
+      10,
+      171,
+      0.28,
+      0
+    ],
+    [
+      11,
+      172,
+      0.28,
+      0
+    ],
+    [
+      12,
+      173,
+      0.28,
+      0
+    ],
+    [
+      13,
+      174,
+      0.28,
+      0
+    ],
+    [
+      14,
+      175,
+      0.28,
+      0
+    ],
+    [
+      15,
+      176,
+      0.28,
+      0
+    ],
+    [
+      16,
+      177,
+      0.28,
+      0
+    ],
+    [
+      17,
+      178,
+      0.28,
+      0
+    ],
+    [
+      18,
+      179,
+      0.28,
+      0
+    ],
+    [
+      19,
+      180,
+      0.28,
+      0
+    ],
+    [
+      20,
+      181,
+      0.28,
+      0
+    ],
+    [
+      21,
+      182,
+      0.28,
+      0
+    ],
+    [
+      22,
+      183,
+      0.28,
+      0
+    ],
+    [
+      23,
+      184,
+      0.28,
+      0
+    ],
+    [
+      24,
+      185,
+      0.28,
+      0
+    ],
+    [
+      26,
+      186,
+      0.28,
+      0
+    ],
+    [
+      27,
+      187,
+      0.28,
+      0
+    ],
+    [
+      28,
+      188,
+      0.28,
+      0
+    ],
+    [
+      29,
+      189,
+      0.28,
+      0
+    ],
+    [
+      31,
+      190,
+      0.28,
+      0
+    ],
+    [
+      32,
+      191,
+      0.28,
+      0
+    ],
+    [
+      33,
+      192,
+      0.28,
+      0
+    ],
+    [
+      34,
+      193,
+      0.28,
+      0
+    ],
+    [
+      35,
+      194,
+      0.28,
+      0
+    ],
+    [
+      37,
+      195,
+      0.28,
+      0
+    ],
+    [
+      41,
+      196,
+      0.28,
+      0
+    ],
+    [
+      42,
+      197,
+      0.28,
+      0
+    ],
+    [
+      43,
+      198,
+      0.28,
+      0
+    ],
+    [
+      44,
+      199,
+      0.28,
+      0
+    ],
+    [
+      48,
+      200,
+      0.28,
+      0
+    ],
+    [
+      49,
+      201,
+      0.28,
+      0
+    ],
+    [
+      51,
+      202,
+      0.28,
+      0
+    ],
+    [
+      54,
+      203,
+      0.28,
+      0
+    ],
+    [
+      55,
+      204,
+      0.28,
+      0
+    ],
+    [
+      56,
+      205,
+      0.28,
+      0
+    ],
+    [
+      6,
+      206,
+      0.28,
+      0
+    ],
+    [
+      7,
+      207,
+      0.28,
+      0
+    ],
+    [
+      8,
+      208,
+      0.28,
+      0
+    ],
+    [
+      9,
+      209,
+      0.28,
+      0
+    ],
+    [
+      10,
+      210,
+      0.28,
+      0
+    ],
+    [
+      11,
+      211,
+      0.28,
+      0
+    ],
+    [
+      13,
+      212,
+      0.28,
+      0
+    ],
+    [
+      14,
+      213,
+      0.28,
+      0
+    ],
+    [
+      15,
+      214,
+      0.28,
+      0
+    ],
+    [
+      16,
+      215,
+      0.28,
+      0
+    ],
+    [
+      17,
+      216,
+      0.28,
+      0
+    ],
+    [
+      19,
+      217,
+      0.28,
+      0
+    ],
+    [
+      20,
+      218,
+      0.28,
+      0
+    ],
+    [
+      22,
+      219,
+      0.28,
+      0
+    ],
+    [
+      23,
+      220,
+      0.28,
+      0
+    ],
+    [
+      24,
+      221,
+      0.28,
+      0
+    ],
+    [
+      26,
+      222,
+      0.28,
+      0
+    ],
+    [
+      27,
+      223,
+      0.28,
+      0
+    ],
+    [
+      28,
+      224,
+      0.28,
+      0
+    ],
+    [
+      31,
+      225,
+      0.28,
+      0
+    ],
+    [
+      32,
+      226,
+      0.28,
+      0
+    ],
+    [
+      33,
+      227,
+      0.28,
+      0
+    ],
+    [
+      35,
+      228,
+      0.28,
+      0
+    ],
+    [
+      41,
+      229,
+      0.28,
+      0
+    ],
+    [
+      42,
+      230,
+      0.28,
+      0
+    ],
+    [
+      43,
+      231,
+      0.28,
+      0
+    ],
+    [
+      44,
+      232,
+      0.28,
+      0
+    ],
+    [
+      51,
+      233,
+      0.28,
+      0
+    ],
+    [
+      54,
+      234,
+      0.28,
+      0
+    ],
+    [
+      55,
+      235,
+      0.28,
+      0
+    ],
+    [
+      56,
+      236,
+      0.28,
+      0
+    ],
+    [
+      6,
+      237,
+      0.28,
+      0
+    ],
+    [
+      7,
+      238,
+      0.28,
+      0
+    ],
+    [
+      8,
+      239,
+      0.28,
+      0
+    ],
+    [
+      9,
+      240,
+      0.28,
+      0
+    ],
+    [
+      10,
+      241,
+      0.28,
+      0
+    ],
+    [
+      11,
+      242,
+      0.28,
+      0
+    ],
+    [
+      13,
+      243,
+      0.28,
+      0
+    ],
+    [
+      14,
+      244,
+      0.28,
+      0
+    ],
+    [
+      15,
+      245,
+      0.28,
+      0
+    ],
+    [
+      16,
+      246,
+      0.28,
+      0
+    ],
+    [
+      17,
+      247,
+      0.28,
+      0
+    ],
+    [
+      19,
+      248,
+      0.28,
+      0
+    ],
+    [
+      20,
+      249,
+      0.28,
+      0
+    ],
+    [
+      22,
+      250,
+      0.28,
+      0
+    ],
+    [
+      23,
+      251,
+      0.28,
+      0
+    ],
+    [
+      24,
+      252,
+      0.28,
+      0
+    ],
+    [
+      26,
+      253,
+      0.28,
+      0
+    ],
+    [
+      27,
+      254,
+      0.28,
+      0
+    ],
+    [
+      28,
+      255,
+      0.28,
+      0
+    ],
+    [
+      31,
+      256,
+      0.28,
+      0
+    ],
+    [
+      32,
+      257,
+      0.28,
+      0
+    ],
+    [
+      33,
+      258,
+      0.28,
+      0
+    ],
+    [
+      35,
+      259,
+      0.28,
+      0
+    ],
+    [
+      42,
+      260,
+      0.28,
+      0
+    ],
+    [
+      44,
+      261,
+      0.28,
+      0
+    ],
+    [
+      51,
+      262,
+      0.28,
+      0
+    ],
+    [
+      54,
+      263,
+      0.28,
+      0
+    ],
+    [
+      55,
+      264,
+      0.28,
+      0
+    ],
+    [
+      56,
+      265,
+      0.28,
+      0
+    ],
+    [
+      7,
+      266,
+      0.28,
+      0
+    ],
+    [
+      8,
+      267,
+      0.28,
+      0
+    ],
+    [
+      9,
+      268,
+      0.28,
+      0
+    ],
+    [
+      10,
+      269,
+      0.28,
+      0
+    ],
+    [
+      11,
+      270,
+      0.28,
+      0
+    ],
+    [
+      13,
+      271,
+      0.28,
+      0
+    ],
+    [
+      14,
+      272,
+      0.28,
+      0
+    ],
+    [
+      15,
+      273,
+      0.28,
+      0
+    ],
+    [
+      16,
+      274,
+      0.28,
+      0
+    ],
+    [
+      17,
+      275,
+      0.28,
+      0
+    ],
+    [
+      19,
+      276,
+      0.28,
+      0
+    ],
+    [
+      20,
+      277,
+      0.28,
+      0
+    ],
+    [
+      22,
+      278,
+      0.28,
+      0
+    ],
+    [
+      23,
+      279,
+      0.28,
+      0
+    ],
+    [
+      5,
+      4,
+      0.753,
+      1
+    ],
+    [
+      5,
+      2,
+      0.507,
+      1
+    ],
+    [
+      6,
+      10,
+      1,
+      1
+    ],
+    [
+      24,
+      23,
+      1,
+      1
+    ],
+    [
+      25,
+      17,
+      0.95,
+      1
+    ],
+    [
+      10,
+      19,
+      0.892,
+      1
+    ],
+    [
+      28,
+      14,
+      0.892,
+      1
+    ],
+    [
+      20,
+      33,
+      0.892,
+      1
+    ],
+    [
+      18,
+      11,
+      0.824,
+      1
+    ],
+    [
+      6,
+      16,
+      0.824,
+      1
+    ],
+    [
+      6,
+      8,
+      0.824,
+      1
+    ],
+    [
+      6,
+      15,
+      0.824,
+      1
+    ],
+    [
+      6,
+      13,
+      0.824,
+      1
+    ],
+    [
+      6,
+      27,
+      0.824,
+      1
+    ],
+    [
+      10,
+      21,
+      0.824,
+      1
+    ],
+    [
+      7,
+      15,
+      0.824,
+      1
+    ],
+    [
+      37,
+      8,
+      0.824,
+      1
+    ],
+    [
+      20,
+      29,
+      0.824,
+      1
+    ],
+    [
+      34,
+      29,
+      0.824,
+      1
+    ],
+    [
+      22,
+      16,
+      0.824,
+      1
+    ],
+    [
+      31,
+      15,
+      0.824,
+      1
+    ],
+    [
+      11,
+      30,
+      0.74,
+      1
+    ],
+    [
+      17,
+      39,
+      0.74,
+      1
+    ],
+    [
+      17,
+      36,
+      0.74,
+      1
+    ],
+    [
+      17,
+      40,
+      0.74,
+      1
+    ],
+    [
+      45,
+      20,
+      0.74,
+      1
+    ],
+    [
+      46,
+      34,
+      0.74,
+      1
+    ],
+    [
+      26,
+      13,
+      0.74,
+      1
+    ],
+    [
+      9,
+      18,
+      0.74,
+      1
+    ],
+    [
+      18,
+      12,
+      0.74,
+      1
+    ],
+    [
+      17,
+      32,
+      0.632,
+      1
+    ],
+    [
+      38,
+      32,
+      0.632,
+      1
+    ],
+    [
+      35,
+      43,
+      0.632,
+      1
+    ],
+    [
+      25,
+      47,
+      0.632,
+      1
+    ],
+    [
+      24,
+      41,
+      0.632,
+      1
+    ],
+    [
+      42,
+      52,
+      0.48,
+      1
+    ],
+    [
+      44,
+      49,
+      0.48,
+      1
+    ],
+    [
+      44,
+      59,
+      0.48,
+      1
+    ],
+    [
+      50,
+      53,
+      0.48,
+      1
+    ],
+    [
+      48,
+      23,
+      0.48,
+      1
+    ],
+    [
+      11,
+      21,
+      0.824,
+      1
+    ],
+    [
+      7,
+      13,
+      0.824,
+      1
+    ],
+    [
+      7,
+      16,
+      0.824,
+      1
+    ],
+    [
+      7,
+      8,
+      0.824,
+      1
+    ],
+    [
+      6,
+      19,
+      0.824,
+      1
+    ],
+    [
+      18,
+      21,
+      0.74,
+      1
+    ],
+    [
+      6,
+      14,
+      0.74,
+      1
+    ],
+    [
+      10,
+      11,
+      0.74,
+      1
+    ],
+    [
+      6,
+      11,
+      0.74,
+      1
+    ],
+    [
+      7,
+      14,
+      0.74,
+      1
+    ],
+    [
+      10,
+      30,
+      0.74,
+      1
+    ],
+    [
+      31,
+      13,
+      0.74,
+      1
+    ],
+    [
+      9,
+      12,
+      0.74,
+      1
+    ],
+    [
+      9,
+      21,
+      0.74,
+      1
+    ],
+    [
+      7,
+      22,
+      0.74,
+      1
+    ],
+    [
+      9,
+      8,
+      0.74,
+      1
+    ],
+    [
+      26,
+      8,
+      0.74,
+      1
+    ],
+    [
+      9,
+      16,
+      0.74,
+      1
+    ],
+    [
+      9,
+      14,
+      0.74,
+      1
+    ],
+    [
+      9,
+      27,
+      0.74,
+      1
+    ],
+    [
+      9,
+      15,
+      0.74,
+      1
+    ],
+    [
+      29,
+      33,
+      0.74,
+      1
+    ],
+    [
+      18,
+      7,
+      0.632,
+      1
+    ],
+    [
+      18,
+      30,
+      0.632,
+      1
+    ],
+    [
+      6,
+      12,
+      0.632,
+      1
+    ],
+    [
+      11,
+      12,
+      0.632,
+      1
+    ],
+    [
+      11,
+      19,
+      0.632,
+      1
+    ],
+    [
+      7,
+      31,
+      0.632,
+      1
+    ],
+    [
+      7,
+      28,
+      0.632,
+      1
+    ],
+    [
+      30,
+      19,
+      0.632,
+      1
+    ],
+    [
+      12,
+      8,
+      0.632,
+      1
+    ],
+    [
+      22,
+      8,
+      0.632,
+      1
+    ],
+    [
+      28,
+      8,
+      0.632,
+      1
+    ],
+    [
+      12,
+      16,
+      0.632,
+      1
+    ],
+    [
+      12,
+      13,
+      0.632,
+      1
+    ],
+    [
+      12,
+      14,
+      0.632,
+      1
+    ],
+    [
+      22,
+      14,
+      0.632,
+      1
+    ],
+    [
+      12,
+      27,
+      0.632,
+      1
+    ],
+    [
+      12,
+      15,
+      0.632,
+      1
+    ],
+    [
+      26,
+      15,
+      0.632,
+      1
+    ],
+    [
+      25,
+      32,
+      0.632,
+      1
+    ],
+    [
+      25,
+      38,
+      0.632,
+      1
+    ],
+    [
+      36,
+      32,
+      0.632,
+      1
+    ],
+    [
+      35,
+      18,
+      0.632,
+      1
+    ],
+    [
+      35,
+      13,
+      0.632,
+      1
+    ],
+    [
+      35,
+      9,
+      0.48,
+      1
+    ],
+    [
+      35,
+      11,
+      0.48,
+      1
+    ],
+    [
+      35,
+      12,
+      0.48,
+      1
+    ],
+    [
+      35,
+      21,
+      0.48,
+      1
+    ],
+    [
+      35,
+      7,
+      0.48,
+      1
+    ],
+    [
+      35,
+      30,
+      0.48,
+      1
+    ],
+    [
+      35,
+      8,
+      0.48,
+      1
+    ],
+    [
+      35,
+      16,
+      0.48,
+      1
+    ],
+    [
+      35,
+      14,
+      0.48,
+      1
+    ],
+    [
+      35,
+      27,
+      0.48,
+      1
+    ],
+    [
+      42,
+      17,
+      0.48,
+      1
+    ],
+    [
+      42,
+      47,
+      0.48,
+      1
+    ],
+    [
+      42,
+      25,
+      0.48,
+      1
+    ],
+    [
+      42,
+      39,
+      0.48,
+      1
+    ],
+    [
+      42,
+      40,
+      0.48,
+      1
+    ],
+    [
+      42,
+      36,
+      0.48,
+      1
+    ],
+    [
+      42,
+      32,
+      0.48,
+      1
+    ],
+    [
+      44,
+      34,
+      0.48,
+      1
+    ],
+    [
+      48,
+      41,
+      0.48,
+      1
+    ],
+    [
+      128,
+      242,
+      0.8,
+      1
+    ],
+    [
+      128,
+      182,
+      0.8,
+      1
+    ],
+    [
+      116,
+      269,
+      0.8,
+      1
+    ],
+    [
+      116,
+      126,
+      0.8,
+      1
+    ],
+    [
+      116,
+      124,
+      0.8,
+      1
+    ],
+    [
+      116,
+      118,
+      0.8,
+      1
+    ],
+    [
+      116,
+      125,
+      0.8,
+      1
+    ],
+    [
+      116,
+      123,
+      0.8,
+      1
+    ],
+    [
+      116,
+      187,
+      0.8,
+      1
+    ],
+    [
+      116,
+      210,
+      0.8,
+      1
+    ],
+    [
+      116,
+      206,
+      0.8,
+      1
+    ],
+    [
+      116,
+      241,
+      0.8,
+      1
+    ],
+    [
+      116,
+      167,
+      0.8,
+      1
+    ],
+    [
+      120,
+      210,
+      0.8,
+      1
+    ],
+    [
+      171,
+      210,
+      0.8,
+      1
+    ],
+    [
+      120,
+      241,
+      0.8,
+      1
+    ],
+    [
+      171,
+      241,
+      0.8,
+      1
+    ],
+    [
+      120,
+      131,
+      0.8,
+      1
+    ],
+    [
+      120,
+      269,
+      0.8,
+      1
+    ],
+    [
+      171,
+      269,
+      0.8,
+      1
+    ],
+    [
+      131,
+      171,
+      0.8,
+      1
+    ],
+    [
+      121,
+      211,
+      0.8,
+      1
+    ],
+    [
+      131,
+      211,
+      0.8,
+      1
+    ],
+    [
+      116,
+      172,
+      0.8,
+      1
+    ],
+    [
+      131,
+      172,
+      0.8,
+      1
+    ],
+    [
+      117,
+      125,
+      0.8,
+      1
+    ],
+    [
+      117,
+      123,
+      0.8,
+      1
+    ],
+    [
+      117,
+      126,
+      0.8,
+      1
+    ],
+    [
+      117,
+      124,
+      0.8,
+      1
+    ],
+    [
+      117,
+      118,
+      0.8,
+      1
+    ],
+    [
+      121,
+      140,
+      0.8,
+      1
+    ],
+    [
+      120,
+      140,
+      0.8,
+      1
+    ],
+    [
+      118,
+      267,
+      0.8,
+      1
+    ],
+    [
+      92,
+      118,
+      0.8,
+      1
+    ],
+    [
+      118,
+      239,
+      0.8,
+      1
+    ],
+    [
+      118,
+      208,
+      0.8,
+      1
+    ],
+    [
+      118,
+      169,
+      0.8,
+      1
+    ],
+    [
+      169,
+      208,
+      0.8,
+      1
+    ],
+    [
+      169,
+      239,
+      0.8,
+      1
+    ],
+    [
+      126,
+      246,
+      0.8,
+      1
+    ],
+    [
+      126,
+      177,
+      0.8,
+      1
+    ],
+    [
+      126,
+      215,
+      0.8,
+      1
+    ],
+    [
+      177,
+      246,
+      0.8,
+      1
+    ],
+    [
+      174,
+      243,
+      0.8,
+      1
+    ],
+    [
+      123,
+      243,
+      0.8,
+      1
+    ],
+    [
+      123,
+      271,
+      0.8,
+      1
+    ],
+    [
+      123,
+      174,
+      0.8,
+      1
+    ],
+    [
+      213,
+      272,
+      0.8,
+      1
+    ],
+    [
+      175,
+      244,
+      0.8,
+      1
+    ],
+    [
+      175,
+      213,
+      0.8,
+      1
+    ],
+    [
+      124,
+      175,
+      0.8,
+      1
+    ],
+    [
+      187,
+      223,
+      0.8,
+      1
+    ],
+    [
+      137,
+      187,
+      0.8,
+      1
+    ],
+    [
+      125,
+      176,
+      0.8,
+      1
+    ],
+    [
+      125,
+      214,
+      0.8,
+      1
+    ],
+    [
+      214,
+      273,
+      0.8,
+      1
+    ],
+    [
+      214,
+      245,
+      0.8,
+      1
+    ],
+    [
+      176,
+      214,
+      0.8,
+      1
+    ],
+    [
+      127,
+      178,
+      0.8,
+      1
+    ],
+    [
+      94,
+      127,
+      0.8,
+      1
+    ],
+    [
+      127,
+      146,
+      0.8,
+      1
+    ],
+    [
+      95,
+      127,
+      0.8,
+      1
+    ],
+    [
+      135,
+      178,
+      0.8,
+      1
+    ],
+    [
+      130,
+      155,
+      0.8,
+      1
+    ],
+    [
+      144,
+      156,
+      0.8,
+      1
+    ],
+    [
+      130,
+      189,
+      0.8,
+      1
+    ],
+    [
+      130,
+      277,
+      0.8,
+      1
+    ],
+    [
+      130,
+      181,
+      0.8,
+      1
+    ],
+    [
+      130,
+      249,
+      0.8,
+      1
+    ],
+    [
+      181,
+      218,
+      0.8,
+      1
+    ],
+    [
+      139,
+      144,
+      0.8,
+      1
+    ],
+    [
+      139,
+      193,
+      0.8,
+      1
+    ],
+    [
+      73,
+      128,
+      0.8,
+      1
+    ],
+    [
+      72,
+      80,
+      0.8,
+      1
+    ],
+    [
+      136,
+      212,
+      0.8,
+      1
+    ],
+    [
+      141,
+      212,
+      0.8,
+      1
+    ],
+    [
+      90,
+      259,
+      0.8,
+      1
+    ],
+    [
+      90,
+      194,
+      0.8,
+      1
+    ],
+    [
+      90,
+      228,
+      0.8,
+      1
+    ],
+    [
+      90,
+      145,
+      0.8,
+      1
+    ],
+    [
+      73,
+      119,
+      0.8,
+      1
+    ],
+    [
+      73,
+      170,
+      0.8,
+      1
+    ],
+    [
+      73,
+      122,
+      0.8,
+      1
+    ],
+    [
+      73,
+      173,
+      0.8,
+      1
+    ],
+    [
+      73,
+      117,
+      0.8,
+      1
+    ],
+    [
+      73,
+      140,
+      0.8,
+      1
+    ],
+    [
+      73,
+      172,
+      0.8,
+      1
+    ],
+    [
+      73,
+      242,
+      0.8,
+      1
+    ],
+    [
+      73,
+      182,
+      0.8,
+      1
+    ],
+    [
+      61,
+      122,
+      0.8,
+      1
+    ],
+    [
+      61,
+      177,
+      0.8,
+      1
+    ],
+    [
+      61,
+      126,
+      0.8,
+      1
+    ],
+    [
+      61,
+      124,
+      0.8,
+      1
+    ],
+    [
+      61,
+      118,
+      0.8,
+      1
+    ],
+    [
+      61,
+      169,
+      0.8,
+      1
+    ],
+    [
+      61,
+      125,
+      0.8,
+      1
+    ],
+    [
+      61,
+      176,
+      0.8,
+      1
+    ],
+    [
+      61,
+      174,
+      0.8,
+      1
+    ],
+    [
+      61,
+      123,
+      0.8,
+      1
+    ],
+    [
+      61,
+      137,
+      0.8,
+      1
+    ],
+    [
+      61,
+      187,
+      0.8,
+      1
+    ],
+    [
+      61,
+      180,
+      0.8,
+      1
+    ],
+    [
+      61,
+      129,
+      0.8,
+      1
+    ],
+    [
+      61,
+      210,
+      0.8,
+      1
+    ],
+    [
+      61,
+      241,
+      0.8,
+      1
+    ],
+    [
+      61,
+      269,
+      0.8,
+      1
+    ],
+    [
+      65,
+      131,
+      0.8,
+      1
+    ],
+    [
+      65,
+      217,
+      0.8,
+      1
+    ],
+    [
+      65,
+      129,
+      0.8,
+      1
+    ],
+    [
+      65,
+      248,
+      0.8,
+      1
+    ],
+    [
+      66,
+      131,
+      0.8,
+      1
+    ],
+    [
+      66,
+      122,
+      0.8,
+      1
+    ],
+    [
+      66,
+      180,
+      0.8,
+      1
+    ],
+    [
+      66,
+      116,
+      0.8,
+      1
+    ],
+    [
+      67,
+      119,
+      0.8,
+      1
+    ],
+    [
+      67,
+      170,
+      0.8,
+      1
+    ],
+    [
+      76,
+      119,
+      0.8,
+      1
+    ],
+    [
+      76,
+      170,
+      0.8,
+      1
+    ],
+    [
+      62,
+      225,
+      0.8,
+      1
+    ],
+    [
+      62,
+      177,
+      0.8,
+      1
+    ],
+    [
+      62,
+      126,
+      0.8,
+      1
+    ],
+    [
+      62,
+      124,
+      0.8,
+      1
+    ],
+    [
+      62,
+      118,
+      0.8,
+      1
+    ],
+    [
+      62,
+      169,
+      0.8,
+      1
+    ],
+    [
+      62,
+      125,
+      0.8,
+      1
+    ],
+    [
+      62,
+      176,
+      0.8,
+      1
+    ],
+    [
+      62,
+      174,
+      0.8,
+      1
+    ],
+    [
+      62,
+      123,
+      0.8,
+      1
+    ],
+    [
+      62,
+      250,
+      0.8,
+      1
+    ],
+    [
+      62,
+      278,
+      0.8,
+      1
+    ],
+    [
+      62,
+      255,
+      0.8,
+      1
+    ],
+    [
+      85,
+      276,
+      0.8,
+      1
+    ],
+    [
+      85,
+      121,
+      0.8,
+      1
+    ],
+    [
+      85,
+      120,
+      0.8,
+      1
+    ],
+    [
+      63,
+      119,
+      0.8,
+      1
+    ],
+    [
+      63,
+      170,
+      0.8,
+      1
+    ],
+    [
+      63,
+      122,
+      0.8,
+      1
+    ],
+    [
+      63,
+      186,
+      0.8,
+      1
+    ],
+    [
+      63,
+      132,
+      0.8,
+      1
+    ],
+    [
+      63,
+      138,
+      0.8,
+      1
+    ],
+    [
+      63,
+      195,
+      0.8,
+      1
+    ],
+    [
+      63,
+      92,
+      0.8,
+      1
+    ],
+    [
+      71,
+      119,
+      0.8,
+      1
+    ],
+    [
+      71,
+      170,
+      0.8,
+      1
+    ],
+    [
+      71,
+      122,
+      0.8,
+      1
+    ],
+    [
+      71,
+      132,
+      0.8,
+      1
+    ],
+    [
+      71,
+      250,
+      0.8,
+      1
+    ],
+    [
+      71,
+      183,
+      0.8,
+      1
+    ],
+    [
+      68,
+      122,
+      0.8,
+      1
+    ],
+    [
+      68,
+      136,
+      0.8,
+      1
+    ],
+    [
+      68,
+      141,
+      0.8,
+      1
+    ],
+    [
+      69,
+      119,
+      0.8,
+      1
+    ],
+    [
+      69,
+      170,
+      0.8,
+      1
+    ],
+    [
+      69,
+      122,
+      0.8,
+      1
+    ],
+    [
+      69,
+      183,
+      0.8,
+      1
+    ],
+    [
+      69,
+      188,
+      0.8,
+      1
+    ],
+    [
+      69,
+      224,
+      0.8,
+      1
+    ],
+    [
+      69,
+      138,
+      0.8,
+      1
+    ],
+    [
+      69,
+      255,
+      0.8,
+      1
+    ],
+    [
+      82,
+      119,
+      0.8,
+      1
+    ],
+    [
+      82,
+      170,
+      0.8,
+      1
+    ],
+    [
+      82,
+      122,
+      0.8,
+      1
+    ],
+    [
+      70,
+      119,
+      0.8,
+      1
+    ],
+    [
+      70,
+      170,
+      0.8,
+      1
+    ],
+    [
+      70,
+      122,
+      0.8,
+      1
+    ],
+    [
+      70,
+      136,
+      0.8,
+      1
+    ],
+    [
+      70,
+      190,
+      0.8,
+      1
+    ],
+    [
+      70,
+      141,
+      0.8,
+      1
+    ],
+    [
+      70,
+      225,
+      0.8,
+      1
+    ],
+    [
+      97,
+      197,
+      0.8,
+      1
+    ],
+    [
+      97,
+      230,
+      0.8,
+      1
+    ],
+    [
+      97,
+      152,
+      0.8,
+      1
+    ],
+    [
+      72,
+      142,
+      0.8,
+      1
+    ],
+    [
+      72,
+      94,
+      0.8,
+      1
+    ],
+    [
+      72,
+      146,
+      0.8,
+      1
+    ],
+    [
+      72,
+      95,
+      0.8,
+      1
+    ],
+    [
+      93,
+      142,
+      0.8,
+      1
+    ],
+    [
+      80,
+      178,
+      0.8,
+      1
+    ],
+    [
+      80,
+      127,
+      0.8,
+      1
+    ],
+    [
+      80,
+      216,
+      0.8,
+      1
+    ],
+    [
+      80,
+      247,
+      0.8,
+      1
+    ],
+    [
+      80,
+      226,
+      0.8,
+      1
+    ],
+    [
+      80,
+      148,
+      0.8,
+      1
+    ],
+    [
+      91,
+      191,
+      0.8,
+      1
+    ],
+    [
+      99,
+      154,
+      0.8,
+      1
+    ],
+    [
+      99,
+      232,
+      0.8,
+      1
+    ],
+    [
+      99,
+      199,
+      0.8,
+      1
+    ],
+    [
+      100,
+      130,
+      0.8,
+      1
+    ],
+    [
+      101,
+      144,
+      0.8,
+      1
+    ],
+    [
+      75,
+      189,
+      0.8,
+      1
+    ],
+    [
+      75,
+      143,
+      0.8,
+      1
+    ],
+    [
+      75,
+      227,
+      0.8,
+      1
+    ],
+    [
+      89,
+      139,
+      0.8,
+      1
+    ],
+    [
+      84,
+      192,
+      0.8,
+      1
+    ],
+    [
+      84,
+      143,
+      0.8,
+      1
+    ],
+    [
+      98,
+      228,
+      0.8,
+      1
+    ],
+    [
+      98,
+      194,
+      0.8,
+      1
+    ],
+    [
+      64,
+      228,
+      0.8,
+      1
+    ],
+    [
+      73,
+      145,
+      0.8,
+      1
+    ],
+    [
+      73,
+      259,
+      0.8,
+      1
+    ],
+    [
+      64,
+      73,
+      0.8,
+      1
+    ],
+    [
+      67,
+      73,
+      0.8,
+      1
+    ],
+    [
+      62,
+      73,
+      0.8,
+      1
+    ],
+    [
+      73,
+      85,
+      0.8,
+      1
+    ],
+    [
+      66,
+      73,
+      0.8,
+      1
+    ],
+    [
+      73,
+      76,
+      0.8,
+      1
+    ],
+    [
+      61,
+      67,
+      0.8,
+      1
+    ],
+    [
+      61,
+      71,
+      0.8,
+      1
+    ],
+    [
+      61,
+      69,
+      0.8,
+      1
+    ],
+    [
+      61,
+      63,
+      0.8,
+      1
+    ],
+    [
+      61,
+      70,
+      0.8,
+      1
+    ],
+    [
+      61,
+      68,
+      0.8,
+      1
+    ],
+    [
+      61,
+      82,
+      0.8,
+      1
+    ],
+    [
+      61,
+      74,
+      0.8,
+      1
+    ],
+    [
+      61,
+      65,
+      0.8,
+      1
+    ],
+    [
+      65,
+      76,
+      0.8,
+      1
+    ]
+  ]
+}

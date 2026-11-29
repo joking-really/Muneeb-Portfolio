@@ -1,0 +1,7969 @@
+{
+  "slug": "taxflow-ai",
+  "name": "TaxFlow AI",
+  "galaxy": "systems",
+  "domain": "Desktop & ERP",
+  "status": "In Development",
+  "graphSource": "taxflow.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 746,
+    "links": 1910,
+    "communities": 38,
+    "files": 111
+  },
+  "counts": {
+    "dirs": 14,
+    "files": 111,
+    "symbols": 154,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "taxflow-ai-repo",
+      "kind": "repo",
+      "label": "TaxFlow AI",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "texflow-ai/src/components/ui.tsx",
+      "nodeCount": 746,
+      "dirCount": 14,
+      "fileCount": 111,
+      "linkCount": 1910
+    },
+    {
+      "id": "taxflow-ai-dir-0",
+      "kind": "dir",
+      "label": "texflow-ai/src/lib",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 4.24,
+      "orbitAngle": 5.777,
+      "orbitTilt": 0.743,
+      "orbitSpeed": 0.034,
+      "x": 3.708,
+      "y": -1.514,
+      "z": -1.391,
+      "weight": 0.84,
+      "file": "texflow-ai/src/lib/auth/session.ts",
+      "fileCount": 31,
+      "nodeCount": 267
+    },
+    {
+      "id": "taxflow-ai-dir-1",
+      "kind": "dir",
+      "label": "texflow-ai/src/app",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 4.832,
+      "orbitAngle": 1.894,
+      "orbitTilt": -0.666,
+      "orbitSpeed": -0.064,
+      "x": -1.534,
+      "y": 3.602,
+      "z": -2.832,
+      "weight": 0.838,
+      "file": "texflow-ai/src/app/(app)/invoices/InvoicesClient.tsx",
+      "fileCount": 45,
+      "nodeCount": 231
+    },
+    {
+      "id": "taxflow-ai-dir-2",
+      "kind": "dir",
+      "label": "texflow-ai/src/components",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 5.297,
+      "orbitAngle": 4.294,
+      "orbitTilt": 0.709,
+      "orbitSpeed": 0.039,
+      "x": -2.153,
+      "y": -3.674,
+      "z": -3.151,
+      "weight": 0.699,
+      "file": "texflow-ai/src/components/ui.tsx",
+      "fileCount": 4,
+      "nodeCount": 34
+    },
+    {
+      "id": "taxflow-ai-dir-3",
+      "kind": "dir",
+      "label": "texflow-ai",
+      "dir": "texflow-ai",
+      "parentIdx": 0,
+      "orbitRadius": 5.541,
+      "orbitAngle": 0.411,
+      "orbitTilt": -0.291,
+      "orbitSpeed": -0.04,
+      "x": 5.08,
+      "y": 2.119,
+      "z": -0.634,
+      "weight": 0.774,
+      "file": "texflow-ai/package.json",
+      "fileCount": 9,
+      "nodeCount": 108
+    },
+    {
+      "id": "taxflow-ai-dir-4",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 5.842,
+      "orbitAngle": 2.811,
+      "orbitTilt": 0.475,
+      "orbitSpeed": 0.052,
+      "x": -5.525,
+      "y": 1.689,
+      "z": 0.868,
+      "weight": 0.681,
+      "file": "texflow_ai_prd.md",
+      "fileCount": 6,
+      "nodeCount": 20
+    },
+    {
+      "id": "taxflow-ai-dir-5",
+      "kind": "dir",
+      "label": "texflow-ai/scripts",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 0,
+      "orbitRadius": 6.458,
+      "orbitAngle": 5.21,
+      "orbitTilt": -0.342,
+      "orbitSpeed": -0.039,
+      "x": 3.085,
+      "y": -5.344,
+      "z": 1.904,
+      "weight": 0.617,
+      "file": "texflow-ai/scripts/backup.ts",
+      "fileCount": 3,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-dir-6",
+      "kind": "dir",
+      "label": "transactions",
+      "dir": "transactions",
+      "parentIdx": 0,
+      "orbitRadius": 7.056,
+      "orbitAngle": 1.327,
+      "orbitTilt": 0.696,
+      "orbitSpeed": 0.034,
+      "x": 1.702,
+      "y": 5.255,
+      "z": 4.391,
+      "weight": 0.622,
+      "file": "transactions/code.html",
+      "fileCount": 2,
+      "nodeCount": 9
+    },
+    {
+      "id": "taxflow-ai-dir-7",
+      "kind": "dir",
+      "label": "ai_assistant",
+      "dir": "ai_assistant",
+      "parentIdx": 0,
+      "orbitRadius": 7.174,
+      "orbitAngle": 3.727,
+      "orbitTilt": -0.503,
+      "orbitSpeed": -0.044,
+      "x": -5.979,
+      "y": -3.474,
+      "z": 1.913,
+      "weight": 0.647,
+      "file": "ai_assistant/code.html",
+      "fileCount": 2,
+      "nodeCount": 15
+    },
+    {
+      "id": "taxflow-ai-dir-8",
+      "kind": "dir",
+      "label": "dashboard",
+      "dir": "dashboard",
+      "parentIdx": 0,
+      "orbitRadius": 7.587,
+      "orbitAngle": 6.127,
+      "orbitTilt": 0.773,
+      "orbitSpeed": 0.038,
+      "x": 7.495,
+      "y": -0.844,
+      "z": -0.823,
+      "weight": 0.647,
+      "file": "dashboard/code.html",
+      "fileCount": 2,
+      "nodeCount": 15
+    },
+    {
+      "id": "taxflow-ai-dir-9",
+      "kind": "dir",
+      "label": "upload_data",
+      "dir": "upload_data",
+      "parentIdx": 0,
+      "orbitRadius": 8.072,
+      "orbitAngle": 2.244,
+      "orbitTilt": -0.639,
+      "orbitSpeed": -0.06,
+      "x": -5.032,
+      "y": 5.067,
+      "z": -3.762,
+      "weight": 0.639,
+      "file": "upload_data/code.html",
+      "fileCount": 2,
+      "nodeCount": 13
+    },
+    {
+      "id": "taxflow-ai-dir-10",
+      "kind": "dir",
+      "label": "texflow-ai/graphy-output",
+      "dir": "texflow-ai/graphy-output",
+      "parentIdx": 0,
+      "orbitRadius": 8.625,
+      "orbitAngle": 4.644,
+      "orbitTilt": 0.761,
+      "orbitSpeed": 0.034,
+      "x": -0.59,
+      "y": -6.232,
+      "z": -5.933,
+      "weight": 0.574,
+      "file": "texflow-ai/graphy-output/graph.html",
+      "fileCount": 2,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-dir-11",
+      "kind": "dir",
+      "label": "texflow-ai/src",
+      "dir": "texflow-ai/src",
+      "parentIdx": 0,
+      "orbitRadius": 9.019,
+      "orbitAngle": 0.761,
+      "orbitTilt": -0.33,
+      "orbitSpeed": -0.041,
+      "x": 6.533,
+      "y": 5.882,
+      "z": -2.016,
+      "weight": 0.574,
+      "file": "texflow-ai/src/middleware.ts",
+      "fileCount": 1,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-dir-12",
+      "kind": "dir",
+      "label": "texflow-ai/prisma",
+      "dir": "texflow-ai/prisma",
+      "parentIdx": 0,
+      "orbitRadius": 9.019,
+      "orbitAngle": 3.161,
+      "orbitTilt": 0.324,
+      "orbitSpeed": 0.028,
+      "x": -9.018,
+      "y": -0.163,
+      "z": -0.055,
+      "weight": 0.564,
+      "file": "texflow-ai/prisma/seed.ts",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-dir-13",
+      "kind": "dir",
+      "label": "texflow_ai_design_system",
+      "dir": "texflow_ai_design_system",
+      "parentIdx": 0,
+      "orbitRadius": 9.771,
+      "orbitAngle": 5.561,
+      "orbitTilt": -0.479,
+      "orbitSpeed": -0.044,
+      "x": 7.329,
+      "y": -5.733,
+      "z": 2.98,
+      "weight": 0.564,
+      "file": "texflow_ai_design_system/DESIGN.md",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-detail-s0",
+      "kind": "file",
+      "label": "Components / Ui",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 3,
+      "file": "texflow-ai/src/components/ui.tsx",
+      "symbols": [
+        "api()",
+        "Card()"
+      ],
+      "orbitRadius": 4.518,
+      "orbitSpeed": 0.139,
+      "x": -1.491,
+      "y": 0.794,
+      "z": -3.071,
+      "weight": 0.52,
+      "nodeCount": 25
+    },
+    {
+      "id": "taxflow-ai-detail-s1",
+      "kind": "file",
+      "label": "Auth / Session",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/auth/session.ts",
+      "symbols": [
+        "getCurrentUser()",
+        "requireRole()"
+      ],
+      "orbitRadius": 3.734,
+      "orbitSpeed": -0.066,
+      "x": 0.833,
+      "y": 0.775,
+      "z": -2.055,
+      "weight": 0.465,
+      "nodeCount": 19
+    },
+    {
+      "id": "taxflow-ai-file-2",
+      "kind": "file",
+      "label": "Lib / Api",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/api.ts",
+      "symbols": [
+        "UserError",
+        "apiHandler()"
+      ],
+      "orbitRadius": 3.736,
+      "orbitSpeed": 0.084,
+      "x": 1.289,
+      "y": 1.211,
+      "z": -2.215,
+      "weight": 0.462,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-detail-s2",
+      "kind": "file",
+      "label": "Ledger / Service",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ledger/service.ts",
+      "symbols": [
+        "createInvoice()",
+        "recordPayment()"
+      ],
+      "orbitRadius": 2.319,
+      "orbitSpeed": -0.142,
+      "x": 2.626,
+      "y": 0.361,
+      "z": -2.223,
+      "weight": 0.46,
+      "nodeCount": 16
+    },
+    {
+      "id": "taxflow-ai-file-4",
+      "kind": "file",
+      "label": "Lib / Money",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/money.ts",
+      "symbols": [
+        "toPaisa()",
+        "serialize()"
+      ],
+      "orbitRadius": 2.722,
+      "orbitSpeed": 0.081,
+      "x": 2.169,
+      "y": 0.676,
+      "z": -1.889,
+      "weight": 0.44,
+      "nodeCount": 10
+    },
+    {
+      "id": "taxflow-ai-file-5",
+      "kind": "file",
+      "label": "Invoices / InvoicesClient",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/invoices/InvoicesClient.tsx",
+      "symbols": [
+        "InvoicesClient()",
+        "DetailModal()"
+      ],
+      "orbitRadius": 1.084,
+      "orbitSpeed": -0.089,
+      "x": -0.971,
+      "y": 4.521,
+      "z": -2.95,
+      "weight": 0.44,
+      "nodeCount": 15
+    },
+    {
+      "id": "taxflow-ai-file-6",
+      "kind": "file",
+      "label": "Lib / Dates",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/dates.ts",
+      "symbols": [
+        "isoDay()",
+        "parseDate()"
+      ],
+      "orbitRadius": 1.74,
+      "orbitSpeed": 0.126,
+      "x": 2.724,
+      "y": -0.103,
+      "z": -1.652,
+      "weight": 0.436,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-7",
+      "kind": "file",
+      "label": "Lib / Prisma",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/prisma.ts",
+      "symbols": [
+        "globalForPrisma"
+      ],
+      "orbitRadius": 3.02,
+      "orbitSpeed": -0.148,
+      "x": 1.467,
+      "y": 0.435,
+      "z": -1.935,
+      "weight": 0.435,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-detail-s3",
+      "kind": "file",
+      "label": "Copilot / Tools",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/copilot/tools.ts",
+      "symbols": [
+        "runTool()",
+        "undoReceipt()"
+      ],
+      "orbitRadius": 1.935,
+      "orbitSpeed": 0.139,
+      "x": 2.676,
+      "y": 0.06,
+      "z": -0.939,
+      "weight": 0.44,
+      "nodeCount": 22
+    },
+    {
+      "id": "taxflow-ai-file-9",
+      "kind": "file",
+      "label": "Settings / SettingsClient",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/settings/SettingsClient.tsx",
+      "symbols": [
+        "Users()",
+        "Backups()"
+      ],
+      "orbitRadius": 1.082,
+      "orbitSpeed": -0.103,
+      "x": -1.913,
+      "y": 4.566,
+      "z": -2.518,
+      "weight": 0.434,
+      "nodeCount": 16
+    },
+    {
+      "id": "taxflow-ai-detail-s6",
+      "kind": "file",
+      "label": "Ingest / Pipeline",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ingest/pipeline.ts",
+      "symbols": [
+        "processUpload()",
+        "extractDocs()"
+      ],
+      "orbitRadius": 2.27,
+      "orbitSpeed": 0.092,
+      "x": 2.103,
+      "y": -0.154,
+      "z": -2.244,
+      "weight": 0.433,
+      "nodeCount": 16
+    },
+    {
+      "id": "taxflow-ai-file-11",
+      "kind": "file",
+      "label": "Lib / Report Sheets",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/report-sheets.ts",
+      "symbols": [
+        "buildReport()",
+        "resolvePeriod()"
+      ],
+      "orbitRadius": 2.182,
+      "orbitSpeed": -0.123,
+      "x": 3.15,
+      "y": 0.586,
+      "z": -1.185,
+      "weight": 0.429,
+      "nodeCount": 12
+    },
+    {
+      "id": "taxflow-ai-file-12",
+      "kind": "file",
+      "label": "Lib / Reports",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/reports.ts",
+      "symbols": [
+        "stockOnHand()",
+        "periodFor()"
+      ],
+      "orbitRadius": 2.434,
+      "orbitSpeed": 0.136,
+      "x": 2.042,
+      "y": 0.26,
+      "z": -1.407,
+      "weight": 0.429,
+      "nodeCount": 12
+    },
+    {
+      "id": "taxflow-ai-file-13",
+      "kind": "file",
+      "label": "Lib / Audit",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/audit.ts",
+      "symbols": [
+        "audit()",
+        "AuditVia"
+      ],
+      "orbitRadius": 3.122,
+      "orbitSpeed": -0.145,
+      "x": 2.06,
+      "y": 0.931,
+      "z": -2.418,
+      "weight": 0.414,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-14",
+      "kind": "file",
+      "label": "Upload / UploadClient",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/upload/UploadClient.tsx",
+      "symbols": [
+        "UploadClient()",
+        "ReviewCard()"
+      ],
+      "orbitRadius": 1.243,
+      "orbitSpeed": 0.073,
+      "x": -1.442,
+      "y": 4.239,
+      "z": -3.896,
+      "weight": 0.419,
+      "nodeCount": 13
+    },
+    {
+      "id": "taxflow-ai-file-15",
+      "kind": "file",
+      "label": "(app) / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/page.tsx",
+      "symbols": [
+        "(app)/page.tsx",
+        "Dashboard()"
+      ],
+      "orbitRadius": 2.136,
+      "orbitSpeed": -0.093,
+      "x": 0.197,
+      "y": 2.423,
+      "z": -2.41,
+      "weight": 0.414,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-16",
+      "kind": "file",
+      "label": "Lib / Tax",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/tax.ts",
+      "symbols": [
+        "incomeTaxWorksheet()",
+        "auditCheck()"
+      ],
+      "orbitRadius": 1.446,
+      "orbitSpeed": 0.138,
+      "x": 4.158,
+      "y": -0.424,
+      "z": -0.553,
+      "weight": 0.419,
+      "nodeCount": 15
+    },
+    {
+      "id": "taxflow-ai-file-17",
+      "kind": "file",
+      "label": "Ai / Router",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ai/router.ts",
+      "symbols": [
+        "chat()",
+        "AllProvidersFailed"
+      ],
+      "orbitRadius": 2.036,
+      "orbitSpeed": -0.13,
+      "x": 1.926,
+      "y": -0.742,
+      "z": -2.001,
+      "weight": 0.417,
+      "nodeCount": 20
+    },
+    {
+      "id": "taxflow-ai-file-18",
+      "kind": "file",
+      "label": "Parties / PartiesClient",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/parties/PartiesClient.tsx",
+      "symbols": [
+        "PartiesClient()",
+        "archive()"
+      ],
+      "orbitRadius": 1.076,
+      "orbitSpeed": 0.138,
+      "x": -2.253,
+      "y": 4.137,
+      "z": -3.427,
+      "weight": 0.407,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-19",
+      "kind": "file",
+      "label": "Ledger / Posting",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ledger/posting.ts",
+      "symbols": [
+        "assertBalanced()",
+        "expenseEntry()"
+      ],
+      "orbitRadius": 1.425,
+      "orbitSpeed": -0.106,
+      "x": 4.963,
+      "y": -1.093,
+      "z": -1.918,
+      "weight": 0.405,
+      "nodeCount": 12
+    },
+    {
+      "id": "taxflow-ai-file-20",
+      "kind": "file",
+      "label": "Items / ItemsClient",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/items/ItemsClient.tsx",
+      "symbols": [
+        "ItemsClient()",
+        "Row"
+      ],
+      "orbitRadius": 1.348,
+      "orbitSpeed": 0.07,
+      "x": -0.359,
+      "y": 3.981,
+      "z": -3.374,
+      "weight": 0.396,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-21",
+      "kind": "file",
+      "label": "Copilot / Agent",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/copilot/agent.ts",
+      "symbols": [
+        "runCopilot()",
+        "systemPrompt()"
+      ],
+      "orbitRadius": 1.786,
+      "orbitSpeed": -0.07,
+      "x": 2.19,
+      "y": -0.659,
+      "z": -0.999,
+      "weight": 0.39,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-22",
+      "kind": "file",
+      "label": "Reports / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/reports/page.tsx",
+      "symbols": [
+        "reports/page.tsx",
+        "ReportsPage()"
+      ],
+      "orbitRadius": 1.551,
+      "orbitSpeed": 0.103,
+      "x": -0.454,
+      "y": 3.579,
+      "z": -1.72,
+      "weight": 0.39,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-23",
+      "kind": "file",
+      "label": "Ingest / Tabular",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ingest/tabular.ts",
+      "symbols": [
+        "parseTabular()",
+        "guessCategory()"
+      ],
+      "orbitRadius": 1.505,
+      "orbitSpeed": -0.13,
+      "x": 3.662,
+      "y": -1.262,
+      "z": -2.873,
+      "weight": 0.396,
+      "nodeCount": 16
+    },
+    {
+      "id": "taxflow-ai-file-24",
+      "kind": "file",
+      "label": "Lib / Schemas",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/schemas.ts",
+      "symbols": [
+        "InvoiceInput",
+        "invoiceInput"
+      ],
+      "orbitRadius": 2.358,
+      "orbitSpeed": 0.089,
+      "x": 3.024,
+      "y": 0.667,
+      "z": -1.969,
+      "weight": 0.391,
+      "nodeCount": 12
+    },
+    {
+      "id": "taxflow-ai-file-25",
+      "kind": "file",
+      "label": "Ingest / Extract",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ingest/extract.ts",
+      "symbols": [
+        "extractFromImages()",
+        "extractFromPdf()"
+      ],
+      "orbitRadius": 1.901,
+      "orbitSpeed": -0.066,
+      "x": 1.822,
+      "y": -1.275,
+      "z": -1.412,
+      "weight": 0.386,
+      "nodeCount": 8
+    },
+    {
+      "id": "taxflow-ai-file-26",
+      "kind": "file",
+      "label": "Assistant / AssistantClient",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/assistant/AssistantClient.tsx",
+      "symbols": [
+        "AssistantClient()",
+        "Msg"
+      ],
+      "orbitRadius": 1.366,
+      "orbitSpeed": 0.129,
+      "x": -1.613,
+      "y": 3.115,
+      "z": -4.106,
+      "weight": 0.384,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-27",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/items/[id]/route.ts",
+      "symbols": [
+        "items/[id]/route.ts",
+        "idOf()"
+      ],
+      "orbitRadius": 2.424,
+      "orbitSpeed": -0.125,
+      "x": 0.81,
+      "y": 3.234,
+      "z": -2.334,
+      "weight": 0.384,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-28",
+      "kind": "file",
+      "label": "Backups / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/backups/route.ts",
+      "symbols": [
+        "backups/route.ts",
+        "POST"
+      ],
+      "orbitRadius": 1.624,
+      "orbitSpeed": 0.098,
+      "x": -0.534,
+      "y": 2.796,
+      "z": -1.839,
+      "weight": 0.378,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-29",
+      "kind": "file",
+      "label": "Lib / Settings",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/settings.ts",
+      "symbols": [
+        "getSettings()",
+        "AppSettings"
+      ],
+      "orbitRadius": 2.231,
+      "orbitSpeed": -0.131,
+      "x": 2.652,
+      "y": 0.073,
+      "z": -2.549,
+      "weight": 0.375,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-30",
+      "kind": "file",
+      "label": "Setup / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/auth/setup/route.ts",
+      "symbols": [
+        "setup/route.ts",
+        "runtime"
+      ],
+      "orbitRadius": 1.9,
+      "orbitSpeed": 0.118,
+      "x": 0.299,
+      "y": 3.471,
+      "z": -3.316,
+      "weight": 0.375,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-31",
+      "kind": "file",
+      "label": "Users / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/users/route.ts",
+      "symbols": [
+        "users/route.ts",
+        "PATCH"
+      ],
+      "orbitRadius": 1.977,
+      "orbitSpeed": -0.092,
+      "x": 0.269,
+      "y": 3.465,
+      "z": -2.031,
+      "weight": 0.378,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-32",
+      "kind": "file",
+      "label": "Lib / Backup",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/backup.ts",
+      "symbols": [
+        "lib/backup.ts",
+        "createBackup()"
+      ],
+      "orbitRadius": 1.781,
+      "orbitSpeed": 0.105,
+      "x": 2.646,
+      "y": -0.645,
+      "z": -0.255,
+      "weight": 0.38,
+      "nodeCount": 9
+    },
+    {
+      "id": "taxflow-ai-file-33",
+      "kind": "file",
+      "label": "Items / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/items/route.ts",
+      "symbols": [
+        "items/route.ts",
+        "POST"
+      ],
+      "orbitRadius": 1.57,
+      "orbitSpeed": -0.089,
+      "x": -0.249,
+      "y": 2.72,
+      "z": -3.022,
+      "weight": 0.373,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-34",
+      "kind": "file",
+      "label": "Texflow Ai / Package",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/package.json",
+      "symbols": [
+        "next",
+        "zod"
+      ],
+      "orbitRadius": 3.486,
+      "orbitSpeed": 0.079,
+      "x": 1.841,
+      "y": 1.46,
+      "z": -1.74,
+      "weight": 0.477,
+      "nodeCount": 68
+    },
+    {
+      "id": "taxflow-ai-file-35",
+      "kind": "file",
+      "label": "Id / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/parties/[id]/page.tsx",
+      "symbols": [
+        "[id]/page.tsx",
+        "PartyStatement()"
+      ],
+      "orbitRadius": 1.521,
+      "orbitSpeed": -0.069,
+      "x": -0.041,
+      "y": 3.412,
+      "z": -2.611,
+      "weight": 0.368,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-36",
+      "kind": "file",
+      "label": "Export / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/reports/export/route.ts",
+      "symbols": [
+        "export/route.ts",
+        "dynamic"
+      ],
+      "orbitRadius": 2.347,
+      "orbitSpeed": 0.145,
+      "x": -0.236,
+      "y": 2.597,
+      "z": -1.155,
+      "weight": 0.368,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-37",
+      "kind": "file",
+      "label": "Parties / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/parties/route.ts",
+      "symbols": [
+        "parties/route.ts",
+        "GET"
+      ],
+      "orbitRadius": 2.125,
+      "orbitSpeed": -0.084,
+      "x": 0.302,
+      "y": 2.606,
+      "z": -3.219,
+      "weight": 0.368,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-38",
+      "kind": "file",
+      "label": "Settings / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/settings/route.ts",
+      "symbols": [
+        "settings/route.ts",
+        "PUT"
+      ],
+      "orbitRadius": 2.528,
+      "orbitSpeed": 0.149,
+      "x": 0.629,
+      "y": 2.694,
+      "z": -1.888,
+      "weight": 0.37,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-39",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/invoices/[id]/route.ts",
+      "symbols": [
+        "invoices/[id]/route.ts",
+        "DELETE"
+      ],
+      "orbitRadius": 1.314,
+      "orbitSpeed": -0.137,
+      "x": -1.222,
+      "y": 2.335,
+      "z": -2.685,
+      "weight": 0.365,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-40",
+      "kind": "file",
+      "label": "Invoices / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/invoices/route.ts",
+      "symbols": [
+        "invoices/route.ts",
+        "POST"
+      ],
+      "orbitRadius": 2.504,
+      "orbitSpeed": 0.1,
+      "x": 0.824,
+      "y": 2.95,
+      "z": -3.37,
+      "weight": 0.362,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-41",
+      "kind": "file",
+      "label": "(app) / Layout",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/layout.tsx",
+      "symbols": [
+        "(app)/layout.tsx",
+        "AppLayout()"
+      ],
+      "orbitRadius": 2.181,
+      "orbitSpeed": -0.1,
+      "x": -1.112,
+      "y": 1.681,
+      "z": -1.891,
+      "weight": 0.356,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-42",
+      "kind": "file",
+      "label": "Copilot / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/copilot/route.ts",
+      "symbols": [
+        "copilot/route.ts",
+        "POST"
+      ],
+      "orbitRadius": 1.916,
+      "orbitSpeed": 0.138,
+      "x": -0.645,
+      "y": 1.918,
+      "z": -3.044,
+      "weight": 0.362,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-43",
+      "kind": "file",
+      "label": "Auth / Token",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/auth/token.ts",
+      "symbols": [
+        "verifySessionToken()",
+        "signSessionToken()"
+      ],
+      "orbitRadius": 1.7,
+      "orbitSpeed": -0.131,
+      "x": 3.253,
+      "y": -0.41,
+      "z": -2.6,
+      "weight": 0.36,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-44",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/parties/[id]/route.ts",
+      "symbols": [
+        "parties/[id]/route.ts",
+        "DELETE"
+      ],
+      "orbitRadius": 2.49,
+      "orbitSpeed": 0.091,
+      "x": 0.794,
+      "y": 2.729,
+      "z": -2.687,
+      "weight": 0.356,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-45",
+      "kind": "file",
+      "label": "Upload / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/upload/route.ts",
+      "symbols": [
+        "upload/route.ts",
+        "maxDuration"
+      ],
+      "orbitRadius": 1.363,
+      "orbitSpeed": -0.09,
+      "x": -1.307,
+      "y": 2.647,
+      "z": -1.886,
+      "weight": 0.353,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-46",
+      "kind": "file",
+      "label": "Review / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/review/route.ts",
+      "symbols": [
+        "review/route.ts",
+        "POST"
+      ],
+      "orbitRadius": 1.799,
+      "orbitSpeed": 0.086,
+      "x": -0.145,
+      "y": 3.082,
+      "z": -3.85,
+      "weight": 0.35,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-47",
+      "kind": "file",
+      "label": "Tests / Posting.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ledger/__tests__/posting.test.ts",
+      "symbols": [
+        "sum()"
+      ],
+      "orbitRadius": 1.511,
+      "orbitSpeed": -0.14,
+      "x": 5.199,
+      "y": -1.759,
+      "z": -1.391,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-48",
+      "kind": "file",
+      "label": "Items / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/items/page.tsx",
+      "symbols": [
+        "items/page.tsx",
+        "ItemsPage()"
+      ],
+      "orbitRadius": 2.069,
+      "orbitSpeed": 0.12,
+      "x": 0.023,
+      "y": 3.147,
+      "z": -1.547,
+      "weight": 0.342,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-49",
+      "kind": "file",
+      "label": "Settings / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/settings/page.tsx",
+      "symbols": [
+        "settings/page.tsx",
+        "SettingsPage()"
+      ],
+      "orbitRadius": 1.226,
+      "orbitSpeed": -0.124,
+      "x": -1.77,
+      "y": 2.563,
+      "z": -3.439,
+      "weight": 0.342,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-50",
+      "kind": "file",
+      "label": "Tests / Money Dates.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/__tests__/money-dates.test.ts",
+      "symbols": [],
+      "orbitRadius": 1.596,
+      "orbitSpeed": 0.144,
+      "x": 2.278,
+      "y": -1.58,
+      "z": -0.686,
+      "weight": 0.338,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-file-51",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(auth)/login/page.tsx",
+      "symbols": [
+        "login/page.tsx",
+        "LoginPage()"
+      ],
+      "orbitRadius": 1.87,
+      "orbitSpeed": -0.136,
+      "x": 0.257,
+      "y": 3.064,
+      "z": -2.793,
+      "weight": 0.338,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-52",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/attachments/[id]/route.ts",
+      "symbols": [
+        "attachments/[id]/route.ts",
+        "runtime"
+      ],
+      "orbitRadius": 1.892,
+      "orbitSpeed": 0.084,
+      "x": -1.201,
+      "y": 2.677,
+      "z": -1.216,
+      "weight": 0.338,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-53",
+      "kind": "file",
+      "label": "Payments / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/payments/route.ts",
+      "symbols": [
+        "payments/route.ts",
+        "POST"
+      ],
+      "orbitRadius": 2.03,
+      "orbitSpeed": -0.132,
+      "x": -0.366,
+      "y": 2.324,
+      "z": -3.891,
+      "weight": 0.338,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-54",
+      "kind": "file",
+      "label": "Transcribe / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/transcribe/route.ts",
+      "symbols": [
+        "transcribe/route.ts",
+        "maxDuration"
+      ],
+      "orbitRadius": 1.947,
+      "orbitSpeed": 0.099,
+      "x": -0.046,
+      "y": 2.677,
+      "z": -1.982,
+      "weight": 0.338,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-55",
+      "kind": "file",
+      "label": "Components / TopBar",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 3,
+      "file": "texflow-ai/src/components/TopBar.tsx",
+      "symbols": [
+        "TopBar()"
+      ],
+      "orbitRadius": 1.896,
+      "orbitSpeed": -0.133,
+      "x": -2.147,
+      "y": -1.858,
+      "z": -2.605,
+      "weight": 0.334,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-56",
+      "kind": "file",
+      "label": "Lib / App Config",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/app-config.ts",
+      "symbols": [
+        "canSee()",
+        "NavRole"
+      ],
+      "orbitRadius": 1.798,
+      "orbitSpeed": 0.091,
+      "x": 2.815,
+      "y": -2.08,
+      "z": -2.844,
+      "weight": 0.346,
+      "nodeCount": 8
+    },
+    {
+      "id": "taxflow-ai-file-57",
+      "kind": "file",
+      "label": "Invoices / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/invoices/page.tsx",
+      "symbols": [
+        "invoices/page.tsx",
+        "InvoicesPage()"
+      ],
+      "orbitRadius": 1.424,
+      "orbitSpeed": -0.072,
+      "x": -2.241,
+      "y": 2.489,
+      "z": -2.295,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-58",
+      "kind": "file",
+      "label": "Logout / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/auth/logout/route.ts",
+      "symbols": [
+        "logout/route.ts",
+        "runtime"
+      ],
+      "orbitRadius": 2.274,
+      "orbitSpeed": 0.071,
+      "x": 0.226,
+      "y": 2.47,
+      "z": -3.723,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-59",
+      "kind": "file",
+      "label": "Components / UserMenu",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 3,
+      "file": "texflow-ai/src/components/UserMenu.tsx",
+      "symbols": [
+        "UserMenu()",
+        "applyTheme()"
+      ],
+      "orbitRadius": 1.51,
+      "orbitSpeed": -0.123,
+      "x": -1.499,
+      "y": -3.02,
+      "z": -4.344,
+      "weight": 0.338,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-60",
+      "kind": "file",
+      "label": "Tests / Router.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ai/__tests__/router.test.ts",
+      "symbols": [
+        "fail()",
+        "ok()"
+      ],
+      "orbitRadius": 1.367,
+      "orbitSpeed": 0.127,
+      "x": 4.514,
+      "y": -2.323,
+      "z": -0.639,
+      "weight": 0.338,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-61",
+      "kind": "file",
+      "label": "(auth) / AuthForm",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(auth)/AuthForm.tsx",
+      "symbols": [
+        "AuthForm()",
+        "Mode"
+      ],
+      "orbitRadius": 1.939,
+      "orbitSpeed": -0.124,
+      "x": -0.738,
+      "y": 2.32,
+      "z": -1.614,
+      "weight": 0.334,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-62",
+      "kind": "file",
+      "label": "Ai Status / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/ai-status/route.ts",
+      "symbols": [
+        "ai-status/route.ts",
+        "GET"
+      ],
+      "orbitRadius": 1.886,
+      "orbitSpeed": 0.116,
+      "x": -1.981,
+      "y": 2.002,
+      "z": -3.724,
+      "weight": 0.334,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-63",
+      "kind": "file",
+      "label": "Login / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/auth/login/route.ts",
+      "symbols": [
+        "login/route.ts",
+        "runtime"
+      ],
+      "orbitRadius": 2.168,
+      "orbitSpeed": -0.082,
+      "x": 0.053,
+      "y": 2.127,
+      "z": -2.891,
+      "weight": 0.334,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-64",
+      "kind": "file",
+      "label": "Components / Sidebar",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 3,
+      "file": "texflow-ai/src/components/Sidebar.tsx",
+      "symbols": [
+        "Sidebar()"
+      ],
+      "orbitRadius": 1.685,
+      "orbitSpeed": 0.126,
+      "x": -0.488,
+      "y": -3.58,
+      "z": -2.912,
+      "weight": 0.329,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-65",
+      "kind": "file",
+      "label": "Setup / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(auth)/setup/page.tsx",
+      "symbols": [
+        "setup/page.tsx",
+        "SetupPage()"
+      ],
+      "orbitRadius": 1.856,
+      "orbitSpeed": -0.139,
+      "x": -1.993,
+      "y": 2.371,
+      "z": -1.521,
+      "weight": 0.329,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-66",
+      "kind": "file",
+      "label": "Ledger / Accounts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ledger/accounts.ts",
+      "symbols": [
+        "expenseAccountFor()",
+        "SYSTEM_ACCOUNT"
+      ],
+      "orbitRadius": 1.825,
+      "orbitSpeed": 0.138,
+      "x": 2.051,
+      "y": -2.247,
+      "z": -1.604,
+      "weight": 0.334,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-67",
+      "kind": "file",
+      "label": "Upload / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/upload/page.tsx",
+      "symbols": [
+        "upload/page.tsx",
+        "UploadPage()"
+      ],
+      "orbitRadius": 1.691,
+      "orbitSpeed": -0.072,
+      "x": -1.199,
+      "y": 2.408,
+      "z": -3.982,
+      "weight": 0.324,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-68",
+      "kind": "file",
+      "label": "Ai Assistant / Code",
+      "dir": "ai_assistant",
+      "parentIdx": 8,
+      "file": "ai_assistant/code.html",
+      "symbols": [
+        "TexFlow AI Assistant UI (ai_assistant/cod...",
+        "Tailwind Design Tokens Config"
+      ],
+      "orbitRadius": 2.046,
+      "orbitSpeed": 0.101,
+      "x": -6.45,
+      "y": -1.492,
+      "z": 1.725,
+      "weight": 0.329,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-69",
+      "kind": "file",
+      "label": "Scripts / Backup",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 6,
+      "file": "texflow-ai/scripts/backup.ts",
+      "symbols": [
+        "scripts/backup.ts",
+        "main()"
+      ],
+      "orbitRadius": 2.033,
+      "orbitSpeed": -0.088,
+      "x": 3.27,
+      "y": -3.388,
+      "z": 1.381,
+      "weight": 0.318,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-70",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/payments/[id]/route.ts",
+      "symbols": [
+        "payments/[id]/route.ts",
+        "DELETE"
+      ],
+      "orbitRadius": 2.061,
+      "orbitSpeed": 0.099,
+      "x": -0.337,
+      "y": 2.075,
+      "z": -2.136,
+      "weight": 0.324,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-71",
+      "kind": "file",
+      "label": "Tests / Tabular.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ingest/__tests__/tabular.test.ts",
+      "symbols": [
+        "csv"
+      ],
+      "orbitRadius": 1.528,
+      "orbitSpeed": -0.067,
+      "x": 4.861,
+      "y": -2.279,
+      "z": -2.039,
+      "weight": 0.318,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-72",
+      "kind": "file",
+      "label": "Assistant / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/assistant/page.tsx",
+      "symbols": [
+        "assistant/page.tsx",
+        "AssistantPage()"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": 0.116,
+      "x": -2.605,
+      "y": 2.385,
+      "z": -3.116,
+      "weight": 0.318,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-73",
+      "kind": "file",
+      "label": "Parties / Page",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/parties/page.tsx",
+      "symbols": [
+        "parties/page.tsx",
+        "PartiesPage()"
+      ],
+      "orbitRadius": 1.762,
+      "orbitSpeed": -0.099,
+      "x": -0.548,
+      "y": 2.265,
+      "z": -3.419,
+      "weight": 0.318,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-74",
+      "kind": "file",
+      "label": "Transactions / Code",
+      "dir": "transactions",
+      "parentIdx": 7,
+      "file": "transactions/code.html",
+      "symbols": [
+        "AI-Categorized Transactions Table with Co...",
+        "Tailwind Config with TexFlow Design Tokens"
+      ],
+      "orbitRadius": 1.582,
+      "orbitSpeed": 0.142,
+      "x": 3.267,
+      "y": 5.363,
+      "z": 4.586,
+      "weight": 0.318,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-75",
+      "kind": "file",
+      "label": "Reports / PrintButton",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(app)/reports/PrintButton.tsx",
+      "symbols": [
+        "PrintButton()"
+      ],
+      "orbitRadius": 1.713,
+      "orbitSpeed": -0.124,
+      "x": -1.694,
+      "y": 2.051,
+      "z": -2.125,
+      "weight": 0.312,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-76",
+      "kind": "file",
+      "label": "Lib / Export",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/export.ts",
+      "symbols": [
+        "reportToXlsx()"
+      ],
+      "orbitRadius": 1.377,
+      "orbitSpeed": 0.128,
+      "x": 2.748,
+      "y": -2.189,
+      "z": -0.67,
+      "weight": 0.312,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-77",
+      "kind": "file",
+      "label": "Texflow Ai / Middleware",
+      "dir": "texflow-ai/src",
+      "parentIdx": 12,
+      "file": "texflow-ai/src/middleware.ts",
+      "symbols": [
+        "middleware()",
+        "config"
+      ],
+      "orbitRadius": 1.559,
+      "orbitSpeed": -0.146,
+      "x": 7.239,
+      "y": 4.568,
+      "z": -2.469,
+      "weight": 0.318,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-78",
+      "kind": "file",
+      "label": "Transactions / Screen.png",
+      "dir": "transactions",
+      "parentIdx": 7,
+      "file": "transactions/screen.png",
+      "symbols": [
+        "TexFlow AI Transactions Screen",
+        "Search and Category Filter Toolbar"
+      ],
+      "orbitRadius": 1.55,
+      "orbitSpeed": 0.108,
+      "x": 2.074,
+      "y": 3.85,
+      "z": 4.926,
+      "weight": 0.324,
+      "nodeCount": 6
+    },
+    {
+      "id": "taxflow-ai-file-79",
+      "kind": "file",
+      "label": "History / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/upload/history/route.ts",
+      "symbols": [
+        "history/route.ts",
+        "dynamic"
+      ],
+      "orbitRadius": 1.84,
+      "orbitSpeed": -0.082,
+      "x": -1.424,
+      "y": 1.855,
+      "z": -3.398,
+      "weight": 0.312,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-80",
+      "kind": "file",
+      "label": "Tests / Copilot.integration.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/copilot/__tests__/copilot.integration.test.ts",
+      "symbols": [
+        "script()"
+      ],
+      "orbitRadius": 1.386,
+      "orbitSpeed": 0.124,
+      "x": 3.585,
+      "y": -2.53,
+      "z": -2.325,
+      "weight": 0.305,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-81",
+      "kind": "file",
+      "label": "Texflow Ai Prd",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "texflow_ai_prd.md",
+      "symbols": [
+        "TexFlow AI Design System & Requirements",
+        "Color System (#0B0F14, #111827, #E5E7EB, ..."
+      ],
+      "orbitRadius": 1.457,
+      "orbitSpeed": -0.091,
+      "x": -6.291,
+      "y": 2.905,
+      "z": 1.105,
+      "weight": 0.312,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-82",
+      "kind": "file",
+      "label": "Tests / Service.integration.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ledger/__tests__/service.integration.test.ts",
+      "symbols": [
+        "Prisma",
+        "Svc"
+      ],
+      "orbitRadius": 1.404,
+      "orbitSpeed": 0.098,
+      "x": 4.424,
+      "y": -2.721,
+      "z": -1.422,
+      "weight": 0.312,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-83",
+      "kind": "file",
+      "label": "Health / Route",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/api/health/route.ts",
+      "symbols": [
+        "health/route.ts",
+        "dynamic"
+      ],
+      "orbitRadius": 1.939,
+      "orbitSpeed": -0.135,
+      "x": -0.646,
+      "y": 1.902,
+      "z": -2.553,
+      "weight": 0.305,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-84",
+      "kind": "file",
+      "label": "Ai Assistant / Screen.png",
+      "dir": "ai_assistant",
+      "parentIdx": 8,
+      "file": "ai_assistant/screen.png",
+      "symbols": [
+        "AI Assistant Screen Layout",
+        "Conversational Chat Thread"
+      ],
+      "orbitRadius": 1.657,
+      "orbitSpeed": 0.092,
+      "x": -6.488,
+      "y": -5.046,
+      "z": 2.026,
+      "weight": 0.318,
+      "nodeCount": 9
+    },
+    {
+      "id": "taxflow-ai-file-85",
+      "kind": "file",
+      "label": "Product Brief",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "product_brief.md",
+      "symbols": [
+        "TexFlow AI",
+        "AI Categorization Engine"
+      ],
+      "orbitRadius": 1.638,
+      "orbitSpeed": -0.145,
+      "x": -6.9,
+      "y": 2.366,
+      "z": 1.445,
+      "weight": 0.312,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-86",
+      "kind": "file",
+      "label": "Prisma / Seed",
+      "dir": "texflow-ai/prisma",
+      "parentIdx": 13,
+      "file": "texflow-ai/prisma/seed.ts",
+      "symbols": [
+        "main()",
+        "prisma"
+      ],
+      "orbitRadius": 2.391,
+      "orbitSpeed": 0.068,
+      "x": -6.659,
+      "y": -0.077,
+      "z": -0.438,
+      "weight": 0.297,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-87",
+      "kind": "file",
+      "label": "Texflow Ai / README",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/README.md",
+      "symbols": [
+        "TexFlow AI Technical Documentation",
+        "Bilingual Conversational AI & Voice Copil..."
+      ],
+      "orbitRadius": 1.634,
+      "orbitSpeed": -0.067,
+      "x": 5.008,
+      "y": 3.65,
+      "z": -0.068,
+      "weight": 0.312,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-88",
+      "kind": "file",
+      "label": "Tests / Pipeline.integration.test",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 1,
+      "file": "texflow-ai/src/lib/ingest/__tests__/pipeline.integration.test.ts",
+      "symbols": [
+        "aiReturns()",
+        "csv()"
+      ],
+      "orbitRadius": 1.483,
+      "orbitSpeed": 0.14,
+      "x": 3.592,
+      "y": -2.984,
+      "z": -1.548,
+      "weight": 0.297,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-89",
+      "kind": "file",
+      "label": "Dashboard / Code",
+      "dir": "dashboard",
+      "parentIdx": 9,
+      "file": "dashboard/code.html",
+      "symbols": [
+        "TexFlow AI Dashboard",
+        "AI Insights Sidebar"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.112,
+      "x": 8.4,
+      "y": 0.497,
+      "z": -0.892,
+      "weight": 0.312,
+      "nodeCount": 8
+    },
+    {
+      "id": "taxflow-ai-file-90",
+      "kind": "file",
+      "label": "Upload Data / Code",
+      "dir": "upload_data",
+      "parentIdx": 10,
+      "file": "upload_data/code.html",
+      "symbols": [
+        "Data Ingestion Hub",
+        "TexFlow AI - Upload Data Page"
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": 0.118,
+      "x": -5.456,
+      "y": 6.641,
+      "z": -3.981,
+      "weight": 0.312,
+      "nodeCount": 8
+    },
+    {
+      "id": "taxflow-ai-file-91",
+      "kind": "file",
+      "label": "Dashboard / Screen.png",
+      "dir": "dashboard",
+      "parentIdx": 9,
+      "file": "dashboard/screen.png",
+      "symbols": [
+        "TexFlow AI Financial Intelligence Dashboa...",
+        "AI Insights Panel (Anomaly Detected, Tax ..."
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": -0.089,
+      "x": 8.168,
+      "y": -2.344,
+      "z": -0.874,
+      "weight": 0.305,
+      "nodeCount": 7
+    },
+    {
+      "id": "taxflow-ai-file-92",
+      "kind": "file",
+      "label": "Texflow Ai Design System / DESIGN",
+      "dir": "texflow_ai_design_system",
+      "parentIdx": 14,
+      "file": "texflow_ai_design_system/DESIGN.md",
+      "symbols": [
+        "Dark-Mode Color Tokens (#0B0F14, #10131a,...",
+        "Inter Typography & 8px Spacing Grid"
+      ],
+      "orbitRadius": 1.873,
+      "orbitSpeed": 0.068,
+      "x": 8.114,
+      "y": -4.055,
+      "z": 3.256,
+      "weight": 0.287,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-93",
+      "kind": "file",
+      "label": "Texflow Ai Project Prd",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "texflow_ai_project_prd.md",
+      "symbols": [
+        "TexFlow AI Product Requirements Document",
+        "Financial AI Assistant Requirements"
+      ],
+      "orbitRadius": 1.558,
+      "orbitSpeed": -0.143,
+      "x": -5.866,
+      "y": 2.039,
+      "z": -0.611,
+      "weight": 0.297,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-94",
+      "kind": "file",
+      "label": "Texflow Ai / Layout",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/layout.tsx",
+      "symbols": [
+        "app/layout.tsx",
+        "RootLayout()"
+      ],
+      "orbitRadius": 1.806,
+      "orbitSpeed": 0.135,
+      "x": -2.111,
+      "y": 1.892,
+      "z": -2.792,
+      "weight": 0.297,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-95",
+      "kind": "file",
+      "label": "Scripts / Smoke",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 6,
+      "file": "texflow-ai/scripts/smoke.ts",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.415,
+      "orbitSpeed": -0.138,
+      "x": 2.104,
+      "y": -5.157,
+      "z": 2.906,
+      "weight": 0.276,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-96",
+      "kind": "file",
+      "label": "Texflow Ai / About",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/about.md",
+      "symbols": [
+        "TexFlow AI Customer Guide & Business Brief",
+        "SHA-256 Content Fingerprinting & Duplicat..."
+      ],
+      "orbitRadius": 1.647,
+      "orbitSpeed": 0.125,
+      "x": 5.794,
+      "y": 3.159,
+      "z": -1.693,
+      "weight": 0.276,
+      "nodeCount": 3
+    },
+    {
+      "id": "taxflow-ai-file-97",
+      "kind": "file",
+      "label": "Upload Data / Screen.png",
+      "dir": "upload_data",
+      "parentIdx": 10,
+      "file": "upload_data/screen.png",
+      "symbols": [
+        "TexFlow AI Data Ingestion Hub Screen",
+        "Process with AI Primary Action Button"
+      ],
+      "orbitRadius": 1.603,
+      "orbitSpeed": -0.148,
+      "x": -5.759,
+      "y": 3.688,
+      "z": -4.138,
+      "weight": 0.287,
+      "nodeCount": 5
+    },
+    {
+      "id": "taxflow-ai-file-98",
+      "kind": "file",
+      "label": "Texflow Ai /.eslintrc",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/.eslintrc.json",
+      "symbols": [
+        "extends",
+        "next/core-web-vitals"
+      ],
+      "orbitRadius": 1.707,
+      "orbitSpeed": 0.147,
+      "x": 6.507,
+      "y": 2.659,
+      "z": 0.131,
+      "weight": 0.276,
+      "nodeCount": 4
+    },
+    {
+      "id": "taxflow-ai-file-99",
+      "kind": "file",
+      "label": "Texflow Ai / Next.config.mjs",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/next.config.mjs",
+      "symbols": [
+        "nextConfig"
+      ],
+      "orbitRadius": 1.883,
+      "orbitSpeed": -0.098,
+      "x": 3.206,
+      "y": 2.262,
+      "z": -0.73,
+      "weight": 0.263,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-100",
+      "kind": "file",
+      "label": "Texflow Ai / Tsconfig",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/tsconfig.json",
+      "symbols": [
+        "allowJs",
+        "esModuleInterop"
+      ],
+      "orbitRadius": 1.693,
+      "orbitSpeed": 0.148,
+      "x": 6.697,
+      "y": 1.959,
+      "z": -1.112,
+      "weight": 0.36,
+      "nodeCount": 19
+    },
+    {
+      "id": "taxflow-ai-file-101",
+      "kind": "file",
+      "label": "Next",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "next",
+      "symbols": [],
+      "orbitRadius": 1.718,
+      "orbitSpeed": -0.136,
+      "x": -4.238,
+      "y": 1.563,
+      "z": 2,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-file-102",
+      "kind": "file",
+      "label": "Pdf Parse",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "pdf-parse",
+      "symbols": [],
+      "orbitRadius": 1.504,
+      "orbitSpeed": 0.14,
+      "x": -6.523,
+      "y": 0.655,
+      "z": 0.426,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-file-103",
+      "kind": "file",
+      "label": "Graphy Output / GRAPH REPORT",
+      "dir": "texflow-ai/graphy-output",
+      "parentIdx": 11,
+      "file": "texflow-ai/graphy-output/GRAPH_REPORT.md",
+      "symbols": [
+        "Graphify Graph Report (texflow-ai)"
+      ],
+      "orbitRadius": 1.547,
+      "orbitSpeed": -0.086,
+      "x": -0.67,
+      "y": -4.791,
+      "z": -6.492,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-file-104",
+      "kind": "file",
+      "label": "Graphy Output / Graph",
+      "dir": "texflow-ai/graphy-output",
+      "parentIdx": 11,
+      "file": "texflow-ai/graphy-output/graph.html",
+      "symbols": [
+        "Graphify Interactive Visualization (graph..."
+      ],
+      "orbitRadius": 1.584,
+      "orbitSpeed": 0.081,
+      "x": -0.642,
+      "y": -7.774,
+      "z": -6.294,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-file-105",
+      "kind": "file",
+      "label": "Texflow Ai / Vitest.config",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/vitest.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.603,
+      "orbitSpeed": -0.122,
+      "x": 4.743,
+      "y": 1.223,
+      "z": 0.652,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-file-106",
+      "kind": "file",
+      "label": "Scripts / Run Graphify",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 6,
+      "file": "texflow-ai/scripts/run_graphify.py",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": 0.142,
+      "x": 3.342,
+      "y": -6.993,
+      "z": 2.014,
+      "weight": 0.246,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-107",
+      "kind": "file",
+      "label": "(auth) / Layout",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 2,
+      "file": "texflow-ai/src/app/(auth)/layout.tsx",
+      "symbols": [
+        "AuthLayout()",
+        "(auth)/layout.tsx"
+      ],
+      "orbitRadius": 1.95,
+      "orbitSpeed": -0.127,
+      "x": -1.382,
+      "y": 1.66,
+      "z": -2.746,
+      "weight": 0.246,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-108",
+      "kind": "file",
+      "label": "Texflow Ai / Postcss.config.mjs",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/postcss.config.mjs",
+      "symbols": [
+        "config"
+      ],
+      "orbitRadius": 1.785,
+      "orbitSpeed": 0.081,
+      "x": 4.039,
+      "y": 0.863,
+      "z": -1.359,
+      "weight": 0.263,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-109",
+      "kind": "file",
+      "label": "Texflow Ai / Tailwind.config",
+      "dir": "texflow-ai",
+      "parentIdx": 4,
+      "file": "texflow-ai/tailwind.config.ts",
+      "symbols": [
+        "config"
+      ],
+      "orbitRadius": 1.598,
+      "orbitSpeed": -0.091,
+      "x": 5.505,
+      "y": 0.585,
+      "z": -0.777,
+      "weight": 0.263,
+      "nodeCount": 2
+    },
+    {
+      "id": "taxflow-ai-file-110",
+      "kind": "file",
+      "label": "Postcss Load Config",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "postcss-load-config",
+      "symbols": [],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.148,
+      "x": -5.129,
+      "y": 0.097,
+      "z": 0.699,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-0",
+      "kind": "symbol",
+      "label": "ui.tsx",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 15,
+      "file": "texflow-ai/src/components/ui.tsx",
+      "x": -1.491,
+      "y": 1.743,
+      "z": -3.071,
+      "weight": 0.252,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-1",
+      "kind": "symbol",
+      "label": "session.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 16,
+      "file": "texflow-ai/src/lib/auth/session.ts",
+      "x": 0.517,
+      "y": 1.158,
+      "z": -1.838,
+      "weight": 0.291,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-2",
+      "kind": "symbol",
+      "label": "UserError",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 17,
+      "file": "texflow-ai/src/lib/api.ts",
+      "x": 1.334,
+      "y": 1.392,
+      "z": -2.598,
+      "weight": 0.288,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-3",
+      "kind": "symbol",
+      "label": "service.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 18,
+      "file": "texflow-ai/src/lib/ledger/service.ts",
+      "x": 3.044,
+      "y": 0.361,
+      "z": -1.814,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-4",
+      "kind": "symbol",
+      "label": "money.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 19,
+      "file": "texflow-ai/src/lib/money.ts",
+      "x": 1.275,
+      "y": 0.355,
+      "z": -2.008,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-5",
+      "kind": "symbol",
+      "label": "InvoicesClient.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 20,
+      "file": "texflow-ai/src/app/(app)/invoices/InvoicesClient.tsx",
+      "x": -0.311,
+      "y": 3.822,
+      "z": -3.265,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-6",
+      "kind": "symbol",
+      "label": "isoDay()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 21,
+      "file": "texflow-ai/src/lib/dates.ts",
+      "x": 2.724,
+      "y": -0.881,
+      "z": -1.652,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-7",
+      "kind": "symbol",
+      "label": "prisma.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 22,
+      "file": "texflow-ai/src/lib/prisma.ts",
+      "x": 1.467,
+      "y": 0.992,
+      "z": -1.935,
+      "weight": 0.255,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-8",
+      "kind": "symbol",
+      "label": "tools.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 23,
+      "file": "texflow-ai/src/lib/copilot/tools.ts",
+      "x": 3.079,
+      "y": 0.443,
+      "z": -0.829,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-9",
+      "kind": "symbol",
+      "label": "SettingsClient.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 24,
+      "file": "texflow-ai/src/app/(app)/settings/SettingsClient.tsx",
+      "x": -2.326,
+      "y": 4.724,
+      "z": -2.39,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-10",
+      "kind": "symbol",
+      "label": "pipeline.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 25,
+      "file": "texflow-ai/src/lib/ingest/pipeline.ts",
+      "x": 2.375,
+      "y": -0.154,
+      "z": -2.681,
+      "weight": 0.291,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-11",
+      "kind": "symbol",
+      "label": "report-sheets.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 26,
+      "file": "texflow-ai/src/lib/report-sheets.ts",
+      "x": 3.336,
+      "y": 0.366,
+      "z": -0.74,
+      "weight": 0.24,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-12",
+      "kind": "symbol",
+      "label": "reports.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 27,
+      "file": "texflow-ai/src/lib/reports.ts",
+      "x": 1.422,
+      "y": -0.381,
+      "z": -1.677,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-13",
+      "kind": "symbol",
+      "label": "audit()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 28,
+      "file": "texflow-ai/src/lib/audit.ts",
+      "x": 2.06,
+      "y": 0.184,
+      "z": -2.418,
+      "weight": 0.24,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-14",
+      "kind": "symbol",
+      "label": "UploadClient.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 29,
+      "file": "texflow-ai/src/app/(app)/upload/UploadClient.tsx",
+      "x": -1.442,
+      "y": 5.155,
+      "z": -3.896,
+      "weight": 0.222,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-15",
+      "kind": "symbol",
+      "label": "(app)/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 30,
+      "file": "texflow-ai/src/app/(app)/page.tsx",
+      "x": 0.111,
+      "y": 3.019,
+      "z": -2.905,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-16",
+      "kind": "symbol",
+      "label": "tax.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 31,
+      "file": "texflow-ai/src/lib/tax.ts",
+      "x": 4.488,
+      "y": -0.272,
+      "z": -0.345,
+      "weight": 0.215,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-17",
+      "kind": "symbol",
+      "label": "router.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 32,
+      "file": "texflow-ai/src/lib/ai/router.ts",
+      "x": 0.967,
+      "y": -0.742,
+      "z": -1.971,
+      "weight": 0.215,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-18",
+      "kind": "symbol",
+      "label": "PartiesClient.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 33,
+      "file": "texflow-ai/src/app/(app)/parties/PartiesClient.tsx",
+      "x": -1.737,
+      "y": 3.88,
+      "z": -3.812,
+      "weight": 0.206,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-19",
+      "kind": "symbol",
+      "label": "posting.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 34,
+      "file": "texflow-ai/src/lib/ledger/posting.ts",
+      "x": 4.931,
+      "y": -1.714,
+      "z": -1.398,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-20",
+      "kind": "symbol",
+      "label": "ItemsClient.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 35,
+      "file": "texflow-ai/src/app/(app)/items/ItemsClient.tsx",
+      "x": -0.359,
+      "y": 3.222,
+      "z": -3.374,
+      "weight": 0.2,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-21",
+      "kind": "symbol",
+      "label": "agent.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 36,
+      "file": "texflow-ai/src/lib/copilot/agent.ts",
+      "x": 2.19,
+      "y": -0.203,
+      "z": -0.999,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-22",
+      "kind": "symbol",
+      "label": "reports/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 37,
+      "file": "texflow-ai/src/app/(app)/reports/page.tsx",
+      "x": -1.011,
+      "y": 4.186,
+      "z": -1.43,
+      "weight": 0.206,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-23",
+      "kind": "symbol",
+      "label": "tabular.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 38,
+      "file": "texflow-ai/src/lib/ingest/tabular.ts",
+      "x": 3.809,
+      "y": -1.026,
+      "z": -3.362,
+      "weight": 0.206,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-24",
+      "kind": "symbol",
+      "label": "schemas.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 39,
+      "file": "texflow-ai/src/lib/schemas.ts",
+      "x": 3.263,
+      "y": 0.667,
+      "z": -1.657,
+      "weight": 0.2,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-25",
+      "kind": "symbol",
+      "label": "extract.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 40,
+      "file": "texflow-ai/src/lib/ingest/extract.ts",
+      "x": 1.228,
+      "y": -1.496,
+      "z": -1.554,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-26",
+      "kind": "symbol",
+      "label": "AssistantClient.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 41,
+      "file": "texflow-ai/src/app/(app)/assistant/AssistantClient.tsx",
+      "x": -1.298,
+      "y": 2.805,
+      "z": -4.215,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-27",
+      "kind": "symbol",
+      "label": "items/[id]/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 42,
+      "file": "texflow-ai/src/app/api/items/[id]/route.ts",
+      "x": 0.81,
+      "y": 2.343,
+      "z": -2.334,
+      "weight": 0.2,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-28",
+      "kind": "symbol",
+      "label": "backups/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 43,
+      "file": "texflow-ai/src/app/api/backups/route.ts",
+      "x": -0.534,
+      "y": 3.645,
+      "z": -1.839,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-29",
+      "kind": "symbol",
+      "label": "getSettings()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 44,
+      "file": "texflow-ai/src/lib/settings.ts",
+      "x": 3.243,
+      "y": 0.671,
+      "z": -2.316,
+      "weight": 0.188,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-30",
+      "kind": "symbol",
+      "label": "setup/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 45,
+      "file": "texflow-ai/src/app/api/auth/setup/route.ts",
+      "x": -0.374,
+      "y": 3.717,
+      "z": -3.183,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-31",
+      "kind": "symbol",
+      "label": "users/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 46,
+      "file": "texflow-ai/src/app/api/users/route.ts",
+      "x": 0.712,
+      "y": 3.465,
+      "z": -2.547,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-32",
+      "kind": "symbol",
+      "label": "lib/backup.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 47,
+      "file": "texflow-ai/src/lib/backup.ts",
+      "x": 2.764,
+      "y": -0.891,
+      "z": 0.26,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-33",
+      "kind": "symbol",
+      "label": "items/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 48,
+      "file": "texflow-ai/src/app/api/items/route.ts",
+      "x": -0.789,
+      "y": 2.109,
+      "z": -3.336,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-34",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "texflow-ai",
+      "parentIdx": 49,
+      "file": "texflow-ai/package.json",
+      "x": 1.841,
+      "y": 0.903,
+      "z": -1.74,
+      "weight": 0.237,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-35",
+      "kind": "symbol",
+      "label": "[id]/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 50,
+      "file": "texflow-ai/src/app/(app)/parties/[id]/page.tsx",
+      "x": -0.041,
+      "y": 4.188,
+      "z": -2.611,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-36",
+      "kind": "symbol",
+      "label": "export/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 51,
+      "file": "texflow-ai/src/app/api/reports/export/route.ts",
+      "x": -0.234,
+      "y": 2.931,
+      "z": -1.435,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-37",
+      "kind": "symbol",
+      "label": "parties/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 52,
+      "file": "texflow-ai/src/app/api/parties/route.ts",
+      "x": 0.602,
+      "y": 2.764,
+      "z": -2.971,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-38",
+      "kind": "symbol",
+      "label": "settings/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 53,
+      "file": "texflow-ai/src/app/api/settings/route.ts",
+      "x": 0.166,
+      "y": 2.694,
+      "z": -1.92,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-39",
+      "kind": "symbol",
+      "label": "invoices/[id]/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 54,
+      "file": "texflow-ai/src/app/api/invoices/[id]/route.ts",
+      "x": -0.543,
+      "y": 2.034,
+      "z": -3.071,
+      "weight": 0.188,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-40",
+      "kind": "symbol",
+      "label": "invoices/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 55,
+      "file": "texflow-ai/src/app/api/invoices/route.ts",
+      "x": 0.717,
+      "y": 2.415,
+      "z": -2.928,
+      "weight": 0.188,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-41",
+      "kind": "symbol",
+      "label": "(app)/layout.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 56,
+      "file": "texflow-ai/src/app/(app)/layout.tsx",
+      "x": -1.112,
+      "y": 1.106,
+      "z": -1.891,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-42",
+      "kind": "symbol",
+      "label": "copilot/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 57,
+      "file": "texflow-ai/src/app/api/copilot/route.ts",
+      "x": -0.645,
+      "y": 2.945,
+      "z": -3.044,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-43",
+      "kind": "symbol",
+      "label": "token.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 58,
+      "file": "texflow-ai/src/lib/auth/token.ts",
+      "x": 2.892,
+      "y": -0.047,
+      "z": -2.461,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-44",
+      "kind": "symbol",
+      "label": "parties/[id]/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 59,
+      "file": "texflow-ai/src/app/api/parties/[id]/route.ts",
+      "x": 1.085,
+      "y": 3.025,
+      "z": -3.275,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-45",
+      "kind": "symbol",
+      "label": "upload/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 60,
+      "file": "texflow-ai/src/app/api/upload/route.ts",
+      "x": -1.098,
+      "y": 2.647,
+      "z": -1.501,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-46",
+      "kind": "symbol",
+      "label": "review/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 61,
+      "file": "texflow-ai/src/app/api/review/route.ts",
+      "x": -0.908,
+      "y": 2.784,
+      "z": -4.121,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-47",
+      "kind": "symbol",
+      "label": "posting.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 62,
+      "file": "texflow-ai/src/lib/ledger/__tests__/posting.test.ts",
+      "x": 5.654,
+      "y": -2.184,
+      "z": -1.496,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-48",
+      "kind": "symbol",
+      "label": "items/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 63,
+      "file": "texflow-ai/src/app/(app)/items/page.tsx",
+      "x": 0.023,
+      "y": 2.161,
+      "z": -1.547,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-49",
+      "kind": "symbol",
+      "label": "settings/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 64,
+      "file": "texflow-ai/src/app/(app)/settings/page.tsx",
+      "x": -1.77,
+      "y": 3.527,
+      "z": -3.439,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-50",
+      "kind": "symbol",
+      "label": "money-dates.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 65,
+      "file": "texflow-ai/src/lib/__tests__/money-dates.test.ts",
+      "x": 2.815,
+      "y": -0.99,
+      "z": -0.4,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-51",
+      "kind": "symbol",
+      "label": "login/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 66,
+      "file": "texflow-ai/src/app/(auth)/login/page.tsx",
+      "x": -0.352,
+      "y": 3.281,
+      "z": -2.736,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-52",
+      "kind": "symbol",
+      "label": "attachments/[id]/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 67,
+      "file": "texflow-ai/src/app/api/attachments/[id]/route.ts",
+      "x": -0.599,
+      "y": 2.677,
+      "z": -1.746,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-53",
+      "kind": "symbol",
+      "label": "payments/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 68,
+      "file": "texflow-ai/src/app/api/payments/route.ts",
+      "x": -0.349,
+      "y": 2.159,
+      "z": -3.541,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-54",
+      "kind": "symbol",
+      "label": "transcribe/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 69,
+      "file": "texflow-ai/src/app/api/transcribe/route.ts",
+      "x": -0.611,
+      "y": 1.957,
+      "z": -2.412,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-55",
+      "kind": "symbol",
+      "label": "TopBar.tsx",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 70,
+      "file": "texflow-ai/src/components/TopBar.tsx",
+      "x": -2.147,
+      "y": -2.445,
+      "z": -2.605,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-56",
+      "kind": "symbol",
+      "label": "app-config.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 71,
+      "file": "texflow-ai/src/lib/app-config.ts",
+      "x": 2.815,
+      "y": -1.454,
+      "z": -2.844,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-57",
+      "kind": "symbol",
+      "label": "invoices/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 72,
+      "file": "texflow-ai/src/app/(app)/invoices/page.tsx",
+      "x": -2.138,
+      "y": 3.156,
+      "z": -2.849,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-58",
+      "kind": "symbol",
+      "label": "logout/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 73,
+      "file": "texflow-ai/src/app/api/auth/logout/route.ts",
+      "x": 0.494,
+      "y": 2.637,
+      "z": -3.432,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-59",
+      "kind": "symbol",
+      "label": "UserMenu.tsx",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 74,
+      "file": "texflow-ai/src/components/UserMenu.tsx",
+      "x": -2.347,
+      "y": -3.02,
+      "z": -4.49,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-60",
+      "kind": "symbol",
+      "label": "router.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 75,
+      "file": "texflow-ai/src/lib/ai/__tests__/router.test.ts",
+      "x": 5.149,
+      "y": -2.581,
+      "z": -0.909,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-61",
+      "kind": "symbol",
+      "label": "AuthForm()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 76,
+      "file": "texflow-ai/src/app/(auth)/AuthForm.tsx",
+      "x": -0.962,
+      "y": 1.671,
+      "z": -1.097,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-62",
+      "kind": "symbol",
+      "label": "ai-status/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 77,
+      "file": "texflow-ai/src/app/api/ai-status/route.ts",
+      "x": -1.981,
+      "y": 0.98,
+      "z": -3.724,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-63",
+      "kind": "symbol",
+      "label": "login/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 78,
+      "file": "texflow-ai/src/app/api/auth/login/route.ts",
+      "x": 0.053,
+      "y": 3.148,
+      "z": -2.891,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-64",
+      "kind": "symbol",
+      "label": "Sidebar.tsx",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 79,
+      "file": "texflow-ai/src/components/Sidebar.tsx",
+      "x": -0.896,
+      "y": -3.193,
+      "z": -2.804,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-65",
+      "kind": "symbol",
+      "label": "setup/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 80,
+      "file": "texflow-ai/src/app/(auth)/setup/page.tsx",
+      "x": -1.767,
+      "y": 2.541,
+      "z": -1.839,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-66",
+      "kind": "symbol",
+      "label": "accounts.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 81,
+      "file": "texflow-ai/src/lib/ledger/accounts.ts",
+      "x": 2.264,
+      "y": -2.247,
+      "z": -0.986,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-67",
+      "kind": "symbol",
+      "label": "upload/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 82,
+      "file": "texflow-ai/src/app/(app)/upload/page.tsx",
+      "x": -1.803,
+      "y": 2.153,
+      "z": -4.277,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-68",
+      "kind": "symbol",
+      "label": "TexFlow AI Assistant UI (ai_assistant/code.html)",
+      "dir": "ai_assistant",
+      "parentIdx": 83,
+      "file": "ai_assistant/code.html",
+      "x": -5.976,
+      "y": -1.922,
+      "z": 1.666,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-69",
+      "kind": "symbol",
+      "label": "scripts/backup.ts",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 84,
+      "file": "texflow-ai/scripts/backup.ts",
+      "x": 3.27,
+      "y": -4.312,
+      "z": 1.381,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-70",
+      "kind": "symbol",
+      "label": "payments/[id]/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 85,
+      "file": "texflow-ai/src/app/api/payments/[id]/route.ts",
+      "x": -0.337,
+      "y": 3.066,
+      "z": -2.136,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-71",
+      "kind": "symbol",
+      "label": "tabular.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 86,
+      "file": "texflow-ai/src/lib/ingest/__tests__/tabular.test.ts",
+      "x": 5.331,
+      "y": -1.704,
+      "z": -1.71,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-72",
+      "kind": "symbol",
+      "label": "assistant/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 87,
+      "file": "texflow-ai/src/app/(app)/assistant/page.tsx",
+      "x": -3.522,
+      "y": 2.709,
+      "z": -3.123,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-73",
+      "kind": "symbol",
+      "label": "parties/page.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 88,
+      "file": "texflow-ai/src/app/(app)/parties/page.tsx",
+      "x": -0.071,
+      "y": 2.265,
+      "z": -3.74,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-74",
+      "kind": "symbol",
+      "label": "AI-Categorized Transactions Table with Confidence...",
+      "dir": "transactions",
+      "parentIdx": 89,
+      "file": "transactions/code.html",
+      "x": 3.213,
+      "y": 5.165,
+      "z": 5.004,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-75",
+      "kind": "symbol",
+      "label": "PrintButton()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 90,
+      "file": "texflow-ai/src/app/(app)/reports/PrintButton.tsx",
+      "x": -2.097,
+      "y": 1.451,
+      "z": -2.527,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-76",
+      "kind": "symbol",
+      "label": "export.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 91,
+      "file": "texflow-ai/src/lib/export.ts",
+      "x": 2.748,
+      "y": -2.977,
+      "z": -0.67,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-77",
+      "kind": "symbol",
+      "label": "middleware.ts",
+      "dir": "texflow-ai/src",
+      "parentIdx": 92,
+      "file": "texflow-ai/src/middleware.ts",
+      "x": 7.239,
+      "y": 5.276,
+      "z": -2.469,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-78",
+      "kind": "symbol",
+      "label": "TexFlow AI Transactions Screen",
+      "dir": "transactions",
+      "parentIdx": 93,
+      "file": "transactions/screen.png",
+      "x": 2.236,
+      "y": 4.387,
+      "z": 4.492,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-79",
+      "kind": "symbol",
+      "label": "history/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 94,
+      "file": "texflow-ai/src/app/api/upload/history/route.ts",
+      "x": -1.106,
+      "y": 2.104,
+      "z": -2.927,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-80",
+      "kind": "symbol",
+      "label": "copilot.integration.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 95,
+      "file": "texflow-ai/src/lib/copilot/__tests__/copilot.integration.test.ts",
+      "x": 2.813,
+      "y": -2.53,
+      "z": -2.543,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-81",
+      "kind": "symbol",
+      "label": "TexFlow AI Design System & Requirements",
+      "dir": "(root)",
+      "parentIdx": 96,
+      "file": "texflow_ai_prd.md",
+      "x": -5.739,
+      "y": 2.695,
+      "z": 0.939,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-82",
+      "kind": "symbol",
+      "label": "service.integration.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 97,
+      "file": "texflow-ai/src/lib/ledger/__tests__/service.integration.test.ts",
+      "x": 4.09,
+      "y": -3.411,
+      "z": -0.9,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-83",
+      "kind": "symbol",
+      "label": "health/route.ts",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 98,
+      "file": "texflow-ai/src/app/api/health/route.ts",
+      "x": -0.646,
+      "y": 1.061,
+      "z": -2.553,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-84",
+      "kind": "symbol",
+      "label": "AI Assistant Screen Layout",
+      "dir": "ai_assistant",
+      "parentIdx": 99,
+      "file": "ai_assistant/screen.png",
+      "x": -6.488,
+      "y": -4.145,
+      "z": 2.026,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-85",
+      "kind": "symbol",
+      "label": "TexFlow AI",
+      "dir": "(root)",
+      "parentIdx": 100,
+      "file": "product_brief.md",
+      "x": -7.664,
+      "y": 3.064,
+      "z": 1.565,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-86",
+      "kind": "symbol",
+      "label": "seed.ts",
+      "dir": "texflow-ai/prisma",
+      "parentIdx": 101,
+      "file": "texflow-ai/prisma/seed.ts",
+      "x": -6.237,
+      "y": 0.179,
+      "z": -0.879,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-87",
+      "kind": "symbol",
+      "label": "TexFlow AI Technical Documentation",
+      "dir": "texflow-ai",
+      "parentIdx": 102,
+      "file": "texflow-ai/README.md",
+      "x": 5.075,
+      "y": 3.65,
+      "z": 0.35,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-88",
+      "kind": "symbol",
+      "label": "pipeline.integration.test.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 103,
+      "file": "texflow-ai/src/lib/ingest/__tests__/pipeline.integration.test.ts",
+      "x": 3.02,
+      "y": -3.251,
+      "z": -1.917,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-89",
+      "kind": "symbol",
+      "label": "TexFlow AI Dashboard",
+      "dir": "dashboard",
+      "parentIdx": 104,
+      "file": "dashboard/code.html",
+      "x": 8.947,
+      "y": 0.008,
+      "z": -0.905,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-90",
+      "kind": "symbol",
+      "label": "Data Ingestion Hub",
+      "dir": "upload_data",
+      "parentIdx": 105,
+      "file": "upload_data/code.html",
+      "x": -5.456,
+      "y": 5.842,
+      "z": -3.981,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-91",
+      "kind": "symbol",
+      "label": "TexFlow AI Financial Intelligence Dashboard Scree...",
+      "dir": "dashboard",
+      "parentIdx": 106,
+      "file": "dashboard/screen.png",
+      "x": 8.168,
+      "y": -1.641,
+      "z": -0.874,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-92",
+      "kind": "symbol",
+      "label": "Dark-Mode Color Tokens (#0B0F14, #10131a, #adc6ff...",
+      "dir": "texflow_ai_design_system",
+      "parentIdx": 107,
+      "file": "texflow_ai_design_system/DESIGN.md",
+      "x": 8.581,
+      "y": -3.395,
+      "z": 3.684,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-93",
+      "kind": "symbol",
+      "label": "TexFlow AI Product Requirements Document",
+      "dir": "(root)",
+      "parentIdx": 108,
+      "file": "texflow_ai_project_prd.md",
+      "x": -6.739,
+      "y": 2.351,
+      "z": -0.706,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-94",
+      "kind": "symbol",
+      "label": "app/layout.tsx",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 109,
+      "file": "texflow-ai/src/app/layout.tsx",
+      "x": -1.688,
+      "y": 1.892,
+      "z": -3.008,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-95",
+      "kind": "symbol",
+      "label": "smoke.ts",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 110,
+      "file": "texflow-ai/scripts/smoke.ts",
+      "x": 1.908,
+      "y": -5.46,
+      "z": 3.532,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-96",
+      "kind": "symbol",
+      "label": "TexFlow AI Customer Guide & Business Brief",
+      "dir": "texflow-ai",
+      "parentIdx": 111,
+      "file": "texflow-ai/about.md",
+      "x": 5.437,
+      "y": 2.506,
+      "z": -2.171,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-97",
+      "kind": "symbol",
+      "label": "TexFlow AI Data Ingestion Hub Screen",
+      "dir": "upload_data",
+      "parentIdx": 112,
+      "file": "upload_data/screen.png",
+      "x": -5.759,
+      "y": 3.165,
+      "z": -4.138,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-98",
+      "kind": "symbol",
+      "label": "extends",
+      "dir": "texflow-ai",
+      "parentIdx": 113,
+      "file": "texflow-ai/.eslintrc.json",
+      "x": 6.507,
+      "y": 3.527,
+      "z": 0.131,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-99",
+      "kind": "symbol",
+      "label": "next.config.mjs",
+      "dir": "texflow-ai",
+      "parentIdx": 114,
+      "file": "texflow-ai/next.config.mjs",
+      "x": 3.522,
+      "y": 2.977,
+      "z": -1.281,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-100",
+      "kind": "symbol",
+      "label": "tsconfig.json",
+      "dir": "texflow-ai",
+      "parentIdx": 115,
+      "file": "texflow-ai/tsconfig.json",
+      "x": 6.912,
+      "y": 2.19,
+      "z": -0.65,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-101",
+      "kind": "symbol",
+      "label": "next",
+      "dir": "(root)",
+      "parentIdx": 116,
+      "file": "next",
+      "x": -5.025,
+      "y": 1.563,
+      "z": 1.682,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-102",
+      "kind": "symbol",
+      "label": "pdf-parse",
+      "dir": "(root)",
+      "parentIdx": 117,
+      "file": "pdf-parse",
+      "x": -5.83,
+      "y": 0.402,
+      "z": 0.294,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-103",
+      "kind": "symbol",
+      "label": "Graphify Graph Report (texflow-ai)",
+      "dir": "texflow-ai/graphy-output",
+      "parentIdx": 118,
+      "file": "texflow-ai/graphy-output/GRAPH_REPORT.md",
+      "x": -1.052,
+      "y": -5.413,
+      "z": -6.056,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-104",
+      "kind": "symbol",
+      "label": "Graphify Interactive Visualization (graph.html)",
+      "dir": "texflow-ai/graphy-output",
+      "parentIdx": 119,
+      "file": "texflow-ai/graphy-output/graph.html",
+      "x": -0.642,
+      "y": -8.491,
+      "z": -6.294,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-105",
+      "kind": "symbol",
+      "label": "vitest.config.ts",
+      "dir": "texflow-ai",
+      "parentIdx": 120,
+      "file": "texflow-ai/vitest.config.ts",
+      "x": 4.743,
+      "y": 2.141,
+      "z": 0.652,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-106",
+      "kind": "symbol",
+      "label": "run_graphify.py",
+      "dir": "texflow-ai/scripts",
+      "parentIdx": 121,
+      "file": "texflow-ai/scripts/run_graphify.py",
+      "x": 2.856,
+      "y": -6.557,
+      "z": 2.041,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-107",
+      "kind": "symbol",
+      "label": "AuthLayout()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 122,
+      "file": "texflow-ai/src/app/(auth)/layout.tsx",
+      "x": -0.688,
+      "y": 2.018,
+      "z": -3.298,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-108",
+      "kind": "symbol",
+      "label": "postcss.config.mjs",
+      "dir": "texflow-ai",
+      "parentIdx": 123,
+      "file": "texflow-ai/postcss.config.mjs",
+      "x": 4.028,
+      "y": 0.863,
+      "z": -0.812,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-109",
+      "kind": "symbol",
+      "label": "tailwind.config.ts",
+      "dir": "texflow-ai",
+      "parentIdx": 124,
+      "file": "texflow-ai/tailwind.config.ts",
+      "x": 5.148,
+      "y": 0.395,
+      "z": -1.078,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-110",
+      "kind": "symbol",
+      "label": "postcss-load-config",
+      "dir": "(root)",
+      "parentIdx": 125,
+      "file": "postcss-load-config",
+      "x": -4.737,
+      "y": -0.256,
+      "z": 0.729,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-111",
+      "kind": "symbol",
+      "label": "api()",
+      "dir": "texflow-ai/src/components",
+      "parentIdx": 15,
+      "file": "texflow-ai/src/components/ui.tsx",
+      "x": -1.491,
+      "y": 0.269,
+      "z": -3.071,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-112",
+      "kind": "symbol",
+      "label": "getCurrentUser()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 16,
+      "file": "texflow-ai/src/lib/auth/session.ts",
+      "x": 0.833,
+      "y": 1.526,
+      "z": -2.055,
+      "weight": 0.212,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-113",
+      "kind": "symbol",
+      "label": "api.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 17,
+      "file": "texflow-ai/src/lib/api.ts",
+      "x": 1.608,
+      "y": 1.755,
+      "z": -1.827,
+      "weight": 0.246,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-114",
+      "kind": "symbol",
+      "label": "createInvoice()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 18,
+      "file": "texflow-ai/src/lib/ledger/service.ts",
+      "x": 1.827,
+      "y": 0.655,
+      "z": -2.394,
+      "weight": 0.222,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-115",
+      "kind": "symbol",
+      "label": "toPaisa()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 19,
+      "file": "texflow-ai/src/lib/money.ts",
+      "x": 3.011,
+      "y": 0.676,
+      "z": -2.205,
+      "weight": 0.188,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-116",
+      "kind": "symbol",
+      "label": "InvoicesClient()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 20,
+      "file": "texflow-ai/src/app/(app)/invoices/InvoicesClient.tsx",
+      "x": -1.235,
+      "y": 4.259,
+      "z": -2.431,
+      "weight": 0.2,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-117",
+      "kind": "symbol",
+      "label": "dates.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 21,
+      "file": "texflow-ai/src/lib/dates.ts",
+      "x": 2.484,
+      "y": -0.686,
+      "z": -2.107,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-118",
+      "kind": "symbol",
+      "label": "prisma",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 22,
+      "file": "texflow-ai/src/lib/prisma.ts",
+      "x": 1.467,
+      "y": -0.459,
+      "z": -1.935,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-119",
+      "kind": "symbol",
+      "label": "runTool()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 23,
+      "file": "texflow-ai/src/lib/copilot/tools.ts",
+      "x": 2.676,
+      "y": 0.908,
+      "z": -0.939,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-120",
+      "kind": "symbol",
+      "label": "Users()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 24,
+      "file": "texflow-ai/src/app/(app)/settings/SettingsClient.tsx",
+      "x": -1.713,
+      "y": 4.915,
+      "z": -2.769,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-121",
+      "kind": "symbol",
+      "label": "processUpload()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 25,
+      "file": "texflow-ai/src/lib/ingest/pipeline.ts",
+      "x": 2.204,
+      "y": 0.025,
+      "z": -1.873,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-122",
+      "kind": "symbol",
+      "label": "buildReport()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 26,
+      "file": "texflow-ai/src/lib/report-sheets.ts",
+      "x": 2.285,
+      "y": 0.586,
+      "z": -1.655,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-123",
+      "kind": "symbol",
+      "label": "stockOnHand()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 27,
+      "file": "texflow-ai/src/lib/reports.ts",
+      "x": 2.717,
+      "y": 0.02,
+      "z": -1.465,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-124",
+      "kind": "symbol",
+      "label": "audit.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 28,
+      "file": "texflow-ai/src/lib/audit.ts",
+      "x": 1.592,
+      "y": 0.292,
+      "z": -2.013,
+      "weight": 0.188,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-125",
+      "kind": "symbol",
+      "label": "UploadClient()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 29,
+      "file": "texflow-ai/src/app/(app)/upload/UploadClient.tsx",
+      "x": -1.442,
+      "y": 3.464,
+      "z": -3.896,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-126",
+      "kind": "symbol",
+      "label": "Dashboard()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 30,
+      "file": "texflow-ai/src/app/(app)/page.tsx",
+      "x": 0.197,
+      "y": 2.892,
+      "z": -2.41,
+      "weight": 0.2,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-127",
+      "kind": "symbol",
+      "label": "incomeTaxWorksheet()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 31,
+      "file": "texflow-ai/src/lib/tax.ts",
+      "x": 3.374,
+      "y": 0.279,
+      "z": -0.589,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-128",
+      "kind": "symbol",
+      "label": "chat()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 32,
+      "file": "texflow-ai/src/lib/ai/router.ts",
+      "x": 2.532,
+      "y": -0.466,
+      "z": -2.369,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-129",
+      "kind": "symbol",
+      "label": "PartiesClient()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 33,
+      "file": "texflow-ai/src/app/(app)/parties/PartiesClient.tsx",
+      "x": -2.413,
+      "y": 4.137,
+      "z": -2.624,
+      "weight": 0.2,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-130",
+      "kind": "symbol",
+      "label": "assertBalanced()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 34,
+      "file": "texflow-ai/src/lib/ledger/posting.ts",
+      "x": 4.424,
+      "y": -1.434,
+      "z": -2.518,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-131",
+      "kind": "symbol",
+      "label": "ItemsClient()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 35,
+      "file": "texflow-ai/src/app/(app)/items/ItemsClient.tsx",
+      "x": 0.009,
+      "y": 3.643,
+      "z": -3.308,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-132",
+      "kind": "symbol",
+      "label": "runCopilot()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 36,
+      "file": "texflow-ai/src/lib/copilot/agent.ts",
+      "x": 2.19,
+      "y": -1.663,
+      "z": -0.999,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-133",
+      "kind": "symbol",
+      "label": "ReportsPage()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 37,
+      "file": "texflow-ai/src/app/(app)/reports/page.tsx",
+      "x": -0.454,
+      "y": 4.039,
+      "z": -1.72,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-134",
+      "kind": "symbol",
+      "label": "parseTabular()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 38,
+      "file": "texflow-ai/src/lib/ingest/tabular.ts",
+      "x": 3.84,
+      "y": -0.87,
+      "z": -2.572,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-135",
+      "kind": "symbol",
+      "label": "InvoiceInput",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 39,
+      "file": "texflow-ai/src/lib/schemas.ts",
+      "x": 2.526,
+      "y": 0.859,
+      "z": -2.132,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-136",
+      "kind": "symbol",
+      "label": "extractFromImages()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 40,
+      "file": "texflow-ai/src/lib/ingest/extract.ts",
+      "x": 2.298,
+      "y": -1.275,
+      "z": -1.534,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-137",
+      "kind": "symbol",
+      "label": "AssistantClient()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 41,
+      "file": "texflow-ai/src/app/(app)/assistant/AssistantClient.tsx",
+      "x": -2.05,
+      "y": 2.792,
+      "z": -3.504,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-138",
+      "kind": "symbol",
+      "label": "idOf()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 42,
+      "file": "texflow-ai/src/app/api/items/[id]/route.ts",
+      "x": 0.706,
+      "y": 2.848,
+      "z": -2.648,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-139",
+      "kind": "symbol",
+      "label": "POST",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 43,
+      "file": "texflow-ai/src/app/api/backups/route.ts",
+      "x": -0.534,
+      "y": 1.972,
+      "z": -1.839,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-140",
+      "kind": "symbol",
+      "label": "settings.ts",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 44,
+      "file": "texflow-ai/src/lib/settings.ts",
+      "x": 2.652,
+      "y": 0.701,
+      "z": -2.549,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-141",
+      "kind": "symbol",
+      "label": "runtime",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 45,
+      "file": "texflow-ai/src/app/api/auth/setup/route.ts",
+      "x": 0.734,
+      "y": 4.095,
+      "z": -3.725,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-142",
+      "kind": "symbol",
+      "label": "PATCH",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 46,
+      "file": "texflow-ai/src/app/api/users/route.ts",
+      "x": 0.334,
+      "y": 3.802,
+      "z": -1.317,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-143",
+      "kind": "symbol",
+      "label": "createBackup()",
+      "dir": "texflow-ai/src/lib",
+      "parentIdx": 47,
+      "file": "texflow-ai/src/lib/backup.ts",
+      "x": 2.069,
+      "y": -0.645,
+      "z": -0.667,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-144",
+      "kind": "symbol",
+      "label": "POST",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 48,
+      "file": "texflow-ai/src/app/api/items/route.ts",
+      "x": 0.568,
+      "y": 2.431,
+      "z": -3.01,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-145",
+      "kind": "symbol",
+      "label": "next",
+      "dir": "texflow-ai",
+      "parentIdx": 49,
+      "file": "texflow-ai/package.json",
+      "x": 1.261,
+      "y": 0.769,
+      "z": -1.357,
+      "weight": 0.218,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-146",
+      "kind": "symbol",
+      "label": "PartyStatement()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 50,
+      "file": "texflow-ai/src/app/(app)/parties/[id]/page.tsx",
+      "x": -0.041,
+      "y": 2.538,
+      "z": -2.611,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-147",
+      "kind": "symbol",
+      "label": "dynamic",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 51,
+      "file": "texflow-ai/src/app/api/reports/export/route.ts",
+      "x": -0.236,
+      "y": 3.419,
+      "z": -1.155,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-148",
+      "kind": "symbol",
+      "label": "GET",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 52,
+      "file": "texflow-ai/src/app/api/parties/route.ts",
+      "x": -0.338,
+      "y": 3.189,
+      "z": -3.314,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-149",
+      "kind": "symbol",
+      "label": "PUT",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 53,
+      "file": "texflow-ai/src/app/api/settings/route.ts",
+      "x": 1.322,
+      "y": 2.981,
+      "z": -2.205,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-150",
+      "kind": "symbol",
+      "label": "DELETE",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 54,
+      "file": "texflow-ai/src/app/api/invoices/[id]/route.ts",
+      "x": -1.43,
+      "y": 2.335,
+      "z": -2.146,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-151",
+      "kind": "symbol",
+      "label": "POST",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 55,
+      "file": "texflow-ai/src/app/api/invoices/route.ts",
+      "x": 0.412,
+      "y": 2.622,
+      "z": -3.994,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-152",
+      "kind": "symbol",
+      "label": "AppLayout()",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 56,
+      "file": "texflow-ai/src/app/(app)/layout.tsx",
+      "x": -0.398,
+      "y": 0.996,
+      "z": -1.684,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "taxflow-ai-sym-153",
+      "kind": "symbol",
+      "label": "POST",
+      "dir": "texflow-ai/src/app",
+      "parentIdx": 57,
+      "file": "texflow-ai/src/app/api/copilot/route.ts",
+      "x": -0.645,
+      "y": 1.231,
+      "z": -3.044,
+      "weight": 0.149,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.94,
+      0
+    ],
+    [
+      0,
+      3,
+      0.6,
+      0
+    ],
+    [
+      0,
+      4,
+      0.75,
+      0
+    ],
+    [
+      0,
+      5,
+      0.66,
+      0
+    ],
+    [
+      0,
+      6,
+      0.57,
+      0
+    ],
+    [
+      0,
+      7,
+      0.54,
+      0
+    ],
+    [
+      0,
+      8,
+      0.54,
+      0
+    ],
+    [
+      0,
+      9,
+      0.54,
+      0
+    ],
+    [
+      0,
+      10,
+      0.54,
+      0
+    ],
+    [
+      0,
+      11,
+      0.54,
+      0
+    ],
+    [
+      0,
+      12,
+      0.51,
+      0
+    ],
+    [
+      0,
+      13,
+      0.51,
+      0
+    ],
+    [
+      0,
+      14,
+      0.51,
+      0
+    ],
+    [
+      3,
+      15,
+      0.78,
+      0
+    ],
+    [
+      1,
+      16,
+      0.72,
+      0
+    ],
+    [
+      1,
+      17,
+      0.46,
+      0
+    ],
+    [
+      1,
+      18,
+      0.66,
+      0
+    ],
+    [
+      1,
+      19,
+      0.54,
+      0
+    ],
+    [
+      2,
+      20,
+      0.64,
+      0
+    ],
+    [
+      1,
+      21,
+      0.48,
+      0
+    ],
+    [
+      1,
+      22,
+      0.4,
+      0
+    ],
+    [
+      1,
+      23,
+      0.78,
+      0
+    ],
+    [
+      2,
+      24,
+      0.66,
+      0
+    ],
+    [
+      1,
+      25,
+      0.66,
+      0
+    ],
+    [
+      1,
+      26,
+      0.58,
+      0
+    ],
+    [
+      1,
+      27,
+      0.58,
+      0
+    ],
+    [
+      1,
+      28,
+      0.4,
+      0
+    ],
+    [
+      2,
+      29,
+      0.6,
+      0
+    ],
+    [
+      2,
+      30,
+      0.48,
+      0
+    ],
+    [
+      1,
+      31,
+      0.64,
+      0
+    ],
+    [
+      1,
+      32,
+      0.74,
+      0
+    ],
+    [
+      2,
+      33,
+      0.46,
+      0
+    ],
+    [
+      1,
+      34,
+      0.58,
+      0
+    ],
+    [
+      2,
+      35,
+      0.44,
+      0
+    ],
+    [
+      1,
+      36,
+      0.44,
+      0
+    ],
+    [
+      2,
+      37,
+      0.46,
+      0
+    ],
+    [
+      1,
+      38,
+      0.66,
+      0
+    ],
+    [
+      1,
+      39,
+      0.58,
+      0
+    ],
+    [
+      1,
+      40,
+      0.5,
+      0
+    ],
+    [
+      2,
+      41,
+      0.48,
+      0
+    ],
+    [
+      2,
+      42,
+      0.48,
+      0
+    ],
+    [
+      2,
+      43,
+      0.44,
+      0
+    ],
+    [
+      1,
+      44,
+      0.4,
+      0
+    ],
+    [
+      2,
+      45,
+      0.42,
+      0
+    ],
+    [
+      2,
+      46,
+      0.48,
+      0
+    ],
+    [
+      1,
+      47,
+      0.52,
+      0
+    ],
+    [
+      2,
+      48,
+      0.44,
+      0
+    ],
+    [
+      4,
+      49,
+      0.78,
+      0
+    ],
+    [
+      2,
+      50,
+      0.42,
+      0
+    ],
+    [
+      2,
+      51,
+      0.42,
+      0
+    ],
+    [
+      2,
+      52,
+      0.44,
+      0
+    ],
+    [
+      2,
+      53,
+      0.48,
+      0
+    ],
+    [
+      2,
+      54,
+      0.48,
+      0
+    ],
+    [
+      2,
+      55,
+      0.46,
+      0
+    ],
+    [
+      2,
+      56,
+      0.4,
+      0
+    ],
+    [
+      2,
+      57,
+      0.48,
+      0
+    ],
+    [
+      1,
+      58,
+      0.46,
+      0
+    ],
+    [
+      2,
+      59,
+      0.44,
+      0
+    ],
+    [
+      2,
+      60,
+      0.42,
+      0
+    ],
+    [
+      2,
+      61,
+      0.46,
+      0
+    ],
+    [
+      1,
+      62,
+      0.38,
+      0
+    ],
+    [
+      2,
+      63,
+      0.4,
+      0
+    ],
+    [
+      2,
+      64,
+      0.4,
+      0
+    ],
+    [
+      1,
+      65,
+      0.36,
+      0
+    ],
+    [
+      2,
+      66,
+      0.4,
+      0
+    ],
+    [
+      2,
+      67,
+      0.4,
+      0
+    ],
+    [
+      2,
+      68,
+      0.4,
+      0
+    ],
+    [
+      2,
+      69,
+      0.42,
+      0
+    ],
+    [
+      3,
+      70,
+      0.38,
+      0
+    ],
+    [
+      1,
+      71,
+      0.5,
+      0
+    ],
+    [
+      2,
+      72,
+      0.4,
+      0
+    ],
+    [
+      2,
+      73,
+      0.4,
+      0
+    ],
+    [
+      3,
+      74,
+      0.44,
+      0
+    ],
+    [
+      1,
+      75,
+      0.44,
+      0
+    ],
+    [
+      2,
+      76,
+      0.42,
+      0
+    ],
+    [
+      2,
+      77,
+      0.42,
+      0
+    ],
+    [
+      2,
+      78,
+      0.42,
+      0
+    ],
+    [
+      3,
+      79,
+      0.38,
+      0
+    ],
+    [
+      2,
+      80,
+      0.4,
+      0
+    ],
+    [
+      1,
+      81,
+      0.44,
+      0
+    ],
+    [
+      2,
+      82,
+      0.4,
+      0
+    ],
+    [
+      8,
+      83,
+      0.46,
+      0
+    ],
+    [
+      6,
+      84,
+      0.38,
+      0
+    ],
+    [
+      2,
+      85,
+      0.42,
+      0
+    ],
+    [
+      1,
+      86,
+      0.38,
+      0
+    ],
+    [
+      2,
+      87,
+      0.4,
+      0
+    ],
+    [
+      2,
+      88,
+      0.4,
+      0
+    ],
+    [
+      7,
+      89,
+      0.4,
+      0
+    ],
+    [
+      2,
+      90,
+      0.38,
+      0
+    ],
+    [
+      1,
+      91,
+      0.38,
+      0
+    ],
+    [
+      12,
+      92,
+      0.42,
+      0
+    ],
+    [
+      7,
+      93,
+      0.46,
+      0
+    ],
+    [
+      2,
+      94,
+      0.42,
+      0
+    ],
+    [
+      1,
+      95,
+      0.38,
+      0
+    ],
+    [
+      5,
+      96,
+      0.44,
+      0
+    ],
+    [
+      1,
+      97,
+      0.44,
+      0
+    ],
+    [
+      2,
+      98,
+      0.42,
+      0
+    ],
+    [
+      8,
+      99,
+      0.52,
+      0
+    ],
+    [
+      5,
+      100,
+      0.48,
+      0
+    ],
+    [
+      13,
+      101,
+      0.4,
+      0
+    ],
+    [
+      4,
+      102,
+      0.48,
+      0
+    ],
+    [
+      1,
+      103,
+      0.4,
+      0
+    ],
+    [
+      9,
+      104,
+      0.5,
+      0
+    ],
+    [
+      10,
+      105,
+      0.5,
+      0
+    ],
+    [
+      9,
+      106,
+      0.48,
+      0
+    ],
+    [
+      14,
+      107,
+      0.4,
+      0
+    ],
+    [
+      5,
+      108,
+      0.44,
+      0
+    ],
+    [
+      2,
+      109,
+      0.44,
+      0
+    ],
+    [
+      6,
+      110,
+      0.38,
+      0
+    ],
+    [
+      4,
+      111,
+      0.4,
+      0
+    ],
+    [
+      10,
+      112,
+      0.44,
+      0
+    ],
+    [
+      4,
+      113,
+      0.42,
+      0
+    ],
+    [
+      4,
+      114,
+      0.38,
+      0
+    ],
+    [
+      4,
+      115,
+      0.72,
+      0
+    ],
+    [
+      5,
+      116,
+      0.36,
+      0
+    ],
+    [
+      5,
+      117,
+      0.36,
+      0
+    ],
+    [
+      11,
+      118,
+      0.36,
+      0
+    ],
+    [
+      11,
+      119,
+      0.36,
+      0
+    ],
+    [
+      4,
+      120,
+      0.36,
+      0
+    ],
+    [
+      6,
+      121,
+      0.38,
+      0
+    ],
+    [
+      2,
+      122,
+      0.38,
+      0
+    ],
+    [
+      4,
+      123,
+      0.38,
+      0
+    ],
+    [
+      4,
+      124,
+      0.38,
+      0
+    ],
+    [
+      5,
+      125,
+      0.36,
+      0
+    ],
+    [
+      15,
+      126,
+      0.28,
+      0
+    ],
+    [
+      16,
+      127,
+      0.28,
+      0
+    ],
+    [
+      17,
+      128,
+      0.28,
+      0
+    ],
+    [
+      18,
+      129,
+      0.28,
+      0
+    ],
+    [
+      19,
+      130,
+      0.28,
+      0
+    ],
+    [
+      20,
+      131,
+      0.28,
+      0
+    ],
+    [
+      21,
+      132,
+      0.28,
+      0
+    ],
+    [
+      22,
+      133,
+      0.28,
+      0
+    ],
+    [
+      23,
+      134,
+      0.28,
+      0
+    ],
+    [
+      24,
+      135,
+      0.28,
+      0
+    ],
+    [
+      25,
+      136,
+      0.28,
+      0
+    ],
+    [
+      26,
+      137,
+      0.28,
+      0
+    ],
+    [
+      27,
+      138,
+      0.28,
+      0
+    ],
+    [
+      28,
+      139,
+      0.28,
+      0
+    ],
+    [
+      29,
+      140,
+      0.28,
+      0
+    ],
+    [
+      30,
+      141,
+      0.28,
+      0
+    ],
+    [
+      31,
+      142,
+      0.28,
+      0
+    ],
+    [
+      32,
+      143,
+      0.28,
+      0
+    ],
+    [
+      33,
+      144,
+      0.28,
+      0
+    ],
+    [
+      34,
+      145,
+      0.28,
+      0
+    ],
+    [
+      35,
+      146,
+      0.28,
+      0
+    ],
+    [
+      36,
+      147,
+      0.28,
+      0
+    ],
+    [
+      37,
+      148,
+      0.28,
+      0
+    ],
+    [
+      38,
+      149,
+      0.28,
+      0
+    ],
+    [
+      39,
+      150,
+      0.28,
+      0
+    ],
+    [
+      40,
+      151,
+      0.28,
+      0
+    ],
+    [
+      41,
+      152,
+      0.28,
+      0
+    ],
+    [
+      42,
+      153,
+      0.28,
+      0
+    ],
+    [
+      43,
+      154,
+      0.28,
+      0
+    ],
+    [
+      44,
+      155,
+      0.28,
+      0
+    ],
+    [
+      45,
+      156,
+      0.28,
+      0
+    ],
+    [
+      46,
+      157,
+      0.28,
+      0
+    ],
+    [
+      47,
+      158,
+      0.28,
+      0
+    ],
+    [
+      48,
+      159,
+      0.28,
+      0
+    ],
+    [
+      49,
+      160,
+      0.28,
+      0
+    ],
+    [
+      50,
+      161,
+      0.28,
+      0
+    ],
+    [
+      51,
+      162,
+      0.28,
+      0
+    ],
+    [
+      52,
+      163,
+      0.28,
+      0
+    ],
+    [
+      53,
+      164,
+      0.28,
+      0
+    ],
+    [
+      54,
+      165,
+      0.28,
+      0
+    ],
+    [
+      55,
+      166,
+      0.28,
+      0
+    ],
+    [
+      56,
+      167,
+      0.28,
+      0
+    ],
+    [
+      57,
+      168,
+      0.28,
+      0
+    ],
+    [
+      58,
+      169,
+      0.28,
+      0
+    ],
+    [
+      59,
+      170,
+      0.28,
+      0
+    ],
+    [
+      60,
+      171,
+      0.28,
+      0
+    ],
+    [
+      61,
+      172,
+      0.28,
+      0
+    ],
+    [
+      62,
+      173,
+      0.28,
+      0
+    ],
+    [
+      63,
+      174,
+      0.28,
+      0
+    ],
+    [
+      64,
+      175,
+      0.28,
+      0
+    ],
+    [
+      65,
+      176,
+      0.28,
+      0
+    ],
+    [
+      66,
+      177,
+      0.28,
+      0
+    ],
+    [
+      67,
+      178,
+      0.28,
+      0
+    ],
+    [
+      68,
+      179,
+      0.28,
+      0
+    ],
+    [
+      69,
+      180,
+      0.28,
+      0
+    ],
+    [
+      70,
+      181,
+      0.28,
+      0
+    ],
+    [
+      71,
+      182,
+      0.28,
+      0
+    ],
+    [
+      72,
+      183,
+      0.28,
+      0
+    ],
+    [
+      73,
+      184,
+      0.28,
+      0
+    ],
+    [
+      74,
+      185,
+      0.28,
+      0
+    ],
+    [
+      75,
+      186,
+      0.28,
+      0
+    ],
+    [
+      76,
+      187,
+      0.28,
+      0
+    ],
+    [
+      77,
+      188,
+      0.28,
+      0
+    ],
+    [
+      78,
+      189,
+      0.28,
+      0
+    ],
+    [
+      79,
+      190,
+      0.28,
+      0
+    ],
+    [
+      80,
+      191,
+      0.28,
+      0
+    ],
+    [
+      81,
+      192,
+      0.28,
+      0
+    ],
+    [
+      82,
+      193,
+      0.28,
+      0
+    ],
+    [
+      83,
+      194,
+      0.28,
+      0
+    ],
+    [
+      84,
+      195,
+      0.28,
+      0
+    ],
+    [
+      85,
+      196,
+      0.28,
+      0
+    ],
+    [
+      86,
+      197,
+      0.28,
+      0
+    ],
+    [
+      87,
+      198,
+      0.28,
+      0
+    ],
+    [
+      88,
+      199,
+      0.28,
+      0
+    ],
+    [
+      89,
+      200,
+      0.28,
+      0
+    ],
+    [
+      90,
+      201,
+      0.28,
+      0
+    ],
+    [
+      91,
+      202,
+      0.28,
+      0
+    ],
+    [
+      92,
+      203,
+      0.28,
+      0
+    ],
+    [
+      93,
+      204,
+      0.28,
+      0
+    ],
+    [
+      94,
+      205,
+      0.28,
+      0
+    ],
+    [
+      95,
+      206,
+      0.28,
+      0
+    ],
+    [
+      96,
+      207,
+      0.28,
+      0
+    ],
+    [
+      97,
+      208,
+      0.28,
+      0
+    ],
+    [
+      98,
+      209,
+      0.28,
+      0
+    ],
+    [
+      99,
+      210,
+      0.28,
+      0
+    ],
+    [
+      100,
+      211,
+      0.28,
+      0
+    ],
+    [
+      101,
+      212,
+      0.28,
+      0
+    ],
+    [
+      102,
+      213,
+      0.28,
+      0
+    ],
+    [
+      103,
+      214,
+      0.28,
+      0
+    ],
+    [
+      104,
+      215,
+      0.28,
+      0
+    ],
+    [
+      105,
+      216,
+      0.28,
+      0
+    ],
+    [
+      106,
+      217,
+      0.28,
+      0
+    ],
+    [
+      107,
+      218,
+      0.28,
+      0
+    ],
+    [
+      108,
+      219,
+      0.28,
+      0
+    ],
+    [
+      109,
+      220,
+      0.28,
+      0
+    ],
+    [
+      110,
+      221,
+      0.28,
+      0
+    ],
+    [
+      111,
+      222,
+      0.28,
+      0
+    ],
+    [
+      112,
+      223,
+      0.28,
+      0
+    ],
+    [
+      113,
+      224,
+      0.28,
+      0
+    ],
+    [
+      114,
+      225,
+      0.28,
+      0
+    ],
+    [
+      115,
+      226,
+      0.28,
+      0
+    ],
+    [
+      116,
+      227,
+      0.28,
+      0
+    ],
+    [
+      117,
+      228,
+      0.28,
+      0
+    ],
+    [
+      118,
+      229,
+      0.28,
+      0
+    ],
+    [
+      119,
+      230,
+      0.28,
+      0
+    ],
+    [
+      120,
+      231,
+      0.28,
+      0
+    ],
+    [
+      121,
+      232,
+      0.28,
+      0
+    ],
+    [
+      122,
+      233,
+      0.28,
+      0
+    ],
+    [
+      123,
+      234,
+      0.28,
+      0
+    ],
+    [
+      124,
+      235,
+      0.28,
+      0
+    ],
+    [
+      125,
+      236,
+      0.28,
+      0
+    ],
+    [
+      15,
+      237,
+      0.28,
+      0
+    ],
+    [
+      16,
+      238,
+      0.28,
+      0
+    ],
+    [
+      17,
+      239,
+      0.28,
+      0
+    ],
+    [
+      18,
+      240,
+      0.28,
+      0
+    ],
+    [
+      19,
+      241,
+      0.28,
+      0
+    ],
+    [
+      20,
+      242,
+      0.28,
+      0
+    ],
+    [
+      21,
+      243,
+      0.28,
+      0
+    ],
+    [
+      22,
+      244,
+      0.28,
+      0
+    ],
+    [
+      23,
+      245,
+      0.28,
+      0
+    ],
+    [
+      24,
+      246,
+      0.28,
+      0
+    ],
+    [
+      25,
+      247,
+      0.28,
+      0
+    ],
+    [
+      26,
+      248,
+      0.28,
+      0
+    ],
+    [
+      27,
+      249,
+      0.28,
+      0
+    ],
+    [
+      28,
+      250,
+      0.28,
+      0
+    ],
+    [
+      29,
+      251,
+      0.28,
+      0
+    ],
+    [
+      30,
+      252,
+      0.28,
+      0
+    ],
+    [
+      31,
+      253,
+      0.28,
+      0
+    ],
+    [
+      32,
+      254,
+      0.28,
+      0
+    ],
+    [
+      33,
+      255,
+      0.28,
+      0
+    ],
+    [
+      34,
+      256,
+      0.28,
+      0
+    ],
+    [
+      35,
+      257,
+      0.28,
+      0
+    ],
+    [
+      36,
+      258,
+      0.28,
+      0
+    ],
+    [
+      37,
+      259,
+      0.28,
+      0
+    ],
+    [
+      38,
+      260,
+      0.28,
+      0
+    ],
+    [
+      39,
+      261,
+      0.28,
+      0
+    ],
+    [
+      40,
+      262,
+      0.28,
+      0
+    ],
+    [
+      41,
+      263,
+      0.28,
+      0
+    ],
+    [
+      42,
+      264,
+      0.28,
+      0
+    ],
+    [
+      43,
+      265,
+      0.28,
+      0
+    ],
+    [
+      44,
+      266,
+      0.28,
+      0
+    ],
+    [
+      45,
+      267,
+      0.28,
+      0
+    ],
+    [
+      46,
+      268,
+      0.28,
+      0
+    ],
+    [
+      47,
+      269,
+      0.28,
+      0
+    ],
+    [
+      48,
+      270,
+      0.28,
+      0
+    ],
+    [
+      49,
+      271,
+      0.28,
+      0
+    ],
+    [
+      50,
+      272,
+      0.28,
+      0
+    ],
+    [
+      51,
+      273,
+      0.28,
+      0
+    ],
+    [
+      52,
+      274,
+      0.28,
+      0
+    ],
+    [
+      53,
+      275,
+      0.28,
+      0
+    ],
+    [
+      54,
+      276,
+      0.28,
+      0
+    ],
+    [
+      55,
+      277,
+      0.28,
+      0
+    ],
+    [
+      56,
+      278,
+      0.28,
+      0
+    ],
+    [
+      57,
+      279,
+      0.28,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      0.961,
+      1
+    ],
+    [
+      4,
+      2,
+      0.723,
+      1
+    ],
+    [
+      4,
+      1,
+      0.659,
+      1
+    ],
+    [
+      3,
+      1,
+      0.549,
+      1
+    ],
+    [
+      6,
+      1,
+      0.521,
+      1
+    ],
+    [
+      5,
+      8,
+      0.479,
+      1
+    ],
+    [
+      4,
+      3,
+      0.462,
+      1
+    ],
+    [
+      12,
+      1,
+      0.462,
+      1
+    ],
+    [
+      13,
+      1,
+      0.398,
+      1
+    ],
+    [
+      4,
+      6,
+      0.398,
+      1
+    ],
+    [
+      5,
+      4,
+      0.398,
+      1
+    ],
+    [
+      14,
+      7,
+      0.398,
+      1
+    ],
+    [
+      4,
+      13,
+      0.347,
+      1
+    ],
+    [
+      4,
+      12,
+      0.347,
+      1
+    ],
+    [
+      5,
+      1,
+      0.347,
+      1
+    ],
+    [
+      20,
+      15,
+      0.755,
+      1
+    ],
+    [
+      24,
+      15,
+      0.732,
+      1
+    ],
+    [
+      29,
+      15,
+      0.697,
+      1
+    ],
+    [
+      33,
+      15,
+      0.682,
+      1
+    ],
+    [
+      35,
+      15,
+      0.656,
+      1
+    ],
+    [
+      26,
+      31,
+      0.602,
+      1
+    ],
+    [
+      41,
+      15,
+      0.595,
+      1
+    ],
+    [
+      30,
+      15,
+      0.595,
+      1
+    ],
+    [
+      34,
+      18,
+      0.595,
+      1
+    ],
+    [
+      37,
+      15,
+      0.578,
+      1
+    ],
+    [
+      30,
+      27,
+      0.569,
+      1
+    ],
+    [
+      23,
+      27,
+      0.569,
+      1
+    ],
+    [
+      21,
+      18,
+      0.569,
+      1
+    ],
+    [
+      50,
+      15,
+      0.559,
+      1
+    ],
+    [
+      18,
+      19,
+      0.549,
+      1
+    ],
+    [
+      43,
+      47,
+      0.537,
+      1
+    ],
+    [
+      45,
+      16,
+      0.524,
+      1
+    ],
+    [
+      62,
+      34,
+      0.524,
+      1
+    ],
+    [
+      16,
+      58,
+      0.51,
+      1
+    ],
+    [
+      51,
+      26,
+      0.495,
+      1
+    ],
+    [
+      46,
+      16,
+      0.495,
+      1
+    ],
+    [
+      32,
+      36,
+      0.495,
+      1
+    ],
+    [
+      40,
+      25,
+      0.495,
+      1
+    ],
+    [
+      17,
+      18,
+      0.495,
+      1
+    ],
+    [
+      28,
+      18,
+      0.495,
+      1
+    ],
+    [
+      75,
+      32,
+      0.495,
+      1
+    ],
+    [
+      65,
+      19,
+      0.495,
+      1
+    ],
+    [
+      77,
+      32,
+      0.477,
+      1
+    ],
+    [
+      42,
+      17,
+      0.477,
+      1
+    ],
+    [
+      84,
+      47,
+      0.457,
+      1
+    ],
+    [
+      67,
+      17,
+      0.457,
+      1
+    ],
+    [
+      73,
+      16,
+      0.457,
+      1
+    ],
+    [
+      48,
+      19,
+      0.457,
+      1
+    ],
+    [
+      59,
+      17,
+      0.457,
+      1
+    ],
+    [
+      69,
+      17,
+      0.457,
+      1
+    ],
+    [
+      60,
+      17,
+      0.457,
+      1
+    ],
+    [
+      56,
+      16,
+      0.457,
+      1
+    ],
+    [
+      66,
+      16,
+      0.457,
+      1
+    ],
+    [
+      79,
+      71,
+      0.457,
+      1
+    ],
+    [
+      25,
+      38,
+      0.457,
+      1
+    ],
+    [
+      81,
+      34,
+      0.457,
+      1
+    ],
+    [
+      86,
+      38,
+      0.457,
+      1
+    ],
+    [
+      18,
+      39,
+      0.457,
+      1
+    ],
+    [
+      54,
+      19,
+      0.433,
+      1
+    ],
+    [
+      55,
+      19,
+      0.433,
+      1
+    ],
+    [
+      52,
+      17,
+      0.433,
+      1
+    ],
+    [
+      61,
+      17,
+      0.433,
+      1
+    ],
+    [
+      53,
+      17,
+      0.433,
+      1
+    ],
+    [
+      26,
+      44,
+      0.433,
+      1
+    ],
+    [
+      58,
+      92,
+      0.433,
+      1
+    ],
+    [
+      89,
+      93,
+      0.433,
+      1
+    ],
+    [
+      78,
+      16,
+      0.403,
+      1
+    ],
+    [
+      57,
+      23,
+      0.403,
+      1
+    ],
+    [
+      85,
+      18,
+      0.403,
+      1
+    ],
+    [
+      68,
+      18,
+      0.403,
+      1
+    ],
+    [
+      51,
+      91,
+      0.403,
+      1
+    ],
+    [
+      87,
+      16,
+      0.403,
+      1
+    ],
+    [
+      20,
+      72,
+      0.403,
+      1
+    ],
+    [
+      63,
+      27,
+      0.403,
+      1
+    ],
+    [
+      56,
+      70,
+      0.403,
+      1
+    ],
+    [
+      88,
+      16,
+      0.403,
+      1
+    ],
+    [
+      90,
+      37,
+      0.403,
+      1
+    ],
+    [
+      64,
+      44,
+      0.403,
+      1
+    ],
+    [
+      29,
+      82,
+      0.403,
+      1
+    ],
+    [
+      76,
+      66,
+      0.403,
+      1
+    ],
+    [
+      76,
+      80,
+      0.403,
+      1
+    ],
+    [
+      70,
+      74,
+      0.403,
+      1
+    ],
+    [
+      83,
+      96,
+      0.398,
+      1
+    ],
+    [
+      95,
+      36,
+      0.365,
+      1
+    ],
+    [
+      47,
+      22,
+      0.365,
+      1
+    ],
+    [
+      49,
+      40,
+      0.365,
+      1
+    ],
+    [
+      101,
+      81,
+      0.365,
+      1
+    ],
+    [
+      110,
+      22,
+      0.365,
+      1
+    ],
+    [
+      98,
+      22,
+      0.365,
+      1
+    ],
+    [
+      94,
+      17,
+      0.365,
+      1
+    ],
+    [
+      107,
+      89,
+      0.365,
+      1
+    ],
+    [
+      49,
+      109,
+      0.312,
+      1
+    ],
+    [
+      103,
+      22,
+      0.312,
+      1
+    ],
+    [
+      97,
+      22,
+      0.312,
+      1
+    ],
+    [
+      49,
+      124,
+      0.312,
+      1
+    ],
+    [
+      49,
+      120,
+      0.312,
+      1
+    ],
+    [
+      116,
+      114,
+      0.312,
+      1
+    ],
+    [
+      125,
+      123,
+      0.312,
+      1
+    ],
+    [
+      117,
+      40,
+      0.312,
+      1
+    ],
+    [
+      102,
+      111,
+      0.312,
+      1
+    ],
+    [
+      118,
+      119,
+      0.312,
+      1
+    ],
+    [
+      83,
+      100,
+      0.308,
+      1
+    ],
+    [
+      83,
+      108,
+      0.308,
+      1
+    ],
+    [
+      21,
+      31,
+      0.569,
+      1
+    ],
+    [
+      23,
+      18,
+      0.537,
+      1
+    ],
+    [
+      37,
+      26,
+      0.51,
+      1
+    ],
+    [
+      26,
+      27,
+      0.51,
+      1
+    ],
+    [
+      23,
+      19,
+      0.495,
+      1
+    ],
+    [
+      25,
+      19,
+      0.495,
+      1
+    ],
+    [
+      17,
+      16,
+      0.477,
+      1
+    ],
+    [
+      36,
+      23,
+      0.477,
+      1
+    ],
+    [
+      45,
+      17,
+      0.457,
+      1
+    ],
+    [
+      43,
+      17,
+      0.457,
+      1
+    ],
+    [
+      42,
+      28,
+      0.457,
+      1
+    ],
+    [
+      51,
+      17,
+      0.457,
+      1
+    ],
+    [
+      46,
+      17,
+      0.457,
+      1
+    ],
+    [
+      36,
+      21,
+      0.457,
+      1
+    ],
+    [
+      23,
+      21,
+      0.457,
+      1
+    ],
+    [
+      32,
+      40,
+      0.457,
+      1
+    ],
+    [
+      17,
+      25,
+      0.457,
+      1
+    ],
+    [
+      21,
+      26,
+      0.457,
+      1
+    ],
+    [
+      54,
+      17,
+      0.433,
+      1
+    ],
+    [
+      48,
+      17,
+      0.433,
+      1
+    ],
+    [
+      59,
+      28,
+      0.433,
+      1
+    ],
+    [
+      60,
+      25,
+      0.433,
+      1
+    ],
+    [
+      46,
+      28,
+      0.433,
+      1
+    ],
+    [
+      30,
+      19,
+      0.433,
+      1
+    ],
+    [
+      40,
+      38,
+      0.433,
+      1
+    ],
+    [
+      25,
+      18,
+      0.433,
+      1
+    ],
+    [
+      21,
+      27,
+      0.433,
+      1
+    ],
+    [
+      44,
+      31,
+      0.433,
+      1
+    ],
+    [
+      65,
+      21,
+      0.433,
+      1
+    ],
+    [
+      67,
+      16,
+      0.403,
+      1
+    ],
+    [
+      78,
+      17,
+      0.403,
+      1
+    ],
+    [
+      73,
+      28,
+      0.403,
+      1
+    ],
+    [
+      45,
+      28,
+      0.403,
+      1
+    ],
+    [
+      43,
+      28,
+      0.403,
+      1
+    ],
+    [
+      57,
+      36,
+      0.403,
+      1
+    ],
+    [
+      54,
+      18,
+      0.403,
+      1
+    ],
+    [
+      55,
+      18,
+      0.403,
+      1
+    ],
+    [
+      42,
+      21,
+      0.403,
+      1
+    ],
+    [
+      42,
+      19,
+      0.403,
+      1
+    ],
+    [
+      48,
+      27,
+      0.403,
+      1
+    ],
+    [
+      48,
+      28,
+      0.403,
+      1
+    ],
+    [
+      52,
+      27,
+      0.403,
+      1
+    ],
+    [
+      52,
+      19,
+      0.403,
+      1
+    ],
+    [
+      52,
+      28,
+      0.403,
+      1
+    ],
+    [
+      68,
+      19,
+      0.403,
+      1
+    ],
+    [
+      51,
+      16,
+      0.403,
+      1
+    ],
+    [
+      61,
+      25,
+      0.403,
+      1
+    ],
+    [
+      53,
+      44,
+      0.403,
+      1
+    ],
+    [
+      53,
+      21,
+      0.403,
+      1
+    ],
+    [
+      53,
+      28,
+      0.403,
+      1
+    ],
+    [
+      69,
+      16,
+      0.403,
+      1
+    ],
+    [
+      60,
+      16,
+      0.403,
+      1
+    ],
+    [
+      41,
+      87,
+      0.403,
+      1
+    ],
+    [
+      72,
+      16,
+      0.403,
+      1
+    ],
+    [
+      72,
+      44,
+      0.403,
+      1
+    ],
+    [
+      35,
+      63,
+      0.403,
+      1
+    ],
+    [
+      63,
+      16,
+      0.403,
+      1
+    ],
+    [
+      56,
+      15,
+      0.403,
+      1
+    ],
+    [
+      56,
+      79,
+      0.403,
+      1
+    ],
+    [
+      30,
+      16,
+      0.403,
+      1
+    ],
+    [
+      30,
+      44,
+      0.403,
+      1
+    ],
+    [
+      50,
+      19,
+      0.403,
+      1
+    ],
+    [
+      33,
+      88,
+      0.403,
+      1
+    ],
+    [
+      90,
+      15,
+      0.403,
+      1
+    ],
+    [
+      24,
+      64,
+      0.403,
+      1
+    ],
+    [
+      64,
+      16,
+      0.403,
+      1
+    ],
+    [
+      82,
+      16,
+      0.403,
+      1
+    ],
+    [
+      80,
+      16,
+      0.403,
+      1
+    ],
+    [
+      74,
+      15,
+      0.403,
+      1
+    ],
+    [
+      28,
+      16,
+      0.403,
+      1
+    ],
+    [
+      21,
+      40,
+      0.403,
+      1
+    ],
+    [
+      21,
+      25,
+      0.403,
+      1
+    ],
+    [
+      28,
+      25,
+      0.403,
+      1
+    ],
+    [
+      38,
+      19,
+      0.403,
+      1
+    ],
+    [
+      21,
+      38,
+      0.403,
+      1
+    ],
+    [
+      25,
+      39,
+      0.403,
+      1
+    ],
+    [
+      77,
+      17,
+      0.365,
+      1
+    ],
+    [
+      67,
+      22,
+      0.365,
+      1
+    ],
+    [
+      45,
+      22,
+      0.365,
+      1
+    ],
+    [
+      43,
+      22,
+      0.365,
+      1
+    ],
+    [
+      57,
+      17,
+      0.365,
+      1
+    ],
+    [
+      57,
+      22,
+      0.365,
+      1
+    ],
+    [
+      57,
+      32,
+      0.365,
+      1
+    ],
+    [
+      54,
+      22,
+      0.365,
+      1
+    ],
+    [
+      55,
+      17,
+      0.365,
+      1
+    ],
+    [
+      55,
+      22,
+      0.365,
+      1
+    ],
+    [
+      55,
+      39,
+      0.365,
+      1
+    ],
+    [
+      42,
+      22,
+      0.365,
+      1
+    ],
+    [
+      42,
+      39,
+      0.365,
+      1
+    ],
+    [
+      48,
+      22,
+      0.365,
+      1
+    ],
+    [
+      48,
+      39,
+      0.365,
+      1
+    ],
+    [
+      59,
+      22,
+      0.365,
+      1
+    ],
+    [
+      59,
+      39,
+      0.365,
+      1
+    ],
+    [
+      52,
+      22,
+      0.365,
+      1
+    ],
+    [
+      52,
+      39,
+      0.365,
+      1
+    ],
+    [
+      85,
+      17,
+      0.365,
+      1
+    ],
+    [
+      68,
+      17,
+      0.365,
+      1
+    ],
+    [
+      68,
+      39,
+      0.365,
+      1
+    ],
+    [
+      61,
+      22,
+      0.365,
+      1
+    ],
+    [
+      53,
+      22,
+      0.365,
+      1
+    ],
+    [
+      94,
+      22,
+      0.365,
+      1
+    ],
+    [
+      46,
+      22,
+      0.365,
+      1
+    ],
+    [
+      41,
+      71,
+      0.365,
+      1
+    ],
+    [
+      63,
+      22,
+      0.365,
+      1
+    ],
+    [
+      30,
+      22,
+      0.365,
+      1
+    ],
+    [
+      50,
+      22,
+      0.365,
+      1
+    ],
+    [
+      64,
+      22,
+      0.365,
+      1
+    ],
+    [
+      70,
+      22,
+      0.365,
+      1
+    ],
+    [
+      70,
+      16,
+      0.365,
+      1
+    ],
+    [
+      28,
+      22,
+      0.365,
+      1
+    ],
+    [
+      16,
+      22,
+      0.365,
+      1
+    ],
+    [
+      36,
+      22,
+      0.365,
+      1
+    ],
+    [
+      16,
+      36,
+      0.365,
+      1
+    ],
+    [
+      16,
+      23,
+      0.365,
+      1
+    ],
+    [
+      32,
+      23,
+      0.365,
+      1
+    ],
+    [
+      23,
+      22,
+      0.365,
+      1
+    ],
+    [
+      17,
+      23,
+      0.365,
+      1
+    ],
+    [
+      91,
+      26,
+      0.365,
+      1
+    ],
+    [
+      32,
+      25,
+      0.365,
+      1
+    ],
+    [
+      25,
+      22,
+      0.365,
+      1
+    ],
+    [
+      18,
+      22,
+      0.365,
+      1
+    ],
+    [
+      62,
+      19,
+      0.365,
+      1
+    ],
+    [
+      22,
+      27,
+      0.365,
+      1
+    ],
+    [
+      22,
+      44,
+      0.365,
+      1
+    ],
+    [
+      22,
+      31,
+      0.365,
+      1
+    ],
+    [
+      27,
+      31,
+      0.365,
+      1
+    ],
+    [
+      49,
+      84,
+      0.365,
+      1
+    ],
+    [
+      49,
+      78,
+      0.365,
+      1
+    ],
+    [
+      49,
+      45,
+      0.365,
+      1
+    ],
+    [
+      49,
+      20,
+      0.365,
+      1
+    ],
+    [
+      49,
+      35,
+      0.365,
+      1
+    ],
+    [
+      49,
+      33,
+      0.365,
+      1
+    ],
+    [
+      49,
+      24,
+      0.365,
+      1
+    ],
+    [
+      49,
+      76,
+      0.365,
+      1
+    ],
+    [
+      49,
+      66,
+      0.365,
+      1
+    ],
+    [
+      49,
+      80,
+      0.365,
+      1
+    ],
+    [
+      49,
+      74,
+      0.365,
+      1
+    ],
+    [
+      49,
+      17,
+      0.365,
+      1
+    ],
+    [
+      49,
+      16,
+      0.365,
+      1
+    ],
+    [
+      49,
+      25,
+      0.365,
+      1
+    ],
+    [
+      49,
+      86,
+      0.365,
+      1
+    ],
+    [
+      49,
+      50,
+      0.312,
+      1
+    ],
+    [
+      49,
+      79,
+      0.312,
+      1
+    ],
+    [
+      95,
+      22,
+      0.312,
+      1
+    ],
+    [
+      95,
+      18,
+      0.312,
+      1
+    ],
+    [
+      103,
+      25,
+      0.312,
+      1
+    ],
+    [
+      97,
+      18,
+      0.312,
+      1
+    ],
+    [
+      49,
+      101,
+      0.312,
+      1
+    ],
+    [
+      49,
+      73,
+      0.312,
+      1
+    ],
+    [
+      49,
+      43,
+      0.312,
+      1
+    ],
+    [
+      49,
+      57,
+      0.312,
+      1
+    ],
+    [
+      49,
+      98,
+      0.312,
+      1
+    ],
+    [
+      49,
+      54,
+      0.312,
+      1
+    ],
+    [
+      49,
+      55,
+      0.312,
+      1
+    ],
+    [
+      49,
+      42,
+      0.312,
+      1
+    ],
+    [
+      49,
+      85,
+      0.312,
+      1
+    ],
+    [
+      49,
+      61,
+      0.312,
+      1
+    ],
+    [
+      49,
+      53,
+      0.312,
+      1
+    ],
+    [
+      49,
+      69,
+      0.312,
+      1
+    ],
+    [
+      49,
+      60,
+      0.312,
+      1
+    ],
+    [
+      49,
+      46,
+      0.312,
+      1
+    ],
+    [
+      49,
+      41,
+      0.312,
+      1
+    ],
+    [
+      49,
+      56,
+      0.312,
+      1
+    ],
+    [
+      49,
+      30,
+      0.312,
+      1
+    ],
+    [
+      49,
+      37,
+      0.312,
+      1
+    ],
+    [
+      49,
+      82,
+      0.312,
+      1
+    ],
+    [
+      49,
+      29,
+      0.312,
+      1
+    ],
+    [
+      49,
+      15,
+      0.312,
+      1
+    ],
+    [
+      49,
+      75,
+      0.312,
+      1
+    ],
+    [
+      49,
+      58,
+      0.312,
+      1
+    ],
+    [
+      49,
+      47,
+      0.312,
+      1
+    ],
+    [
+      49,
+      95,
+      0.312,
+      1
+    ],
+    [
+      49,
+      23,
+      0.312,
+      1
+    ],
+    [
+      49,
+      91,
+      0.312,
+      1
+    ],
+    [
+      49,
+      103,
+      0.312,
+      1
+    ],
+    [
+      49,
+      18,
+      0.312,
+      1
+    ],
+    [
+      49,
+      62,
+      0.312,
+      1
+    ],
+    [
+      49,
+      97,
+      0.312,
+      1
+    ],
+    [
+      49,
+      22,
+      0.312,
+      1
+    ],
+    [
+      49,
+      39,
+      0.312,
+      1
+    ],
+    [
+      49,
+      65,
+      0.312,
+      1
+    ],
+    [
+      49,
+      92,
+      0.312,
+      1
+    ],
+    [
+      161,
+      271,
+      0.8,
+      1
+    ],
+    [
+      157,
+      268,
+      0.8,
+      1
+    ],
+    [
+      220,
+      271,
+      0.8,
+      1
+    ],
+    [
+      190,
+      271,
+      0.8,
+      1
+    ],
+    [
+      265,
+      269,
+      0.8,
+      1
+    ],
+    [
+      139,
+      265,
+      0.8,
+      1
+    ],
+    [
+      128,
+      265,
+      0.8,
+      1
+    ],
+    [
+      258,
+      279,
+      0.8,
+      1
+    ],
+    [
+      240,
+      277,
+      0.8,
+      1
+    ],
+    [
+      128,
+      270,
+      0.8,
+      1
+    ],
+    [
+      241,
+      270,
+      0.8,
+      1
+    ],
+    [
+      139,
+      270,
+      0.8,
+      1
+    ],
+    [
+      128,
+      275,
+      0.8,
+      1
+    ],
+    [
+      139,
+      275,
+      0.8,
+      1
+    ],
+    [
+      128,
+      268,
+      0.8,
+      1
+    ],
+    [
+      139,
+      268,
+      0.8,
+      1
+    ],
+    [
+      237,
+      263,
+      0.8,
+      1
+    ],
+    [
+      237,
+      257,
+      0.8,
+      1
+    ],
+    [
+      238,
+      278,
+      0.8,
+      1
+    ],
+    [
+      238,
+      252,
+      0.8,
+      1
+    ],
+    [
+      155,
+      252,
+      0.8,
+      1
+    ],
+    [
+      249,
+      252,
+      0.8,
+      1
+    ],
+    [
+      237,
+      255,
+      0.8,
+      1
+    ],
+    [
+      248,
+      259,
+      0.8,
+      1
+    ],
+    [
+      201,
+      259,
+      0.8,
+      1
+    ],
+    [
+      237,
+      246,
+      0.8,
+      1
+    ],
+    [
+      237,
+      251,
+      0.8,
+      1
+    ],
+    [
+      254,
+      258,
+      0.8,
+      1
+    ],
+    [
+      245,
+      258,
+      0.8,
+      1
+    ],
+    [
+      206,
+      258,
+      0.8,
+      1
+    ],
+    [
+      240,
+      245,
+      0.8,
+      1
+    ],
+    [
+      241,
+      245,
+      0.8,
+      1
+    ],
+    [
+      132,
+      245,
+      0.8,
+      1
+    ],
+    [
+      245,
+      249,
+      0.8,
+      1
+    ]
+  ]
+}

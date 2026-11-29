@@ -1,0 +1,7823 @@
+{
+  "slug": "aica-erp",
+  "name": "AICA: AI Chartered Accountant",
+  "galaxy": "systems",
+  "domain": "Desktop & ERP",
+  "status": "R&D Prototype",
+  "graphSource": "AICA.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 988,
+    "links": 2252,
+    "communities": 35,
+    "files": 95
+  },
+  "counts": {
+    "dirs": 8,
+    "files": 95,
+    "symbols": 176,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "aica-erp-repo",
+      "kind": "repo",
+      "label": "AICA: AI Chartered Accountant",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "AICA/cloud/routers/deps.py",
+      "nodeCount": 988,
+      "dirCount": 8,
+      "fileCount": 95,
+      "linkCount": 2252
+    },
+    {
+      "id": "aica-erp-dir-0",
+      "kind": "dir",
+      "label": "AICA/core-engine/aica",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 0,
+      "orbitRadius": 4.216,
+      "orbitAngle": 2.566,
+      "orbitTilt": 0.512,
+      "orbitSpeed": 0.071,
+      "x": -3.536,
+      "y": 2.002,
+      "z": 1.125,
+      "weight": 0.84,
+      "file": "AICA/core-engine/aica/providers/base.py",
+      "fileCount": 47,
+      "nodeCount": 401
+    },
+    {
+      "id": "aica-erp-dir-1",
+      "kind": "dir",
+      "label": "AICA/desktop/src",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 0,
+      "orbitRadius": 4.912,
+      "orbitAngle": 4.966,
+      "orbitTilt": -0.515,
+      "orbitSpeed": -0.042,
+      "x": 1.23,
+      "y": -4.139,
+      "z": 2.341,
+      "weight": 0.77,
+      "file": "AICA/desktop/src/lib/api.ts",
+      "fileCount": 19,
+      "nodeCount": 129
+    },
+    {
+      "id": "aica-erp-dir-2",
+      "kind": "dir",
+      "label": "AICA/cloud/routers",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 0,
+      "orbitRadius": 5.543,
+      "orbitAngle": 1.082,
+      "orbitTilt": 0.453,
+      "orbitSpeed": 0.048,
+      "x": 2.601,
+      "y": 4.4,
+      "z": 2.144,
+      "weight": 0.743,
+      "file": "AICA/cloud/routers/deps.py",
+      "fileCount": 8,
+      "nodeCount": 93
+    },
+    {
+      "id": "aica-erp-dir-3",
+      "kind": "dir",
+      "label": "AICA/cloud",
+      "dir": "AICA/cloud",
+      "parentIdx": 0,
+      "orbitRadius": 6.68,
+      "orbitAngle": 3.482,
+      "orbitTilt": -0.408,
+      "orbitSpeed": -0.041,
+      "x": -6.296,
+      "y": -2.049,
+      "z": 0.885,
+      "weight": 0.788,
+      "file": "AICA/cloud/books.py",
+      "fileCount": 12,
+      "nodeCount": 196
+    },
+    {
+      "id": "aica-erp-dir-4",
+      "kind": "dir",
+      "label": "AICA/desktop",
+      "dir": "AICA/desktop",
+      "parentIdx": 0,
+      "orbitRadius": 7.039,
+      "orbitAngle": 5.882,
+      "orbitTilt": 0.288,
+      "orbitSpeed": 0.038,
+      "x": 6.481,
+      "y": -2.634,
+      "z": -0.78,
+      "weight": 0.72,
+      "file": "AICA/desktop/package.json",
+      "fileCount": 3,
+      "nodeCount": 70
+    },
+    {
+      "id": "aica-erp-dir-5",
+      "kind": "dir",
+      "label": "AICA/desktop/src-tauri",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 0,
+      "orbitRadius": 7.899,
+      "orbitAngle": 1.999,
+      "orbitTilt": -0.283,
+      "orbitSpeed": -0.03,
+      "x": -3.281,
+      "y": 6.9,
+      "z": -2.006,
+      "weight": 0.63,
+      "file": "AICA/desktop/src-tauri/src/lib.rs",
+      "fileCount": 4,
+      "nodeCount": 10
+    },
+    {
+      "id": "aica-erp-dir-6",
+      "kind": "dir",
+      "label": "AICA",
+      "dir": "AICA",
+      "parentIdx": 0,
+      "orbitRadius": 8.268,
+      "orbitAngle": 4.399,
+      "orbitTilt": 0.582,
+      "orbitSpeed": 0.036,
+      "x": -2.549,
+      "y": -6.57,
+      "z": -4.325,
+      "weight": 0.636,
+      "file": "AICA/README.md",
+      "fileCount": 1,
+      "nodeCount": 18
+    },
+    {
+      "id": "aica-erp-dir-7",
+      "kind": "dir",
+      "label": "AICA/core-engine",
+      "dir": "AICA/core-engine",
+      "parentIdx": 0,
+      "orbitRadius": 8.781,
+      "orbitAngle": 0.516,
+      "orbitTilt": -0.43,
+      "orbitSpeed": -0.045,
+      "x": 7.639,
+      "y": 3.937,
+      "z": -1.807,
+      "weight": 0.555,
+      "file": "AICA/core-engine/main.py",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-0",
+      "kind": "file",
+      "label": "Routers / Deps",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/deps.py",
+      "symbols": [
+        "_require_org()",
+        "_require_write()"
+      ],
+      "orbitRadius": 2.015,
+      "orbitSpeed": 0.137,
+      "x": 0.589,
+      "y": 4.305,
+      "z": 2.101,
+      "weight": 0.513,
+      "nodeCount": 13
+    },
+    {
+      "id": "aica-erp-file-1",
+      "kind": "file",
+      "label": "Cloud / Books",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/books.py",
+      "symbols": [
+        "_today()",
+        "create_bill()"
+      ],
+      "orbitRadius": 2.331,
+      "orbitSpeed": -0.093,
+      "x": -5.339,
+      "y": 0.068,
+      "z": 1.063,
+      "weight": 0.52,
+      "nodeCount": 61
+    },
+    {
+      "id": "aica-erp-file-2",
+      "kind": "file",
+      "label": "Routers / Books",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/books.py",
+      "symbols": [
+        "create_asset_ep()",
+        "create_bill_ep()"
+      ],
+      "orbitRadius": 2.779,
+      "orbitSpeed": 0.113,
+      "x": -0.053,
+      "y": 3.582,
+      "z": 2.245,
+      "weight": 0.502,
+      "nodeCount": 23
+    },
+    {
+      "id": "aica-erp-file-3",
+      "kind": "file",
+      "label": "Cloud / Store",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/store.py",
+      "symbols": [
+        "User",
+        "session()"
+      ],
+      "orbitRadius": 4.303,
+      "orbitSpeed": -0.14,
+      "x": -3.238,
+      "y": 0.931,
+      "z": 1.417,
+      "weight": 0.496,
+      "nodeCount": 16
+    },
+    {
+      "id": "aica-erp-file-4",
+      "kind": "file",
+      "label": "Cloud / Ledger",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/ledger.py",
+      "symbols": [
+        "LedgerError",
+        "LineIn"
+      ],
+      "orbitRadius": 1.897,
+      "orbitSpeed": 0.092,
+      "x": -5.618,
+      "y": -0.346,
+      "z": 0.399,
+      "weight": 0.501,
+      "nodeCount": 39
+    },
+    {
+      "id": "aica-erp-file-5",
+      "kind": "file",
+      "label": "Lib / Api",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/lib/api.ts",
+      "symbols": [
+        "DraftTransactionResponse",
+        "Proposal"
+      ],
+      "orbitRadius": 1.327,
+      "orbitSpeed": -0.082,
+      "x": 1.502,
+      "y": -2.916,
+      "z": 2.78,
+      "weight": 0.502,
+      "nodeCount": 41
+    },
+    {
+      "id": "aica-erp-file-6",
+      "kind": "file",
+      "label": "Providers / Base",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/base.py",
+      "symbols": [
+        "LLMProvider",
+        "ChatResult"
+      ],
+      "orbitRadius": 1.867,
+      "orbitSpeed": 0.101,
+      "x": -3.759,
+      "y": 3.832,
+      "z": 0.83,
+      "weight": 0.47,
+      "nodeCount": 12
+    },
+    {
+      "id": "aica-erp-file-7",
+      "kind": "file",
+      "label": "Core / Engine",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/core/engine.py",
+      "symbols": [
+        "get_core()",
+        "CoreEngine"
+      ],
+      "orbitRadius": 1.538,
+      "orbitSpeed": -0.069,
+      "x": -3.85,
+      "y": 3.45,
+      "z": 1.534,
+      "weight": 0.47,
+      "nodeCount": 14
+    },
+    {
+      "id": "aica-erp-file-8",
+      "kind": "file",
+      "label": "Routers / Ai Orchestration",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/ai_orchestration.py",
+      "symbols": [
+        "chat()",
+        "overview()"
+      ],
+      "orbitRadius": 3.171,
+      "orbitSpeed": 0.133,
+      "x": -0.317,
+      "y": 3.325,
+      "z": 1.527,
+      "weight": 0.466,
+      "nodeCount": 14
+    },
+    {
+      "id": "aica-erp-file-9",
+      "kind": "file",
+      "label": "Aica / App",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/app.py",
+      "symbols": [
+        "health()",
+        "_startup()"
+      ],
+      "orbitRadius": 1.268,
+      "orbitSpeed": -0.098,
+      "x": -3.394,
+      "y": 3.143,
+      "z": 0.593,
+      "weight": 0.469,
+      "nodeCount": 22
+    },
+    {
+      "id": "aica-erp-file-10",
+      "kind": "file",
+      "label": "Memory / Memory",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/memory/memory.py",
+      "symbols": [
+        "get_memory()",
+        "ConversationMemory"
+      ],
+      "orbitRadius": 1.221,
+      "orbitSpeed": 0.111,
+      "x": -3.346,
+      "y": 3.149,
+      "z": 1.497,
+      "weight": 0.473,
+      "nodeCount": 35
+    },
+    {
+      "id": "aica-erp-file-11",
+      "kind": "file",
+      "label": "Database / Session",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/database/session.py",
+      "symbols": [
+        "get_session()",
+        "_seed()"
+      ],
+      "orbitRadius": 1.529,
+      "orbitSpeed": -0.072,
+      "x": -4.23,
+      "y": 3.343,
+      "z": 0.894,
+      "weight": 0.455,
+      "nodeCount": 10
+    },
+    {
+      "id": "aica-erp-file-12",
+      "kind": "file",
+      "label": "Lib / Utils",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/lib/utils.ts",
+      "symbols": [
+        "cn()",
+        "greeting()"
+      ],
+      "orbitRadius": 1.453,
+      "orbitSpeed": 0.107,
+      "x": 0.659,
+      "y": -2.913,
+      "z": 2.871,
+      "weight": 0.444,
+      "nodeCount": 4
+    },
+    {
+      "id": "aica-erp-file-13",
+      "kind": "file",
+      "label": "Pages / BooksPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/BooksPage.tsx",
+      "symbols": [
+        "money()",
+        "Assets()"
+      ],
+      "orbitRadius": 1.602,
+      "orbitSpeed": -0.141,
+      "x": 1.361,
+      "y": -2.803,
+      "z": 1.466,
+      "weight": 0.456,
+      "nodeCount": 21
+    },
+    {
+      "id": "aica-erp-file-14",
+      "kind": "file",
+      "label": "Routers / Ledger",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/ledger.py",
+      "symbols": [
+        "create_account()",
+        "create_journal()"
+      ],
+      "orbitRadius": 2.092,
+      "orbitSpeed": 0.107,
+      "x": 0.838,
+      "y": 3.459,
+      "z": 2.761,
+      "weight": 0.449,
+      "nodeCount": 12
+    },
+    {
+      "id": "aica-erp-file-15",
+      "kind": "file",
+      "label": "Providers / Registry",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/registry.py",
+      "symbols": [
+        "ProviderRegistry",
+        "get_registry()"
+      ],
+      "orbitRadius": 1.725,
+      "orbitSpeed": -0.105,
+      "x": -3.005,
+      "y": 3.628,
+      "z": 0.91,
+      "weight": 0.449,
+      "nodeCount": 12
+    },
+    {
+      "id": "aica-erp-file-16",
+      "kind": "file",
+      "label": "Agent / Business Agent",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/agent/business_agent.py",
+      "symbols": [
+        "Business_agent.handle()",
+        "BusinessAgent"
+      ],
+      "orbitRadius": 1.585,
+      "orbitSpeed": 0.1,
+      "x": -3.982,
+      "y": 3.148,
+      "z": 2.124,
+      "weight": 0.444,
+      "nodeCount": 9
+    },
+    {
+      "id": "aica-erp-file-17",
+      "kind": "file",
+      "label": "Aica / Drafts",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/drafts.py",
+      "symbols": [
+        "DraftTransactionSchema",
+        "DraftValidationError"
+      ],
+      "orbitRadius": 1.535,
+      "orbitSpeed": -0.136,
+      "x": -4.397,
+      "y": 2.897,
+      "z": 0.223,
+      "weight": 0.454,
+      "nodeCount": 22
+    },
+    {
+      "id": "aica-erp-file-18",
+      "kind": "file",
+      "label": "Adapters / Local Adapter",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/adapters/local_adapter.py",
+      "symbols": [
+        "LocalAdapter",
+        "Local_adapter.load_metadata()"
+      ],
+      "orbitRadius": 1.843,
+      "orbitSpeed": 0.071,
+      "x": -2.756,
+      "y": 3.577,
+      "z": 1.68,
+      "weight": 0.447,
+      "nodeCount": 20
+    },
+    {
+      "id": "aica-erp-file-19",
+      "kind": "file",
+      "label": "Lib / UseAuth",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/lib/useAuth.tsx",
+      "symbols": [
+        "useAuth()",
+        "AuthProvider()"
+      ],
+      "orbitRadius": 1.403,
+      "orbitSpeed": -0.142,
+      "x": 2.129,
+      "y": -3.643,
+      "z": 3.298,
+      "weight": 0.433,
+      "nodeCount": 5
+    },
+    {
+      "id": "aica-erp-file-20",
+      "kind": "file",
+      "label": "Routers / Accounting",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/accounting.py",
+      "symbols": [
+        "clock_in()",
+        "create_transaction()"
+      ],
+      "orbitRadius": 2.287,
+      "orbitSpeed": 0.126,
+      "x": 0.511,
+      "y": 3.518,
+      "z": 1.855,
+      "weight": 0.433,
+      "nodeCount": 11
+    },
+    {
+      "id": "aica-erp-file-21",
+      "kind": "file",
+      "label": "Adapters / Base",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/adapters/base.py",
+      "symbols": [
+        "ERPAdapter",
+        "AdapterUnsupported"
+      ],
+      "orbitRadius": 1.808,
+      "orbitSpeed": -0.076,
+      "x": -4.671,
+      "y": 3.306,
+      "z": 1.651,
+      "weight": 0.446,
+      "nodeCount": 26
+    },
+    {
+      "id": "aica-erp-file-22",
+      "kind": "file",
+      "label": "Cloud / Transactions",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/transactions.py",
+      "symbols": [
+        "commit_draft()",
+        "CommitError"
+      ],
+      "orbitRadius": 2.351,
+      "orbitSpeed": 0.116,
+      "x": -4.917,
+      "y": -0.235,
+      "z": 1.46,
+      "weight": 0.435,
+      "nodeCount": 16
+    },
+    {
+      "id": "aica-erp-file-23",
+      "kind": "file",
+      "label": "Aica / Tenancy",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/tenancy.py",
+      "symbols": [
+        "tenant_context()",
+        "tenant_memory_path()"
+      ],
+      "orbitRadius": 1.777,
+      "orbitSpeed": -0.072,
+      "x": -2.708,
+      "y": 3.287,
+      "z": 0.217,
+      "weight": 0.425,
+      "nodeCount": 9
+    },
+    {
+      "id": "aica-erp-file-24",
+      "kind": "file",
+      "label": "Tools / Catalog",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/tools/catalog.py",
+      "symbols": [
+        "get_catalog()",
+        "ToolCatalog"
+      ],
+      "orbitRadius": 1.561,
+      "orbitSpeed": 0.148,
+      "x": -3.143,
+      "y": 3.035,
+      "z": 2.228,
+      "weight": 0.427,
+      "nodeCount": 11
+    },
+    {
+      "id": "aica-erp-file-25",
+      "kind": "file",
+      "label": "Providers / Gemini Provider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/gemini_provider.py",
+      "symbols": [
+        "GeminiProvider",
+        "_normalize()"
+      ],
+      "orbitRadius": 1.492,
+      "orbitSpeed": -0.089,
+      "x": -4.741,
+      "y": 2.853,
+      "z": 0.909,
+      "weight": 0.423,
+      "nodeCount": 12
+    },
+    {
+      "id": "aica-erp-file-26",
+      "kind": "file",
+      "label": "Database / Models",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/database/models.py",
+      "symbols": [
+        "Customer",
+        "Employee"
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": 0.068,
+      "x": -2.344,
+      "y": 3.15,
+      "z": 0.88,
+      "weight": 0.42,
+      "nodeCount": 11
+    },
+    {
+      "id": "aica-erp-file-27",
+      "kind": "file",
+      "label": "Adapters / Erpnext Adapter",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/adapters/erpnext_adapter.py",
+      "symbols": [
+        "ERPNextAdapter",
+        "Erpnext_adapter._get_list()"
+      ],
+      "orbitRadius": 1.813,
+      "orbitSpeed": -0.074,
+      "x": -4.66,
+      "y": 2.751,
+      "z": 2.333,
+      "weight": 0.437,
+      "nodeCount": 28
+    },
+    {
+      "id": "aica-erp-file-28",
+      "kind": "file",
+      "label": "Providers / Anthropic Provider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/anthropic_provider.py",
+      "symbols": [
+        "AnthropicProvider",
+        "_normalize()"
+      ],
+      "orbitRadius": 1.674,
+      "orbitSpeed": 0.113,
+      "x": -3.684,
+      "y": 3.003,
+      "z": -0.209,
+      "weight": 0.418,
+      "nodeCount": 10
+    },
+    {
+      "id": "aica-erp-file-29",
+      "kind": "file",
+      "label": "Pages / ChatPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/ChatPage.tsx",
+      "symbols": [
+        "ChatPage()",
+        "Msg"
+      ],
+      "orbitRadius": 1.5,
+      "orbitSpeed": -0.069,
+      "x": -0.049,
+      "y": -3.406,
+      "z": 2.619,
+      "weight": 0.413,
+      "nodeCount": 7
+    },
+    {
+      "id": "aica-erp-file-30",
+      "kind": "file",
+      "label": "Routers / Modules",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/modules.py",
+      "symbols": [
+        "module_data()",
+        "module_execute()"
+      ],
+      "orbitRadius": 2.159,
+      "orbitSpeed": 0.149,
+      "x": 0.907,
+      "y": 3.303,
+      "z": 1.376,
+      "weight": 0.413,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-31",
+      "kind": "file",
+      "label": "Events / Bus",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/events/bus.py",
+      "symbols": [
+        "Event",
+        "get_event_bus()"
+      ],
+      "orbitRadius": 1.507,
+      "orbitSpeed": -0.102,
+      "x": -2.475,
+      "y": 2.804,
+      "z": 1.832,
+      "weight": 0.413,
+      "nodeCount": 10
+    },
+    {
+      "id": "aica-erp-file-32",
+      "kind": "file",
+      "label": "Services / Base",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/services/base.py",
+      "symbols": [
+        "BusinessService",
+        "Base.describe()"
+      ],
+      "orbitRadius": 1.824,
+      "orbitSpeed": 0.143,
+      "x": -5.173,
+      "y": 2.723,
+      "z": 1.477,
+      "weight": 0.407,
+      "nodeCount": 6
+    },
+    {
+      "id": "aica-erp-file-33",
+      "kind": "file",
+      "label": "Tools / Base",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/tools/base.py",
+      "symbols": [
+        "Tool",
+        "ToolKind"
+      ],
+      "orbitRadius": 1.557,
+      "orbitSpeed": -0.11,
+      "x": -2.553,
+      "y": 2.669,
+      "z": 0.118,
+      "weight": 0.41,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-34",
+      "kind": "file",
+      "label": "Desktop / App",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/App.tsx",
+      "symbols": [
+        "Gate()",
+        "ModuleRoute()"
+      ],
+      "orbitRadius": 1.364,
+      "orbitSpeed": 0.138,
+      "x": 2.581,
+      "y": -4.133,
+      "z": 2.157,
+      "weight": 0.402,
+      "nodeCount": 4
+    },
+    {
+      "id": "aica-erp-file-35",
+      "kind": "file",
+      "label": "Pages / AccountingPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/AccountingPage.tsx",
+      "symbols": [
+        "AccountingPage()",
+        "Kpi()"
+      ],
+      "orbitRadius": 1.629,
+      "orbitSpeed": -0.147,
+      "x": 0.993,
+      "y": -3.741,
+      "z": 3.903,
+      "weight": 0.407,
+      "nodeCount": 9
+    },
+    {
+      "id": "aica-erp-file-36",
+      "kind": "file",
+      "label": "Cloud / Accounting",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/accounting.py",
+      "symbols": [
+        "compute_snapshot()",
+        "AttendanceLog"
+      ],
+      "orbitRadius": 1.63,
+      "orbitSpeed": 0.094,
+      "x": -6.706,
+      "y": -0.478,
+      "z": 0.747,
+      "weight": 0.433,
+      "nodeCount": 32
+    },
+    {
+      "id": "aica-erp-file-37",
+      "kind": "file",
+      "label": "Adapters / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/adapters/__init__.py",
+      "symbols": [
+        "get_adapter()",
+        "Business Adapter Layer. The AI never know..."
+      ],
+      "orbitRadius": 1.649,
+      "orbitSpeed": -0.065,
+      "x": -3.792,
+      "y": 2.617,
+      "z": 2.633,
+      "weight": 0.392,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-38",
+      "kind": "file",
+      "label": "Providers / Groq Provider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/groq_provider.py",
+      "symbols": [
+        "GroqProvider",
+        "Groq_provider.chat()"
+      ],
+      "orbitRadius": 1.744,
+      "orbitSpeed": 0.145,
+      "x": -4.954,
+      "y": 2.481,
+      "z": 0.231,
+      "weight": 0.395,
+      "nodeCount": 6
+    },
+    {
+      "id": "aica-erp-file-39",
+      "kind": "file",
+      "label": "Providers / Openai Provider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/openai_provider.py",
+      "symbols": [
+        "OpenAIProvider",
+        "Openai_provider.chat()"
+      ],
+      "orbitRadius": 1.701,
+      "orbitSpeed": -0.121,
+      "x": -1.963,
+      "y": 2.63,
+      "z": 1.294,
+      "weight": 0.395,
+      "nodeCount": 6
+    },
+    {
+      "id": "aica-erp-file-40",
+      "kind": "file",
+      "label": "Metadata / Loader",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/metadata/loader.py",
+      "symbols": [
+        "get_metadata_loader()",
+        "MetadataLoader"
+      ],
+      "orbitRadius": 1.476,
+      "orbitSpeed": 0.102,
+      "x": -4.826,
+      "y": 2.165,
+      "z": 1.823,
+      "weight": 0.395,
+      "nodeCount": 7
+    },
+    {
+      "id": "aica-erp-file-41",
+      "kind": "file",
+      "label": "Routers / Auth",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/auth.py",
+      "symbols": [
+        "subscribe()",
+        "register()"
+      ],
+      "orbitRadius": 2.789,
+      "orbitSpeed": -0.118,
+      "x": 0.335,
+      "y": 2.773,
+      "z": 2.155,
+      "weight": 0.398,
+      "nodeCount": 10
+    },
+    {
+      "id": "aica-erp-file-42",
+      "kind": "file",
+      "label": "Notifications / Center",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/notifications/center.py",
+      "symbols": [
+        "get_notification_center()",
+        "NotificationCenter"
+      ],
+      "orbitRadius": 1.486,
+      "orbitSpeed": 0.07,
+      "x": -3.224,
+      "y": 2.29,
+      "z": -0.299,
+      "weight": 0.395,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-43",
+      "kind": "file",
+      "label": "Services / Registry",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/services/registry.py",
+      "symbols": [
+        "ServiceRegistry",
+        "get_services()"
+      ],
+      "orbitRadius": 1.469,
+      "orbitSpeed": -0.12,
+      "x": -2.75,
+      "y": 2.219,
+      "z": 2.347,
+      "weight": 0.395,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-44",
+      "kind": "file",
+      "label": "Components / TransactionPreview",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/components/TransactionPreview.tsx",
+      "symbols": [
+        "TransactionPreview()",
+        "DraftStatus"
+      ],
+      "orbitRadius": 1.541,
+      "orbitSpeed": 0.124,
+      "x": 0.196,
+      "y": -3.829,
+      "z": 1.241,
+      "weight": 0.388,
+      "nodeCount": 6
+    },
+    {
+      "id": "aica-erp-file-45",
+      "kind": "file",
+      "label": "Semantic / Layer",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/semantic/layer.py",
+      "symbols": [
+        "get_semantic_layer()",
+        "SemanticLayer"
+      ],
+      "orbitRadius": 1.628,
+      "orbitSpeed": -0.093,
+      "x": -5.153,
+      "y": 2.102,
+      "z": 0.973,
+      "weight": 0.392,
+      "nodeCount": 9
+    },
+    {
+      "id": "aica-erp-file-46",
+      "kind": "file",
+      "label": "Providers / Translate",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/translate.py",
+      "symbols": [
+        "to_gemini_tools()",
+        "to_anthropic_tools()"
+      ],
+      "orbitRadius": 1.509,
+      "orbitSpeed": 0.143,
+      "x": -2.252,
+      "y": 2.06,
+      "z": 0.334,
+      "weight": 0.388,
+      "nodeCount": 9
+    },
+    {
+      "id": "aica-erp-file-47",
+      "kind": "file",
+      "label": "Pages / OverviewPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/OverviewPage.tsx",
+      "symbols": [
+        "OverviewPage()",
+        "money()"
+      ],
+      "orbitRadius": 1.662,
+      "orbitSpeed": -0.132,
+      "x": 2.753,
+      "y": -4.089,
+      "z": 3.004,
+      "weight": 0.38,
+      "nodeCount": 5
+    },
+    {
+      "id": "aica-erp-file-48",
+      "kind": "file",
+      "label": "Planner / Planner",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/planner/planner.py",
+      "symbols": [
+        "get_planner()",
+        "Plan"
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": 0.137,
+      "x": -4.353,
+      "y": 1.993,
+      "z": 2.553,
+      "weight": 0.384,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-49",
+      "kind": "file",
+      "label": "Services / Modules",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/services/modules.py",
+      "symbols": [
+        "AccountingService",
+        "CustomersService"
+      ],
+      "orbitRadius": 1.608,
+      "orbitSpeed": -0.149,
+      "x": -4.373,
+      "y": 2.07,
+      "z": -0.246,
+      "weight": 0.384,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-50",
+      "kind": "file",
+      "label": "Database / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/database/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.589,
+      "orbitSpeed": 0.132,
+      "x": -2.082,
+      "y": 1.919,
+      "z": 1.761,
+      "weight": 0.366,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-51",
+      "kind": "file",
+      "label": "Core / Permissions",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/core/permissions.py",
+      "symbols": [
+        "PermissionRule",
+        "evaluate_commit_guardrails()"
+      ],
+      "orbitRadius": 1.809,
+      "orbitSpeed": -0.093,
+      "x": -5.24,
+      "y": 1.621,
+      "z": 1.596,
+      "weight": 0.38,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-52",
+      "kind": "file",
+      "label": "Intelligence / Proactive",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/intelligence/proactive.py",
+      "symbols": [
+        "get_proactive_engine()",
+        "ProactiveEngine"
+      ],
+      "orbitRadius": 1.507,
+      "orbitSpeed": 0.084,
+      "x": -2.735,
+      "y": 1.65,
+      "z": -0.102,
+      "weight": 0.371,
+      "nodeCount": 5
+    },
+    {
+      "id": "aica-erp-file-53",
+      "kind": "file",
+      "label": "Core / Explain",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/core/explain.py",
+      "symbols": [
+        "explain_draft()",
+        "explain()"
+      ],
+      "orbitRadius": 1.614,
+      "orbitSpeed": -0.077,
+      "x": -3.613,
+      "y": 1.584,
+      "z": 2.682,
+      "weight": 0.376,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-54",
+      "kind": "file",
+      "label": "Providers / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/providers/__init__.py",
+      "symbols": [
+        "Multi-LLM provider abstraction. Add a pro..."
+      ],
+      "orbitRadius": 1.473,
+      "orbitSpeed": 0.07,
+      "x": -4.756,
+      "y": 1.685,
+      "z": 0.363,
+      "weight": 0.361,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-55",
+      "kind": "file",
+      "label": "Components / AIPanel",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/components/AIPanel.tsx",
+      "symbols": [
+        "AIPanel()",
+        "Msg"
+      ],
+      "orbitRadius": 1.569,
+      "orbitSpeed": -0.105,
+      "x": -0.235,
+      "y": -4.254,
+      "z": 2.889,
+      "weight": 0.361,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-56",
+      "kind": "file",
+      "label": "Components / Sidebar",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/components/Sidebar.tsx",
+      "symbols": [
+        "Sidebar()",
+        "MODULE_ICONS"
+      ],
+      "orbitRadius": 1.482,
+      "orbitSpeed": 0.068,
+      "x": 2.341,
+      "y": -4.636,
+      "z": 1.494,
+      "weight": 0.361,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-57",
+      "kind": "file",
+      "label": "Aica / Config",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/config.py",
+      "symbols": [
+        "Central configuration loaded from environ...",
+        "Settings"
+      ],
+      "orbitRadius": 1.787,
+      "orbitSpeed": -0.084,
+      "x": -1.763,
+      "y": 1.905,
+      "z": 0.919,
+      "weight": 0.356,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-58",
+      "kind": "file",
+      "label": "Pages / ModulePage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/ModulePage.tsx",
+      "symbols": [
+        "ModulePage()",
+        "formatCell()"
+      ],
+      "orbitRadius": 1.542,
+      "orbitSpeed": 0.103,
+      "x": 1.914,
+      "y": -4.815,
+      "z": 3.546,
+      "weight": 0.361,
+      "nodeCount": 5
+    },
+    {
+      "id": "aica-erp-file-59",
+      "kind": "file",
+      "label": "Cloud / Provisioning",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/provisioning.py",
+      "symbols": [
+        "provision_company()",
+        "Automatic company provisioning. When a su..."
+      ],
+      "orbitRadius": 2.208,
+      "orbitSpeed": -0.148,
+      "x": -4.772,
+      "y": -0.462,
+      "z": 0.699,
+      "weight": 0.356,
+      "nodeCount": 4
+    },
+    {
+      "id": "aica-erp-file-60",
+      "kind": "file",
+      "label": "AICA / README",
+      "dir": "AICA",
+      "parentIdx": 7,
+      "file": "AICA/README.md",
+      "symbols": [
+        "AICA: AI Chartered Accountant",
+        "Run the full journey"
+      ],
+      "orbitRadius": 1.601,
+      "orbitSpeed": 0.141,
+      "x": -1.078,
+      "y": -7.054,
+      "z": -4.732,
+      "weight": 0.388,
+      "nodeCount": 18
+    },
+    {
+      "id": "aica-erp-file-61",
+      "kind": "file",
+      "label": "Lib / Modules",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/lib/modules.ts",
+      "symbols": [
+        "moduleConfig()"
+      ],
+      "orbitRadius": 1.483,
+      "orbitSpeed": -0.11,
+      "x": 0.248,
+      "y": -5.181,
+      "z": 1.957,
+      "weight": 0.349,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-62",
+      "kind": "file",
+      "label": "Pages / PlanPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/PlanPage.tsx",
+      "symbols": [
+        "PlanPage()",
+        "Feature()"
+      ],
+      "orbitRadius": 1.636,
+      "orbitSpeed": 0.116,
+      "x": 2.667,
+      "y": -4.906,
+      "z": 2.504,
+      "weight": 0.349,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-63",
+      "kind": "file",
+      "label": "Memory / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/memory/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.704,
+      "orbitSpeed": -0.147,
+      "x": -4.746,
+      "y": 1.424,
+      "z": 2.177,
+      "weight": 0.335,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-64",
+      "kind": "file",
+      "label": "Routers / Init",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 3,
+      "file": "AICA/cloud/routers/__init__.py",
+      "symbols": [
+        "AICA Cloud routers. `cloud/main.py` used ..."
+      ],
+      "orbitRadius": 1.537,
+      "orbitSpeed": 0.124,
+      "x": 2.549,
+      "y": 2.881,
+      "z": 2.375,
+      "weight": 0.335,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-65",
+      "kind": "file",
+      "label": "Pages / LoginPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/LoginPage.tsx",
+      "symbols": [
+        "LoginPage()"
+      ],
+      "orbitRadius": 1.519,
+      "orbitSpeed": -0.074,
+      "x": 0.635,
+      "y": -5.172,
+      "z": 3.281,
+      "weight": 0.335,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-66",
+      "kind": "file",
+      "label": "Tools / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/tools/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.484,
+      "orbitSpeed": 0.142,
+      "x": -3.996,
+      "y": 1.275,
+      "z": -0.084,
+      "weight": 0.327,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-67",
+      "kind": "file",
+      "label": "Cloud / Security",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/security.py",
+      "symbols": [
+        "_b64()",
+        "_b64d()"
+      ],
+      "orbitRadius": 1.714,
+      "orbitSpeed": -0.105,
+      "x": -6.101,
+      "y": -1.237,
+      "z": 2.381,
+      "weight": 0.349,
+      "nodeCount": 8
+    },
+    {
+      "id": "aica-erp-file-68",
+      "kind": "file",
+      "label": "Pages / SettingsPage",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/pages/SettingsPage.tsx",
+      "symbols": [
+        "SettingsPage()",
+        "Card()"
+      ],
+      "orbitRadius": 1.582,
+      "orbitSpeed": 0.091,
+      "x": 1.481,
+      "y": -5.533,
+      "z": 1.635,
+      "weight": 0.335,
+      "nodeCount": 4
+    },
+    {
+      "id": "aica-erp-file-69",
+      "kind": "file",
+      "label": "Core / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/core/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.574,
+      "orbitSpeed": -0.125,
+      "x": -3.021,
+      "y": 1.078,
+      "z": 2.29,
+      "weight": 0.317,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-70",
+      "kind": "file",
+      "label": "Planner / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/planner/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.705,
+      "orbitSpeed": 0.128,
+      "x": -5.016,
+      "y": 1.164,
+      "z": 1.017,
+      "weight": 0.317,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-71",
+      "kind": "file",
+      "label": "Events / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/events/__init__.py",
+      "symbols": [
+        "Event-driven architecture. Every business..."
+      ],
+      "orbitRadius": 1.607,
+      "orbitSpeed": -0.091,
+      "x": -2.578,
+      "y": 0.833,
+      "z": 0.58,
+      "weight": 0.317,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-72",
+      "kind": "file",
+      "label": "Cloud / Plans",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/plans.py",
+      "symbols": [
+        "get_plan()",
+        "Plan"
+      ],
+      "orbitRadius": 1.269,
+      "orbitSpeed": 0.075,
+      "x": -6.984,
+      "y": -1.964,
+      "z": -0.177,
+      "weight": 0.327,
+      "nodeCount": 5
+    },
+    {
+      "id": "aica-erp-file-73",
+      "kind": "file",
+      "label": "Semantic / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/semantic/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.663,
+      "orbitSpeed": -0.125,
+      "x": -4.14,
+      "y": 0.879,
+      "z": 2.192,
+      "weight": 0.307,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-74",
+      "kind": "file",
+      "label": "Desktop / Package",
+      "dir": "AICA/desktop",
+      "parentIdx": 5,
+      "file": "AICA/desktop/package.json",
+      "symbols": [
+        "@tailwindcss/vite",
+        "@tauri-apps/api"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": 0.084,
+      "x": 7.278,
+      "y": -1.221,
+      "z": -0.847,
+      "weight": 0.449,
+      "nodeCount": 44
+    },
+    {
+      "id": "aica-erp-file-75",
+      "kind": "file",
+      "label": "Services / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/services/__init__.py",
+      "symbols": [
+        "Business Services layer: the single meeti..."
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": -0.076,
+      "x": -4.481,
+      "y": 0.808,
+      "z": 0.49,
+      "weight": 0.307,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-76",
+      "kind": "file",
+      "label": "Components / Layout",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/components/Layout.tsx",
+      "symbols": [
+        "Layout()"
+      ],
+      "orbitRadius": 1.684,
+      "orbitSpeed": 0.147,
+      "x": 2.108,
+      "y": -5.486,
+      "z": 2.841,
+      "weight": 0.307,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-77",
+      "kind": "file",
+      "label": "Agent / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/agent/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.727,
+      "orbitSpeed": -0.106,
+      "x": -2.655,
+      "y": 0.595,
+      "z": 1.606,
+      "weight": 0.294,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-78",
+      "kind": "file",
+      "label": "Intelligence / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/intelligence/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.804,
+      "orbitSpeed": 0.092,
+      "x": -4.662,
+      "y": 0.66,
+      "z": 1.56,
+      "weight": 0.294,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-79",
+      "kind": "file",
+      "label": "Metadata / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/metadata/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.657,
+      "orbitSpeed": -0.081,
+      "x": -3.669,
+      "y": 0.49,
+      "z": 0.458,
+      "weight": 0.294,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-80",
+      "kind": "file",
+      "label": "Notifications / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/notifications/__init__.py",
+      "symbols": [],
+      "orbitRadius": 1.796,
+      "orbitSpeed": 0.086,
+      "x": -3.494,
+      "y": 0.27,
+      "z": 1.599,
+      "weight": 0.294,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-81",
+      "kind": "file",
+      "label": "Core Engine / Main",
+      "dir": "AICA/core-engine",
+      "parentIdx": 8,
+      "file": "AICA/core-engine/main.py",
+      "symbols": [
+        "AICA Core Engine entrypoint. Run: uvicorn...",
+        "run()"
+      ],
+      "orbitRadius": 1.146,
+      "orbitSpeed": -0.146,
+      "x": 7.855,
+      "y": 4.891,
+      "z": -1.211,
+      "weight": 0.307,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-82",
+      "kind": "file",
+      "label": "Cloud / README",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/README.md",
+      "symbols": [
+        "AICA Cloud",
+        "Customer journey (the priority)"
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": 0.11,
+      "x": -5.314,
+      "y": -3.181,
+      "z": 1.564,
+      "weight": 0.317,
+      "nodeCount": 6
+    },
+    {
+      "id": "aica-erp-file-83",
+      "kind": "file",
+      "label": "Cloud / Main",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/main.py",
+      "symbols": [
+        "_startup()",
+        "AICA Cloud: commercial multi-tenant SaaS ..."
+      ],
+      "orbitRadius": 1.532,
+      "orbitSpeed": -0.066,
+      "x": -7.591,
+      "y": -2.823,
+      "z": 1.157,
+      "weight": 0.294,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-84",
+      "kind": "file",
+      "label": "Desktop / Tsconfig",
+      "dir": "AICA/desktop",
+      "parentIdx": 5,
+      "file": "AICA/desktop/tsconfig.json",
+      "symbols": [
+        "lib",
+        "include"
+      ],
+      "orbitRadius": 1.598,
+      "orbitSpeed": 0.109,
+      "x": 6.113,
+      "y": -3.117,
+      "z": 0.697,
+      "weight": 0.41,
+      "nodeCount": 25
+    },
+    {
+      "id": "aica-erp-file-85",
+      "kind": "file",
+      "label": "Aica / Init",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 1,
+      "file": "AICA/core-engine/aica/__init__.py",
+      "symbols": [
+        "AICA backend: layered, interface-driven A..."
+      ],
+      "orbitRadius": 1.543,
+      "orbitSpeed": -0.083,
+      "x": -4.058,
+      "y": 0.55,
+      "z": 1.156,
+      "weight": 0.278,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-86",
+      "kind": "file",
+      "label": "Src Tauri / Lib",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 6,
+      "file": "AICA/desktop/src-tauri/src/lib.rs",
+      "symbols": [
+        "EngineStatus",
+        "core_engine_status()"
+      ],
+      "orbitRadius": 1.691,
+      "orbitSpeed": 0.106,
+      "x": -3.478,
+      "y": 8.577,
+      "z": -2.09,
+      "weight": 0.294,
+      "nodeCount": 4
+    },
+    {
+      "id": "aica-erp-file-87",
+      "kind": "file",
+      "label": "Cloud / Dual Mode Test",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/dual_mode_test.py",
+      "symbols": [
+        "call()",
+        "Prove both interfaces hit the same Busine..."
+      ],
+      "orbitRadius": 1.687,
+      "orbitSpeed": -0.12,
+      "x": -6.528,
+      "y": -3.553,
+      "z": 0.156,
+      "weight": 0.278,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-88",
+      "kind": "file",
+      "label": "Cloud / Journey Test",
+      "dir": "AICA/cloud",
+      "parentIdx": 4,
+      "file": "AICA/cloud/journey_test.py",
+      "symbols": [
+        "call()",
+        "End-to-end customer journey smoke test ag..."
+      ],
+      "orbitRadius": 1.677,
+      "orbitSpeed": 0.123,
+      "x": -6.822,
+      "y": -3.639,
+      "z": 0.991,
+      "weight": 0.278,
+      "nodeCount": 3
+    },
+    {
+      "id": "aica-erp-file-89",
+      "kind": "file",
+      "label": "Desktop / Main",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/main.tsx",
+      "symbols": [],
+      "orbitRadius": 1.696,
+      "orbitSpeed": -0.143,
+      "x": 0.63,
+      "y": -5.72,
+      "z": 2.475,
+      "weight": 0.258,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-90",
+      "kind": "file",
+      "label": "Src Tauri / Build",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 6,
+      "file": "AICA/desktop/src-tauri/build.rs",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.672,
+      "orbitSpeed": 0.136,
+      "x": -4.54,
+      "y": 7.845,
+      "z": -1.446,
+      "weight": 0.258,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-91",
+      "kind": "file",
+      "label": "Src Tauri / Gen Icon",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 6,
+      "file": "AICA/desktop/src-tauri/gen_icon.py",
+      "symbols": [
+        "Generate a simple AICA source icon (app-i..."
+      ],
+      "orbitRadius": 1.624,
+      "orbitSpeed": -0.097,
+      "x": -3.789,
+      "y": 7.017,
+      "z": -3.544,
+      "weight": 0.258,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-92",
+      "kind": "file",
+      "label": "Src Tauri / Main",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 6,
+      "file": "AICA/desktop/src-tauri/src/main.rs",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.614,
+      "orbitSpeed": 0.125,
+      "x": -3.686,
+      "y": 5.346,
+      "z": -2.178,
+      "weight": 0.258,
+      "nodeCount": 2
+    },
+    {
+      "id": "aica-erp-file-93",
+      "kind": "file",
+      "label": "Desktop / Vite Env.d",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 2,
+      "file": "AICA/desktop/src/vite-env.d.ts",
+      "symbols": [],
+      "orbitRadius": 1.749,
+      "orbitSpeed": -0.077,
+      "x": 1.451,
+      "y": -5.87,
+      "z": 2.451,
+      "weight": 0.229,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-file-94",
+      "kind": "file",
+      "label": "Desktop / Vite.config",
+      "dir": "AICA/desktop",
+      "parentIdx": 5,
+      "file": "AICA/desktop/vite.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.672,
+      "orbitSpeed": 0.074,
+      "x": 6.981,
+      "y": -4.229,
+      "z": -0.822,
+      "weight": 0.229,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-0",
+      "kind": "symbol",
+      "label": "_require_org()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 9,
+      "file": "AICA/cloud/routers/deps.py",
+      "x": 0.589,
+      "y": 4.826,
+      "z": 2.101,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-1",
+      "kind": "symbol",
+      "label": "books.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 10,
+      "file": "AICA/cloud/books.py",
+      "x": -5.661,
+      "y": 0.458,
+      "z": 1.284,
+      "weight": 0.285,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-2",
+      "kind": "symbol",
+      "label": "books.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 11,
+      "file": "AICA/cloud/routers/books.py",
+      "x": 0.014,
+      "y": 3.853,
+      "z": 1.672,
+      "weight": 0.215,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-3",
+      "kind": "symbol",
+      "label": "User",
+      "dir": "AICA/cloud",
+      "parentIdx": 12,
+      "file": "AICA/cloud/store.py",
+      "x": -2.894,
+      "y": 0.931,
+      "z": 1.753,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-4",
+      "kind": "symbol",
+      "label": "LedgerError",
+      "dir": "AICA/cloud",
+      "parentIdx": 13,
+      "file": "AICA/cloud/ledger.py",
+      "x": -6.225,
+      "y": -0.564,
+      "z": 0.319,
+      "weight": 0.233,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-5",
+      "kind": "symbol",
+      "label": "api.ts",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 14,
+      "file": "AICA/desktop/src/lib/api.ts",
+      "x": 1.983,
+      "y": -3.426,
+      "z": 2.55,
+      "weight": 0.266,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-6",
+      "kind": "symbol",
+      "label": "LLMProvider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 15,
+      "file": "AICA/core-engine/aica/providers/base.py",
+      "x": -3.759,
+      "y": 3.342,
+      "z": 0.83,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-7",
+      "kind": "symbol",
+      "label": "engine.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 16,
+      "file": "AICA/core-engine/aica/core/engine.py",
+      "x": -3.85,
+      "y": 3.901,
+      "z": 1.534,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-8",
+      "kind": "symbol",
+      "label": "ai_orchestration.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 17,
+      "file": "AICA/cloud/routers/ai_orchestration.py",
+      "x": 0.148,
+      "y": 3.768,
+      "z": 1.654,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-9",
+      "kind": "symbol",
+      "label": "app.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 18,
+      "file": "AICA/core-engine/aica/app.py",
+      "x": -4.1,
+      "y": 3.413,
+      "z": 0.812,
+      "weight": 0.238,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-10",
+      "kind": "symbol",
+      "label": "get_memory()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 19,
+      "file": "AICA/core-engine/aica/memory/memory.py",
+      "x": -3.075,
+      "y": 3.149,
+      "z": 1.063,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-11",
+      "kind": "symbol",
+      "label": "get_session()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 20,
+      "file": "AICA/core-engine/aica/database/session.py",
+      "x": -3.997,
+      "y": 3.068,
+      "z": 1.451,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-12",
+      "kind": "symbol",
+      "label": "cn()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 21,
+      "file": "AICA/desktop/src/lib/utils.ts",
+      "x": 0.048,
+      "y": -3.545,
+      "z": 2.605,
+      "weight": 0.205,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-13",
+      "kind": "symbol",
+      "label": "BooksPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 22,
+      "file": "AICA/desktop/src/pages/BooksPage.tsx",
+      "x": 1.361,
+      "y": -3.58,
+      "z": 1.466,
+      "weight": 0.235,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-14",
+      "kind": "symbol",
+      "label": "ledger.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 23,
+      "file": "AICA/cloud/routers/ledger.py",
+      "x": 0.838,
+      "y": 4.54,
+      "z": 2.761,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-15",
+      "kind": "symbol",
+      "label": "ProviderRegistry",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 24,
+      "file": "AICA/core-engine/aica/providers/registry.py",
+      "x": -3.088,
+      "y": 4.209,
+      "z": 0.427,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-16",
+      "kind": "symbol",
+      "label": "business_agent.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 25,
+      "file": "AICA/core-engine/aica/agent/business_agent.py",
+      "x": -3.327,
+      "y": 3.451,
+      "z": 2.538,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-17",
+      "kind": "symbol",
+      "label": "drafts.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 26,
+      "file": "AICA/core-engine/aica/drafts.py",
+      "x": -5.036,
+      "y": 2.897,
+      "z": 0.243,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-18",
+      "kind": "symbol",
+      "label": "LocalAdapter",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 27,
+      "file": "AICA/core-engine/aica/adapters/local_adapter.py",
+      "x": -2.106,
+      "y": 3.253,
+      "z": 1.195,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-19",
+      "kind": "symbol",
+      "label": "useAuth()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 28,
+      "file": "AICA/desktop/src/lib/useAuth.tsx",
+      "x": 2.094,
+      "y": -4.329,
+      "z": 3.872,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-20",
+      "kind": "symbol",
+      "label": "accounting.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 29,
+      "file": "AICA/cloud/routers/accounting.py",
+      "x": 0.511,
+      "y": 2.874,
+      "z": 1.855,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-21",
+      "kind": "symbol",
+      "label": "ERPAdapter",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 30,
+      "file": "AICA/core-engine/aica/adapters/base.py",
+      "x": -4.671,
+      "y": 4.389,
+      "z": 1.651,
+      "weight": 0.217,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-22",
+      "kind": "symbol",
+      "label": "transactions.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 31,
+      "file": "AICA/cloud/transactions.py",
+      "x": -5.288,
+      "y": 0.17,
+      "z": 1.654,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-23",
+      "kind": "symbol",
+      "label": "tenancy.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 32,
+      "file": "AICA/core-engine/aica/tenancy.py",
+      "x": -2.513,
+      "y": 3.601,
+      "z": -0.434,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-24",
+      "kind": "symbol",
+      "label": "get_catalog()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 33,
+      "file": "AICA/core-engine/aica/tools/catalog.py",
+      "x": -2.804,
+      "y": 3.035,
+      "z": 2.671,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-25",
+      "kind": "symbol",
+      "label": "gemini_provider.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 34,
+      "file": "AICA/core-engine/aica/providers/gemini_provider.py",
+      "x": -5.172,
+      "y": 2.693,
+      "z": 0.806,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-26",
+      "kind": "symbol",
+      "label": "models.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 35,
+      "file": "AICA/core-engine/aica/database/models.py",
+      "x": -1.818,
+      "y": 2.632,
+      "z": 0.698,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-27",
+      "kind": "symbol",
+      "label": "ERPNextAdapter",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 36,
+      "file": "AICA/core-engine/aica/adapters/erpnext_adapter.py",
+      "x": -4.66,
+      "y": 1.898,
+      "z": 2.333,
+      "weight": 0.217,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-28",
+      "kind": "symbol",
+      "label": "anthropic_provider.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 37,
+      "file": "AICA/core-engine/aica/providers/anthropic_provider.py",
+      "x": -3.684,
+      "y": 3.545,
+      "z": -0.209,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-29",
+      "kind": "symbol",
+      "label": "ChatPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 38,
+      "file": "AICA/desktop/src/pages/ChatPage.tsx",
+      "x": 0.32,
+      "y": -3.033,
+      "z": 2.765,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-30",
+      "kind": "symbol",
+      "label": "modules.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 39,
+      "file": "AICA/cloud/routers/modules.py",
+      "x": -0.054,
+      "y": 3.654,
+      "z": 1.566,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-31",
+      "kind": "symbol",
+      "label": "Event",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 40,
+      "file": "AICA/core-engine/aica/events/bus.py",
+      "x": -2.176,
+      "y": 2.804,
+      "z": 1.483,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-32",
+      "kind": "symbol",
+      "label": "BusinessService",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 41,
+      "file": "AICA/core-engine/aica/services/base.py",
+      "x": -4.998,
+      "y": 2.359,
+      "z": 2.239,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-33",
+      "kind": "symbol",
+      "label": "Tool",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 42,
+      "file": "AICA/core-engine/aica/tools/base.py",
+      "x": -3.191,
+      "y": 1.947,
+      "z": -0.253,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-34",
+      "kind": "symbol",
+      "label": "App.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 43,
+      "file": "AICA/desktop/src/App.tsx",
+      "x": 2.581,
+      "y": -4.708,
+      "z": 2.157,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-35",
+      "kind": "symbol",
+      "label": "AccountingPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 44,
+      "file": "AICA/desktop/src/pages/AccountingPage.tsx",
+      "x": 0.993,
+      "y": -2.839,
+      "z": 3.903,
+      "weight": 0.192,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-36",
+      "kind": "symbol",
+      "label": "accounting.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 45,
+      "file": "AICA/cloud/accounting.py",
+      "x": -6.703,
+      "y": -0.017,
+      "z": 0.36,
+      "weight": 0.215,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-37",
+      "kind": "symbol",
+      "label": "get_adapter()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 46,
+      "file": "AICA/core-engine/aica/adapters/__init__.py",
+      "x": -3.311,
+      "y": 2.87,
+      "z": 3.03,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-38",
+      "kind": "symbol",
+      "label": "GroqProvider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 47,
+      "file": "AICA/core-engine/aica/providers/groq_provider.py",
+      "x": -5.5,
+      "y": 2.481,
+      "z": 0.193,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-39",
+      "kind": "symbol",
+      "label": "OpenAIProvider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 48,
+      "file": "AICA/core-engine/aica/providers/openai_provider.py",
+      "x": -1.302,
+      "y": 2.337,
+      "z": 0.918,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-40",
+      "kind": "symbol",
+      "label": "get_metadata_loader()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 49,
+      "file": "AICA/core-engine/aica/metadata/loader.py",
+      "x": -4.921,
+      "y": 1.693,
+      "z": 2.213,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-41",
+      "kind": "symbol",
+      "label": "auth.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 50,
+      "file": "AICA/cloud/routers/auth.py",
+      "x": 0.335,
+      "y": 1.749,
+      "z": 2.155,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-42",
+      "kind": "symbol",
+      "label": "get_notification_center()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 51,
+      "file": "AICA/core-engine/aica/notifications/center.py",
+      "x": -3.224,
+      "y": 2.76,
+      "z": -0.299,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-43",
+      "kind": "symbol",
+      "label": "ServiceRegistry",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 52,
+      "file": "AICA/core-engine/aica/services/registry.py",
+      "x": -3.413,
+      "y": 2.886,
+      "z": 2.602,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-44",
+      "kind": "symbol",
+      "label": "TransactionPreview.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 53,
+      "file": "AICA/desktop/src/components/TransactionPreview.tsx",
+      "x": 0.358,
+      "y": -3.664,
+      "z": 0.913,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-45",
+      "kind": "symbol",
+      "label": "get_semantic_layer()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 54,
+      "file": "AICA/core-engine/aica/semantic/layer.py",
+      "x": -4.861,
+      "y": 2.102,
+      "z": 1.512,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-46",
+      "kind": "symbol",
+      "label": "to_gemini_tools()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 55,
+      "file": "AICA/core-engine/aica/providers/translate.py",
+      "x": -2.948,
+      "y": 1.788,
+      "z": 0.087,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-47",
+      "kind": "symbol",
+      "label": "OverviewPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 56,
+      "file": "AICA/desktop/src/pages/OverviewPage.tsx",
+      "x": 3.214,
+      "y": -4.521,
+      "z": 2.897,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-48",
+      "kind": "symbol",
+      "label": "get_planner()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 57,
+      "file": "AICA/core-engine/aica/planner/planner.py",
+      "x": -4.353,
+      "y": 1.087,
+      "z": 2.553,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-49",
+      "kind": "symbol",
+      "label": "modules.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 58,
+      "file": "AICA/core-engine/aica/services/modules.py",
+      "x": -4.373,
+      "y": 2.629,
+      "z": -0.246,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-50",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 59,
+      "file": "AICA/core-engine/aica/database/__init__.py",
+      "x": -1.617,
+      "y": 2.429,
+      "z": 2.009,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-51",
+      "kind": "symbol",
+      "label": "permissions.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 60,
+      "file": "AICA/core-engine/aica/core/permissions.py",
+      "x": -5.891,
+      "y": 1.853,
+      "z": 1.657,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-52",
+      "kind": "symbol",
+      "label": "get_proactive_engine()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 61,
+      "file": "AICA/core-engine/aica/intelligence/proactive.py",
+      "x": -2.236,
+      "y": 1.65,
+      "z": -0.542,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-53",
+      "kind": "symbol",
+      "label": "explain_draft()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 62,
+      "file": "AICA/core-engine/aica/core/explain.py",
+      "x": -3.58,
+      "y": 1.268,
+      "z": 3.352,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-54",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 63,
+      "file": "AICA/core-engine/aica/providers/__init__.py",
+      "x": -5.291,
+      "y": 1.003,
+      "z": -0.044,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-55",
+      "kind": "symbol",
+      "label": "AIPanel.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 64,
+      "file": "AICA/desktop/src/components/AIPanel.tsx",
+      "x": -0.235,
+      "y": -4.903,
+      "z": 2.889,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-56",
+      "kind": "symbol",
+      "label": "Sidebar.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 65,
+      "file": "AICA/desktop/src/components/Sidebar.tsx",
+      "x": 2.341,
+      "y": -3.753,
+      "z": 1.494,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-57",
+      "kind": "symbol",
+      "label": "config.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 66,
+      "file": "AICA/core-engine/aica/config.py",
+      "x": -1.686,
+      "y": 2.401,
+      "z": 0.507,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-58",
+      "kind": "symbol",
+      "label": "ModulePage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 67,
+      "file": "AICA/desktop/src/pages/ModulePage.tsx",
+      "x": 2.345,
+      "y": -4.546,
+      "z": 4.016,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-59",
+      "kind": "symbol",
+      "label": "provision_company()",
+      "dir": "AICA/cloud",
+      "parentIdx": 68,
+      "file": "AICA/cloud/provisioning.py",
+      "x": -5.564,
+      "y": -0.462,
+      "z": 0.562,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-60",
+      "kind": "symbol",
+      "label": "AICA: AI Chartered Accountant",
+      "dir": "AICA",
+      "parentIdx": 69,
+      "file": "AICA/README.md",
+      "x": -0.379,
+      "y": -7.338,
+      "z": -5.029,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-61",
+      "kind": "symbol",
+      "label": "modules.ts",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 70,
+      "file": "AICA/desktop/src/lib/modules.ts",
+      "x": 0.131,
+      "y": -5.521,
+      "z": 2.228,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-62",
+      "kind": "symbol",
+      "label": "PlanPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 71,
+      "file": "AICA/desktop/src/pages/PlanPage.tsx",
+      "x": 2.667,
+      "y": -5.965,
+      "z": 2.504,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-63",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 72,
+      "file": "AICA/core-engine/aica/memory/__init__.py",
+      "x": -4.746,
+      "y": 2.438,
+      "z": 2.177,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-64",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 73,
+      "file": "AICA/cloud/routers/__init__.py",
+      "x": 1.81,
+      "y": 3.582,
+      "z": 2.571,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-65",
+      "kind": "symbol",
+      "label": "LoginPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 74,
+      "file": "AICA/desktop/src/pages/LoginPage.tsx",
+      "x": 0.842,
+      "y": -5.016,
+      "z": 2.99,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-66",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 75,
+      "file": "AICA/core-engine/aica/tools/__init__.py",
+      "x": -3.753,
+      "y": 1.275,
+      "z": 0.62,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-67",
+      "kind": "symbol",
+      "label": "security.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 76,
+      "file": "AICA/cloud/security.py",
+      "x": -6.855,
+      "y": -1.555,
+      "z": 2.013,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-68",
+      "kind": "symbol",
+      "label": "SettingsPage.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 77,
+      "file": "AICA/desktop/src/pages/SettingsPage.tsx",
+      "x": 2.052,
+      "y": -6.051,
+      "z": 1.564,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-69",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 78,
+      "file": "AICA/core-engine/aica/core/__init__.py",
+      "x": -3.021,
+      "y": 0.473,
+      "z": 2.29,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-70",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 79,
+      "file": "AICA/core-engine/aica/planner/__init__.py",
+      "x": -5.016,
+      "y": 2.153,
+      "z": 1.017,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-71",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 80,
+      "file": "AICA/core-engine/aica/events/__init__.py",
+      "x": -1.988,
+      "y": 1.556,
+      "z": 0.994,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-72",
+      "kind": "symbol",
+      "label": "plans.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 81,
+      "file": "AICA/cloud/plans.py",
+      "x": -7.803,
+      "y": -1.675,
+      "z": -0.183,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-73",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 82,
+      "file": "AICA/core-engine/aica/semantic/__init__.py",
+      "x": -3.758,
+      "y": 0.879,
+      "z": 1.935,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-74",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "AICA/desktop",
+      "parentIdx": 83,
+      "file": "AICA/desktop/package.json",
+      "x": 7.197,
+      "y": -1.516,
+      "z": -0.224,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-75",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 84,
+      "file": "AICA/core-engine/aica/services/__init__.py",
+      "x": -4.968,
+      "y": 0.083,
+      "z": 0.004,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-76",
+      "kind": "symbol",
+      "label": "Layout.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 85,
+      "file": "AICA/desktop/src/components/Layout.tsx",
+      "x": 2.108,
+      "y": -5.954,
+      "z": 2.841,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-77",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 86,
+      "file": "AICA/core-engine/aica/agent/__init__.py",
+      "x": -2.655,
+      "y": 1.273,
+      "z": 1.606,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-78",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 87,
+      "file": "AICA/core-engine/aica/intelligence/__init__.py",
+      "x": -4.443,
+      "y": 1.388,
+      "z": 0.972,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-79",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 88,
+      "file": "AICA/core-engine/aica/metadata/__init__.py",
+      "x": -3.388,
+      "y": 0.71,
+      "z": 0.874,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-80",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 89,
+      "file": "AICA/core-engine/aica/notifications/__init__.py",
+      "x": -4.336,
+      "y": 0.27,
+      "z": 1.361,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-81",
+      "kind": "symbol",
+      "label": "main.py",
+      "dir": "AICA/core-engine",
+      "parentIdx": 90,
+      "file": "AICA/core-engine/main.py",
+      "x": 8.739,
+      "y": 4.554,
+      "z": -1.477,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-82",
+      "kind": "symbol",
+      "label": "AICA Cloud",
+      "dir": "AICA/cloud",
+      "parentIdx": 91,
+      "file": "AICA/cloud/README.md",
+      "x": -5.513,
+      "y": -3.593,
+      "z": 1.876,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-83",
+      "kind": "symbol",
+      "label": "main.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 92,
+      "file": "AICA/cloud/main.py",
+      "x": -7.591,
+      "y": -3.389,
+      "z": 1.157,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-84",
+      "kind": "symbol",
+      "label": "lib",
+      "dir": "AICA/desktop",
+      "parentIdx": 93,
+      "file": "AICA/desktop/tsconfig.json",
+      "x": 6.113,
+      "y": -2.142,
+      "z": 0.697,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-85",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 94,
+      "file": "AICA/core-engine/aica/__init__.py",
+      "x": -4.404,
+      "y": 0.866,
+      "z": 1.21,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-86",
+      "kind": "symbol",
+      "label": "EngineStatus",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 95,
+      "file": "AICA/desktop/src-tauri/src/lib.rs",
+      "x": -3.064,
+      "y": 8.828,
+      "z": -2.523,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-87",
+      "kind": "symbol",
+      "label": "dual_mode_test.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 96,
+      "file": "AICA/cloud/dual_mode_test.py",
+      "x": -6.431,
+      "y": -3.553,
+      "z": 0.762,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-88",
+      "kind": "symbol",
+      "label": "journey_test.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 97,
+      "file": "AICA/cloud/journey_test.py",
+      "x": -7.352,
+      "y": -3.886,
+      "z": 0.649,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-89",
+      "kind": "symbol",
+      "label": "main.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 98,
+      "file": "AICA/desktop/src/main.tsx",
+      "x": 1.431,
+      "y": -6.437,
+      "z": 2.456,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-90",
+      "kind": "symbol",
+      "label": "build.rs",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 99,
+      "file": "AICA/desktop/src-tauri/build.rs",
+      "x": -4.54,
+      "y": 7.194,
+      "z": -1.446,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-91",
+      "kind": "symbol",
+      "label": "gen_icon.py",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 100,
+      "file": "AICA/desktop/src-tauri/gen_icon.py",
+      "x": -3.789,
+      "y": 8.096,
+      "z": -3.544,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-92",
+      "kind": "symbol",
+      "label": "main.rs",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 101,
+      "file": "AICA/desktop/src-tauri/src/main.rs",
+      "x": -3.272,
+      "y": 5.931,
+      "z": -1.798,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-93",
+      "kind": "symbol",
+      "label": "vite-env.d.ts",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 102,
+      "file": "AICA/desktop/src/vite-env.d.ts",
+      "x": 0.936,
+      "y": -5.686,
+      "z": 2.395,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-94",
+      "kind": "symbol",
+      "label": "vite.config.ts",
+      "dir": "AICA/desktop",
+      "parentIdx": 103,
+      "file": "AICA/desktop/vite.config.ts",
+      "x": 7.669,
+      "y": -4.229,
+      "z": -1.173,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-95",
+      "kind": "symbol",
+      "label": "_require_write()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 9,
+      "file": "AICA/cloud/routers/deps.py",
+      "x": 0.487,
+      "y": 4.148,
+      "z": 2.426,
+      "weight": 0.194,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-96",
+      "kind": "symbol",
+      "label": "_today()",
+      "dir": "AICA/cloud",
+      "parentIdx": 10,
+      "file": "AICA/cloud/books.py",
+      "x": -5.564,
+      "y": -0.344,
+      "z": 0.762,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-97",
+      "kind": "symbol",
+      "label": "create_asset_ep()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 11,
+      "file": "AICA/cloud/routers/books.py",
+      "x": -0.053,
+      "y": 2.853,
+      "z": 2.245,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-98",
+      "kind": "symbol",
+      "label": "store.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 12,
+      "file": "AICA/cloud/store.py",
+      "x": -3.238,
+      "y": 1.531,
+      "z": 1.417,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-99",
+      "kind": "symbol",
+      "label": "ledger.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 13,
+      "file": "AICA/cloud/ledger.py",
+      "x": -5.384,
+      "y": 0.184,
+      "z": -0.009,
+      "weight": 0.23,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-100",
+      "kind": "symbol",
+      "label": "api",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 14,
+      "file": "AICA/desktop/src/lib/api.ts",
+      "x": 1.775,
+      "y": -2.623,
+      "z": 3.367,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-101",
+      "kind": "symbol",
+      "label": "ChatResult",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 15,
+      "file": "AICA/core-engine/aica/providers/base.py",
+      "x": -4.42,
+      "y": 3.832,
+      "z": 0.563,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-102",
+      "kind": "symbol",
+      "label": "get_core()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 16,
+      "file": "AICA/core-engine/aica/core/engine.py",
+      "x": -3.364,
+      "y": 3.273,
+      "z": 1.442,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-103",
+      "kind": "symbol",
+      "label": "chat()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 17,
+      "file": "AICA/cloud/routers/ai_orchestration.py",
+      "x": -0.643,
+      "y": 2.794,
+      "z": 1.899,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-104",
+      "kind": "symbol",
+      "label": "health()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 18,
+      "file": "AICA/core-engine/aica/app.py",
+      "x": -3.394,
+      "y": 2.18,
+      "z": 0.593,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-105",
+      "kind": "symbol",
+      "label": "memory.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 19,
+      "file": "AICA/core-engine/aica/memory/memory.py",
+      "x": -3.346,
+      "y": 3.995,
+      "z": 1.497,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-106",
+      "kind": "symbol",
+      "label": "session.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 20,
+      "file": "AICA/core-engine/aica/database/session.py",
+      "x": -4.902,
+      "y": 3.945,
+      "z": 0.931,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-107",
+      "kind": "symbol",
+      "label": "utils.ts",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 21,
+      "file": "AICA/desktop/src/lib/utils.ts",
+      "x": 1.083,
+      "y": -2.694,
+      "z": 2.534,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-108",
+      "kind": "symbol",
+      "label": "money()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 22,
+      "file": "AICA/desktop/src/pages/BooksPage.tsx",
+      "x": 1.346,
+      "y": -2.803,
+      "z": 2.236,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-109",
+      "kind": "symbol",
+      "label": "create_account()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 23,
+      "file": "AICA/cloud/routers/ledger.py",
+      "x": 0.374,
+      "y": 3.212,
+      "z": 2.37,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-110",
+      "kind": "symbol",
+      "label": "registry.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 24,
+      "file": "AICA/core-engine/aica/providers/registry.py",
+      "x": -2.664,
+      "y": 3.321,
+      "z": 0.936,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-111",
+      "kind": "symbol",
+      "label": "Business_agent.handle()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 25,
+      "file": "AICA/core-engine/aica/agent/business_agent.py",
+      "x": -3.982,
+      "y": 2.27,
+      "z": 2.124,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-112",
+      "kind": "symbol",
+      "label": "DraftTransactionSchema",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 26,
+      "file": "AICA/core-engine/aica/drafts.py",
+      "x": -4.397,
+      "y": 3.873,
+      "z": 0.223,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-113",
+      "kind": "symbol",
+      "label": "local_adapter.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 27,
+      "file": "AICA/core-engine/aica/adapters/local_adapter.py",
+      "x": -2.564,
+      "y": 3.904,
+      "z": 1.914,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-114",
+      "kind": "symbol",
+      "label": "useAuth.tsx",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 28,
+      "file": "AICA/desktop/src/lib/useAuth.tsx",
+      "x": 1.554,
+      "y": -3.432,
+      "z": 3.175,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-115",
+      "kind": "symbol",
+      "label": "clock_in()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 29,
+      "file": "AICA/cloud/routers/accounting.py",
+      "x": 1.398,
+      "y": 3.518,
+      "z": 1.522,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-116",
+      "kind": "symbol",
+      "label": "AdapterUnsupported",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 30,
+      "file": "AICA/core-engine/aica/adapters/base.py",
+      "x": -4.885,
+      "y": 3.094,
+      "z": 2.072,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-117",
+      "kind": "symbol",
+      "label": "commit_draft()",
+      "dir": "AICA/cloud",
+      "parentIdx": 31,
+      "file": "AICA/cloud/transactions.py",
+      "x": -5.047,
+      "y": -0.552,
+      "z": 1.213,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-118",
+      "kind": "symbol",
+      "label": "tenant_context()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 32,
+      "file": "AICA/core-engine/aica/tenancy.py",
+      "x": -2.708,
+      "y": 2.667,
+      "z": 0.217,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-119",
+      "kind": "symbol",
+      "label": "ToolCatalog",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 33,
+      "file": "AICA/core-engine/aica/tools/catalog.py",
+      "x": -3.143,
+      "y": 3.873,
+      "z": 2.228,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-120",
+      "kind": "symbol",
+      "label": "GeminiProvider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 34,
+      "file": "AICA/core-engine/aica/providers/gemini_provider.py",
+      "x": -4.556,
+      "y": 3.174,
+      "z": 0.678,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-121",
+      "kind": "symbol",
+      "label": "Customer",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 35,
+      "file": "AICA/core-engine/aica/database/models.py",
+      "x": -2.213,
+      "y": 3.381,
+      "z": 1.361,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-122",
+      "kind": "symbol",
+      "label": "Erpnext_adapter._get_list()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 36,
+      "file": "AICA/core-engine/aica/adapters/erpnext_adapter.py",
+      "x": -5.099,
+      "y": 2.751,
+      "z": 2.094,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-123",
+      "kind": "symbol",
+      "label": "AnthropicProvider",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 37,
+      "file": "AICA/core-engine/aica/providers/anthropic_provider.py",
+      "x": -2.731,
+      "y": 2.664,
+      "z": -0.291,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-124",
+      "kind": "symbol",
+      "label": "ChatPage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 38,
+      "file": "AICA/desktop/src/pages/ChatPage.tsx",
+      "x": -0.467,
+      "y": -3.976,
+      "z": 2.98,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-125",
+      "kind": "symbol",
+      "label": "module_data()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 39,
+      "file": "AICA/cloud/routers/modules.py",
+      "x": 0.907,
+      "y": 2.527,
+      "z": 1.376,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-126",
+      "kind": "symbol",
+      "label": "get_event_bus()",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 40,
+      "file": "AICA/core-engine/aica/events/bus.py",
+      "x": -2.475,
+      "y": 3.695,
+      "z": 1.832,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-127",
+      "kind": "symbol",
+      "label": "base.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 41,
+      "file": "AICA/core-engine/aica/services/base.py",
+      "x": -5.745,
+      "y": 3.236,
+      "z": 1.451,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-128",
+      "kind": "symbol",
+      "label": "base.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 42,
+      "file": "AICA/core-engine/aica/tools/base.py",
+      "x": -1.751,
+      "y": 3.034,
+      "z": -0.369,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-129",
+      "kind": "symbol",
+      "label": "Gate()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 43,
+      "file": "AICA/desktop/src/App.tsx",
+      "x": 2.464,
+      "y": -4.133,
+      "z": 2.742,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-130",
+      "kind": "symbol",
+      "label": "AccountingPage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 44,
+      "file": "AICA/desktop/src/pages/AccountingPage.tsx",
+      "x": 0.487,
+      "y": -4.061,
+      "z": 3.34,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-131",
+      "kind": "symbol",
+      "label": "compute_snapshot()",
+      "dir": "AICA/cloud",
+      "parentIdx": 45,
+      "file": "AICA/cloud/accounting.py",
+      "x": -6.342,
+      "y": -0.813,
+      "z": 0.813,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-132",
+      "kind": "symbol",
+      "label": "__init__.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 46,
+      "file": "AICA/core-engine/aica/adapters/__init__.py",
+      "x": -3.792,
+      "y": 2.02,
+      "z": 2.633,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-133",
+      "kind": "symbol",
+      "label": "groq_provider.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 47,
+      "file": "AICA/core-engine/aica/providers/groq_provider.py",
+      "x": -4.954,
+      "y": 3.213,
+      "z": 0.231,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-134",
+      "kind": "symbol",
+      "label": "openai_provider.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 48,
+      "file": "AICA/core-engine/aica/providers/openai_provider.py",
+      "x": -1.684,
+      "y": 3.245,
+      "z": 1.765,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-135",
+      "kind": "symbol",
+      "label": "loader.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 49,
+      "file": "AICA/core-engine/aica/metadata/loader.py",
+      "x": -5.448,
+      "y": 2.405,
+      "z": 1.62,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-136",
+      "kind": "symbol",
+      "label": "subscribe()",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 50,
+      "file": "AICA/cloud/routers/auth.py",
+      "x": 1.108,
+      "y": 2.773,
+      "z": 1.956,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-137",
+      "kind": "symbol",
+      "label": "NotificationCenter",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 51,
+      "file": "AICA/core-engine/aica/notifications/center.py",
+      "x": -3.483,
+      "y": 2.098,
+      "z": 0.058,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-138",
+      "kind": "symbol",
+      "label": "registry.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 52,
+      "file": "AICA/core-engine/aica/services/registry.py",
+      "x": -2.897,
+      "y": 1.671,
+      "z": 1.901,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-139",
+      "kind": "symbol",
+      "label": "TransactionPreview()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 53,
+      "file": "AICA/desktop/src/components/TransactionPreview.tsx",
+      "x": 0.196,
+      "y": -4.569,
+      "z": 1.241,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-140",
+      "kind": "symbol",
+      "label": "layer.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 54,
+      "file": "AICA/core-engine/aica/semantic/layer.py",
+      "x": -5.153,
+      "y": 3.034,
+      "z": 0.973,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-141",
+      "kind": "symbol",
+      "label": "translate.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 55,
+      "file": "AICA/core-engine/aica/providers/translate.py",
+      "x": -1.792,
+      "y": 2.72,
+      "z": -0.099,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-142",
+      "kind": "symbol",
+      "label": "OverviewPage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 56,
+      "file": "AICA/desktop/src/pages/OverviewPage.tsx",
+      "x": 2.814,
+      "y": -3.77,
+      "z": 3.679,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-143",
+      "kind": "symbol",
+      "label": "planner.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 57,
+      "file": "AICA/core-engine/aica/planner/planner.py",
+      "x": -4.751,
+      "y": 1.993,
+      "z": 2.268,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-144",
+      "kind": "symbol",
+      "label": "AccountingService",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 58,
+      "file": "AICA/core-engine/aica/services/modules.py",
+      "x": -3.893,
+      "y": 1.9,
+      "z": -0.239,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-145",
+      "kind": "symbol",
+      "label": "PermissionRule",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 60,
+      "file": "AICA/core-engine/aica/core/permissions.py",
+      "x": -5.634,
+      "y": 1.151,
+      "z": 1.856,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-146",
+      "kind": "symbol",
+      "label": "proactive.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 61,
+      "file": "AICA/core-engine/aica/intelligence/proactive.py",
+      "x": -2.735,
+      "y": 0.674,
+      "z": -0.102,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-147",
+      "kind": "symbol",
+      "label": "explain.py",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 62,
+      "file": "AICA/core-engine/aica/core/explain.py",
+      "x": -3.613,
+      "y": 2.48,
+      "z": 2.682,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-148",
+      "kind": "symbol",
+      "label": "Multi-LLM provider abstraction. Add a provider by...",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 63,
+      "file": "AICA/core-engine/aica/providers/__init__.py",
+      "x": -5.105,
+      "y": 2.003,
+      "z": 0.311,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-149",
+      "kind": "symbol",
+      "label": "AIPanel()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 64,
+      "file": "AICA/desktop/src/components/AIPanel.tsx",
+      "x": 0.352,
+      "y": -4.011,
+      "z": 2.621,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-150",
+      "kind": "symbol",
+      "label": "Sidebar()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 65,
+      "file": "AICA/desktop/src/components/Sidebar.tsx",
+      "x": 2.173,
+      "y": -4.636,
+      "z": 1.929,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-151",
+      "kind": "symbol",
+      "label": "Central configuration loaded from environment /.env.",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 66,
+      "file": "AICA/core-engine/aica/config.py",
+      "x": -2.073,
+      "y": 1.658,
+      "z": 0.449,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-152",
+      "kind": "symbol",
+      "label": "ModulePage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 67,
+      "file": "AICA/desktop/src/pages/ModulePage.tsx",
+      "x": 2.311,
+      "y": -5.195,
+      "z": 3.661,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-153",
+      "kind": "symbol",
+      "label": "provisioning.py",
+      "dir": "AICA/cloud",
+      "parentIdx": 68,
+      "file": "AICA/cloud/provisioning.py",
+      "x": -4.772,
+      "y": -1.4,
+      "z": 0.699,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-154",
+      "kind": "symbol",
+      "label": "Run the full journey",
+      "dir": "AICA",
+      "parentIdx": 69,
+      "file": "AICA/README.md",
+      "x": -1.078,
+      "y": -6.575,
+      "z": -4.732,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-155",
+      "kind": "symbol",
+      "label": "moduleConfig()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 70,
+      "file": "AICA/desktop/src/lib/modules.ts",
+      "x": 0.413,
+      "y": -4.656,
+      "z": 2.38,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-156",
+      "kind": "symbol",
+      "label": "PlanPage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 71,
+      "file": "AICA/desktop/src/pages/PlanPage.tsx",
+      "x": 2.096,
+      "y": -4.67,
+      "z": 2.245,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-157",
+      "kind": "symbol",
+      "label": "AICA Cloud routers. `cloud/main.py` used to be a ...",
+      "dir": "AICA/cloud/routers",
+      "parentIdx": 73,
+      "file": "AICA/cloud/routers/__init__.py",
+      "x": 3.49,
+      "y": 2.881,
+      "z": 2.234,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-158",
+      "kind": "symbol",
+      "label": "LoginPage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 74,
+      "file": "AICA/desktop/src/pages/LoginPage.tsx",
+      "x": 0.086,
+      "y": -5.5,
+      "z": 3.843,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-159",
+      "kind": "symbol",
+      "label": "_b64()",
+      "dir": "AICA/cloud",
+      "parentIdx": 76,
+      "file": "AICA/cloud/security.py",
+      "x": -6.158,
+      "y": -1.705,
+      "z": 1.991,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-160",
+      "kind": "symbol",
+      "label": "SettingsPage()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 77,
+      "file": "AICA/desktop/src/pages/SettingsPage.tsx",
+      "x": 1.481,
+      "y": -6.494,
+      "z": 1.635,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-161",
+      "kind": "symbol",
+      "label": "Event-driven architecture. Every business action ...",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 80,
+      "file": "AICA/core-engine/aica/events/__init__.py",
+      "x": -2.578,
+      "y": 1.416,
+      "z": 0.58,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-162",
+      "kind": "symbol",
+      "label": "get_plan()",
+      "dir": "AICA/cloud",
+      "parentIdx": 81,
+      "file": "AICA/cloud/plans.py",
+      "x": -6.651,
+      "y": -1.551,
+      "z": -0.416,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-163",
+      "kind": "symbol",
+      "label": "@tailwindcss/vite",
+      "dir": "AICA/desktop",
+      "parentIdx": 83,
+      "file": "AICA/desktop/package.json",
+      "x": 7.234,
+      "y": -0.985,
+      "z": -0.348,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-164",
+      "kind": "symbol",
+      "label": "Business Services layer: the single meeting point...",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 84,
+      "file": "AICA/core-engine/aica/services/__init__.py",
+      "x": -5.166,
+      "y": 0.808,
+      "z": -0.151,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-165",
+      "kind": "symbol",
+      "label": "Layout()",
+      "dir": "AICA/desktop/src",
+      "parentIdx": 85,
+      "file": "AICA/desktop/src/components/Layout.tsx",
+      "x": 2.882,
+      "y": -5.763,
+      "z": 2.931,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-166",
+      "kind": "symbol",
+      "label": "AICA Core Engine entrypoint. Run: uvicorn main:ap...",
+      "dir": "AICA/core-engine",
+      "parentIdx": 90,
+      "file": "AICA/core-engine/main.py",
+      "x": 7.377,
+      "y": 4.377,
+      "z": -0.972,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-167",
+      "kind": "symbol",
+      "label": "Customer journey (the priority)",
+      "dir": "AICA/cloud",
+      "parentIdx": 91,
+      "file": "AICA/cloud/README.md",
+      "x": -5.314,
+      "y": -3.862,
+      "z": 1.564,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-168",
+      "kind": "symbol",
+      "label": "_startup()",
+      "dir": "AICA/cloud",
+      "parentIdx": 92,
+      "file": "AICA/cloud/main.py",
+      "x": -7.591,
+      "y": -2.328,
+      "z": 1.157,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-169",
+      "kind": "symbol",
+      "label": "include",
+      "dir": "AICA/desktop",
+      "parentIdx": 93,
+      "file": "AICA/desktop/tsconfig.json",
+      "x": 5.421,
+      "y": -2.463,
+      "z": 0.52,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-170",
+      "kind": "symbol",
+      "label": "AICA backend: layered, interface-driven AI-first ...",
+      "dir": "AICA/core-engine/aica",
+      "parentIdx": 94,
+      "file": "AICA/core-engine/aica/__init__.py",
+      "x": -3.455,
+      "y": 0.783,
+      "z": 0.958,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-171",
+      "kind": "symbol",
+      "label": "lib.rs",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 95,
+      "file": "AICA/desktop/src-tauri/src/lib.rs",
+      "x": -3.886,
+      "y": 8.577,
+      "z": -1.397,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-172",
+      "kind": "symbol",
+      "label": "call()",
+      "dir": "AICA/cloud",
+      "parentIdx": 96,
+      "file": "AICA/cloud/dual_mode_test.py",
+      "x": -6.785,
+      "y": -3.837,
+      "z": -0.416,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-173",
+      "kind": "symbol",
+      "label": "call()",
+      "dir": "AICA/cloud",
+      "parentIdx": 97,
+      "file": "AICA/cloud/journey_test.py",
+      "x": -6.463,
+      "y": -4.006,
+      "z": 1.139,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-174",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 99,
+      "file": "AICA/desktop/src-tauri/build.rs",
+      "x": -4.54,
+      "y": 7.376,
+      "z": -1.446,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "aica-erp-sym-175",
+      "kind": "symbol",
+      "label": "Generate a simple AICA source icon (app-icon.png)...",
+      "dir": "AICA/desktop/src-tauri",
+      "parentIdx": 100,
+      "file": "AICA/desktop/src-tauri/gen_icon.py",
+      "x": -3.789,
+      "y": 7.803,
+      "z": -3.544,
+      "weight": 0.143,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.94,
+      0
+    ],
+    [
+      0,
+      3,
+      0.72,
+      0
+    ],
+    [
+      0,
+      4,
+      0.84,
+      0
+    ],
+    [
+      0,
+      5,
+      0.57,
+      0
+    ],
+    [
+      0,
+      6,
+      0.6,
+      0
+    ],
+    [
+      0,
+      7,
+      0.51,
+      0
+    ],
+    [
+      0,
+      8,
+      0.51,
+      0
+    ],
+    [
+      3,
+      9,
+      0.6,
+      0
+    ],
+    [
+      4,
+      10,
+      0.78,
+      0
+    ],
+    [
+      3,
+      11,
+      0.78,
+      0
+    ],
+    [
+      4,
+      12,
+      0.66,
+      0
+    ],
+    [
+      4,
+      13,
+      0.78,
+      0
+    ],
+    [
+      2,
+      14,
+      0.78,
+      0
+    ],
+    [
+      1,
+      15,
+      0.58,
+      0
+    ],
+    [
+      1,
+      16,
+      0.62,
+      0
+    ],
+    [
+      3,
+      17,
+      0.62,
+      0
+    ],
+    [
+      1,
+      18,
+      0.78,
+      0
+    ],
+    [
+      1,
+      19,
+      0.78,
+      0
+    ],
+    [
+      1,
+      20,
+      0.54,
+      0
+    ],
+    [
+      2,
+      21,
+      0.42,
+      0
+    ],
+    [
+      2,
+      22,
+      0.76,
+      0
+    ],
+    [
+      3,
+      23,
+      0.58,
+      0
+    ],
+    [
+      1,
+      24,
+      0.58,
+      0
+    ],
+    [
+      1,
+      25,
+      0.52,
+      0
+    ],
+    [
+      1,
+      26,
+      0.78,
+      0
+    ],
+    [
+      1,
+      27,
+      0.74,
+      0
+    ],
+    [
+      2,
+      28,
+      0.44,
+      0
+    ],
+    [
+      3,
+      29,
+      0.56,
+      0
+    ],
+    [
+      1,
+      30,
+      0.78,
+      0
+    ],
+    [
+      4,
+      31,
+      0.66,
+      0
+    ],
+    [
+      1,
+      32,
+      0.52,
+      0
+    ],
+    [
+      1,
+      33,
+      0.56,
+      0
+    ],
+    [
+      1,
+      34,
+      0.58,
+      0
+    ],
+    [
+      1,
+      35,
+      0.56,
+      0
+    ],
+    [
+      1,
+      36,
+      0.78,
+      0
+    ],
+    [
+      1,
+      37,
+      0.54,
+      0
+    ],
+    [
+      2,
+      38,
+      0.48,
+      0
+    ],
+    [
+      3,
+      39,
+      0.5,
+      0
+    ],
+    [
+      1,
+      40,
+      0.54,
+      0
+    ],
+    [
+      1,
+      41,
+      0.46,
+      0
+    ],
+    [
+      1,
+      42,
+      0.5,
+      0
+    ],
+    [
+      2,
+      43,
+      0.42,
+      0
+    ],
+    [
+      2,
+      44,
+      0.52,
+      0
+    ],
+    [
+      4,
+      45,
+      0.78,
+      0
+    ],
+    [
+      1,
+      46,
+      0.4,
+      0
+    ],
+    [
+      1,
+      47,
+      0.46,
+      0
+    ],
+    [
+      1,
+      48,
+      0.46,
+      0
+    ],
+    [
+      1,
+      49,
+      0.48,
+      0
+    ],
+    [
+      3,
+      50,
+      0.54,
+      0
+    ],
+    [
+      1,
+      51,
+      0.5,
+      0
+    ],
+    [
+      1,
+      52,
+      0.5,
+      0
+    ],
+    [
+      2,
+      53,
+      0.46,
+      0
+    ],
+    [
+      1,
+      54,
+      0.52,
+      0
+    ],
+    [
+      1,
+      55,
+      0.52,
+      0
+    ],
+    [
+      2,
+      56,
+      0.44,
+      0
+    ],
+    [
+      1,
+      57,
+      0.5,
+      0
+    ],
+    [
+      1,
+      58,
+      0.5,
+      0
+    ],
+    [
+      1,
+      59,
+      0.36,
+      0
+    ],
+    [
+      1,
+      60,
+      0.5,
+      0
+    ],
+    [
+      1,
+      61,
+      0.44,
+      0
+    ],
+    [
+      1,
+      62,
+      0.5,
+      0
+    ],
+    [
+      1,
+      63,
+      0.38,
+      0
+    ],
+    [
+      2,
+      64,
+      0.4,
+      0
+    ],
+    [
+      2,
+      65,
+      0.4,
+      0
+    ],
+    [
+      1,
+      66,
+      0.4,
+      0
+    ],
+    [
+      2,
+      67,
+      0.44,
+      0
+    ],
+    [
+      4,
+      68,
+      0.42,
+      0
+    ],
+    [
+      7,
+      69,
+      0.7,
+      0
+    ],
+    [
+      2,
+      70,
+      0.4,
+      0
+    ],
+    [
+      2,
+      71,
+      0.4,
+      0
+    ],
+    [
+      1,
+      72,
+      0.36,
+      0
+    ],
+    [
+      3,
+      73,
+      0.38,
+      0
+    ],
+    [
+      2,
+      74,
+      0.38,
+      0
+    ],
+    [
+      1,
+      75,
+      0.36,
+      0
+    ],
+    [
+      4,
+      76,
+      0.5,
+      0
+    ],
+    [
+      2,
+      77,
+      0.42,
+      0
+    ],
+    [
+      1,
+      78,
+      0.36,
+      0
+    ],
+    [
+      1,
+      79,
+      0.36,
+      0
+    ],
+    [
+      1,
+      80,
+      0.38,
+      0
+    ],
+    [
+      4,
+      81,
+      0.44,
+      0
+    ],
+    [
+      1,
+      82,
+      0.36,
+      0
+    ],
+    [
+      5,
+      83,
+      0.78,
+      0
+    ],
+    [
+      1,
+      84,
+      0.38,
+      0
+    ],
+    [
+      2,
+      85,
+      0.38,
+      0
+    ],
+    [
+      1,
+      86,
+      0.36,
+      0
+    ],
+    [
+      1,
+      87,
+      0.36,
+      0
+    ],
+    [
+      1,
+      88,
+      0.36,
+      0
+    ],
+    [
+      1,
+      89,
+      0.36,
+      0
+    ],
+    [
+      8,
+      90,
+      0.4,
+      0
+    ],
+    [
+      4,
+      91,
+      0.46,
+      0
+    ],
+    [
+      4,
+      92,
+      0.4,
+      0
+    ],
+    [
+      5,
+      93,
+      0.78,
+      0
+    ],
+    [
+      1,
+      94,
+      0.38,
+      0
+    ],
+    [
+      6,
+      95,
+      0.42,
+      0
+    ],
+    [
+      4,
+      96,
+      0.4,
+      0
+    ],
+    [
+      4,
+      97,
+      0.4,
+      0
+    ],
+    [
+      2,
+      98,
+      0.36,
+      0
+    ],
+    [
+      6,
+      99,
+      0.38,
+      0
+    ],
+    [
+      6,
+      100,
+      0.38,
+      0
+    ],
+    [
+      6,
+      101,
+      0.38,
+      0
+    ],
+    [
+      2,
+      102,
+      0.36,
+      0
+    ],
+    [
+      5,
+      103,
+      0.36,
+      0
+    ],
+    [
+      9,
+      104,
+      0.28,
+      0
+    ],
+    [
+      10,
+      105,
+      0.28,
+      0
+    ],
+    [
+      11,
+      106,
+      0.28,
+      0
+    ],
+    [
+      12,
+      107,
+      0.28,
+      0
+    ],
+    [
+      13,
+      108,
+      0.28,
+      0
+    ],
+    [
+      14,
+      109,
+      0.28,
+      0
+    ],
+    [
+      15,
+      110,
+      0.28,
+      0
+    ],
+    [
+      16,
+      111,
+      0.28,
+      0
+    ],
+    [
+      17,
+      112,
+      0.28,
+      0
+    ],
+    [
+      18,
+      113,
+      0.28,
+      0
+    ],
+    [
+      19,
+      114,
+      0.28,
+      0
+    ],
+    [
+      20,
+      115,
+      0.28,
+      0
+    ],
+    [
+      21,
+      116,
+      0.28,
+      0
+    ],
+    [
+      22,
+      117,
+      0.28,
+      0
+    ],
+    [
+      23,
+      118,
+      0.28,
+      0
+    ],
+    [
+      24,
+      119,
+      0.28,
+      0
+    ],
+    [
+      25,
+      120,
+      0.28,
+      0
+    ],
+    [
+      26,
+      121,
+      0.28,
+      0
+    ],
+    [
+      27,
+      122,
+      0.28,
+      0
+    ],
+    [
+      28,
+      123,
+      0.28,
+      0
+    ],
+    [
+      29,
+      124,
+      0.28,
+      0
+    ],
+    [
+      30,
+      125,
+      0.28,
+      0
+    ],
+    [
+      31,
+      126,
+      0.28,
+      0
+    ],
+    [
+      32,
+      127,
+      0.28,
+      0
+    ],
+    [
+      33,
+      128,
+      0.28,
+      0
+    ],
+    [
+      34,
+      129,
+      0.28,
+      0
+    ],
+    [
+      35,
+      130,
+      0.28,
+      0
+    ],
+    [
+      36,
+      131,
+      0.28,
+      0
+    ],
+    [
+      37,
+      132,
+      0.28,
+      0
+    ],
+    [
+      38,
+      133,
+      0.28,
+      0
+    ],
+    [
+      39,
+      134,
+      0.28,
+      0
+    ],
+    [
+      40,
+      135,
+      0.28,
+      0
+    ],
+    [
+      41,
+      136,
+      0.28,
+      0
+    ],
+    [
+      42,
+      137,
+      0.28,
+      0
+    ],
+    [
+      43,
+      138,
+      0.28,
+      0
+    ],
+    [
+      44,
+      139,
+      0.28,
+      0
+    ],
+    [
+      45,
+      140,
+      0.28,
+      0
+    ],
+    [
+      46,
+      141,
+      0.28,
+      0
+    ],
+    [
+      47,
+      142,
+      0.28,
+      0
+    ],
+    [
+      48,
+      143,
+      0.28,
+      0
+    ],
+    [
+      49,
+      144,
+      0.28,
+      0
+    ],
+    [
+      50,
+      145,
+      0.28,
+      0
+    ],
+    [
+      51,
+      146,
+      0.28,
+      0
+    ],
+    [
+      52,
+      147,
+      0.28,
+      0
+    ],
+    [
+      53,
+      148,
+      0.28,
+      0
+    ],
+    [
+      54,
+      149,
+      0.28,
+      0
+    ],
+    [
+      55,
+      150,
+      0.28,
+      0
+    ],
+    [
+      56,
+      151,
+      0.28,
+      0
+    ],
+    [
+      57,
+      152,
+      0.28,
+      0
+    ],
+    [
+      58,
+      153,
+      0.28,
+      0
+    ],
+    [
+      59,
+      154,
+      0.28,
+      0
+    ],
+    [
+      60,
+      155,
+      0.28,
+      0
+    ],
+    [
+      61,
+      156,
+      0.28,
+      0
+    ],
+    [
+      62,
+      157,
+      0.28,
+      0
+    ],
+    [
+      63,
+      158,
+      0.28,
+      0
+    ],
+    [
+      64,
+      159,
+      0.28,
+      0
+    ],
+    [
+      65,
+      160,
+      0.28,
+      0
+    ],
+    [
+      66,
+      161,
+      0.28,
+      0
+    ],
+    [
+      67,
+      162,
+      0.28,
+      0
+    ],
+    [
+      68,
+      163,
+      0.28,
+      0
+    ],
+    [
+      69,
+      164,
+      0.28,
+      0
+    ],
+    [
+      70,
+      165,
+      0.28,
+      0
+    ],
+    [
+      71,
+      166,
+      0.28,
+      0
+    ],
+    [
+      72,
+      167,
+      0.28,
+      0
+    ],
+    [
+      73,
+      168,
+      0.28,
+      0
+    ],
+    [
+      74,
+      169,
+      0.28,
+      0
+    ],
+    [
+      75,
+      170,
+      0.28,
+      0
+    ],
+    [
+      76,
+      171,
+      0.28,
+      0
+    ],
+    [
+      77,
+      172,
+      0.28,
+      0
+    ],
+    [
+      78,
+      173,
+      0.28,
+      0
+    ],
+    [
+      79,
+      174,
+      0.28,
+      0
+    ],
+    [
+      80,
+      175,
+      0.28,
+      0
+    ],
+    [
+      81,
+      176,
+      0.28,
+      0
+    ],
+    [
+      82,
+      177,
+      0.28,
+      0
+    ],
+    [
+      83,
+      178,
+      0.28,
+      0
+    ],
+    [
+      84,
+      179,
+      0.28,
+      0
+    ],
+    [
+      85,
+      180,
+      0.28,
+      0
+    ],
+    [
+      86,
+      181,
+      0.28,
+      0
+    ],
+    [
+      87,
+      182,
+      0.28,
+      0
+    ],
+    [
+      88,
+      183,
+      0.28,
+      0
+    ],
+    [
+      89,
+      184,
+      0.28,
+      0
+    ],
+    [
+      90,
+      185,
+      0.28,
+      0
+    ],
+    [
+      91,
+      186,
+      0.28,
+      0
+    ],
+    [
+      92,
+      187,
+      0.28,
+      0
+    ],
+    [
+      93,
+      188,
+      0.28,
+      0
+    ],
+    [
+      94,
+      189,
+      0.28,
+      0
+    ],
+    [
+      95,
+      190,
+      0.28,
+      0
+    ],
+    [
+      96,
+      191,
+      0.28,
+      0
+    ],
+    [
+      97,
+      192,
+      0.28,
+      0
+    ],
+    [
+      98,
+      193,
+      0.28,
+      0
+    ],
+    [
+      99,
+      194,
+      0.28,
+      0
+    ],
+    [
+      100,
+      195,
+      0.28,
+      0
+    ],
+    [
+      101,
+      196,
+      0.28,
+      0
+    ],
+    [
+      102,
+      197,
+      0.28,
+      0
+    ],
+    [
+      103,
+      198,
+      0.28,
+      0
+    ],
+    [
+      9,
+      199,
+      0.28,
+      0
+    ],
+    [
+      10,
+      200,
+      0.28,
+      0
+    ],
+    [
+      11,
+      201,
+      0.28,
+      0
+    ],
+    [
+      12,
+      202,
+      0.28,
+      0
+    ],
+    [
+      13,
+      203,
+      0.28,
+      0
+    ],
+    [
+      14,
+      204,
+      0.28,
+      0
+    ],
+    [
+      15,
+      205,
+      0.28,
+      0
+    ],
+    [
+      16,
+      206,
+      0.28,
+      0
+    ],
+    [
+      17,
+      207,
+      0.28,
+      0
+    ],
+    [
+      18,
+      208,
+      0.28,
+      0
+    ],
+    [
+      19,
+      209,
+      0.28,
+      0
+    ],
+    [
+      20,
+      210,
+      0.28,
+      0
+    ],
+    [
+      21,
+      211,
+      0.28,
+      0
+    ],
+    [
+      22,
+      212,
+      0.28,
+      0
+    ],
+    [
+      23,
+      213,
+      0.28,
+      0
+    ],
+    [
+      24,
+      214,
+      0.28,
+      0
+    ],
+    [
+      25,
+      215,
+      0.28,
+      0
+    ],
+    [
+      26,
+      216,
+      0.28,
+      0
+    ],
+    [
+      27,
+      217,
+      0.28,
+      0
+    ],
+    [
+      28,
+      218,
+      0.28,
+      0
+    ],
+    [
+      29,
+      219,
+      0.28,
+      0
+    ],
+    [
+      30,
+      220,
+      0.28,
+      0
+    ],
+    [
+      31,
+      221,
+      0.28,
+      0
+    ],
+    [
+      32,
+      222,
+      0.28,
+      0
+    ],
+    [
+      33,
+      223,
+      0.28,
+      0
+    ],
+    [
+      34,
+      224,
+      0.28,
+      0
+    ],
+    [
+      35,
+      225,
+      0.28,
+      0
+    ],
+    [
+      36,
+      226,
+      0.28,
+      0
+    ],
+    [
+      37,
+      227,
+      0.28,
+      0
+    ],
+    [
+      38,
+      228,
+      0.28,
+      0
+    ],
+    [
+      39,
+      229,
+      0.28,
+      0
+    ],
+    [
+      40,
+      230,
+      0.28,
+      0
+    ],
+    [
+      41,
+      231,
+      0.28,
+      0
+    ],
+    [
+      42,
+      232,
+      0.28,
+      0
+    ],
+    [
+      43,
+      233,
+      0.28,
+      0
+    ],
+    [
+      44,
+      234,
+      0.28,
+      0
+    ],
+    [
+      45,
+      235,
+      0.28,
+      0
+    ],
+    [
+      46,
+      236,
+      0.28,
+      0
+    ],
+    [
+      47,
+      237,
+      0.28,
+      0
+    ],
+    [
+      48,
+      238,
+      0.28,
+      0
+    ],
+    [
+      49,
+      239,
+      0.28,
+      0
+    ],
+    [
+      50,
+      240,
+      0.28,
+      0
+    ],
+    [
+      51,
+      241,
+      0.28,
+      0
+    ],
+    [
+      52,
+      242,
+      0.28,
+      0
+    ],
+    [
+      53,
+      243,
+      0.28,
+      0
+    ],
+    [
+      54,
+      244,
+      0.28,
+      0
+    ],
+    [
+      55,
+      245,
+      0.28,
+      0
+    ],
+    [
+      56,
+      246,
+      0.28,
+      0
+    ],
+    [
+      57,
+      247,
+      0.28,
+      0
+    ],
+    [
+      58,
+      248,
+      0.28,
+      0
+    ],
+    [
+      60,
+      249,
+      0.28,
+      0
+    ],
+    [
+      61,
+      250,
+      0.28,
+      0
+    ],
+    [
+      62,
+      251,
+      0.28,
+      0
+    ],
+    [
+      63,
+      252,
+      0.28,
+      0
+    ],
+    [
+      64,
+      253,
+      0.28,
+      0
+    ],
+    [
+      65,
+      254,
+      0.28,
+      0
+    ],
+    [
+      66,
+      255,
+      0.28,
+      0
+    ],
+    [
+      67,
+      256,
+      0.28,
+      0
+    ],
+    [
+      68,
+      257,
+      0.28,
+      0
+    ],
+    [
+      69,
+      258,
+      0.28,
+      0
+    ],
+    [
+      70,
+      259,
+      0.28,
+      0
+    ],
+    [
+      71,
+      260,
+      0.28,
+      0
+    ],
+    [
+      73,
+      261,
+      0.28,
+      0
+    ],
+    [
+      74,
+      262,
+      0.28,
+      0
+    ],
+    [
+      76,
+      263,
+      0.28,
+      0
+    ],
+    [
+      77,
+      264,
+      0.28,
+      0
+    ],
+    [
+      80,
+      265,
+      0.28,
+      0
+    ],
+    [
+      81,
+      266,
+      0.28,
+      0
+    ],
+    [
+      83,
+      267,
+      0.28,
+      0
+    ],
+    [
+      84,
+      268,
+      0.28,
+      0
+    ],
+    [
+      85,
+      269,
+      0.28,
+      0
+    ],
+    [
+      90,
+      270,
+      0.28,
+      0
+    ],
+    [
+      91,
+      271,
+      0.28,
+      0
+    ],
+    [
+      92,
+      272,
+      0.28,
+      0
+    ],
+    [
+      93,
+      273,
+      0.28,
+      0
+    ],
+    [
+      94,
+      274,
+      0.28,
+      0
+    ],
+    [
+      95,
+      275,
+      0.28,
+      0
+    ],
+    [
+      96,
+      276,
+      0.28,
+      0
+    ],
+    [
+      97,
+      277,
+      0.28,
+      0
+    ],
+    [
+      99,
+      278,
+      0.28,
+      0
+    ],
+    [
+      100,
+      279,
+      0.28,
+      0
+    ],
+    [
+      4,
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      0.768,
+      1
+    ],
+    [
+      3,
+      1,
+      0.764,
+      1
+    ],
+    [
+      8,
+      1,
+      0.442,
+      1
+    ],
+    [
+      10,
+      13,
+      0.886,
+      1
+    ],
+    [
+      11,
+      9,
+      0.864,
+      1
+    ],
+    [
+      11,
+      12,
+      0.768,
+      1
+    ],
+    [
+      9,
+      23,
+      0.734,
+      1
+    ],
+    [
+      27,
+      20,
+      0.715,
+      1
+    ],
+    [
+      17,
+      9,
+      0.704,
+      1
+    ],
+    [
+      14,
+      22,
+      0.693,
+      1
+    ],
+    [
+      31,
+      26,
+      0.686,
+      1
+    ],
+    [
+      21,
+      22,
+      0.681,
+      1
+    ],
+    [
+      29,
+      9,
+      0.668,
+      1
+    ],
+    [
+      25,
+      26,
+      0.639,
+      1
+    ],
+    [
+      15,
+      34,
+      0.629,
+      1
+    ],
+    [
+      37,
+      15,
+      0.629,
+      1
+    ],
+    [
+      59,
+      35,
+      0.622,
+      1
+    ],
+    [
+      15,
+      47,
+      0.611,
+      1
+    ],
+    [
+      15,
+      48,
+      0.611,
+      1
+    ],
+    [
+      42,
+      33,
+      0.611,
+      1
+    ],
+    [
+      72,
+      19,
+      0.583,
+      1
+    ],
+    [
+      19,
+      32,
+      0.583,
+      1
+    ],
+    [
+      14,
+      44,
+      0.583,
+      1
+    ],
+    [
+      41,
+      58,
+      0.579,
+      1
+    ],
+    [
+      9,
+      39,
+      0.56,
+      1
+    ],
+    [
+      16,
+      40,
+      0.56,
+      1
+    ],
+    [
+      14,
+      38,
+      0.56,
+      1
+    ],
+    [
+      15,
+      24,
+      0.555,
+      1
+    ],
+    [
+      30,
+      36,
+      0.55,
+      1
+    ],
+    [
+      79,
+      57,
+      0.533,
+      1
+    ],
+    [
+      64,
+      14,
+      0.533,
+      1
+    ],
+    [
+      53,
+      21,
+      0.533,
+      1
+    ],
+    [
+      14,
+      28,
+      0.533,
+      1
+    ],
+    [
+      41,
+      52,
+      0.527,
+      1
+    ],
+    [
+      50,
+      12,
+      0.501,
+      1
+    ],
+    [
+      18,
+      49,
+      0.501,
+      1
+    ],
+    [
+      18,
+      51,
+      0.501,
+      1
+    ],
+    [
+      80,
+      40,
+      0.501,
+      1
+    ],
+    [
+      63,
+      15,
+      0.501,
+      1
+    ],
+    [
+      82,
+      54,
+      0.501,
+      1
+    ],
+    [
+      43,
+      28,
+      0.501,
+      1
+    ],
+    [
+      14,
+      56,
+      0.501,
+      1
+    ],
+    [
+      16,
+      60,
+      0.494,
+      1
+    ],
+    [
+      46,
+      30,
+      0.462,
+      1
+    ],
+    [
+      86,
+      25,
+      0.462,
+      1
+    ],
+    [
+      25,
+      62,
+      0.462,
+      1
+    ],
+    [
+      78,
+      16,
+      0.462,
+      1
+    ],
+    [
+      87,
+      61,
+      0.462,
+      1
+    ],
+    [
+      88,
+      49,
+      0.462,
+      1
+    ],
+    [
+      89,
+      51,
+      0.462,
+      1
+    ],
+    [
+      63,
+      55,
+      0.462,
+      1
+    ],
+    [
+      84,
+      52,
+      0.462,
+      1
+    ],
+    [
+      75,
+      42,
+      0.462,
+      1
+    ],
+    [
+      43,
+      70,
+      0.462,
+      1
+    ],
+    [
+      65,
+      28,
+      0.462,
+      1
+    ],
+    [
+      14,
+      67,
+      0.462,
+      1
+    ],
+    [
+      14,
+      71,
+      0.462,
+      1
+    ],
+    [
+      28,
+      74,
+      0.462,
+      1
+    ],
+    [
+      28,
+      77,
+      0.462,
+      1
+    ],
+    [
+      81,
+      50,
+      0.412,
+      1
+    ],
+    [
+      68,
+      32,
+      0.412,
+      1
+    ],
+    [
+      43,
+      85,
+      0.412,
+      1
+    ],
+    [
+      45,
+      12,
+      0.341,
+      1
+    ],
+    [
+      92,
+      12,
+      0.341,
+      1
+    ],
+    [
+      73,
+      29,
+      0.341,
+      1
+    ],
+    [
+      50,
+      76,
+      0.341,
+      1
+    ],
+    [
+      94,
+      18,
+      0.341,
+      1
+    ],
+    [
+      46,
+      66,
+      0.341,
+      1
+    ],
+    [
+      18,
+      90,
+      0.341,
+      1
+    ],
+    [
+      43,
+      98,
+      0.341,
+      1
+    ],
+    [
+      23,
+      12,
+      0.654,
+      1
+    ],
+    [
+      29,
+      12,
+      0.639,
+      1
+    ],
+    [
+      10,
+      11,
+      0.622,
+      1
+    ],
+    [
+      17,
+      12,
+      0.622,
+      1
+    ],
+    [
+      35,
+      20,
+      0.583,
+      1
+    ],
+    [
+      21,
+      38,
+      0.56,
+      1
+    ],
+    [
+      17,
+      32,
+      0.533,
+      1
+    ],
+    [
+      9,
+      12,
+      0.533,
+      1
+    ],
+    [
+      16,
+      42,
+      0.533,
+      1
+    ],
+    [
+      20,
+      32,
+      0.533,
+      1
+    ],
+    [
+      39,
+      12,
+      0.501,
+      1
+    ],
+    [
+      30,
+      16,
+      0.501,
+      1
+    ],
+    [
+      16,
+      20,
+      0.501,
+      1
+    ],
+    [
+      40,
+      51,
+      0.501,
+      1
+    ],
+    [
+      53,
+      14,
+      0.501,
+      1
+    ],
+    [
+      21,
+      44,
+      0.501,
+      1
+    ],
+    [
+      37,
+      24,
+      0.494,
+      1
+    ],
+    [
+      34,
+      24,
+      0.494,
+      1
+    ],
+    [
+      47,
+      24,
+      0.494,
+      1
+    ],
+    [
+      48,
+      24,
+      0.494,
+      1
+    ],
+    [
+      17,
+      31,
+      0.462,
+      1
+    ],
+    [
+      39,
+      32,
+      0.462,
+      1
+    ],
+    [
+      39,
+      52,
+      0.462,
+      1
+    ],
+    [
+      46,
+      36,
+      0.462,
+      1
+    ],
+    [
+      46,
+      27,
+      0.462,
+      1
+    ],
+    [
+      25,
+      19,
+      0.462,
+      1
+    ],
+    [
+      18,
+      16,
+      0.462,
+      1
+    ],
+    [
+      18,
+      19,
+      0.462,
+      1
+    ],
+    [
+      18,
+      24,
+      0.462,
+      1
+    ],
+    [
+      16,
+      62,
+      0.462,
+      1
+    ],
+    [
+      16,
+      41,
+      0.462,
+      1
+    ],
+    [
+      59,
+      20,
+      0.462,
+      1
+    ],
+    [
+      19,
+      49,
+      0.462,
+      1
+    ],
+    [
+      63,
+      24,
+      0.462,
+      1
+    ],
+    [
+      37,
+      55,
+      0.462,
+      1
+    ],
+    [
+      34,
+      55,
+      0.462,
+      1
+    ],
+    [
+      75,
+      33,
+      0.462,
+      1
+    ],
+    [
+      64,
+      21,
+      0.462,
+      1
+    ],
+    [
+      65,
+      21,
+      0.462,
+      1
+    ],
+    [
+      53,
+      38,
+      0.462,
+      1
+    ],
+    [
+      28,
+      44,
+      0.462,
+      1
+    ],
+    [
+      28,
+      38,
+      0.462,
+      1
+    ],
+    [
+      28,
+      56,
+      0.462,
+      1
+    ],
+    [
+      28,
+      71,
+      0.462,
+      1
+    ],
+    [
+      21,
+      56,
+      0.462,
+      1
+    ],
+    [
+      30,
+      27,
+      0.453,
+      1
+    ],
+    [
+      13,
+      23,
+      0.412,
+      1
+    ],
+    [
+      17,
+      16,
+      0.412,
+      1
+    ],
+    [
+      17,
+      61,
+      0.412,
+      1
+    ],
+    [
+      50,
+      9,
+      0.412,
+      1
+    ],
+    [
+      46,
+      18,
+      0.412,
+      1
+    ],
+    [
+      46,
+      16,
+      0.412,
+      1
+    ],
+    [
+      46,
+      49,
+      0.412,
+      1
+    ],
+    [
+      25,
+      16,
+      0.412,
+      1
+    ],
+    [
+      25,
+      57,
+      0.412,
+      1
+    ],
+    [
+      25,
+      24,
+      0.412,
+      1
+    ],
+    [
+      25,
+      54,
+      0.412,
+      1
+    ],
+    [
+      25,
+      33,
+      0.412,
+      1
+    ],
+    [
+      25,
+      18,
+      0.412,
+      1
+    ],
+    [
+      18,
+      20,
+      0.412,
+      1
+    ],
+    [
+      18,
+      40,
+      0.412,
+      1
+    ],
+    [
+      18,
+      61,
+      0.412,
+      1
+    ],
+    [
+      18,
+      57,
+      0.412,
+      1
+    ],
+    [
+      18,
+      54,
+      0.412,
+      1
+    ],
+    [
+      18,
+      33,
+      0.412,
+      1
+    ],
+    [
+      78,
+      60,
+      0.412,
+      1
+    ],
+    [
+      16,
+      33,
+      0.412,
+      1
+    ],
+    [
+      16,
+      61,
+      0.412,
+      1
+    ],
+    [
+      19,
+      54,
+      0.412,
+      1
+    ],
+    [
+      41,
+      33,
+      0.412,
+      1
+    ],
+    [
+      65,
+      70,
+      0.412,
+      1
+    ],
+    [
+      14,
+      74,
+      0.412,
+      1
+    ],
+    [
+      70,
+      67,
+      0.412,
+      1
+    ],
+    [
+      45,
+      29,
+      0.341,
+      1
+    ],
+    [
+      45,
+      17,
+      0.341,
+      1
+    ],
+    [
+      10,
+      12,
+      0.341,
+      1
+    ],
+    [
+      13,
+      12,
+      0.341,
+      1
+    ],
+    [
+      68,
+      12,
+      0.341,
+      1
+    ],
+    [
+      68,
+      50,
+      0.341,
+      1
+    ],
+    [
+      68,
+      20,
+      0.341,
+      1
+    ],
+    [
+      68,
+      19,
+      0.341,
+      1
+    ],
+    [
+      68,
+      49,
+      0.341,
+      1
+    ],
+    [
+      73,
+      17,
+      0.341,
+      1
+    ],
+    [
+      73,
+      50,
+      0.341,
+      1
+    ],
+    [
+      73,
+      11,
+      0.341,
+      1
+    ],
+    [
+      73,
+      23,
+      0.341,
+      1
+    ],
+    [
+      73,
+      39,
+      0.341,
+      1
+    ],
+    [
+      17,
+      25,
+      0.341,
+      1
+    ],
+    [
+      17,
+      19,
+      0.341,
+      1
+    ],
+    [
+      17,
+      24,
+      0.341,
+      1
+    ],
+    [
+      17,
+      51,
+      0.341,
+      1
+    ],
+    [
+      9,
+      76,
+      0.341,
+      1
+    ],
+    [
+      39,
+      33,
+      0.341,
+      1
+    ],
+    [
+      31,
+      62,
+      0.341,
+      1
+    ],
+    [
+      31,
+      60,
+      0.341,
+      1
+    ],
+    [
+      27,
+      35,
+      0.341,
+      1
+    ],
+    [
+      18,
+      66,
+      0.341,
+      1
+    ],
+    [
+      18,
+      60,
+      0.341,
+      1
+    ],
+    [
+      66,
+      37,
+      0.341,
+      1
+    ],
+    [
+      66,
+      34,
+      0.341,
+      1
+    ],
+    [
+      66,
+      47,
+      0.341,
+      1
+    ],
+    [
+      66,
+      48,
+      0.341,
+      1
+    ],
+    [
+      66,
+      24,
+      0.341,
+      1
+    ],
+    [
+      66,
+      90,
+      0.341,
+      1
+    ],
+    [
+      16,
+      35,
+      0.341,
+      1
+    ],
+    [
+      58,
+      52,
+      0.341,
+      1
+    ],
+    [
+      43,
+      44,
+      0.341,
+      1
+    ],
+    [
+      43,
+      22,
+      0.341,
+      1
+    ],
+    [
+      43,
+      38,
+      0.341,
+      1
+    ],
+    [
+      43,
+      74,
+      0.341,
+      1
+    ],
+    [
+      43,
+      67,
+      0.341,
+      1
+    ],
+    [
+      43,
+      56,
+      0.341,
+      1
+    ],
+    [
+      43,
+      71,
+      0.341,
+      1
+    ],
+    [
+      43,
+      77,
+      0.341,
+      1
+    ],
+    [
+      64,
+      67,
+      0.341,
+      1
+    ],
+    [
+      85,
+      65,
+      0.341,
+      1
+    ],
+    [
+      140,
+      235,
+      0.8,
+      1
+    ],
+    [
+      140,
+      202,
+      0.8,
+      1
+    ],
+    [
+      105,
+      200,
+      0.8,
+      1
+    ],
+    [
+      105,
+      202,
+      0.8,
+      1
+    ],
+    [
+      191,
+      276,
+      0.8,
+      1
+    ],
+    [
+      192,
+      277,
+      0.8,
+      1
+    ],
+    [
+      108,
+      203,
+      0.8,
+      1
+    ],
+    [
+      202,
+      203,
+      0.8,
+      1
+    ],
+    [
+      187,
+      272,
+      0.8,
+      1
+    ],
+    [
+      187,
+      202,
+      0.8,
+      1
+    ],
+    [
+      176,
+      266,
+      0.8,
+      1
+    ],
+    [
+      145,
+      176,
+      0.8,
+      1
+    ],
+    [
+      240,
+      266,
+      0.8,
+      1
+    ],
+    [
+      163,
+      257,
+      0.8,
+      1
+    ],
+    [
+      127,
+      257,
+      0.8,
+      1
+    ],
+    [
+      202,
+      257,
+      0.8,
+      1
+    ],
+    [
+      145,
+      257,
+      0.8,
+      1
+    ],
+    [
+      114,
+      163,
+      0.8,
+      1
+    ],
+    [
+      144,
+      163,
+      0.8,
+      1
+    ],
+    [
+      163,
+      222,
+      0.8,
+      1
+    ],
+    [
+      124,
+      168,
+      0.8,
+      1
+    ],
+    [
+      112,
+      168,
+      0.8,
+      1
+    ],
+    [
+      145,
+      168,
+      0.8,
+      1
+    ],
+    [
+      106,
+      168,
+      0.8,
+      1
+    ],
+    [
+      118,
+      168,
+      0.8,
+      1
+    ],
+    [
+      134,
+      168,
+      0.8,
+      1
+    ],
+    [
+      168,
+      261,
+      0.8,
+      1
+    ],
+    [
+      124,
+      219,
+      0.8,
+      1
+    ],
+    [
+      104,
+      124,
+      0.8,
+      1
+    ],
+    [
+      124,
+      202,
+      0.8,
+      1
+    ],
+    [
+      104,
+      219,
+      0.8,
+      1
+    ],
+    [
+      107,
+      219,
+      0.8,
+      1
+    ],
+    [
+      112,
+      207,
+      0.8,
+      1
+    ],
+    [
+      104,
+      112,
+      0.8,
+      1
+    ],
+    [
+      112,
+      127,
+      0.8,
+      1
+    ],
+    [
+      112,
+      202,
+      0.8,
+      1
+    ],
+    [
+      112,
+      126,
+      0.8,
+      1
+    ],
+    [
+      107,
+      207,
+      0.8,
+      1
+    ],
+    [
+      114,
+      207,
+      0.8,
+      1
+    ],
+    [
+      207,
+      222,
+      0.8,
+      1
+    ],
+    [
+      145,
+      240,
+      0.8,
+      1
+    ],
+    [
+      145,
+      171,
+      0.8,
+      1
+    ],
+    [
+      145,
+      202,
+      0.8,
+      1
+    ],
+    [
+      107,
+      240,
+      0.8,
+      1
+    ],
+    [
+      106,
+      201,
+      0.8,
+      1
+    ],
+    [
+      104,
+      106,
+      0.8,
+      1
+    ],
+    [
+      106,
+      199,
+      0.8,
+      1
+    ],
+    [
+      106,
+      202,
+      0.8,
+      1
+    ],
+    [
+      199,
+      201,
+      0.8,
+      1
+    ],
+    [
+      107,
+      201,
+      0.8,
+      1
+    ],
+    [
+      104,
+      107,
+      0.8,
+      1
+    ],
+    [
+      104,
+      199,
+      0.8,
+      1
+    ],
+    [
+      104,
+      118,
+      0.8,
+      1
+    ],
+    [
+      107,
+      199,
+      0.8,
+      1
+    ],
+    [
+      118,
+      199,
+      0.8,
+      1
+    ],
+    [
+      199,
+      213,
+      0.8,
+      1
+    ],
+    [
+      118,
+      213,
+      0.8,
+      1
+    ],
+    [
+      118,
+      202,
+      0.8,
+      1
+    ],
+    [
+      107,
+      213,
+      0.8,
+      1
+    ],
+    [
+      134,
+      229,
+      0.8,
+      1
+    ],
+    [
+      127,
+      134,
+      0.8,
+      1
+    ],
+    [
+      134,
+      202,
+      0.8,
+      1
+    ],
+    [
+      107,
+      229,
+      0.8,
+      1
+    ],
+    [
+      222,
+      229,
+      0.8,
+      1
+    ],
+    [
+      128,
+      229,
+      0.8,
+      1
+    ],
+    [
+      171,
+      263,
+      0.8,
+      1
+    ],
+    [
+      107,
+      202,
+      0.8,
+      1
+    ],
+    [
+      126,
+      221,
+      0.8,
+      1
+    ],
+    [
+      121,
+      126,
+      0.8,
+      1
+    ],
+    [
+      113,
+      189,
+      0.8,
+      1
+    ],
+    [
+      189,
+      274,
+      0.8,
+      1
+    ],
+    [
+      125,
+      236,
+      0.8,
+      1
+    ],
+    [
+      131,
+      236,
+      0.8,
+      1
+    ],
+    [
+      141,
+      236,
+      0.8,
+      1
+    ],
+    [
+      217,
+      236,
+      0.8,
+      1
+    ],
+    [
+      122,
+      236,
+      0.8,
+      1
+    ],
+    [
+      161,
+      236,
+      0.8,
+      1
+    ],
+    [
+      125,
+      141,
+      0.8,
+      1
+    ],
+    [
+      131,
+      141,
+      0.8,
+      1
+    ],
+    [
+      122,
+      141,
+      0.8,
+      1
+    ],
+    [
+      113,
+      141,
+      0.8,
+      1
+    ],
+    [
+      141,
+      208,
+      0.8,
+      1
+    ],
+    [
+      111,
+      141,
+      0.8,
+      1
+    ],
+    [
+      141,
+      239,
+      0.8,
+      1
+    ],
+    [
+      131,
+      220,
+      0.68,
+      1
+    ],
+    [
+      111,
+      220,
+      0.8,
+      1
+    ],
+    [
+      125,
+      131,
+      0.68,
+      1
+    ],
+    [
+      125,
+      217,
+      0.8,
+      1
+    ],
+    [
+      122,
+      125,
+      0.68,
+      1
+    ],
+    [
+      111,
+      125,
+      0.8,
+      1
+    ],
+    [
+      131,
+      226,
+      0.8,
+      1
+    ],
+    [
+      122,
+      217,
+      0.8,
+      1
+    ],
+    [
+      130,
+      217,
+      0.8,
+      1
+    ],
+    [
+      210,
+      217,
+      0.8,
+      1
+    ],
+    [
+      115,
+      217,
+      0.8,
+      1
+    ],
+    [
+      120,
+      181,
+      0.8,
+      1
+    ],
+    [
+      120,
+      206,
+      0.8,
+      1
+    ],
+    [
+      120,
+      251,
+      0.8,
+      1
+    ],
+    [
+      120,
+      157,
+      0.8,
+      1
+    ],
+    [
+      120,
+      121,
+      0.8,
+      1
+    ],
+    [
+      120,
+      209,
+      0.8,
+      1
+    ],
+    [
+      114,
+      120,
+      0.8,
+      1
+    ],
+    [
+      120,
+      152,
+      0.8,
+      1
+    ],
+    [
+      120,
+      149,
+      0.8,
+      1
+    ],
+    [
+      120,
+      128,
+      0.8,
+      1
+    ],
+    [
+      206,
+      215,
+      0.8,
+      1
+    ],
+    [
+      114,
+      215,
+      0.8,
+      1
+    ],
+    [
+      152,
+      215,
+      0.8,
+      1
+    ],
+    [
+      149,
+      215,
+      0.8,
+      1
+    ],
+    [
+      128,
+      215,
+      0.8,
+      1
+    ],
+    [
+      113,
+      208,
+      0.8,
+      1
+    ],
+    [
+      113,
+      161,
+      0.8,
+      1
+    ],
+    [
+      113,
+      206,
+      0.8,
+      1
+    ],
+    [
+      113,
+      155,
+      0.8,
+      1
+    ],
+    [
+      113,
+      230,
+      0.8,
+      1
+    ],
+    [
+      113,
+      156,
+      0.8,
+      1
+    ],
+    [
+      113,
+      114,
+      0.8,
+      1
+    ],
+    [
+      113,
+      144,
+      0.8,
+      1
+    ],
+    [
+      113,
+      146,
+      0.8,
+      1
+    ],
+    [
+      113,
+      152,
+      0.8,
+      1
+    ],
+    [
+      113,
+      149,
+      0.8,
+      1
+    ],
+    [
+      113,
+      128,
+      0.8,
+      1
+    ],
+    [
+      113,
+      185,
+      0.8,
+      1
+    ],
+    [
+      114,
+      208,
+      0.8,
+      1
+    ],
+    [
+      161,
+      255,
+      0.8,
+      1
+    ],
+    [
+      132,
+      161,
+      0.8,
+      1
+    ],
+    [
+      129,
+      161,
+      0.8,
+      1
+    ],
+    [
+      161,
+      237,
+      0.8,
+      1
+    ],
+    [
+      161,
+      238,
+      0.8,
+      1
+    ],
+    [
+      161,
+      214,
+      0.8,
+      1
+    ],
+    [
+      161,
+      185,
+      0.8,
+      1
+    ],
+    [
+      111,
+      173,
+      0.8,
+      1
+    ],
+    [
+      173,
+      206,
+      0.8,
+      1
+    ]
+  ]
+}

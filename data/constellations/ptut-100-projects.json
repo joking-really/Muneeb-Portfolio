@@ -1,0 +1,7494 @@
+{
+  "slug": "ptut-100-projects",
+  "name": "PTUT 100 Projects Governance & Student Ecosystem",
+  "galaxy": "institutions",
+  "domain": "University & EdTech",
+  "status": "Live",
+  "graphSource": "100 Projrcts app.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 364,
+    "links": 607,
+    "communities": 25,
+    "files": 31
+  },
+  "counts": {
+    "dirs": 12,
+    "files": 31,
+    "symbols": 236,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "ptut-100-projects-repo",
+      "kind": "repo",
+      "label": "PTUT 100 Projects Governance & Student Ecosystem",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "src/server.js",
+      "nodeCount": 364,
+      "dirCount": 12,
+      "fileCount": 31,
+      "linkCount": 607
+    },
+    {
+      "id": "ptut-100-projects-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.242,
+      "orbitAngle": 5.288,
+      "orbitTilt": 0.672,
+      "orbitSpeed": 0.046,
+      "x": 2.31,
+      "y": -2.784,
+      "z": -2.216,
+      "weight": 0.823,
+      "file": "package.json",
+      "fileCount": 6,
+      "nodeCount": 57
+    },
+    {
+      "id": "ptut-100-projects-dir-1",
+      "kind": "dir",
+      "label": "src/services",
+      "dir": "src/services",
+      "parentIdx": 0,
+      "orbitRadius": 4.396,
+      "orbitAngle": 1.405,
+      "orbitTilt": -0.665,
+      "orbitSpeed": -0.041,
+      "x": 0.725,
+      "y": 3.413,
+      "z": -2.674,
+      "weight": 0.807,
+      "file": "src/services/auditService.js",
+      "fileCount": 6,
+      "nodeCount": 46
+    },
+    {
+      "id": "ptut-100-projects-dir-2",
+      "kind": "dir",
+      "label": "src/db",
+      "dir": "src/db",
+      "parentIdx": 0,
+      "orbitRadius": 4.772,
+      "orbitAngle": 3.805,
+      "orbitTilt": 0.373,
+      "orbitSpeed": 0.06,
+      "x": -3.76,
+      "y": -2.737,
+      "z": -1.072,
+      "weight": 0.799,
+      "file": "src/db/database.js",
+      "fileCount": 3,
+      "nodeCount": 47
+    },
+    {
+      "id": "ptut-100-projects-dir-3",
+      "kind": "dir",
+      "label": "src/controllers",
+      "dir": "src/controllers",
+      "parentIdx": 0,
+      "orbitRadius": 5.383,
+      "orbitAngle": 6.205,
+      "orbitTilt": -0.761,
+      "orbitSpeed": -0.067,
+      "x": 5.367,
+      "y": -0.304,
+      "z": 0.29,
+      "weight": 0.763,
+      "file": "src/controllers/studentController.js",
+      "fileCount": 3,
+      "nodeCount": 29
+    },
+    {
+      "id": "ptut-100-projects-dir-4",
+      "kind": "dir",
+      "label": "src/middleware",
+      "dir": "src/middleware",
+      "parentIdx": 0,
+      "orbitRadius": 5.768,
+      "orbitAngle": 2.322,
+      "orbitTilt": 0.492,
+      "orbitSpeed": 0.037,
+      "x": -3.936,
+      "y": 3.716,
+      "z": 1.992,
+      "weight": 0.718,
+      "file": "src/middleware/auth.js",
+      "fileCount": 2,
+      "nodeCount": 17
+    },
+    {
+      "id": "ptut-100-projects-dir-5",
+      "kind": "dir",
+      "label": "public/js",
+      "dir": "public/js",
+      "parentIdx": 0,
+      "orbitRadius": 6.027,
+      "orbitAngle": 4.722,
+      "orbitTilt": -0.289,
+      "orbitSpeed": -0.039,
+      "x": 0.057,
+      "y": -5.776,
+      "z": 1.72,
+      "weight": 0.772,
+      "file": "public/js/common.js",
+      "fileCount": 3,
+      "nodeCount": 33
+    },
+    {
+      "id": "ptut-100-projects-dir-6",
+      "kind": "dir",
+      "label": "public",
+      "dir": "public",
+      "parentIdx": 0,
+      "orbitRadius": 6.041,
+      "orbitAngle": 0.839,
+      "orbitTilt": 0.603,
+      "orbitSpeed": 0.04,
+      "x": 4.038,
+      "y": 3.701,
+      "z": 2.546,
+      "weight": 0.664,
+      "file": "public/PTUT-Logo.jpg",
+      "fileCount": 3,
+      "nodeCount": 5
+    },
+    {
+      "id": "ptut-100-projects-dir-7",
+      "kind": "dir",
+      "label": "public/js/admin",
+      "dir": "public/js/admin",
+      "parentIdx": 0,
+      "orbitRadius": 6.568,
+      "orbitAngle": 3.239,
+      "orbitTilt": -0.488,
+      "orbitSpeed": -0.064,
+      "x": -6.538,
+      "y": -0.561,
+      "z": 0.298,
+      "weight": 0.84,
+      "file": "public/js/admin/dashboard.js",
+      "fileCount": 1,
+      "nodeCount": 82
+    },
+    {
+      "id": "ptut-100-projects-dir-8",
+      "kind": "dir",
+      "label": "src",
+      "dir": "src",
+      "parentIdx": 0,
+      "orbitRadius": 6.964,
+      "orbitAngle": 5.638,
+      "orbitTilt": 0.242,
+      "orbitSpeed": 0.051,
+      "x": 5.566,
+      "y": -4.063,
+      "z": -1.003,
+      "weight": 0.69,
+      "file": "src/server.js",
+      "fileCount": 1,
+      "nodeCount": 13
+    },
+    {
+      "id": "ptut-100-projects-dir-9",
+      "kind": "dir",
+      "label": "public/js/student",
+      "dir": "public/js/student",
+      "parentIdx": 0,
+      "orbitRadius": 7.106,
+      "orbitAngle": 1.755,
+      "orbitTilt": -0.682,
+      "orbitSpeed": -0.047,
+      "x": -1.303,
+      "y": 5.423,
+      "z": -4.403,
+      "weight": 0.752,
+      "file": "public/js/student/dashboard.js",
+      "fileCount": 1,
+      "nodeCount": 29
+    },
+    {
+      "id": "ptut-100-projects-dir-10",
+      "kind": "dir",
+      "label": "public/admin",
+      "dir": "public/admin",
+      "parentIdx": 0,
+      "orbitRadius": 7.269,
+      "orbitAngle": 4.155,
+      "orbitTilt": 0.486,
+      "orbitSpeed": 0.057,
+      "x": -3.843,
+      "y": -5.454,
+      "z": -2.883,
+      "weight": 0.565,
+      "file": "public/admin/dashboard.html",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-dir-11",
+      "kind": "dir",
+      "label": "public/student",
+      "dir": "public/student",
+      "parentIdx": 0,
+      "orbitRadius": 7.397,
+      "orbitAngle": 0.272,
+      "orbitTilt": -0.551,
+      "orbitSpeed": -0.044,
+      "x": 7.125,
+      "y": 1.693,
+      "z": -1.041,
+      "weight": 0.565,
+      "file": "public/student/dashboard.html",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-detail-s2",
+      "kind": "file",
+      "label": "Db / Database",
+      "dir": "src/db",
+      "parentIdx": 3,
+      "file": "src/db/database.js",
+      "symbols": [
+        "getDb()",
+        "initDb()"
+      ],
+      "orbitRadius": 3.1,
+      "orbitSpeed": 0.066,
+      "x": -1.442,
+      "y": -0.723,
+      "z": -1.496,
+      "weight": 0.502,
+      "nodeCount": 26
+    },
+    {
+      "id": "ptut-100-projects-detail-s0",
+      "kind": "file",
+      "label": "Admin / Dashboard",
+      "dir": "public/js/admin",
+      "parentIdx": 8,
+      "file": "public/js/admin/dashboard.js",
+      "symbols": [
+        "admin/dashboard.js",
+        "loadProjects()"
+      ],
+      "orbitRadius": 1.583,
+      "orbitSpeed": -0.098,
+      "x": -5.174,
+      "y": 0.108,
+      "z": 0.747,
+      "weight": 0.52,
+      "nodeCount": 82
+    },
+    {
+      "id": "ptut-100-projects-detail-s1",
+      "kind": "file",
+      "label": "Controllers / StudentController",
+      "dir": "src/controllers",
+      "parentIdx": 4,
+      "file": "src/controllers/studentController.js",
+      "symbols": [
+        "checkMilestoneCongratulations()",
+        "{ getDb, getNextProjectCode }"
+      ],
+      "orbitRadius": 3.047,
+      "orbitSpeed": 0.131,
+      "x": 2.657,
+      "y": 0.977,
+      "z": -0.26,
+      "weight": 0.46,
+      "nodeCount": 15
+    },
+    {
+      "id": "ptut-100-projects-file-3",
+      "kind": "file",
+      "label": "Src / Server",
+      "dir": "src",
+      "parentIdx": 9,
+      "file": "src/server.js",
+      "symbols": [
+        "startServer()",
+        "shutdown()"
+      ],
+      "orbitRadius": 2.824,
+      "orbitSpeed": -0.119,
+      "x": 3.728,
+      "y": -1.922,
+      "z": -1.118,
+      "weight": 0.442,
+      "nodeCount": 13
+    },
+    {
+      "id": "ptut-100-projects-file-4",
+      "kind": "file",
+      "label": "Middleware / Auth",
+      "dir": "src/middleware",
+      "parentIdx": 5,
+      "file": "src/middleware/auth.js",
+      "symbols": [
+        "attachUser()",
+        "checkArchived()"
+      ],
+      "orbitRadius": 2.864,
+      "orbitSpeed": 0.125,
+      "x": -1.526,
+      "y": 2.573,
+      "z": 0.951,
+      "weight": 0.425,
+      "nodeCount": 6
+    },
+    {
+      "id": "ptut-100-projects-file-5",
+      "kind": "file",
+      "label": "Controllers / AdminController",
+      "dir": "src/controllers",
+      "parentIdx": 4,
+      "file": "src/controllers/adminController.js",
+      "symbols": [
+        "{ getDb, getNextProjectCode }",
+        "{ requireAuth, requireRole }"
+      ],
+      "orbitRadius": 2.434,
+      "orbitSpeed": -0.11,
+      "x": 3.048,
+      "y": 0.372,
+      "z": -0.014,
+      "weight": 0.414,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-100-projects-file-6",
+      "kind": "file",
+      "label": "Js / Common",
+      "dir": "public/js",
+      "parentIdx": 6,
+      "file": "public/js/common.js",
+      "symbols": [
+        "escapeHtml()",
+        "setupSidebar()"
+      ],
+      "orbitRadius": 1.591,
+      "orbitSpeed": 0.091,
+      "x": 0.071,
+      "y": -4.212,
+      "z": 2.011,
+      "weight": 0.447,
+      "nodeCount": 31
+    },
+    {
+      "id": "ptut-100-projects-detail-s4",
+      "kind": "file",
+      "label": "Student / Dashboard",
+      "dir": "public/js/student",
+      "parentIdx": 10,
+      "file": "public/js/student/dashboard.js",
+      "symbols": [
+        "student/dashboard.js",
+        "loadDashboard()"
+      ],
+      "orbitRadius": 1.639,
+      "orbitSpeed": -0.1,
+      "x": -0.049,
+      "y": 6.342,
+      "z": -4.918,
+      "weight": 0.442,
+      "nodeCount": 29
+    },
+    {
+      "id": "ptut-100-projects-file-8",
+      "kind": "file",
+      "label": "Middleware / Validation",
+      "dir": "src/middleware",
+      "parentIdx": 5,
+      "file": "src/middleware/validation.js",
+      "symbols": [
+        "validate()",
+        "loginRules"
+      ],
+      "orbitRadius": 2.569,
+      "orbitSpeed": 0.07,
+      "x": -1.982,
+      "y": 2.15,
+      "z": 1.419,
+      "weight": 0.414,
+      "nodeCount": 11
+    },
+    {
+      "id": "ptut-100-projects-file-9",
+      "kind": "file",
+      "label": "Controllers / AuthController",
+      "dir": "src/controllers",
+      "parentIdx": 4,
+      "file": "src/controllers/authController.js",
+      "symbols": [
+        "{ getDb }",
+        "{ loginRules, registerRules, validate }"
+      ],
+      "orbitRadius": 2.094,
+      "orbitSpeed": -0.136,
+      "x": 3.381,
+      "y": -0.958,
+      "z": 0.165,
+      "weight": 0.398,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-100-projects-file-10",
+      "kind": "file",
+      "label": "Db / Seed100Projects",
+      "dir": "src/db",
+      "parentIdx": 3,
+      "file": "src/db/seed100Projects.js",
+      "symbols": [
+        "seed()",
+        "generateBaseline16Weeks()"
+      ],
+      "orbitRadius": 1.16,
+      "orbitSpeed": 0.112,
+      "x": -4.719,
+      "y": -2.411,
+      "z": -0.506,
+      "weight": 0.402,
+      "nodeCount": 10
+    },
+    {
+      "id": "ptut-100-projects-file-11",
+      "kind": "file",
+      "label": "Services / AuditService",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/auditService.js",
+      "symbols": [
+        "runAudit()",
+        "buildUserPrompt()"
+      ],
+      "orbitRadius": 1.186,
+      "orbitSpeed": -0.112,
+      "x": 1.045,
+      "y": 4.207,
+      "z": -1.854,
+      "weight": 0.393,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-100-projects-file-12",
+      "kind": "file",
+      "label": "Services / MistralPlanService",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/mistralPlanService.js",
+      "symbols": [
+        "explainAndGenerate16WeekPlan()",
+        "parseLlmJson()"
+      ],
+      "orbitRadius": 1.436,
+      "orbitSpeed": 0.143,
+      "x": -0.237,
+      "y": 3.378,
+      "z": -1.608,
+      "weight": 0.393,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-100-projects-detail-s14",
+      "kind": "file",
+      "label": "Services / PdfService",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/pdfService.js",
+      "symbols": [
+        "generateStudentDossier()",
+        "getBrowser()"
+      ],
+      "orbitRadius": 1.558,
+      "orbitSpeed": -0.115,
+      "x": 1.536,
+      "y": 2.301,
+      "z": -3.405,
+      "weight": 0.393,
+      "nodeCount": 8
+    },
+    {
+      "id": "ptut-100-projects-file-14",
+      "kind": "file",
+      "label": "Services / SchedulerService",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/schedulerService.js",
+      "symbols": [
+        "checkInactivity()",
+        "start()"
+      ],
+      "orbitRadius": 1.842,
+      "orbitSpeed": 0.082,
+      "x": 1.647,
+      "y": 2.066,
+      "z": -1.82,
+      "weight": 0.383,
+      "nodeCount": 6
+    },
+    {
+      "id": "ptut-100-projects-file-15",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "package.json",
+      "symbols": [
+        "uuid",
+        "bcryptjs"
+      ],
+      "orbitRadius": 2.157,
+      "orbitSpeed": -0.069,
+      "x": 1.206,
+      "y": -1.078,
+      "z": -1.491,
+      "weight": 0.507,
+      "nodeCount": 41
+    },
+    {
+      "id": "ptut-100-projects-file-16",
+      "kind": "file",
+      "label": "Services / EmailService",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/emailService.js",
+      "symbols": [
+        "sendEmail()",
+        "wrapTemplate()"
+      ],
+      "orbitRadius": 1.578,
+      "orbitSpeed": 0.074,
+      "x": -0.295,
+      "y": 2.212,
+      "z": -2.755,
+      "weight": 0.393,
+      "nodeCount": 12
+    },
+    {
+      "id": "ptut-100-projects-file-17",
+      "kind": "file",
+      "label": "Services / MistralClient",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/mistralClient.js",
+      "symbols": [
+        "chatCompletion()",
+        "callMistralViaHttps()"
+      ],
+      "orbitRadius": 1.581,
+      "orbitSpeed": -0.112,
+      "x": 1.119,
+      "y": 1.891,
+      "z": -2.508,
+      "weight": 0.377,
+      "nodeCount": 6
+    },
+    {
+      "id": "ptut-100-projects-file-18",
+      "kind": "file",
+      "label": "Gemini Code 1788610510670",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "gemini-code-1788610510670.md",
+      "symbols": [
+        "Autonomous FYP Milestone & Audit Governan...",
+        "16-Week Lifecycle Governance"
+      ],
+      "orbitRadius": 1.45,
+      "orbitSpeed": 0.117,
+      "x": 1.23,
+      "y": -1.906,
+      "z": -1.808,
+      "weight": 0.377,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-100-projects-file-19",
+      "kind": "file",
+      "label": "Db / BackupAndSeedNewDb",
+      "dir": "src/db",
+      "parentIdx": 3,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "symbols": [
+        "performBackupAndSeed()",
+        "add12WeekMilestones()"
+      ],
+      "orbitRadius": 1.528,
+      "orbitSpeed": -0.109,
+      "x": -3.221,
+      "y": -4.151,
+      "z": -1.285,
+      "weight": 0.388,
+      "nodeCount": 11
+    },
+    {
+      "id": "ptut-100-projects-file-20",
+      "kind": "file",
+      "label": "Universal 12 Week Software Engineering Plan.pdf",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "symbols": [
+        "Universal 12-Week Software Engineering Ro...",
+        "3-Iteration Development Framework (Weeks ..."
+      ],
+      "orbitRadius": 1.51,
+      "orbitSpeed": 0.074,
+      "x": 3.078,
+      "y": -2.691,
+      "z": -3.513,
+      "weight": 0.365,
+      "nodeCount": 6
+    },
+    {
+      "id": "ptut-100-projects-file-21",
+      "kind": "file",
+      "label": "Admin / Dashboard",
+      "dir": "public/admin",
+      "parentIdx": 11,
+      "file": "public/admin/dashboard.html",
+      "symbols": [
+        "PTUT Admin Dashboard Portal"
+      ],
+      "orbitRadius": 2.299,
+      "orbitSpeed": -0.099,
+      "x": -1.687,
+      "y": -4.658,
+      "z": -2.923,
+      "weight": 0.318,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-22",
+      "kind": "file",
+      "label": "Student / Dashboard",
+      "dir": "public/student",
+      "parentIdx": 12,
+      "file": "public/student/dashboard.html",
+      "symbols": [
+        "PTUT Student Dashboard Portal"
+      ],
+      "orbitRadius": 1.492,
+      "orbitSpeed": 0.094,
+      "x": 7.447,
+      "y": 0.461,
+      "z": -1.819,
+      "weight": 0.304,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-23",
+      "kind": "file",
+      "label": "Extracted Pdf Text.txt",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "extracted_pdf_text.txt",
+      "symbols": [
+        "Extracted Text of Universal 12-Week Roadmap"
+      ],
+      "orbitRadius": 1.626,
+      "orbitSpeed": -0.077,
+      "x": 3.471,
+      "y": -3.52,
+      "z": -1.347,
+      "weight": 0.265,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-24",
+      "kind": "file",
+      "label": "Gemini Code 1788610517441",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "gemini-code-1788610517441.md",
+      "symbols": [
+        "Windows RDP Local Server Architecture"
+      ],
+      "orbitRadius": 1.639,
+      "orbitSpeed": 0.091,
+      "x": 1.364,
+      "y": -4.046,
+      "z": -2.659,
+      "weight": 0.265,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-25",
+      "kind": "file",
+      "label": "Public / Login",
+      "dir": "public",
+      "parentIdx": 7,
+      "file": "public/login.html",
+      "symbols": [
+        "PTUT Project Manager Login Page"
+      ],
+      "orbitRadius": 1.589,
+      "orbitSpeed": -0.111,
+      "x": 4.517,
+      "y": 5.202,
+      "z": 2.755,
+      "weight": 0.265,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-26",
+      "kind": "file",
+      "label": "Public / PTUT Logo.jpg",
+      "dir": "public",
+      "parentIdx": 7,
+      "file": "public/PTUT-Logo.jpg",
+      "symbols": [
+        "PTUT University Logo",
+        "Bilingual Red-Blue Gear Emblem with Three..."
+      ],
+      "orbitRadius": 1.618,
+      "orbitSpeed": 0.081,
+      "x": 3.126,
+      "y": 4.267,
+      "z": 3.758,
+      "weight": 0.287,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-100-projects-file-27",
+      "kind": "file",
+      "label": "Public / Register",
+      "dir": "public",
+      "parentIdx": 7,
+      "file": "public/register.html",
+      "symbols": [
+        "PTUT Project Manager Registration Page"
+      ],
+      "orbitRadius": 1.573,
+      "orbitSpeed": -0.139,
+      "x": 4.597,
+      "y": 2.251,
+      "z": 2.79,
+      "weight": 0.265,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-28",
+      "kind": "file",
+      "label": "Ecosystem.config",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "ecosystem.config.js",
+      "symbols": [],
+      "orbitRadius": 1.664,
+      "orbitSpeed": 0.068,
+      "x": 2.625,
+      "y": -4.404,
+      "z": -2.424,
+      "weight": 0.233,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-29",
+      "kind": "file",
+      "label": "Js / Login",
+      "dir": "public/js",
+      "parentIdx": 6,
+      "file": "public/js/login.js",
+      "symbols": [],
+      "orbitRadius": 1.639,
+      "orbitSpeed": -0.071,
+      "x": -0.984,
+      "y": -6.469,
+      "z": 2.779,
+      "weight": 0.233,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-file-30",
+      "kind": "file",
+      "label": "Js / Register",
+      "dir": "public/js",
+      "parentIdx": 6,
+      "file": "public/js/register.js",
+      "symbols": [],
+      "orbitRadius": 1.682,
+      "orbitSpeed": 0.121,
+      "x": 0.061,
+      "y": -7.455,
+      "z": 1.819,
+      "weight": 0.233,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-0",
+      "kind": "symbol",
+      "label": "database.js",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.442,
+      "y": 0.335,
+      "z": -1.496,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-1",
+      "kind": "symbol",
+      "label": "admin/dashboard.js",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.525,
+      "y": 0.534,
+      "z": 0.988,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-2",
+      "kind": "symbol",
+      "label": "studentController.js",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.739,
+      "y": 1.309,
+      "z": -0.961,
+      "weight": 0.213,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-3",
+      "kind": "symbol",
+      "label": "server.js",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 4.258,
+      "y": -1.922,
+      "z": -0.599,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-4",
+      "kind": "symbol",
+      "label": "auth.js",
+      "dir": "src/middleware",
+      "parentIdx": 17,
+      "file": "src/middleware/auth.js",
+      "x": -2.424,
+      "y": 2.25,
+      "z": 0.832,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-5",
+      "kind": "symbol",
+      "label": "adminController.js",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 3.385,
+      "y": 0.015,
+      "z": -0.175,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-6",
+      "kind": "symbol",
+      "label": "common.js",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.071,
+      "y": -4.81,
+      "z": 2.011,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-7",
+      "kind": "symbol",
+      "label": "student/dashboard.js",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.049,
+      "y": 7.357,
+      "z": -4.918,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-8",
+      "kind": "symbol",
+      "label": "validation.js",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.404,
+      "y": 2.7,
+      "z": 1.577,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-9",
+      "kind": "symbol",
+      "label": "authController.js",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 2.786,
+      "y": -0.73,
+      "z": 0.349,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-10",
+      "kind": "symbol",
+      "label": "seed100Projects.js",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -4.34,
+      "y": -2.411,
+      "z": -1.114,
+      "weight": 0.172,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-11",
+      "kind": "symbol",
+      "label": "auditService.js",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 1.352,
+      "y": 3.845,
+      "z": -1.121,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-12",
+      "kind": "symbol",
+      "label": "mistralPlanService.js",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": -0.859,
+      "y": 2.735,
+      "z": -1.878,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-13",
+      "kind": "symbol",
+      "label": "pdfService.js",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.536,
+      "y": 1.201,
+      "z": -3.405,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-14",
+      "kind": "symbol",
+      "label": "schedulerService.js",
+      "dir": "src/services",
+      "parentIdx": 27,
+      "file": "src/services/schedulerService.js",
+      "x": 1.647,
+      "y": 2.835,
+      "z": -1.82,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-15",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.144,
+      "y": -0.649,
+      "z": -1.848,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-16",
+      "kind": "symbol",
+      "label": "emailService.js",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": 0.284,
+      "y": 2.48,
+      "z": -2.389,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-17",
+      "kind": "symbol",
+      "label": "mistralClient.js",
+      "dir": "src/services",
+      "parentIdx": 30,
+      "file": "src/services/mistralClient.js",
+      "x": 0.278,
+      "y": 1.891,
+      "z": -2.482,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-18",
+      "kind": "symbol",
+      "label": "Autonomous FYP Milestone & Audit Governance Platform",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 1.94,
+      "y": -2.26,
+      "z": -2.338,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-19",
+      "kind": "symbol",
+      "label": "backupAndSeedNewDb.js",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.259,
+      "y": -4.877,
+      "z": -0.677,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-20",
+      "kind": "symbol",
+      "label": "Universal 12-Week Software Engineering Roadmap",
+      "dir": "(root)",
+      "parentIdx": 33,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "x": 3.078,
+      "y": -3.379,
+      "z": -3.513,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-21",
+      "kind": "symbol",
+      "label": "PTUT Admin Dashboard Portal",
+      "dir": "public/admin",
+      "parentIdx": 34,
+      "file": "public/admin/dashboard.html",
+      "x": -1.687,
+      "y": -3.807,
+      "z": -2.923,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-22",
+      "kind": "symbol",
+      "label": "PTUT Student Dashboard Portal",
+      "dir": "public/student",
+      "parentIdx": 35,
+      "file": "public/student/dashboard.html",
+      "x": 6.816,
+      "y": 1.149,
+      "z": -1.49,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-23",
+      "kind": "symbol",
+      "label": "Extracted Text of Universal 12-Week Roadmap",
+      "dir": "(root)",
+      "parentIdx": 36,
+      "file": "extracted_pdf_text.txt",
+      "x": 3.664,
+      "y": -3.209,
+      "z": -1.99,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-24",
+      "kind": "symbol",
+      "label": "Windows RDP Local Server Architecture",
+      "dir": "(root)",
+      "parentIdx": 37,
+      "file": "gemini-code-1788610517441.md",
+      "x": 1.645,
+      "y": -4.046,
+      "z": -2.291,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-25",
+      "kind": "symbol",
+      "label": "PTUT Project Manager Login Page",
+      "dir": "public",
+      "parentIdx": 38,
+      "file": "public/login.html",
+      "x": 3.706,
+      "y": 4.901,
+      "z": 2.561,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-26",
+      "kind": "symbol",
+      "label": "PTUT University Logo",
+      "dir": "public",
+      "parentIdx": 39,
+      "file": "public/PTUT-Logo.jpg",
+      "x": 3.675,
+      "y": 3.726,
+      "z": 3.568,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-27",
+      "kind": "symbol",
+      "label": "PTUT Project Manager Registration Page",
+      "dir": "public",
+      "parentIdx": 40,
+      "file": "public/register.html",
+      "x": 4.597,
+      "y": 1.18,
+      "z": 2.79,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-28",
+      "kind": "symbol",
+      "label": "ecosystem.config.js",
+      "dir": "(root)",
+      "parentIdx": 41,
+      "file": "ecosystem.config.js",
+      "x": 2.625,
+      "y": -3.753,
+      "z": -2.424,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-29",
+      "kind": "symbol",
+      "label": "login.js",
+      "dir": "public/js",
+      "parentIdx": 42,
+      "file": "public/js/login.js",
+      "x": -0.533,
+      "y": -6.013,
+      "z": 2.957,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-30",
+      "kind": "symbol",
+      "label": "register.js",
+      "dir": "public/js",
+      "parentIdx": 43,
+      "file": "public/js/register.js",
+      "x": -0.647,
+      "y": -7.196,
+      "z": 1.959,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-31",
+      "kind": "symbol",
+      "label": "getDb()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -0.981,
+      "y": -0.723,
+      "z": -2.034,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-32",
+      "kind": "symbol",
+      "label": "loadProjects()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.056,
+      "y": -0.138,
+      "z": 1.262,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-33",
+      "kind": "symbol",
+      "label": "checkMilestoneCongratulations()",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.057,
+      "y": 0.298,
+      "z": -0.609,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-34",
+      "kind": "symbol",
+      "label": "startServer()",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.728,
+      "y": -2.391,
+      "z": -1.118,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-35",
+      "kind": "symbol",
+      "label": "attachUser()",
+      "dir": "src/middleware",
+      "parentIdx": 17,
+      "file": "src/middleware/auth.js",
+      "x": -1.526,
+      "y": 3.627,
+      "z": 0.951,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-36",
+      "kind": "symbol",
+      "label": "{ getDb, getNextProjectCode }",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 3.05,
+      "y": 0.778,
+      "z": -0.355,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-37",
+      "kind": "symbol",
+      "label": "escapeHtml()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.628,
+      "y": -3.919,
+      "z": 2.472,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-38",
+      "kind": "symbol",
+      "label": "loadDashboard()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.992,
+      "y": 6.342,
+      "z": -4.984,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-39",
+      "kind": "symbol",
+      "label": "validate()",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.207,
+      "y": 1.806,
+      "z": 0.978,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-40",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 3.263,
+      "y": -1.55,
+      "z": 0.653,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-41",
+      "kind": "symbol",
+      "label": "seed()",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -4.719,
+      "y": -3.07,
+      "z": -0.506,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-42",
+      "kind": "symbol",
+      "label": "runAudit()",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 1.045,
+      "y": 4.982,
+      "z": -1.854,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-43",
+      "kind": "symbol",
+      "label": "explainAndGenerate16WeekPlan()",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": -0.686,
+      "y": 3.83,
+      "z": -1.435,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-44",
+      "kind": "symbol",
+      "label": "generateStudentDossier()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.832,
+      "y": 2.603,
+      "z": -4.005,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-45",
+      "kind": "symbol",
+      "label": "checkInactivity()",
+      "dir": "src/services",
+      "parentIdx": 27,
+      "file": "src/services/schedulerService.js",
+      "x": 2.009,
+      "y": 2.066,
+      "z": -1.154,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-46",
+      "kind": "symbol",
+      "label": "uuid",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 0.71,
+      "y": -1.272,
+      "z": -1.667,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-47",
+      "kind": "symbol",
+      "label": "sendEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": 0.459,
+      "y": 1.506,
+      "z": -2.929,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-48",
+      "kind": "symbol",
+      "label": "chatCompletion()",
+      "dir": "src/services",
+      "parentIdx": 30,
+      "file": "src/services/mistralClient.js",
+      "x": 1.119,
+      "y": 1.346,
+      "z": -2.508,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-49",
+      "kind": "symbol",
+      "label": "16-Week Lifecycle Governance",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 1.23,
+      "y": -1.141,
+      "z": -1.808,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-50",
+      "kind": "symbol",
+      "label": "performBackupAndSeed()",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -2.569,
+      "y": -3.436,
+      "z": -0.938,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-51",
+      "kind": "symbol",
+      "label": "3-Iteration Development Framework (Weeks 1-12)",
+      "dir": "(root)",
+      "parentIdx": 33,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "x": 2.511,
+      "y": -2.489,
+      "z": -3.46,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-52",
+      "kind": "symbol",
+      "label": "Bilingual Red-Blue Gear Emblem with Three Green S...",
+      "dir": "public",
+      "parentIdx": 39,
+      "file": "public/PTUT-Logo.jpg",
+      "x": 3.491,
+      "y": 4.267,
+      "z": 3.436,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-53",
+      "kind": "symbol",
+      "label": "initDb()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.411,
+      "y": -1.02,
+      "z": -0.867,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-54",
+      "kind": "symbol",
+      "label": "loadStudents()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.594,
+      "y": -0.428,
+      "z": 0.427,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-55",
+      "kind": "symbol",
+      "label": "{ getDb, getNextProjectCode }",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 0.358,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-56",
+      "kind": "symbol",
+      "label": "shutdown()",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.728,
+      "y": -0.973,
+      "z": -1.118,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-57",
+      "kind": "symbol",
+      "label": "checkArchived()",
+      "dir": "src/middleware",
+      "parentIdx": 17,
+      "file": "src/middleware/auth.js",
+      "x": -1.417,
+      "y": 3.281,
+      "z": 0.363,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-58",
+      "kind": "symbol",
+      "label": "{ requireAuth, requireRole }",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 3.539,
+      "y": 0.678,
+      "z": 0.521,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-59",
+      "kind": "symbol",
+      "label": "setupSidebar()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": -0.701,
+      "y": -4.212,
+      "z": 1.878,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-60",
+      "kind": "symbol",
+      "label": "showSection()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": 0.556,
+      "y": 6.096,
+      "z": -5.175,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-61",
+      "kind": "symbol",
+      "label": "loginRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -2.224,
+      "y": 1.448,
+      "z": 1.979,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-62",
+      "kind": "symbol",
+      "label": "{ loginRules, registerRules, validate }",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 3.381,
+      "y": -1.795,
+      "z": 0.165,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-63",
+      "kind": "symbol",
+      "label": "generateBaseline16Weeks()",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -4.719,
+      "y": -1.951,
+      "z": -0.506,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-64",
+      "kind": "symbol",
+      "label": "buildUserPrompt()",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 0.286,
+      "y": 4.927,
+      "z": -1.652,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-65",
+      "kind": "symbol",
+      "label": "parseLlmJson()",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": 0.139,
+      "y": 3.661,
+      "z": -2.139,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-66",
+      "kind": "symbol",
+      "label": "getBrowser()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.718,
+      "y": 2.301,
+      "z": -2.877,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-67",
+      "kind": "symbol",
+      "label": "start()",
+      "dir": "src/services",
+      "parentIdx": 27,
+      "file": "src/services/schedulerService.js",
+      "x": 1.14,
+      "y": 1.852,
+      "z": -2.067,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-68",
+      "kind": "symbol",
+      "label": "bcryptjs",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.679,
+      "y": -1.507,
+      "z": -1.55,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-69",
+      "kind": "symbol",
+      "label": "wrapTemplate()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.295,
+      "y": 1.17,
+      "z": -2.755,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-70",
+      "kind": "symbol",
+      "label": "callMistralViaHttps()",
+      "dir": "src/services",
+      "parentIdx": 30,
+      "file": "src/services/mistralClient.js",
+      "x": 1.119,
+      "y": 2.611,
+      "z": -2.508,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-71",
+      "kind": "symbol",
+      "label": "Invisible Radar (Asynchronous Mistral AI Auditing)",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 1.801,
+      "y": -1.207,
+      "z": -1.408,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-72",
+      "kind": "symbol",
+      "label": "add12WeekMilestones()",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.802,
+      "y": -3.946,
+      "z": -1.289,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-73",
+      "kind": "symbol",
+      "label": "Deliverable Grading Rubric & Quality Matrix",
+      "dir": "(root)",
+      "parentIdx": 33,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "x": 3.748,
+      "y": -2.691,
+      "z": -3.965,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-74",
+      "kind": "symbol",
+      "label": "Punjab Tianjin University of Technology (PTUT)",
+      "dir": "public",
+      "parentIdx": 39,
+      "file": "public/PTUT-Logo.jpg",
+      "x": 3.075,
+      "y": 4.081,
+      "z": 4.151,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-75",
+      "kind": "symbol",
+      "label": "DatabaseWrapper",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.679,
+      "y": -1.077,
+      "z": -1.733,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-76",
+      "kind": "symbol",
+      "label": "loadStats()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.174,
+      "y": -0.836,
+      "z": 0.747,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-77",
+      "kind": "symbol",
+      "label": "{ requireAuth, requireRole, requireVerified, chec...",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 1.866,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-78",
+      "kind": "symbol",
+      "label": "cookieParser",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.903,
+      "y": -1.339,
+      "z": -1.589,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-79",
+      "kind": "symbol",
+      "label": "requireVerified()",
+      "dir": "src/middleware",
+      "parentIdx": 17,
+      "file": "src/middleware/auth.js",
+      "x": -1.273,
+      "y": 2.771,
+      "z": 1.326,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-80",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 2.583,
+      "y": 0.372,
+      "z": -0.145,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-81",
+      "kind": "symbol",
+      "label": "showConfirmModal()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.534,
+      "y": -4.388,
+      "z": 1.872,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-82",
+      "kind": "symbol",
+      "label": "renderOverview()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.366,
+      "y": 5.688,
+      "z": -4.423,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-83",
+      "kind": "symbol",
+      "label": "registerRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.982,
+      "y": 1.626,
+      "z": 1.419,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-84",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 3.381,
+      "y": -0.225,
+      "z": 0.165,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-85",
+      "kind": "symbol",
+      "label": "parseCSV()",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -5.308,
+      "y": -1.873,
+      "z": -0.413,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-86",
+      "kind": "symbol",
+      "label": "parseLlmJson()",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 1.628,
+      "y": 4.56,
+      "z": -2.463,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-87",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": -0.116,
+      "y": 3.378,
+      "z": -0.848,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-88",
+      "kind": "symbol",
+      "label": "buildDossierHtml()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.015,
+      "y": 2.058,
+      "z": -3.741,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-89",
+      "kind": "symbol",
+      "label": "stop()",
+      "dir": "src/services",
+      "parentIdx": 27,
+      "file": "src/services/schedulerService.js",
+      "x": 2.195,
+      "y": 1.576,
+      "z": -1.833,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-90",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.206,
+      "y": -1.932,
+      "z": -1.491,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-91",
+      "kind": "symbol",
+      "label": "sendAccountVerifiedEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.295,
+      "y": 2.855,
+      "z": -2.755,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-92",
+      "kind": "symbol",
+      "label": "dns",
+      "dir": "src/services",
+      "parentIdx": 30,
+      "file": "src/services/mistralClient.js",
+      "x": 1.35,
+      "y": 2.217,
+      "z": -2.296,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-93",
+      "kind": "symbol",
+      "label": "Local Data Sovereignty (Windows RDP + SQLite WAL)",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 0.358,
+      "y": -1.594,
+      "z": -1.903,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-94",
+      "kind": "symbol",
+      "label": "initSqlJs",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -2.392,
+      "y": -4.151,
+      "z": -1.709,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-95",
+      "kind": "symbol",
+      "label": "Standard Weekly Project Lab Report Schema",
+      "dir": "(root)",
+      "parentIdx": 33,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "x": 2.932,
+      "y": -2.917,
+      "z": -3.046,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-96",
+      "kind": "symbol",
+      "label": "initializeSchema()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.825,
+      "y": -1.425,
+      "z": -2.009,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-97",
+      "kind": "symbol",
+      "label": "showSection()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.174,
+      "y": -0.918,
+      "z": 0.747,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-98",
+      "kind": "symbol",
+      "label": "{ submissionRules, switchRequestRules, validate }",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 1.485,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-99",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.915,
+      "y": -1.498,
+      "z": -1.445,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-100",
+      "kind": "symbol",
+      "label": "requireAuth()",
+      "dir": "src/middleware",
+      "parentIdx": 17,
+      "file": "src/middleware/auth.js",
+      "x": -1.296,
+      "y": 2.82,
+      "z": 1.446,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-101",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 2.349,
+      "y": 0.372,
+      "z": -0.296,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-102",
+      "kind": "symbol",
+      "label": "cleanMarkdownText()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.63,
+      "y": -4.416,
+      "z": 1.905,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-103",
+      "kind": "symbol",
+      "label": "handleWeeklySubmit()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.361,
+      "y": 5.834,
+      "z": -4.562,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-104",
+      "kind": "symbol",
+      "label": "submissionRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.982,
+      "y": 1.548,
+      "z": 1.419,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-105",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 3.381,
+      "y": -0.492,
+      "z": 0.165,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-106",
+      "kind": "symbol",
+      "label": "{ initDb, getDb }",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -5.466,
+      "y": -1.741,
+      "z": -0.465,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-107",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 1.702,
+      "y": 4.546,
+      "z": -2.377,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-108",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": -0.252,
+      "y": 3.378,
+      "z": -0.864,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-109",
+      "kind": "symbol",
+      "label": "closeBrowser()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.06,
+      "y": 2.048,
+      "z": -3.807,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-110",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/services",
+      "parentIdx": 27,
+      "file": "src/services/schedulerService.js",
+      "x": 2.276,
+      "y": 1.5,
+      "z": -1.772,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-111",
+      "kind": "symbol",
+      "label": "sql.js",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.206,
+      "y": -1.723,
+      "z": -1.491,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-112",
+      "kind": "symbol",
+      "label": "sendAuditAlertEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.295,
+      "y": 3.248,
+      "z": -2.755,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-113",
+      "kind": "symbol",
+      "label": "https",
+      "dir": "src/services",
+      "parentIdx": 30,
+      "file": "src/services/mistralClient.js",
+      "x": 1.353,
+      "y": 2.29,
+      "z": -2.223,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-114",
+      "kind": "symbol",
+      "label": "Student Persona",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 0.47,
+      "y": -1.626,
+      "z": -1.97,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-115",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -2.689,
+      "y": -4.151,
+      "z": -1.485,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-116",
+      "kind": "symbol",
+      "label": "Week 07 Live Working Prototype Milestone Gate",
+      "dir": "(root)",
+      "parentIdx": 33,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "x": 2.754,
+      "y": -3.012,
+      "z": -2.877,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-117",
+      "kind": "symbol",
+      "label": "seedDefaultAdmin()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.663,
+      "y": -1.259,
+      "z": -1.914,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-118",
+      "kind": "symbol",
+      "label": "approveSwitchRequest()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.174,
+      "y": -0.742,
+      "z": 0.747,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-119",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 2.057,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-120",
+      "kind": "symbol",
+      "label": "helmet",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 4.104,
+      "y": -1.267,
+      "z": -1.589,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-121",
+      "kind": "symbol",
+      "label": "requireRole()",
+      "dir": "src/middleware",
+      "parentIdx": 17,
+      "file": "src/middleware/auth.js",
+      "x": -1.368,
+      "y": 2.852,
+      "z": 1.532,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-122",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 2.517,
+      "y": 0.372,
+      "z": -0.303,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-123",
+      "kind": "symbol",
+      "label": "api()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.768,
+      "y": -4.46,
+      "z": 1.951,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-124",
+      "kind": "symbol",
+      "label": "renderSubmissions()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.489,
+      "y": 5.742,
+      "z": -4.538,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-125",
+      "kind": "symbol",
+      "label": "switchRequestRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.982,
+      "y": 1.26,
+      "z": 1.419,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-126",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 3.381,
+      "y": 0.115,
+      "z": 0.165,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-127",
+      "kind": "symbol",
+      "label": "{ v4: uuidv4 }",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -5.132,
+      "y": -2.041,
+      "z": -0.525,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-128",
+      "kind": "symbol",
+      "label": "dns",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 1.789,
+      "y": 4.546,
+      "z": -2.306,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-129",
+      "kind": "symbol",
+      "label": "dns",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": -0.33,
+      "y": 3.378,
+      "z": -1.14,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-130",
+      "kind": "symbol",
+      "label": "{ getDb }",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.055,
+      "y": 1.997,
+      "z": -3.94,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-131",
+      "kind": "symbol",
+      "label": "emailService",
+      "dir": "src/services",
+      "parentIdx": 27,
+      "file": "src/services/schedulerService.js",
+      "x": 2.297,
+      "y": 1.468,
+      "z": -1.703,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-132",
+      "kind": "symbol",
+      "label": "cookie-parser",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.206,
+      "y": -1.624,
+      "z": -1.491,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-133",
+      "kind": "symbol",
+      "label": "sendFacultyInactivityAlert()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.295,
+      "y": 3.268,
+      "z": -2.755,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-134",
+      "kind": "symbol",
+      "label": "ipv4Agent",
+      "dir": "src/services",
+      "parentIdx": 30,
+      "file": "src/services/mistralClient.js",
+      "x": 1.261,
+      "y": 2.203,
+      "z": -2.269,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-135",
+      "kind": "symbol",
+      "label": "Super Admin / Department Coordinator Persona",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 0.365,
+      "y": -1.572,
+      "z": -2.091,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-136",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -2.49,
+      "y": -4.151,
+      "z": -1.473,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-137",
+      "kind": "symbol",
+      "label": "Zero-Cost 3-Tier Cloud Architecture (Vercel, Rend...",
+      "dir": "(root)",
+      "parentIdx": 33,
+      "file": "Universal_12_Week_Software_Engineering_Plan.pdf",
+      "x": 2.843,
+      "y": -2.864,
+      "z": -3.19,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-138",
+      "kind": "symbol",
+      "label": "StatementWrapper",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.626,
+      "y": -1.408,
+      "z": -2.053,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-139",
+      "kind": "symbol",
+      "label": "loadSubmissions()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.174,
+      "y": -0.514,
+      "z": 0.747,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-140",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 1.912,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-141",
+      "kind": "symbol",
+      "label": "MemoryStore",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 4.083,
+      "y": -1.412,
+      "z": -1.452,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-142",
+      "kind": "symbol",
+      "label": "router",
+      "dir": "src/controllers",
+      "parentIdx": 18,
+      "file": "src/controllers/adminController.js",
+      "x": 3.104,
+      "y": 0.662,
+      "z": 0.599,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-143",
+      "kind": "symbol",
+      "label": "checkAuth()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": -0.565,
+      "y": -4.212,
+      "z": 1.557,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-144",
+      "kind": "symbol",
+      "label": "updateNotificationBadges()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": 0.493,
+      "y": 6.15,
+      "z": -4.91,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-145",
+      "kind": "symbol",
+      "label": "{ body, param, query }",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -2.467,
+      "y": 1.572,
+      "z": 1.739,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-146",
+      "kind": "symbol",
+      "label": "router",
+      "dir": "src/controllers",
+      "parentIdx": 22,
+      "file": "src/controllers/authController.js",
+      "x": 3.381,
+      "y": -1.83,
+      "z": 0.165,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-147",
+      "kind": "symbol",
+      "label": "bcrypt",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -4.719,
+      "y": -1.883,
+      "z": -0.506,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-148",
+      "kind": "symbol",
+      "label": "FALLBACK_MODELS",
+      "dir": "src/services",
+      "parentIdx": 24,
+      "file": "src/services/auditService.js",
+      "x": 0.671,
+      "y": 4.548,
+      "z": -1.909,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-149",
+      "kind": "symbol",
+      "label": "FALLBACK_MODELS",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/mistralPlanService.js",
+      "x": 0.526,
+      "y": 3.694,
+      "z": -1.957,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-150",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.292,
+      "y": 2.301,
+      "z": -2.774,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-151",
+      "kind": "symbol",
+      "label": "express-rate-limit",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 0.851,
+      "y": -1.361,
+      "z": -2.029,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-152",
+      "kind": "symbol",
+      "label": "sendInactivityWarningEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": 0.338,
+      "y": 1.605,
+      "z": -2.571,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-153",
+      "kind": "symbol",
+      "label": "Faculty Advisor Persona",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "gemini-code-1788610510670.md",
+      "x": 1.23,
+      "y": -2.482,
+      "z": -1.808,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-154",
+      "kind": "symbol",
+      "label": "DATA_DIR",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.221,
+      "y": -3.184,
+      "z": -1.285,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-155",
+      "kind": "symbol",
+      "label": "Database._save()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.304,
+      "y": -0.282,
+      "z": -1.141,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-156",
+      "kind": "symbol",
+      "label": "loadSwitchRequests()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.85,
+      "y": 0.387,
+      "z": 0.44,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-157",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 3.589,
+      "y": 0.977,
+      "z": -0.4,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-158",
+      "kind": "symbol",
+      "label": "rateLimit",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.304,
+      "y": -2.176,
+      "z": -0.684,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-159",
+      "kind": "symbol",
+      "label": "closeModal()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.017,
+      "y": -4.652,
+      "z": 1.644,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-160",
+      "kind": "symbol",
+      "label": "executeTakeProject()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.049,
+      "y": 5.472,
+      "z": -4.918,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-161",
+      "kind": "symbol",
+      "label": "{ validationResult }",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.982,
+      "y": 2.84,
+      "z": 1.419,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-162",
+      "kind": "symbol",
+      "label": "CSV_FILE",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -4.38,
+      "y": -1.992,
+      "z": -0.749,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-163",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/pdfService.js",
+      "x": 1.482,
+      "y": 2.592,
+      "z": -2.789,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-164",
+      "kind": "symbol",
+      "label": "express-session",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 0.537,
+      "y": -1.078,
+      "z": -2.117,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-165",
+      "kind": "symbol",
+      "label": "sendMidtermCongratulationsEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": 0.175,
+      "y": 2.044,
+      "z": -2.701,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-166",
+      "kind": "symbol",
+      "label": "DB_PATH",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.529,
+      "y": -4.482,
+      "z": -1.131,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-167",
+      "kind": "symbol",
+      "label": "Database.prepare()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.442,
+      "y": -1.324,
+      "z": -1.496,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-168",
+      "kind": "symbol",
+      "label": "parseCsvFile()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.174,
+      "y": 0.624,
+      "z": 0.747,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-169",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.071,
+      "y": 1.53,
+      "z": -0.41,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-170",
+      "kind": "symbol",
+      "label": "session",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 4.172,
+      "y": -1.751,
+      "z": -1.264,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-171",
+      "kind": "symbol",
+      "label": "getTheme()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": -0.169,
+      "y": -4.212,
+      "z": 2.419,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-172",
+      "kind": "symbol",
+      "label": "loadProjects()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.353,
+      "y": 6.006,
+      "z": -5.592,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-173",
+      "kind": "symbol",
+      "label": "milestoneRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.503,
+      "y": 1.661,
+      "z": 1.617,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-174",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -4.719,
+      "y": -3.156,
+      "z": -0.506,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-175",
+      "kind": "symbol",
+      "label": "express-validator",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.206,
+      "y": -0.242,
+      "z": -1.491,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-176",
+      "kind": "symbol",
+      "label": "sendProjectCompletedEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.192,
+      "y": 2.828,
+      "z": -2.244,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-177",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.831,
+      "y": -3.874,
+      "z": -1.654,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-178",
+      "kind": "symbol",
+      "label": "closeDb()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -0.554,
+      "y": -0.723,
+      "z": -1.538,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-179",
+      "kind": "symbol",
+      "label": "sendChatMessage()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.654,
+      "y": -0.137,
+      "z": 1.121,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-180",
+      "kind": "symbol",
+      "label": "multer",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.672,
+      "y": 0.429,
+      "z": -0.719,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-181",
+      "kind": "symbol",
+      "label": "{ attachUser }",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.728,
+      "y": -2.991,
+      "z": -1.118,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-182",
+      "kind": "symbol",
+      "label": "renderCleanProjectSummary()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.071,
+      "y": -3.685,
+      "z": 2.011,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-183",
+      "kind": "symbol",
+      "label": "markAllNotificationsAsRead()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": 0.46,
+      "y": 6.905,
+      "z": -5.196,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-184",
+      "kind": "symbol",
+      "label": "projectRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -2.076,
+      "y": 2.318,
+      "z": 1.769,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-185",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src/db",
+      "parentIdx": 23,
+      "file": "src/db/seed100Projects.js",
+      "x": -5.006,
+      "y": -2.411,
+      "z": -0.864,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-186",
+      "kind": "symbol",
+      "label": "helmet",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.805,
+      "y": -1.299,
+      "z": -1.358,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-187",
+      "kind": "symbol",
+      "label": "sendResubmissionRequestEmail()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -1.009,
+      "y": 1.501,
+      "z": -2.493,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-188",
+      "kind": "symbol",
+      "label": "IMPORT_JSON_PATH",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.221,
+      "y": -5.229,
+      "z": -1.285,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-189",
+      "kind": "symbol",
+      "label": "Database.run()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.442,
+      "y": 0.183,
+      "z": -1.496,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-190",
+      "kind": "symbol",
+      "label": "handleAddStudentSubmit()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.562,
+      "y": 0.496,
+      "z": 0.602,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-191",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 3.347,
+      "y": 1.231,
+      "z": -0.408,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-192",
+      "kind": "symbol",
+      "label": "{ initDb, closeDb }",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.26,
+      "y": -1.922,
+      "z": -0.545,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-193",
+      "kind": "symbol",
+      "label": "renderPhaseGroupedRoadmap()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": -0.067,
+      "y": -4.468,
+      "z": 1.477,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-194",
+      "kind": "symbol",
+      "label": "markNotificationAsRead()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": 0.486,
+      "y": 5.746,
+      "z": -4.621,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-195",
+      "kind": "symbol",
+      "label": "remarksRules",
+      "dir": "src/middleware",
+      "parentIdx": 21,
+      "file": "src/middleware/validation.js",
+      "x": -1.982,
+      "y": 1.564,
+      "z": 1.419,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-196",
+      "kind": "symbol",
+      "label": "multer",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.206,
+      "y": -0.538,
+      "z": -1.491,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-197",
+      "kind": "symbol",
+      "label": "getTransporter()",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.287,
+      "y": 2.639,
+      "z": -2.397,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-198",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src/db",
+      "parentIdx": 32,
+      "file": "src/db/backupAndSeedNewDb.js",
+      "x": -3.673,
+      "y": -3.919,
+      "z": -1.643,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-199",
+      "kind": "symbol",
+      "label": "getNextProjectCode()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -0.571,
+      "y": -0.723,
+      "z": -1.45,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-200",
+      "kind": "symbol",
+      "label": "loadProfile()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.664,
+      "y": -0.113,
+      "z": 1.039,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-201",
+      "kind": "symbol",
+      "label": "router",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.718,
+      "y": 0.628,
+      "z": -0.549,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-202",
+      "kind": "symbol",
+      "label": "dns",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.728,
+      "y": -2.902,
+      "z": -1.118,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-203",
+      "kind": "symbol",
+      "label": "renderStructuredProjectSpecs()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.071,
+      "y": -3.393,
+      "z": 2.011,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-204",
+      "kind": "symbol",
+      "label": "openNotificationsModal()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": 0.295,
+      "y": 6.691,
+      "z": -5.057,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-205",
+      "kind": "symbol",
+      "label": "nodemailer",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 0.999,
+      "y": -0.854,
+      "z": -1.042,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-206",
+      "kind": "symbol",
+      "label": "nodemailer",
+      "dir": "src/services",
+      "parentIdx": 29,
+      "file": "src/services/emailService.js",
+      "x": -0.481,
+      "y": 2.212,
+      "z": -3.077,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-207",
+      "kind": "symbol",
+      "label": "Database.close()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -0.566,
+      "y": -1.062,
+      "z": -1.202,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-208",
+      "kind": "symbol",
+      "label": "parseStudentCsvFile()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.564,
+      "y": -0.259,
+      "z": 0.844,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-209",
+      "kind": "symbol",
+      "label": "storage",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 0.138,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-210",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "src",
+      "parentIdx": 16,
+      "file": "src/server.js",
+      "x": 3.728,
+      "y": -1.269,
+      "z": -1.118,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-211",
+      "kind": "symbol",
+      "label": "setTheme()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": -0.393,
+      "y": -3.71,
+      "z": 1.775,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-212",
+      "kind": "symbol",
+      "label": "cancelPendingSwitchRequest()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": 0.636,
+      "y": 6.587,
+      "z": -4.993,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-213",
+      "kind": "symbol",
+      "label": "puppeteer",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 0.638,
+      "y": -1.078,
+      "z": -0.968,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-214",
+      "kind": "symbol",
+      "label": "Database.get()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.496,
+      "y": -1.048,
+      "z": -2.185,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-215",
+      "kind": "symbol",
+      "label": "approveAllPendingStudents()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -4.618,
+      "y": -0.585,
+      "z": 1.152,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-216",
+      "kind": "symbol",
+      "label": "upload",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.657,
+      "y": 0.252,
+      "z": -0.26,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-217",
+      "kind": "symbol",
+      "label": "showModal()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.071,
+      "y": -3.117,
+      "z": 2.011,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-218",
+      "kind": "symbol",
+      "label": "filterAndRenderProjects()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.116,
+      "y": 6.856,
+      "z": -4.49,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-219",
+      "kind": "symbol",
+      "label": "@mistralai/mistralai",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 0.825,
+      "y": -0.848,
+      "z": -1.887,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-220",
+      "kind": "symbol",
+      "label": "Database.exec()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -0.384,
+      "y": -0.723,
+      "z": -1.331,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-221",
+      "kind": "symbol",
+      "label": "approveStudent()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.87,
+      "y": -0.178,
+      "z": 1.058,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-222",
+      "kind": "symbol",
+      "label": "uploadsDir",
+      "dir": "src/controllers",
+      "parentIdx": 15,
+      "file": "src/controllers/studentController.js",
+      "x": 2.764,
+      "y": 0.645,
+      "z": -0.526,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-223",
+      "kind": "symbol",
+      "label": "showToast()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.071,
+      "y": -5.193,
+      "z": 2.011,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-224",
+      "kind": "symbol",
+      "label": "handleSwitchRequestSubmit()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.049,
+      "y": 6.883,
+      "z": -4.918,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-225",
+      "kind": "symbol",
+      "label": "description",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.695,
+      "y": -0.61,
+      "z": -1.63,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-226",
+      "kind": "symbol",
+      "label": "Database.pragma()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.668,
+      "y": -0.546,
+      "z": -1.16,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-227",
+      "kind": "symbol",
+      "label": "autoResizeChatInput()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.454,
+      "y": 0.108,
+      "z": 0.001,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-228",
+      "kind": "symbol",
+      "label": "toggleTheme()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.522,
+      "y": -4.399,
+      "z": 2.22,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-229",
+      "kind": "symbol",
+      "label": "loadStudentProfile()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.631,
+      "y": 5.812,
+      "z": -4.835,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-230",
+      "kind": "symbol",
+      "label": "dev",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.206,
+      "y": -1.778,
+      "z": -1.491,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-231",
+      "kind": "symbol",
+      "label": "Database.transaction()",
+      "dir": "src/db",
+      "parentIdx": 13,
+      "file": "src/db/database.js",
+      "x": -1.442,
+      "y": 0.352,
+      "z": -1.496,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-232",
+      "kind": "symbol",
+      "label": "deleteProject()",
+      "dir": "public/js/admin",
+      "parentIdx": 14,
+      "file": "public/js/admin/dashboard.js",
+      "x": -5.627,
+      "y": 0.651,
+      "z": 0.443,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-233",
+      "kind": "symbol",
+      "label": "logout()",
+      "dir": "public/js",
+      "parentIdx": 19,
+      "file": "public/js/common.js",
+      "x": 0.512,
+      "y": -4.056,
+      "z": 2.007,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-234",
+      "kind": "symbol",
+      "label": "renderRoadmapItems()",
+      "dir": "public/js/student",
+      "parentIdx": 20,
+      "file": "public/js/student/dashboard.js",
+      "x": -0.59,
+      "y": 6.342,
+      "z": -4.537,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-100-projects-sym-235",
+      "kind": "symbol",
+      "label": "dotenv",
+      "dir": "(root)",
+      "parentIdx": 28,
+      "file": "package.json",
+      "x": 1.258,
+      "y": -1.32,
+      "z": -2.003,
+      "weight": 0.142,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.66,
+      0
+    ],
+    [
+      0,
+      2,
+      0.66,
+      0
+    ],
+    [
+      0,
+      3,
+      0.57,
+      0
+    ],
+    [
+      0,
+      4,
+      0.57,
+      0
+    ],
+    [
+      0,
+      5,
+      0.54,
+      0
+    ],
+    [
+      0,
+      6,
+      0.57,
+      0
+    ],
+    [
+      0,
+      7,
+      0.57,
+      0
+    ],
+    [
+      0,
+      8,
+      0.51,
+      0
+    ],
+    [
+      0,
+      9,
+      0.51,
+      0
+    ],
+    [
+      0,
+      10,
+      0.51,
+      0
+    ],
+    [
+      0,
+      11,
+      0.51,
+      0
+    ],
+    [
+      0,
+      12,
+      0.51,
+      0
+    ],
+    [
+      3,
+      13,
+      0.78,
+      0
+    ],
+    [
+      8,
+      14,
+      0.78,
+      0
+    ],
+    [
+      4,
+      15,
+      0.64,
+      0
+    ],
+    [
+      9,
+      16,
+      0.6,
+      0
+    ],
+    [
+      5,
+      17,
+      0.46,
+      0
+    ],
+    [
+      4,
+      18,
+      0.48,
+      0
+    ],
+    [
+      6,
+      19,
+      0.78,
+      0
+    ],
+    [
+      10,
+      20,
+      0.78,
+      0
+    ],
+    [
+      5,
+      21,
+      0.56,
+      0
+    ],
+    [
+      4,
+      22,
+      0.48,
+      0
+    ],
+    [
+      3,
+      23,
+      0.54,
+      0
+    ],
+    [
+      2,
+      24,
+      0.48,
+      0
+    ],
+    [
+      2,
+      25,
+      0.48,
+      0
+    ],
+    [
+      2,
+      26,
+      0.5,
+      0
+    ],
+    [
+      2,
+      27,
+      0.46,
+      0
+    ],
+    [
+      1,
+      28,
+      0.78,
+      0
+    ],
+    [
+      2,
+      29,
+      0.58,
+      0
+    ],
+    [
+      2,
+      30,
+      0.46,
+      0
+    ],
+    [
+      1,
+      31,
+      0.48,
+      0
+    ],
+    [
+      3,
+      32,
+      0.56,
+      0
+    ],
+    [
+      1,
+      33,
+      0.46,
+      0
+    ],
+    [
+      11,
+      34,
+      0.36,
+      0
+    ],
+    [
+      12,
+      35,
+      0.36,
+      0
+    ],
+    [
+      1,
+      36,
+      0.36,
+      0
+    ],
+    [
+      1,
+      37,
+      0.36,
+      0
+    ],
+    [
+      7,
+      38,
+      0.36,
+      0
+    ],
+    [
+      7,
+      39,
+      0.4,
+      0
+    ],
+    [
+      7,
+      40,
+      0.36,
+      0
+    ],
+    [
+      1,
+      41,
+      0.36,
+      0
+    ],
+    [
+      6,
+      42,
+      0.36,
+      0
+    ],
+    [
+      6,
+      43,
+      0.36,
+      0
+    ],
+    [
+      13,
+      44,
+      0.28,
+      0
+    ],
+    [
+      14,
+      45,
+      0.28,
+      0
+    ],
+    [
+      15,
+      46,
+      0.28,
+      0
+    ],
+    [
+      16,
+      47,
+      0.28,
+      0
+    ],
+    [
+      17,
+      48,
+      0.28,
+      0
+    ],
+    [
+      18,
+      49,
+      0.28,
+      0
+    ],
+    [
+      19,
+      50,
+      0.28,
+      0
+    ],
+    [
+      20,
+      51,
+      0.28,
+      0
+    ],
+    [
+      21,
+      52,
+      0.28,
+      0
+    ],
+    [
+      22,
+      53,
+      0.28,
+      0
+    ],
+    [
+      23,
+      54,
+      0.28,
+      0
+    ],
+    [
+      24,
+      55,
+      0.28,
+      0
+    ],
+    [
+      25,
+      56,
+      0.28,
+      0
+    ],
+    [
+      26,
+      57,
+      0.28,
+      0
+    ],
+    [
+      27,
+      58,
+      0.28,
+      0
+    ],
+    [
+      28,
+      59,
+      0.28,
+      0
+    ],
+    [
+      29,
+      60,
+      0.28,
+      0
+    ],
+    [
+      30,
+      61,
+      0.28,
+      0
+    ],
+    [
+      31,
+      62,
+      0.28,
+      0
+    ],
+    [
+      32,
+      63,
+      0.28,
+      0
+    ],
+    [
+      33,
+      64,
+      0.28,
+      0
+    ],
+    [
+      34,
+      65,
+      0.28,
+      0
+    ],
+    [
+      35,
+      66,
+      0.28,
+      0
+    ],
+    [
+      36,
+      67,
+      0.28,
+      0
+    ],
+    [
+      37,
+      68,
+      0.28,
+      0
+    ],
+    [
+      38,
+      69,
+      0.28,
+      0
+    ],
+    [
+      39,
+      70,
+      0.28,
+      0
+    ],
+    [
+      40,
+      71,
+      0.28,
+      0
+    ],
+    [
+      41,
+      72,
+      0.28,
+      0
+    ],
+    [
+      42,
+      73,
+      0.28,
+      0
+    ],
+    [
+      43,
+      74,
+      0.28,
+      0
+    ],
+    [
+      13,
+      75,
+      0.28,
+      0
+    ],
+    [
+      14,
+      76,
+      0.28,
+      0
+    ],
+    [
+      15,
+      77,
+      0.28,
+      0
+    ],
+    [
+      16,
+      78,
+      0.28,
+      0
+    ],
+    [
+      17,
+      79,
+      0.28,
+      0
+    ],
+    [
+      18,
+      80,
+      0.28,
+      0
+    ],
+    [
+      19,
+      81,
+      0.28,
+      0
+    ],
+    [
+      20,
+      82,
+      0.28,
+      0
+    ],
+    [
+      21,
+      83,
+      0.28,
+      0
+    ],
+    [
+      22,
+      84,
+      0.28,
+      0
+    ],
+    [
+      23,
+      85,
+      0.28,
+      0
+    ],
+    [
+      24,
+      86,
+      0.28,
+      0
+    ],
+    [
+      25,
+      87,
+      0.28,
+      0
+    ],
+    [
+      26,
+      88,
+      0.28,
+      0
+    ],
+    [
+      27,
+      89,
+      0.28,
+      0
+    ],
+    [
+      28,
+      90,
+      0.28,
+      0
+    ],
+    [
+      29,
+      91,
+      0.28,
+      0
+    ],
+    [
+      30,
+      92,
+      0.28,
+      0
+    ],
+    [
+      31,
+      93,
+      0.28,
+      0
+    ],
+    [
+      32,
+      94,
+      0.28,
+      0
+    ],
+    [
+      33,
+      95,
+      0.28,
+      0
+    ],
+    [
+      39,
+      96,
+      0.28,
+      0
+    ],
+    [
+      13,
+      97,
+      0.28,
+      0
+    ],
+    [
+      14,
+      98,
+      0.28,
+      0
+    ],
+    [
+      15,
+      99,
+      0.28,
+      0
+    ],
+    [
+      16,
+      100,
+      0.28,
+      0
+    ],
+    [
+      17,
+      101,
+      0.28,
+      0
+    ],
+    [
+      18,
+      102,
+      0.28,
+      0
+    ],
+    [
+      19,
+      103,
+      0.28,
+      0
+    ],
+    [
+      20,
+      104,
+      0.28,
+      0
+    ],
+    [
+      21,
+      105,
+      0.28,
+      0
+    ],
+    [
+      22,
+      106,
+      0.28,
+      0
+    ],
+    [
+      23,
+      107,
+      0.28,
+      0
+    ],
+    [
+      24,
+      108,
+      0.28,
+      0
+    ],
+    [
+      25,
+      109,
+      0.28,
+      0
+    ],
+    [
+      26,
+      110,
+      0.28,
+      0
+    ],
+    [
+      27,
+      111,
+      0.28,
+      0
+    ],
+    [
+      28,
+      112,
+      0.28,
+      0
+    ],
+    [
+      29,
+      113,
+      0.28,
+      0
+    ],
+    [
+      30,
+      114,
+      0.28,
+      0
+    ],
+    [
+      31,
+      115,
+      0.28,
+      0
+    ],
+    [
+      32,
+      116,
+      0.28,
+      0
+    ],
+    [
+      33,
+      117,
+      0.28,
+      0
+    ],
+    [
+      39,
+      118,
+      0.28,
+      0
+    ],
+    [
+      13,
+      119,
+      0.28,
+      0
+    ],
+    [
+      14,
+      120,
+      0.28,
+      0
+    ],
+    [
+      15,
+      121,
+      0.28,
+      0
+    ],
+    [
+      16,
+      122,
+      0.28,
+      0
+    ],
+    [
+      17,
+      123,
+      0.28,
+      0
+    ],
+    [
+      18,
+      124,
+      0.28,
+      0
+    ],
+    [
+      19,
+      125,
+      0.28,
+      0
+    ],
+    [
+      20,
+      126,
+      0.28,
+      0
+    ],
+    [
+      21,
+      127,
+      0.28,
+      0
+    ],
+    [
+      22,
+      128,
+      0.28,
+      0
+    ],
+    [
+      23,
+      129,
+      0.28,
+      0
+    ],
+    [
+      24,
+      130,
+      0.28,
+      0
+    ],
+    [
+      25,
+      131,
+      0.28,
+      0
+    ],
+    [
+      26,
+      132,
+      0.28,
+      0
+    ],
+    [
+      27,
+      133,
+      0.28,
+      0
+    ],
+    [
+      28,
+      134,
+      0.28,
+      0
+    ],
+    [
+      29,
+      135,
+      0.28,
+      0
+    ],
+    [
+      30,
+      136,
+      0.28,
+      0
+    ],
+    [
+      31,
+      137,
+      0.28,
+      0
+    ],
+    [
+      32,
+      138,
+      0.28,
+      0
+    ],
+    [
+      33,
+      139,
+      0.28,
+      0
+    ],
+    [
+      13,
+      140,
+      0.28,
+      0
+    ],
+    [
+      14,
+      141,
+      0.28,
+      0
+    ],
+    [
+      15,
+      142,
+      0.28,
+      0
+    ],
+    [
+      16,
+      143,
+      0.28,
+      0
+    ],
+    [
+      17,
+      144,
+      0.28,
+      0
+    ],
+    [
+      18,
+      145,
+      0.28,
+      0
+    ],
+    [
+      19,
+      146,
+      0.28,
+      0
+    ],
+    [
+      20,
+      147,
+      0.28,
+      0
+    ],
+    [
+      21,
+      148,
+      0.28,
+      0
+    ],
+    [
+      22,
+      149,
+      0.28,
+      0
+    ],
+    [
+      23,
+      150,
+      0.28,
+      0
+    ],
+    [
+      24,
+      151,
+      0.28,
+      0
+    ],
+    [
+      25,
+      152,
+      0.28,
+      0
+    ],
+    [
+      26,
+      153,
+      0.28,
+      0
+    ],
+    [
+      27,
+      154,
+      0.28,
+      0
+    ],
+    [
+      28,
+      155,
+      0.28,
+      0
+    ],
+    [
+      29,
+      156,
+      0.28,
+      0
+    ],
+    [
+      30,
+      157,
+      0.28,
+      0
+    ],
+    [
+      31,
+      158,
+      0.28,
+      0
+    ],
+    [
+      32,
+      159,
+      0.28,
+      0
+    ],
+    [
+      33,
+      160,
+      0.28,
+      0
+    ],
+    [
+      13,
+      161,
+      0.28,
+      0
+    ],
+    [
+      14,
+      162,
+      0.28,
+      0
+    ],
+    [
+      15,
+      163,
+      0.28,
+      0
+    ],
+    [
+      16,
+      164,
+      0.28,
+      0
+    ],
+    [
+      17,
+      165,
+      0.28,
+      0
+    ],
+    [
+      18,
+      166,
+      0.28,
+      0
+    ],
+    [
+      19,
+      167,
+      0.28,
+      0
+    ],
+    [
+      20,
+      168,
+      0.28,
+      0
+    ],
+    [
+      21,
+      169,
+      0.28,
+      0
+    ],
+    [
+      22,
+      170,
+      0.28,
+      0
+    ],
+    [
+      23,
+      171,
+      0.28,
+      0
+    ],
+    [
+      24,
+      172,
+      0.28,
+      0
+    ],
+    [
+      25,
+      173,
+      0.28,
+      0
+    ],
+    [
+      26,
+      174,
+      0.28,
+      0
+    ],
+    [
+      27,
+      175,
+      0.28,
+      0
+    ],
+    [
+      28,
+      176,
+      0.28,
+      0
+    ],
+    [
+      29,
+      177,
+      0.28,
+      0
+    ],
+    [
+      30,
+      178,
+      0.28,
+      0
+    ],
+    [
+      31,
+      179,
+      0.28,
+      0
+    ],
+    [
+      32,
+      180,
+      0.28,
+      0
+    ],
+    [
+      33,
+      181,
+      0.28,
+      0
+    ],
+    [
+      13,
+      182,
+      0.28,
+      0
+    ],
+    [
+      14,
+      183,
+      0.28,
+      0
+    ],
+    [
+      15,
+      184,
+      0.28,
+      0
+    ],
+    [
+      16,
+      185,
+      0.28,
+      0
+    ],
+    [
+      18,
+      186,
+      0.28,
+      0
+    ],
+    [
+      19,
+      187,
+      0.28,
+      0
+    ],
+    [
+      20,
+      188,
+      0.28,
+      0
+    ],
+    [
+      21,
+      189,
+      0.28,
+      0
+    ],
+    [
+      22,
+      190,
+      0.28,
+      0
+    ],
+    [
+      23,
+      191,
+      0.28,
+      0
+    ],
+    [
+      24,
+      192,
+      0.28,
+      0
+    ],
+    [
+      25,
+      193,
+      0.28,
+      0
+    ],
+    [
+      26,
+      194,
+      0.28,
+      0
+    ],
+    [
+      28,
+      195,
+      0.28,
+      0
+    ],
+    [
+      29,
+      196,
+      0.28,
+      0
+    ],
+    [
+      31,
+      197,
+      0.28,
+      0
+    ],
+    [
+      32,
+      198,
+      0.28,
+      0
+    ],
+    [
+      13,
+      199,
+      0.28,
+      0
+    ],
+    [
+      14,
+      200,
+      0.28,
+      0
+    ],
+    [
+      15,
+      201,
+      0.28,
+      0
+    ],
+    [
+      16,
+      202,
+      0.28,
+      0
+    ],
+    [
+      19,
+      203,
+      0.28,
+      0
+    ],
+    [
+      20,
+      204,
+      0.28,
+      0
+    ],
+    [
+      21,
+      205,
+      0.28,
+      0
+    ],
+    [
+      23,
+      206,
+      0.28,
+      0
+    ],
+    [
+      26,
+      207,
+      0.28,
+      0
+    ],
+    [
+      28,
+      208,
+      0.28,
+      0
+    ],
+    [
+      29,
+      209,
+      0.28,
+      0
+    ],
+    [
+      32,
+      210,
+      0.28,
+      0
+    ],
+    [
+      13,
+      211,
+      0.28,
+      0
+    ],
+    [
+      14,
+      212,
+      0.28,
+      0
+    ],
+    [
+      15,
+      213,
+      0.28,
+      0
+    ],
+    [
+      16,
+      214,
+      0.28,
+      0
+    ],
+    [
+      19,
+      215,
+      0.28,
+      0
+    ],
+    [
+      20,
+      216,
+      0.28,
+      0
+    ],
+    [
+      21,
+      217,
+      0.28,
+      0
+    ],
+    [
+      23,
+      218,
+      0.28,
+      0
+    ],
+    [
+      28,
+      219,
+      0.28,
+      0
+    ],
+    [
+      29,
+      220,
+      0.28,
+      0
+    ],
+    [
+      32,
+      221,
+      0.28,
+      0
+    ],
+    [
+      13,
+      222,
+      0.28,
+      0
+    ],
+    [
+      14,
+      223,
+      0.28,
+      0
+    ],
+    [
+      15,
+      224,
+      0.28,
+      0
+    ],
+    [
+      16,
+      225,
+      0.28,
+      0
+    ],
+    [
+      19,
+      226,
+      0.28,
+      0
+    ],
+    [
+      20,
+      227,
+      0.28,
+      0
+    ],
+    [
+      21,
+      228,
+      0.28,
+      0
+    ],
+    [
+      23,
+      229,
+      0.28,
+      0
+    ],
+    [
+      28,
+      230,
+      0.28,
+      0
+    ],
+    [
+      29,
+      231,
+      0.28,
+      0
+    ],
+    [
+      32,
+      232,
+      0.28,
+      0
+    ],
+    [
+      13,
+      233,
+      0.28,
+      0
+    ],
+    [
+      14,
+      234,
+      0.28,
+      0
+    ],
+    [
+      15,
+      235,
+      0.28,
+      0
+    ],
+    [
+      16,
+      236,
+      0.28,
+      0
+    ],
+    [
+      19,
+      237,
+      0.28,
+      0
+    ],
+    [
+      20,
+      238,
+      0.28,
+      0
+    ],
+    [
+      21,
+      239,
+      0.28,
+      0
+    ],
+    [
+      28,
+      240,
+      0.28,
+      0
+    ],
+    [
+      29,
+      241,
+      0.28,
+      0
+    ],
+    [
+      32,
+      242,
+      0.28,
+      0
+    ],
+    [
+      13,
+      243,
+      0.28,
+      0
+    ],
+    [
+      14,
+      244,
+      0.28,
+      0
+    ],
+    [
+      15,
+      245,
+      0.28,
+      0
+    ],
+    [
+      16,
+      246,
+      0.28,
+      0
+    ],
+    [
+      19,
+      247,
+      0.28,
+      0
+    ],
+    [
+      20,
+      248,
+      0.28,
+      0
+    ],
+    [
+      28,
+      249,
+      0.28,
+      0
+    ],
+    [
+      29,
+      250,
+      0.28,
+      0
+    ],
+    [
+      13,
+      251,
+      0.28,
+      0
+    ],
+    [
+      14,
+      252,
+      0.28,
+      0
+    ],
+    [
+      15,
+      253,
+      0.28,
+      0
+    ],
+    [
+      16,
+      254,
+      0.28,
+      0
+    ],
+    [
+      19,
+      255,
+      0.28,
+      0
+    ],
+    [
+      20,
+      256,
+      0.28,
+      0
+    ],
+    [
+      28,
+      257,
+      0.28,
+      0
+    ],
+    [
+      13,
+      258,
+      0.28,
+      0
+    ],
+    [
+      14,
+      259,
+      0.28,
+      0
+    ],
+    [
+      15,
+      260,
+      0.28,
+      0
+    ],
+    [
+      19,
+      261,
+      0.28,
+      0
+    ],
+    [
+      20,
+      262,
+      0.28,
+      0
+    ],
+    [
+      28,
+      263,
+      0.28,
+      0
+    ],
+    [
+      13,
+      264,
+      0.28,
+      0
+    ],
+    [
+      14,
+      265,
+      0.28,
+      0
+    ],
+    [
+      15,
+      266,
+      0.28,
+      0
+    ],
+    [
+      19,
+      267,
+      0.28,
+      0
+    ],
+    [
+      20,
+      268,
+      0.28,
+      0
+    ],
+    [
+      28,
+      269,
+      0.28,
+      0
+    ],
+    [
+      13,
+      270,
+      0.28,
+      0
+    ],
+    [
+      14,
+      271,
+      0.28,
+      0
+    ],
+    [
+      19,
+      272,
+      0.28,
+      0
+    ],
+    [
+      20,
+      273,
+      0.28,
+      0
+    ],
+    [
+      28,
+      274,
+      0.28,
+      0
+    ],
+    [
+      13,
+      275,
+      0.28,
+      0
+    ],
+    [
+      14,
+      276,
+      0.28,
+      0
+    ],
+    [
+      19,
+      277,
+      0.28,
+      0
+    ],
+    [
+      20,
+      278,
+      0.28,
+      0
+    ],
+    [
+      28,
+      279,
+      0.28,
+      0
+    ],
+    [
+      4,
+      5,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      0.93,
+      1
+    ],
+    [
+      4,
+      2,
+      0.886,
+      1
+    ],
+    [
+      1,
+      4,
+      0.886,
+      1
+    ],
+    [
+      4,
+      3,
+      0.834,
+      1
+    ],
+    [
+      1,
+      3,
+      0.834,
+      1
+    ],
+    [
+      3,
+      5,
+      0.768,
+      1
+    ],
+    [
+      9,
+      3,
+      0.728,
+      1
+    ],
+    [
+      1,
+      9,
+      0.728,
+      1
+    ],
+    [
+      1,
+      2,
+      0.68,
+      1
+    ],
+    [
+      9,
+      5,
+      0.622,
+      1
+    ],
+    [
+      9,
+      2,
+      0.622,
+      1
+    ],
+    [
+      1,
+      11,
+      0.622,
+      1
+    ],
+    [
+      1,
+      12,
+      0.547,
+      1
+    ],
+    [
+      1,
+      5,
+      0.441,
+      1
+    ],
+    [
+      11,
+      12,
+      0.441,
+      1
+    ],
+    [
+      13,
+      17,
+      0.756,
+      1
+    ],
+    [
+      13,
+      23,
+      0.713,
+      1
+    ],
+    [
+      13,
+      16,
+      0.713,
+      1
+    ],
+    [
+      15,
+      17,
+      0.713,
+      1
+    ],
+    [
+      28,
+      16,
+      0.713,
+      1
+    ],
+    [
+      22,
+      21,
+      0.663,
+      1
+    ],
+    [
+      13,
+      24,
+      0.602,
+      1
+    ],
+    [
+      13,
+      25,
+      0.602,
+      1
+    ],
+    [
+      13,
+      26,
+      0.602,
+      1
+    ],
+    [
+      13,
+      27,
+      0.602,
+      1
+    ],
+    [
+      18,
+      13,
+      0.602,
+      1
+    ],
+    [
+      28,
+      32,
+      0.602,
+      1
+    ],
+    [
+      18,
+      30,
+      0.522,
+      1
+    ],
+    [
+      31,
+      34,
+      0.522,
+      1
+    ],
+    [
+      15,
+      29,
+      0.411,
+      1
+    ],
+    [
+      38,
+      40,
+      0.411,
+      1
+    ],
+    [
+      33,
+      31,
+      0.411,
+      1
+    ],
+    [
+      31,
+      35,
+      0.411,
+      1
+    ],
+    [
+      31,
+      37,
+      0.411,
+      1
+    ],
+    [
+      33,
+      36,
+      0.411,
+      1
+    ],
+    [
+      15,
+      21,
+      0.663,
+      1
+    ],
+    [
+      28,
+      15,
+      0.663,
+      1
+    ],
+    [
+      18,
+      17,
+      0.602,
+      1
+    ],
+    [
+      15,
+      13,
+      0.602,
+      1
+    ],
+    [
+      17,
+      16,
+      0.602,
+      1
+    ],
+    [
+      28,
+      18,
+      0.602,
+      1
+    ],
+    [
+      28,
+      22,
+      0.602,
+      1
+    ],
+    [
+      28,
+      13,
+      0.602,
+      1
+    ],
+    [
+      18,
+      24,
+      0.522,
+      1
+    ],
+    [
+      22,
+      13,
+      0.522,
+      1
+    ],
+    [
+      15,
+      25,
+      0.522,
+      1
+    ],
+    [
+      15,
+      26,
+      0.522,
+      1
+    ],
+    [
+      24,
+      30,
+      0.522,
+      1
+    ],
+    [
+      30,
+      25,
+      0.522,
+      1
+    ],
+    [
+      28,
+      23,
+      0.522,
+      1
+    ],
+    [
+      16,
+      27,
+      0.522,
+      1
+    ],
+    [
+      15,
+      24,
+      0.411,
+      1
+    ],
+    [
+      28,
+      21,
+      0.411,
+      1
+    ],
+    [
+      16,
+      26,
+      0.411,
+      1
+    ],
+    [
+      28,
+      29,
+      0.411,
+      1
+    ],
+    [
+      28,
+      25,
+      0.411,
+      1
+    ],
+    [
+      28,
+      26,
+      0.411,
+      1
+    ],
+    [
+      29,
+      27,
+      0.411,
+      1
+    ],
+    [
+      28,
+      27,
+      0.411,
+      1
+    ],
+    [
+      33,
+      34,
+      0.411,
+      1
+    ],
+    [
+      33,
+      35,
+      0.411,
+      1
+    ],
+    [
+      34,
+      35,
+      0.411,
+      1
+    ],
+    [
+      98,
+      259,
+      0.8,
+      1
+    ],
+    [
+      120,
+      259,
+      0.8,
+      1
+    ],
+    [
+      98,
+      265,
+      0.8,
+      1
+    ],
+    [
+      120,
+      265,
+      0.8,
+      1
+    ],
+    [
+      162,
+      200,
+      0.8,
+      1
+    ],
+    [
+      120,
+      162,
+      0.8,
+      1
+    ],
+    [
+      76,
+      162,
+      0.8,
+      1
+    ],
+    [
+      98,
+      162,
+      0.8,
+      1
+    ],
+    [
+      76,
+      276,
+      0.8,
+      1
+    ],
+    [
+      98,
+      276,
+      0.8,
+      1
+    ],
+    [
+      98,
+      234,
+      0.8,
+      1
+    ],
+    [
+      120,
+      234,
+      0.8,
+      1
+    ],
+    [
+      76,
+      234,
+      0.8,
+      1
+    ],
+    [
+      76,
+      120,
+      0.8,
+      1
+    ],
+    [
+      76,
+      141,
+      0.8,
+      1
+    ],
+    [
+      98,
+      141,
+      0.8,
+      1
+    ],
+    [
+      141,
+      183,
+      0.8,
+      1
+    ],
+    [
+      141,
+      200,
+      0.8,
+      1
+    ],
+    [
+      141,
+      244,
+      0.8,
+      1
+    ],
+    [
+      167,
+      187,
+      0.8,
+      1
+    ],
+    [
+      81,
+      187,
+      0.8,
+      1
+    ],
+    [
+      167,
+      277,
+      0.8,
+      1
+    ],
+    [
+      146,
+      226,
+      0.8,
+      1
+    ],
+    [
+      81,
+      226,
+      0.8,
+      1
+    ],
+    [
+      81,
+      237,
+      0.8,
+      1
+    ],
+    [
+      146,
+      237,
+      0.8,
+      1
+    ],
+    [
+      146,
+      247,
+      0.8,
+      1
+    ],
+    [
+      81,
+      247,
+      0.8,
+      1
+    ],
+    [
+      81,
+      103,
+      0.8,
+      1
+    ],
+    [
+      103,
+      215,
+      0.8,
+      1
+    ],
+    [
+      81,
+      125,
+      0.8,
+      1
+    ],
+    [
+      125,
+      261,
+      0.8,
+      1
+    ],
+    [
+      125,
+      203,
+      0.8,
+      1
+    ],
+    [
+      125,
+      267,
+      0.8,
+      1
+    ],
+    [
+      203,
+      261,
+      0.8,
+      1
+    ],
+    [
+      81,
+      267,
+      0.8,
+      1
+    ],
+    [
+      215,
+      272,
+      0.8,
+      1
+    ],
+    [
+      255,
+      272,
+      0.8,
+      1
+    ],
+    [
+      82,
+      256,
+      0.8,
+      1
+    ],
+    [
+      82,
+      204,
+      0.8,
+      1
+    ],
+    [
+      104,
+      204,
+      0.8,
+      1
+    ],
+    [
+      82,
+      268,
+      0.8,
+      1
+    ],
+    [
+      82,
+      147,
+      0.8,
+      1
+    ],
+    [
+      147,
+      168,
+      0.8,
+      1
+    ],
+    [
+      126,
+      147,
+      0.8,
+      1
+    ],
+    [
+      82,
+      188,
+      0.8,
+      1
+    ],
+    [
+      82,
+      126,
+      0.8,
+      1
+    ],
+    [
+      82,
+      168,
+      0.8,
+      1
+    ],
+    [
+      104,
+      216,
+      0.8,
+      1
+    ],
+    [
+      216,
+      262,
+      0.8,
+      1
+    ],
+    [
+      188,
+      227,
+      0.8,
+      1
+    ],
+    [
+      227,
+      248,
+      0.8,
+      1
+    ],
+    [
+      188,
+      238,
+      0.8,
+      1
+    ],
+    [
+      238,
+      248,
+      0.8,
+      1
+    ],
+    [
+      126,
+      278,
+      0.8,
+      1
+    ],
+    [
+      104,
+      126,
+      0.8,
+      1
+    ],
+    [
+      104,
+      168,
+      0.8,
+      1
+    ],
+    [
+      104,
+      273,
+      0.8,
+      1
+    ],
+    [
+      94,
+      138,
+      0.8,
+      1
+    ],
+    [
+      222,
+      251,
+      0.8,
+      1
+    ],
+    [
+      199,
+      251,
+      0.8,
+      1
+    ],
+    [
+      182,
+      211,
+      0.8,
+      1
+    ],
+    [
+      199,
+      275,
+      0.8,
+      1
+    ],
+    [
+      211,
+      243,
+      0.8,
+      1
+    ],
+    [
+      97,
+      119,
+      0.8,
+      1
+    ],
+    [
+      97,
+      270,
+      0.8,
+      1
+    ],
+    [
+      97,
+      140,
+      0.8,
+      1
+    ],
+    [
+      97,
+      161,
+      0.8,
+      1
+    ],
+    [
+      97,
+      199,
+      0.8,
+      1
+    ],
+    [
+      140,
+      264,
+      0.8,
+      1
+    ],
+    [
+      140,
+      211,
+      0.8,
+      1
+    ],
+    [
+      140,
+      199,
+      0.8,
+      1
+    ],
+    [
+      140,
+      258,
+      0.8,
+      1
+    ],
+    [
+      140,
+      233,
+      0.8,
+      1
+    ],
+    [
+      161,
+      211,
+      0.8,
+      1
+    ],
+    [
+      161,
+      258,
+      0.8,
+      1
+    ],
+    [
+      161,
+      233,
+      0.8,
+      1
+    ],
+    [
+      199,
+      233,
+      0.8,
+      1
+    ],
+    [
+      85,
+      129,
+      0.8,
+      1
+    ],
+    [
+      85,
+      97,
+      0.8,
+      1
+    ],
+    [
+      75,
+      85,
+      0.8,
+      1
+    ],
+    [
+      85,
+      107,
+      0.8,
+      1
+    ],
+    [
+      78,
+      97,
+      0.8,
+      1
+    ],
+    [
+      78,
+      143,
+      0.8,
+      1
+    ],
+    [
+      78,
+      164,
+      0.8,
+      1
+    ],
+    [
+      78,
+      202,
+      0.8,
+      1
+    ],
+    [
+      78,
+      122,
+      0.8,
+      1
+    ],
+    [
+      78,
+      214,
+      0.8,
+      1
+    ],
+    [
+      78,
+      185,
+      0.8,
+      1
+    ],
+    [
+      100,
+      222,
+      0.8,
+      1
+    ],
+    [
+      75,
+      86,
+      0.8,
+      1
+    ],
+    [
+      86,
+      108,
+      0.8,
+      1
+    ],
+    [
+      86,
+      130,
+      0.8,
+      1
+    ],
+    [
+      113,
+      135,
+      0.8,
+      1
+    ],
+    [
+      91,
+      135,
+      0.8,
+      1
+    ],
+    [
+      113,
+      156,
+      0.8,
+      1
+    ],
+    [
+      91,
+      156,
+      0.8,
+      1
+    ],
+    [
+      91,
+      241,
+      0.8,
+      1
+    ],
+    [
+      113,
+      177,
+      0.8,
+      1
+    ],
+    [
+      91,
+      177,
+      0.8,
+      1
+    ],
+    [
+      113,
+      196,
+      0.8,
+      1
+    ],
+    [
+      91,
+      196,
+      0.8,
+      1
+    ],
+    [
+      113,
+      209,
+      0.8,
+      1
+    ],
+    [
+      91,
+      209,
+      0.8,
+      1
+    ],
+    [
+      113,
+      220,
+      0.8,
+      1
+    ],
+    [
+      91,
+      220,
+      0.8,
+      1
+    ],
+    [
+      113,
+      231,
+      0.8,
+      1
+    ],
+    [
+      91,
+      231,
+      0.8,
+      1
+    ],
+    [
+      92,
+      114,
+      0.8,
+      1
+    ],
+    [
+      87,
+      109,
+      0.8,
+      1
+    ],
+    [
+      75,
+      87,
+      0.8,
+      1
+    ],
+    [
+      75,
+      88,
+      0.8,
+      1
+    ],
+    [
+      88,
+      132,
+      0.8,
+      1
+    ],
+    [
+      88,
+      110,
+      0.8,
+      1
+    ],
+    [
+      75,
+      89,
+      0.8,
+      1
+    ],
+    [
+      89,
+      111,
+      0.8,
+      1
+    ],
+    [
+      45,
+      120,
+      0.8,
+      1
+    ],
+    [
+      45,
+      76,
+      0.8,
+      1
+    ],
+    [
+      50,
+      215,
+      0.8,
+      1
+    ],
+    [
+      51,
+      104,
+      0.8,
+      1
+    ],
+    [
+      51,
+      82,
+      0.8,
+      1
+    ],
+    [
+      46,
+      77,
+      0.8,
+      1
+    ],
+    [
+      94,
+      116,
+      0.8,
+      1
+    ],
+    [
+      78,
+      100,
+      0.8,
+      1
+    ],
+    [
+      59,
+      263,
+      0.8,
+      1
+    ],
+    [
+      59,
+      112,
+      0.8,
+      1
+    ],
+    [
+      59,
+      176,
+      0.8,
+      1
+    ],
+    [
+      59,
+      279,
+      0.8,
+      1
+    ],
+    [
+      59,
+      134,
+      0.8,
+      1
+    ],
+    [
+      59,
+      195,
+      0.8,
+      1
+    ],
+    [
+      59,
+      208,
+      0.8,
+      1
+    ],
+    [
+      59,
+      219,
+      0.8,
+      1
+    ],
+    [
+      59,
+      230,
+      0.8,
+      1
+    ],
+    [
+      59,
+      240,
+      0.8,
+      1
+    ],
+    [
+      59,
+      249,
+      0.8,
+      1
+    ],
+    [
+      59,
+      257,
+      0.8,
+      1
+    ],
+    [
+      59,
+      155,
+      0.8,
+      1
+    ],
+    [
+      59,
+      90,
+      0.8,
+      1
+    ],
+    [
+      49,
+      86,
+      0.8,
+      1
+    ],
+    [
+      49,
+      92,
+      0.8,
+      1
+    ],
+    [
+      49,
+      75,
+      0.8,
+      1
+    ],
+    [
+      49,
+      243,
+      0.8,
+      1
+    ],
+    [
+      49,
+      144,
+      0.8,
+      1
+    ],
+    [
+      49,
+      165,
+      0.8,
+      1
+    ],
+    [
+      53,
+      75,
+      0.8,
+      1
+    ],
+    [
+      53,
+      105,
+      0.8,
+      1
+    ],
+    [
+      53,
+      127,
+      0.8,
+      1
+    ],
+    [
+      53,
+      83,
+      0.8,
+      1
+    ],
+    [
+      46,
+      75,
+      0.8,
+      1
+    ],
+    [
+      46,
+      243,
+      0.8,
+      1
+    ],
+    [
+      46,
+      101,
+      0.8,
+      1
+    ],
+    [
+      46,
+      144,
+      0.8,
+      1
+    ],
+    [
+      46,
+      165,
+      0.8,
+      1
+    ],
+    [
+      46,
+      123,
+      0.8,
+      1
+    ],
+    [
+      46,
+      148,
+      0.8,
+      1
+    ],
+    [
+      46,
+      169,
+      0.8,
+      1
+    ],
+    [
+      46,
+      83,
+      0.8,
+      1
+    ],
+    [
+      46,
+      87,
+      0.8,
+      1
+    ],
+    [
+      46,
+      88,
+      0.8,
+      1
+    ],
+    [
+      54,
+      75,
+      0.8,
+      1
+    ],
+    [
+      54,
+      97,
+      0.8,
+      1
+    ],
+    [
+      75,
+      79,
+      0.8,
+      1
+    ],
+    [
+      75,
+      101,
+      0.8,
+      1
+    ],
+    [
+      75,
+      123,
+      0.8,
+      1
+    ],
+    [
+      47,
+      222,
+      0.8,
+      1
+    ],
+    [
+      47,
+      97,
+      0.8,
+      1
+    ],
+    [
+      47,
+      79,
+      0.8,
+      1
+    ],
+    [
+      55,
+      75,
+      0.8,
+      1
+    ],
+    [
+      86,
+      92,
+      0.8,
+      1
+    ],
+    [
+      56,
+      75,
+      0.8,
+      1
+    ],
+    [
+      87,
+      92,
+      0.8,
+      1
+    ],
+    [
+      57,
+      75,
+      0.8,
+      1
+    ],
+    [
+      58,
+      75,
+      0.8,
+      1
+    ],
+    [
+      49,
+      55,
+      0.8,
+      1
+    ],
+    [
+      49,
+      61,
+      0.8,
+      1
+    ],
+    [
+      49,
+      134,
+      0.8,
+      1
+    ],
+    [
+      49,
+      90,
+      0.8,
+      1
+    ],
+    [
+      49,
+      112,
+      0.8,
+      1
+    ],
+    [
+      44,
+      49,
+      0.8,
+      1
+    ],
+    [
+      48,
+      49,
+      0.8,
+      1
+    ],
+    [
+      53,
+      134,
+      0.8,
+      1
+    ],
+    [
+      53,
+      112,
+      0.8,
+      1
+    ],
+    [
+      53,
+      90,
+      0.8,
+      1
+    ],
+    [
+      44,
+      53,
+      0.8,
+      1
+    ],
+    [
+      52,
+      53,
+      0.8,
+      1
+    ],
+    [
+      44,
+      46,
+      0.8,
+      1
+    ],
+    [
+      46,
+      48,
+      0.8,
+      1
+    ],
+    [
+      46,
+      52,
+      0.8,
+      1
+    ],
+    [
+      46,
+      56,
+      0.8,
+      1
+    ],
+    [
+      46,
+      134,
+      0.8,
+      1
+    ],
+    [
+      46,
+      55,
+      0.8,
+      1
+    ],
+    [
+      46,
+      90,
+      0.8,
+      1
+    ],
+    [
+      46,
+      240,
+      0.8,
+      1
+    ],
+    [
+      46,
+      57,
+      0.8,
+      1
+    ],
+    [
+      46,
+      112,
+      0.8,
+      1
+    ],
+    [
+      60,
+      77,
+      0.8,
+      1
+    ],
+    [
+      63,
+      112,
+      0.8,
+      1
+    ],
+    [
+      63,
+      90,
+      0.8,
+      1
+    ],
+    [
+      63,
+      155,
+      0.8,
+      1
+    ],
+    [
+      44,
+      155,
+      0.8,
+      1
+    ],
+    [
+      112,
+      161,
+      0.8,
+      1
+    ],
+    [
+      90,
+      161,
+      0.8,
+      1
+    ],
+    [
+      44,
+      54,
+      0.8,
+      1
+    ],
+    [
+      54,
+      112,
+      0.8,
+      1
+    ],
+    [
+      54,
+      90,
+      0.8,
+      1
+    ],
+    [
+      44,
+      79,
+      0.8,
+      1
+    ],
+    [
+      44,
+      101,
+      0.8,
+      1
+    ],
+    [
+      44,
+      123,
+      0.8,
+      1
+    ],
+    [
+      52,
+      219,
+      0.8,
+      1
+    ],
+    [
+      47,
+      134,
+      0.8,
+      1
+    ],
+    [
+      47,
+      208,
+      0.8,
+      1
+    ],
+    [
+      47,
+      230,
+      0.8,
+      1
+    ],
+    [
+      47,
+      195,
+      0.8,
+      1
+    ],
+    [
+      47,
+      176,
+      0.8,
+      1
+    ],
+    [
+      44,
+      47,
+      0.8,
+      1
+    ],
+    [
+      47,
+      48,
+      0.8,
+      1
+    ],
+    [
+      58,
+      78,
+      0.8,
+      1
+    ],
+    [
+      58,
+      100,
+      0.8,
+      1
+    ],
+    [
+      57,
+      100,
+      0.8,
+      1
+    ],
+    [
+      44,
+      55,
+      0.8,
+      1
+    ],
+    [
+      61,
+      86,
+      0.8,
+      1
+    ],
+    [
+      60,
+      249,
+      0.8,
+      1
+    ],
+    [
+      56,
+      90,
+      0.8,
+      1
+    ],
+    [
+      44,
+      56,
+      0.8,
+      1
+    ],
+    [
+      61,
+      87,
+      0.8,
+      1
+    ],
+    [
+      44,
+      57,
+      0.8,
+      1
+    ],
+    [
+      110,
+      257,
+      0.8,
+      1
+    ],
+    [
+      44,
+      58,
+      0.8,
+      1
+    ],
+    [
+      58,
+      60,
+      0.8,
+      1
+    ],
+    [
+      89,
+      90,
+      0.8,
+      1
+    ],
+    [
+      59,
+      269,
+      0.8,
+      1
+    ],
+    [
+      45,
+      265,
+      0.8,
+      1
+    ],
+    [
+      45,
+      259,
+      0.8,
+      1
+    ],
+    [
+      45,
+      252,
+      0.8,
+      1
+    ],
+    [
+      45,
+      234,
+      0.8,
+      1
+    ],
+    [
+      45,
+      183,
+      0.8,
+      1
+    ],
+    [
+      45,
+      200,
+      0.8,
+      1
+    ],
+    [
+      45,
+      162,
+      0.8,
+      1
+    ],
+    [
+      45,
+      271,
+      0.8,
+      1
+    ],
+    [
+      45,
+      223,
+      0.8,
+      1
+    ],
+    [
+      45,
+      244,
+      0.8,
+      1
+    ],
+    [
+      45,
+      141,
+      0.8,
+      1
+    ],
+    [
+      45,
+      276,
+      0.8,
+      1
+    ],
+    [
+      45,
+      212,
+      0.8,
+      1
+    ],
+    [
+      45,
+      98,
+      0.8,
+      1
+    ],
+    [
+      50,
+      255,
+      0.8,
+      1
+    ],
+    [
+      50,
+      187,
+      0.8,
+      1
+    ],
+    [
+      50,
+      277,
+      0.8,
+      1
+    ],
+    [
+      50,
+      261,
+      0.8,
+      1
+    ],
+    [
+      50,
+      272,
+      0.8,
+      1
+    ],
+    [
+      50,
+      203,
+      0.8,
+      1
+    ],
+    [
+      50,
+      125,
+      0.8,
+      1
+    ],
+    [
+      50,
+      146,
+      0.8,
+      1
+    ],
+    [
+      50,
+      226,
+      0.8,
+      1
+    ],
+    [
+      50,
+      247,
+      0.8,
+      1
+    ],
+    [
+      50,
+      237,
+      0.8,
+      1
+    ],
+    [
+      50,
+      167,
+      0.8,
+      1
+    ]
+  ]
+}

@@ -1,0 +1,1264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muneeb Ur Rehman, The Systems Atlas</title>
+  <meta name="description" content="AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live from twenty-three real codebases.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='4' fill='%23141822'/%3E%3Ccircle cx='12' cy='12' r='7.5' stroke='%23f3efe6' stroke-opacity='0.45' stroke-width='1.25'/%3E%3Cpath d='M12 2.5V6M12 18V21.5M2.5 12H6M18 12H21.5' stroke='%23f3efe6' stroke-width='1.25' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%23e85b3f'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Rethink+Sans:wght@500;700&display=swap">
+  <link rel="stylesheet" href="engine/scrollcraft.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/atlas.css">
+  <script src="site.config.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div data-sc-progress aria-hidden="true"></div>
+
+  <header class="site-nav" data-site-nav>
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="#hero" aria-label="Muneeb Ur Rehman, The Systems Atlas">
+        <svg class="site-nav__mark" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.25" opacity="0.45"></circle>
+          <path d="M10 1.5V5M10 15V18.5M1.5 10H5M15 10H18.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+          <circle cx="10" cy="10" r="2.75" fill="currentColor"></circle>
+        </svg>
+        <span>Muneeb Ur Rehman</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="#universe-portal">My Universe</a></li>
+          <li><a class="site-nav__link" href="#galaxy-axovion">Work</a></li>
+          <li><a class="site-nav__link" href="#archive">Archive</a></li>
+          <li><a class="site-nav__link" href="#the-route">The Route</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-nav__actions">
+        <a class="btn btn--quiet site-nav__cta" href="#router">Start a project</a>
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu" data-mobile-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 6H17M3 10H17M3 14H17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="#universe-portal">My Universe</a></li>
+      <li><a class="mobile-nav__link" href="#galaxy-axovion">Work</a></li>
+      <li><a class="mobile-nav__link" href="#archive">Archive</a></li>
+      <li><a class="mobile-nav__link" href="#the-route">The Route</a></li>
+    </ul>
+    <a class="btn btn--primary mobile-nav__cta" href="#router">Start a project</a>
+  </nav>
+
+  <div class="atlas-stage" data-sc-verify-state="init" role="region" aria-label="Interactive 3D star atlas of Muneeb Ur Rehman’s software codebases"></div>
+
+  <main id="main" class="atlas-main">
+    <!-- Screen 1: Opaque Portrait Header (zero 3D stars here) -->
+    <section id="hero" class="atlas-hero" aria-labelledby="hero-title">
+      <div class="atlas-hero__inner">
+        <div class="atlas-hero__copy">
+          <h1 id="hero-title" class="atlas-hero__title">Founder of Axovion.io and institutional AI educator.</h1>
+          <p class="atlas-hero__lede" data-config-tagline>Production AI systems, native desktop software, and sovereign university infrastructure.</p>
+
+          <div class="atlas-hero__actions">
+            <a class="btn btn--primary" href="#universe-portal" data-enter-universe>Enter My Universe</a>
+            <button class="btn btn--quiet" type="button" data-exit-universe data-scroll-target="#galaxy-axovion">Skip to portfolio</button>
+          </div>
+
+          <p class="atlas-hero__cue">Lahore, Pakistan. Scroll down to enter the 3D universe</p>
+        </div>
+
+        <figure class="atlas-hero__portrait">
+          <div class="atlas-hero__portrait-frame">
+            <img src="assets/muneeb.webp" alt="Studio portrait of Muneeb Ur Rehman in a dark suit" width="662" height="732" fetchpriority="high" decoding="sync" data-hero-portrait>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Screen 2: Scrollable 5-Chapter 3D Universe Portal -->
+    <section id="universe-portal" class="universe-portal" data-sc-act="pin" data-sc-span="4.8" data-sc-dwell="0.22" aria-labelledby="universe-title">
+      <h2 id="universe-title" class="sr-only">Interactive 3D Systems Universe</h2>
+      <div class="sc-stage">
+        <div class="universe-portal__scrim" aria-hidden="true"></div>
+
+        <div class="universe-portal__viewport" data-universe-viewport>
+          <div class="atlas-hero__fallback" data-atlas-fallback>
+            <svg viewBox="0 0 360 180" fill="none" aria-hidden="true">
+              <circle cx="180" cy="90" r="78" stroke="currentColor" stroke-width="0.75" opacity="0.22"></circle>
+              <circle cx="180" cy="90" r="46" stroke="currentColor" stroke-width="0.75" opacity="0.16"></circle>
+              <line x1="18" y1="90" x2="342" y2="90" stroke="currentColor" stroke-width="0.75" opacity="0.16"></line>
+              <line x1="180" y1="10" x2="180" y2="170" stroke="currentColor" stroke-width="0.75" opacity="0.16"></line>
+              <path d="M92 64L142 48L188 76L236 52L274 88L228 124L164 118L118 134L92 64Z" stroke="currentColor" stroke-width="1" opacity="0.45"></path>
+              <path d="M142 48L164 118M188 76L228 124M92 64L188 76" stroke="currentColor" stroke-width="0.9" opacity="0.32"></path>
+              <circle cx="92" cy="64" r="3.5" fill="currentColor"></circle>
+              <circle cx="142" cy="48" r="4.5" fill="currentColor"></circle>
+              <circle cx="188" cy="76" r="5" fill="currentColor"></circle>
+              <circle cx="188" cy="76" r="9.5" stroke="currentColor" stroke-width="1" opacity="0.45"></circle>
+              <circle cx="236" cy="52" r="4" fill="currentColor"></circle>
+              <circle cx="274" cy="88" r="3.5" fill="currentColor"></circle>
+              <circle cx="228" cy="124" r="4" fill="currentColor"></circle>
+              <circle cx="164" cy="118" r="3.5" fill="currentColor"></circle>
+              <circle cx="118" cy="134" r="3" fill="currentColor"></circle>
+            </svg>
+            <p>Interactive star chart compiled from twenty-three Graphify repository dependency graphs.</p>
+          </div>
+        </div>
+
+        <div class="universe-hud__top">
+          <div class="universe-hud__filters" role="group" aria-label="Filter sky constellations by galaxy">
+            <button class="galaxy-chip" type="button" data-galaxy-filter="all" aria-pressed="true">All 23</button>
+            <button class="galaxy-chip" type="button" data-galaxy-filter="axovion" aria-pressed="false">Axovion.io</button>
+            <button class="galaxy-chip" type="button" data-galaxy-filter="institutions" aria-pressed="false">Institutions</button>
+            <button class="galaxy-chip" type="button" data-galaxy-filter="systems" aria-pressed="false">Desktop and Systems</button>
+            <button class="galaxy-chip" type="button" data-galaxy-filter="record" aria-pressed="false">The Record</button>
+          </div>
+
+          <div class="universe-hud__controls">
+            <div class="atlas-peak__readout" data-peak-readout aria-live="polite">01 Axovion.io</div>
+            <button class="atlas-cycle-btn" type="button" data-peak-reset hidden>Reset 3D view</button>
+            <button class="btn btn--primary universe-exit-btn" type="button" data-exit-universe>Exit My Universe</button>
+          </div>
+        </div>
+
+        <div class="universe-hud__bottom" role="region" aria-label="Universe navigation and constellation inspector" aria-live="polite">
+          <div class="universe-hud__bottom-inner">
+            <div class="universe-inspector">
+              <div class="atlas-inspector__top">
+                <span class="universe-kind-badge universe-kind-badge--repo" data-inspector-kind>Repo</span>
+                <span class="atlas-inspector__project" data-inspector-project>Axovion CRM &amp; AI Agent Orchestrator</span>
+                <span class="status-badge status-badge--dev" data-inspector-status>In Development</span>
+              </div>
+              <p class="atlas-inspector__module" data-inspector-module>28 directories, 131 source files, 1,213 modules</p>
+              <p class="atlas-inspector__file" data-inspector-file>2,092 Graphify dependency links</p>
+              <div class="atlas-inspector__controls">
+                <a class="text-link" href="work/axovion-crm/" data-inspector-link>Dossier</a>
+                <button class="atlas-cycle-btn" type="button" data-atlas-fly aria-pressed="false">Fly inside</button>
+                <div class="atlas-inspector__nav">
+                  <button class="atlas-cycle-btn" type="button" data-atlas-zoom="out" aria-label="Zoom out 3D universe">-</button>
+                  <button class="atlas-cycle-btn" type="button" data-atlas-zoom="in" aria-label="Zoom in 3D universe">+</button>
+                  <button class="atlas-cycle-btn" type="button" data-atlas-cycle="-1" aria-label="Previous constellation">Prev</button>
+                  <button class="atlas-cycle-btn" type="button" data-atlas-cycle="1" aria-label="Next constellation">Next</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="universe-chapters">
+              <div class="universe-chapters__rail" role="group" aria-label="Universe chapters">
+                <button class="universe-chapter-btn" type="button" data-universe-chapter="axovion" aria-current="step">01 Axovion</button>
+                <button class="universe-chapter-btn" type="button" data-universe-chapter="institutions">02 Institutions</button>
+                <button class="universe-chapter-btn" type="button" data-universe-chapter="systems">03 Systems</button>
+                <button class="universe-chapter-btn" type="button" data-universe-chapter="record">04 Record</button>
+                <button class="universe-chapter-btn" type="button" data-universe-chapter="peak">05 Whole Sky</button>
+              </div>
+              <div class="universe-beacon" aria-hidden="true">
+                <div class="universe-beacon__track">
+                  <div class="universe-beacon__fill" data-universe-beacon-fill></div>
+                </div>
+              </div>
+              <div class="universe-totals" data-universe-totals>
+                <span><strong>23</strong> repositories</span>
+                <span><strong>280</strong> directories</span>
+                <span><strong>1,585</strong> source files</span>
+                <span><strong>27,537</strong> links</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 3+: Portfolio Rest (hidden initially under html.js until Exit My Universe or scroll pass-through) -->
+    <div id="portfolio-rest" class="portfolio-rest">
+    <!-- Act 2: Galaxy I, Axovion.io -->
+    <section id="galaxy-axovion" class="atlas-section atlas-section--ruled galaxy-axovion" data-sc-act="flow" aria-labelledby="axovion-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="axovion-title">AI agents and automation under Axovion.io</h2>
+          </div>
+          <p class="section-head__lede">Multi-tenant CRMs, sovereign campus assistants, and forty-five workflows built for real operations.</p>
+        </div>
+
+        <div class="axovion-spread">
+          <article class="flagship-plate" data-sc-in>
+            <figure class="flagship-plate__media" data-sc-reveal="up">
+              <img src="assets/mockups/11_axovion_crm.webp" alt="Axovion CRM and AI Agent Orchestrator multi-tenant routing workspace" width="1344" height="756" loading="lazy" data-project-img="axovion-crm">
+            </figure>
+            <div class="flagship-plate__body">
+              <div class="flagship-plate__header">
+                <h3>Axovion CRM &amp; AI Orchestrator</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="flagship-plate__summary">Omnichannel WhatsApp, voice, email, and Shopify CRM with per-tenant databases and circuit breakers.</p>
+              <div class="flagship-plate__foot">
+                <span class="flagship-plate__stats">1,213 modules</span>
+                <a class="text-link" href="work/axovion-crm/">Dossier</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="flagship-plate" data-sc-in>
+            <figure class="flagship-plate__media" data-sc-reveal="up">
+              <img src="assets/mockups/02_ptut_guard_ai.webp" alt="PTUT Guard AI on-premise campus assistant and monitoring console" width="1344" height="756" loading="lazy" data-project-img="ptut-guard-ai">
+            </figure>
+            <div class="flagship-plate__body">
+              <div class="flagship-plate__header">
+                <h3>PTUT Guard AI</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="flagship-plate__summary">On-premise university assistant and vision-language guard with verified policy citations.</p>
+              <div class="flagship-plate__foot">
+                <span class="flagship-plate__stats">365 modules</span>
+                <a class="text-link" href="work/ptut-guard-ai/">Dossier</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="axovion-secondary">
+          <div class="flagship-plate__body" data-sc-in>
+            <h3>Forty-five live workflows</h3>
+            <p class="flagship-plate__summary">n8n orchestrations pairing per-job cost caps, queue logs, and multimodal Groq inference.</p>
+            <div class="flagship-plate__foot">
+              <a class="text-link" href="https://axovian.io" target="_blank" rel="noopener noreferrer" data-config-link="axovion">axovian.io</a>
+            </div>
+          </div>
+
+          <article class="flagship-plate" data-sc-in>
+            <figure class="flagship-plate__media" data-sc-reveal="up">
+              <img src="assets/mockups/15_n8n_automation_suite.webp" alt="n8n AI Business Automation Suite workflow canvas and multimodal Google agent" width="1344" height="756" loading="lazy" data-project-img="n8n-automation-suite">
+            </figure>
+            <div class="flagship-plate__body">
+              <div class="flagship-plate__header">
+                <h3>n8n Business Automation Suite</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="flagship-plate__summary">Fifteen-plus lead, invoice, and booking workflows paired with a Gmail agent.</p>
+              <div class="flagship-plate__foot">
+                <span class="flagship-plate__stats">78 modules</span>
+                <a class="text-link" href="work/n8n-automation-suite/">Dossier</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 3: Galaxy II, Institutional Infrastructure (Horizontal Pan Rail) -->
+    <section id="galaxy-institutions" class="galaxy-institutions" data-sc-act="pan" data-sc-span="2.4" aria-labelledby="institutions-title">
+      <div class="sc-stage">
+        <div class="institutions-rail" data-sc-pan="0">
+          <div class="institutions-plate institutions-plate--lead">
+            <h2 id="institutions-title">PTUT, ASTC and HEC</h2>
+            <p class="institutions-plate__desc">Sovereign university portals for 100+ projects, conference review, and training.</p>
+            <ul class="institutions-domains">
+              <li><a class="text-link" href="https://astc.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="astc">astc.ptut.edu.pk</a></li>
+              <li><a class="text-link" href="https://project.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="projects100">project.ptut.edu.pk</a></li>
+              <li><a class="text-link" href="https://sited.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="sited">sited.ptut.edu.pk</a></li>
+            </ul>
+          </div>
+
+          <article class="institutions-plate">
+            <figure class="institutions-plate__media">
+              <img src="assets/mockups/06_astc_site.webp" alt="ASTC Institutional Portal public enrollment and certification platform" width="1344" height="756" loading="lazy" data-project-img="astc-portal">
+            </figure>
+            <div class="institutions-plate__head">
+              <h3>ASTC Institutional Portal</h3>
+              <span class="status-badge status-badge--live">Live</span>
+            </div>
+            <p class="institutions-plate__desc">AI Fluency enrollment, challan verification, and certifications.</p>
+            <div class="institutions-plate__meta">
+              <span class="flagship-plate__stats">423 modules</span>
+              <a class="text-link" href="work/astc-portal/">Dossier</a>
+            </div>
+          </article>
+
+          <article class="institutions-plate">
+            <figure class="institutions-plate__media">
+              <img src="assets/mockups/20_ptut_100_projects_governance.webp" alt="PTUT 100 Projects Governance dashboard tracking 16-week FYP milestones" width="1344" height="756" loading="lazy" data-project-img="ptut-100-projects">
+            </figure>
+            <div class="institutions-plate__head">
+              <h3>PTUT 100 Projects Governance</h3>
+              <span class="status-badge status-badge--live">Live</span>
+            </div>
+            <p class="institutions-plate__desc">16-week FYP roadmap with Mistral audits and PDF dossiers.</p>
+            <div class="institutions-plate__meta">
+              <span class="flagship-plate__stats">364 modules</span>
+              <a class="text-link" href="work/ptut-100-projects/">Dossier</a>
+            </div>
+          </article>
+
+          <article class="institutions-plate">
+            <figure class="institutions-plate__media">
+              <img src="assets/mockups/05_sited_2027_portal.webp" alt="SITED 2027 International Conference website and peer-review submission desk" width="1344" height="756" loading="lazy" data-project-img="sited-2027">
+            </figure>
+            <div class="institutions-plate__head">
+              <h3>SITED 2027 Conference Portal</h3>
+              <span class="status-badge status-badge--live">Live</span>
+            </div>
+            <p class="institutions-plate__desc">Double-blind peer review and anonymized conference PDFs.</p>
+            <div class="institutions-plate__meta">
+              <span class="flagship-plate__stats">1,440 modules</span>
+              <a class="text-link" href="work/sited-2027/">Dossier</a>
+            </div>
+          </article>
+
+          <div class="institutions-plate institutions-plate--close">
+            <h3>ASTC and HEC training</h3>
+            <p class="institutions-plate__desc">Sovereign AI workshops for teams at PTUT and HEC.</p>
+            <a class="text-link" href="#the-route">The Route</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 4: Galaxy III, Native Desktop Systems -->
+    <section id="galaxy-systems" class="atlas-section atlas-section--generous galaxy-systems" data-sc-act="flow" aria-labelledby="systems-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="systems-title">Native Windows software built to run offline</h2>
+          </div>
+          <p class="section-head__lede">Rust, Tauri, and local storage for desktop grounding and ledgers. Prototypes DocAudit and AICA follow below.</p>
+        </div>
+
+        <div class="systems-specimens" data-sc-stagger="60">
+          <article class="specimen-well" data-sc-in>
+            <figure class="specimen-well__media" data-sc-parallax="-0.03">
+              <img src="assets/mockups/13_guidelens.webp" alt="GuideLens native Windows desktop visual copilot spotlight overlay" width="1344" height="756" loading="lazy" data-project-img="guidelens">
+            </figure>
+            <div class="specimen-well__body">
+              <div class="flagship-plate__header">
+                <h3>GuideLens</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="flagship-plate__summary">Tauri and Rust visual copilot (Ctrl+Shift+Space) with UIA+VLM grounding and MCP.</p>
+            </div>
+            <div class="specimen-well__foot">
+              <span class="flagship-plate__stats">2,996 modules</span>
+              <a class="text-link" href="work/guidelens/">Dossier</a>
+            </div>
+          </article>
+
+          <article class="specimen-well" data-sc-in>
+            <figure class="specimen-well__media" data-sc-parallax="0.03">
+              <img src="assets/mockups/01_texflow_ai.webp" alt="TaxFlow AI desktop double-entry accounting ledger and reconciliation screen" width="1344" height="756" loading="lazy" data-project-img="taxflow-ai">
+            </figure>
+            <div class="specimen-well__body">
+              <div class="flagship-plate__header">
+                <h3>TaxFlow AI</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="flagship-plate__summary">Integer Paisa double-entry ledger with SQLite WAL, OCR, and Groq Llama.</p>
+            </div>
+            <div class="specimen-well__foot">
+              <span class="flagship-plate__stats">746 modules</span>
+              <a class="text-link" href="work/taxflow-ai/">Dossier</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="philosophy-block">
+          <h3 class="philosophy-block__title">Four rules behind offline software</h3>
+          <dl class="philosophy-ledger" data-sc-stagger="60">
+            <div class="philosophy-item" data-sc-in>
+              <dt class="philosophy-item__term">Local-first and sovereign</dt>
+              <dd class="philosophy-item__desc">Keep institutional and financial data off public SaaS.</dd>
+            </div>
+            <div class="philosophy-item" data-sc-in>
+              <dt class="philosophy-item__term">Explain before execute</dt>
+              <dd class="philosophy-item__desc">Preview ledger or policy impact before mutating state.</dd>
+            </div>
+            <div class="philosophy-item" data-sc-in>
+              <dt class="philosophy-item__term">Swiss-modernist UI</dt>
+              <dd class="philosophy-item__desc">High-contrast type, tabular numbers, zero clutter.</dd>
+            </div>
+            <div class="philosophy-item" data-sc-in>
+              <dt class="philosophy-item__term">Ship real systems</dt>
+              <dd class="philosophy-item__desc">Observable queues, cost caps, invariant tests, live deployments.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 5: Quiet Breath (Authored Silence Before The Peak) -->
+    <section id="atlas-breath" class="atlas-breath" data-sc-act="flow" aria-labelledby="breath-title">
+      <div class="atlas-breath__inner">
+        <div class="atlas-breath__head">
+          <h2 id="breath-title">Three separate hundred-project worlds</h2>
+          <p class="section-head__lede">Same round figure, three completely distinct scopes.</p>
+        </div>
+
+        <div class="universe-trio">
+          <div class="universe-item">
+            <span class="universe-item__num">100+</span>
+            <span class="universe-item__title">Personal off-laptop builds</span>
+            <p class="universe-item__desc">Earlier WordPress, .NET, and PHP systems outside this index.</p>
+          </div>
+          <div class="universe-item">
+            <span class="universe-item__num">100+</span>
+            <span class="universe-item__title">University FYPs governed</span>
+            <p class="universe-item__desc">Tracked across 16 weeks on project.ptut.edu.pk.</p>
+          </div>
+          <div class="universe-item">
+            <span class="universe-item__num">100</span>
+            <span class="universe-item__title">AI Fluency catalog</span>
+            <p class="universe-item__desc">Practical project syllabus inside PTUT ASTC training.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 7: Complete 23-Project Archive -->
+    <section id="archive" class="atlas-section atlas-section--ruled archive-section" data-sc-act="flow" aria-labelledby="archive-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="archive-title">All twenty-three charted systems</h2>
+          </div>
+          <p class="section-head__lede">Every compiled repository, filtered by domain and tagged honestly by lifecycle status.</p>
+        </div>
+
+        <div class="archive-controls">
+          <div class="filter-tablist" role="tablist" aria-label="Filter projects by domain">
+            <button class="filter-tab" type="button" role="tab" aria-selected="true" data-domain="All">All</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-domain="AI Systems &amp; Agents">AI Systems &amp; Agents</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-domain="Desktop &amp; ERP">Desktop &amp; ERP</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-domain="University &amp; EdTech">University &amp; EdTech</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-domain="Web &amp; Logistics">Web &amp; Logistics</button>
+          </div>
+          <span class="archive-count" data-archive-count aria-live="polite">23 of 23 systems</span>
+        </div>
+
+        <div id="archive-grid" class="archive-grid" role="tabpanel" aria-label="Charted software systems">
+          <!-- 1 -->
+          <article class="archive-card" data-slug="astc-portal" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/06_astc_site.webp" alt="ASTC Institutional Portal interface" width="1344" height="756" loading="lazy" data-project-img="astc-portal">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">ASTC Institutional Portal</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">AI Fluency enrollment and challan verification.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">423 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="astc-portal">Graph</button>
+                  <a class="archive-card__trigger" href="work/astc-portal/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="archive-card" data-slug="ptut-100-projects" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/20_ptut_100_projects_governance.webp" alt="PTUT 100 Projects Governance dashboard" width="1344" height="756" loading="lazy" data-project-img="ptut-100-projects">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">PTUT 100 Projects Governance</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">FYP governance with Mistral audits and PDFs.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">364 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="ptut-100-projects">Graph</button>
+                  <a class="archive-card__trigger" href="work/ptut-100-projects/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="archive-card" data-slug="sited-2027" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/05_sited_2027_portal.webp" alt="SITED 2027 Conference Portal interface" width="1344" height="756" loading="lazy" data-project-img="sited-2027">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">SITED 2027 Conference Portal</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Double-blind peer-review conference submission desk.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">1,440 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="sited-2027">Graph</button>
+                  <a class="archive-card__trigger" href="work/sited-2027/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="archive-card" data-slug="guidelens" data-domain="Desktop &amp; ERP">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/13_guidelens.webp" alt="GuideLens desktop visual copilot interface" width="1344" height="756" loading="lazy" data-project-img="guidelens">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">GuideLens</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">Rust UIA visual copilot and MCP bridge.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">2,996 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="guidelens">Graph</button>
+                  <a class="archive-card__trigger" href="work/guidelens/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="archive-card" data-slug="taxflow-ai" data-domain="Desktop &amp; ERP">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/01_texflow_ai.webp" alt="TaxFlow AI double-entry ledger workspace" width="1344" height="756" loading="lazy" data-project-img="taxflow-ai">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">TaxFlow AI</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">Integer Paisa ledger with SQLite WAL.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">746 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="taxflow-ai">Graph</button>
+                  <a class="archive-card__trigger" href="work/taxflow-ai/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="archive-card" data-slug="axovion-crm" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/11_axovion_crm.webp" alt="Axovion CRM omnichannel orchestrator" width="1344" height="756" loading="lazy" data-project-img="axovion-crm">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">Axovion CRM &amp; AI Orchestrator</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">Multi-tenant WhatsApp, voice, and Shopify CRM.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">1,213 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="axovion-crm">Graph</button>
+                  <a class="archive-card__trigger" href="work/axovion-crm/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="archive-card" data-slug="ptut-guard-ai" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/02_ptut_guard_ai.webp" alt="PTUT Guard AI sovereign assistant interface" width="1344" height="756" loading="lazy" data-project-img="ptut-guard-ai">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">PTUT Guard AI</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">On-premise policy assistant and vision guard.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">365 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="ptut-guard-ai">Graph</button>
+                  <a class="archive-card__trigger" href="work/ptut-guard-ai/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="archive-card" data-slug="n8n-automation-suite" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/15_n8n_automation_suite.webp" alt="n8n AI Business Automation Suite workspace" width="1344" height="756" loading="lazy" data-project-img="n8n-automation-suite">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">n8n Business Automation Suite</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Fifteen-plus lead, invoice, and booking workflows.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">78 modules</span>
+                <div class="atlas-inspector__nav">
+                  <button class="archive-card__trigger" type="button" data-open-drawer="n8n-automation-suite">Graph</button>
+                  <a class="archive-card__trigger" href="work/n8n-automation-suite/">Dossier</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="archive-card" data-slug="ptut-timetable-manager" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/03_ptut_timetable_manager.webp" alt="PTUT Timetable Manager conflict-free scheduling grid" width="1344" height="756" loading="lazy" data-project-img="ptut-timetable-manager">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">PTUT Timetable Manager</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Constraint-solver timetable and room allocation dashboard.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">427 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="ptut-timetable-manager">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="archive-card" data-slug="100-projects-student-portal" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/04_100_projects_student_portal.webp" alt="100 Projects Student Portal milestone tracker" width="1344" height="756" loading="lazy" data-project-img="100-projects-student-portal">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">100 Projects Student Portal</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Student milestone tracker for 100+ industrial projects.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">178 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="100-projects-student-portal">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="archive-card" data-slug="super-ai-business-os" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/07_super_ai_business_os.webp" alt="Super AI Business OS operations console" width="1344" height="756" loading="lazy" data-project-img="super-ai-business-os">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">Super: AI Business OS</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">Operations console combining RAG and voice agents.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">744 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="super-ai-business-os">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="archive-card" data-slug="school-management-system" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/08_school_system.webp" alt="School Management System attendance and billing console" width="1344" height="756" loading="lazy" data-project-img="school-management-system">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">School Management System</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">K-12 enrollment, attendance, reports, and billing.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">159 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="school-management-system">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13 -->
+          <article class="archive-card" data-slug="pourify" data-domain="Web &amp; Logistics">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/09_pourify.webp" alt="Pourify E-Commerce storefront and order fulfillment panel" width="1344" height="756" loading="lazy" data-project-img="pourify">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">Pourify E-Commerce &amp; Ops</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">D2C water storefront, CRM, and live fulfillment.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">40 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="pourify">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14 -->
+          <article class="archive-card" data-slug="auto-qa" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/10_auto_qa.webp" alt="Auto QA call review scorecard and waveform inspection interface" width="1344" height="756" loading="lazy" data-project-img="auto-qa">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">Auto QA</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">AI call QA with weighted scorecards and waveforms.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">514 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="auto-qa">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 15 -->
+          <article class="archive-card" data-slug="docaudit-studio" data-domain="Desktop &amp; ERP">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/12_docaudit_studio.webp" alt="DocAudit Studio air-gapped compliance auditor workspace" width="1344" height="756" loading="lazy" data-project-img="docaudit-studio">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">DocAudit Studio v2.0</h3>
+                <span class="status-badge status-badge--rd">R&amp;D Prototype</span>
+              </div>
+              <p class="archive-card__desc">Air-gapped Rust and GBNF offline compliance auditor.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">481 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="docaudit-studio">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 16 -->
+          <article class="archive-card" data-slug="multimodal-google-agent" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/14_multimodal_google_agent.webp" alt="Unified Multimodal Google Agent voice and vision inbox console" width="1344" height="756" loading="lazy" data-project-img="multimodal-google-agent">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">Unified Multimodal Google Agent</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Voice and vision agent for Gmail and Calendar.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">95 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="multimodal-google-agent">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 17 -->
+          <article class="archive-card" data-slug="marketintel-report" data-domain="Web &amp; Logistics">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/16_marketintel_report.webp" alt="MarketIntel interactive Pakistan vendor landscape dashboard" width="1344" height="756" loading="lazy" data-project-img="marketintel-report">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">MarketIntel: 3D Mirror Report</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Pakistan market intelligence and margin calculator.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">40 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="marketintel-report">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 18 -->
+          <article class="archive-card" data-slug="linkedin-content-generator" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/17_linkedin_content_generator.webp" alt="LinkedIn AI Content Generator webhook studio" width="1344" height="756" loading="lazy" data-project-img="linkedin-content-generator">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">LinkedIn AI Content Generator</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Configurable n8n webhook publishing studio.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">18 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="linkedin-content-generator">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 19 -->
+          <article class="archive-card" data-slug="exampaperpro" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/18_exampaperpro.webp" alt="ExamPaperPro OCR exam paper generator" width="1344" height="756" loading="lazy" data-project-img="exampaperpro">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">ExamPaperPro</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">OCR exam generator producing unique A4 sets.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">628 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="exampaperpro">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 20 -->
+          <article class="archive-card" data-slug="automation-analyzer" data-domain="AI Systems &amp; Agents">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/19_automation_analyzer.webp" alt="AI Business Automation Analyzer video audit pipeline" width="1344" height="756" loading="lazy" data-project-img="automation-analyzer">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">AI Business Automation Analyzer</h3>
+                <span class="status-badge status-badge--dev">In Development</span>
+              </div>
+              <p class="archive-card__desc">Fastify, BullMQ, and Remotion video audit pipeline.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">411 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="automation-analyzer">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 21 -->
+          <article class="archive-card" data-slug="ptut-lms-attendance" data-domain="University &amp; EdTech">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/21_ptut_lms_attendance.webp" alt="PTUT LMS attendance swipe sheet and risk alerting interface" width="1344" height="756" loading="lazy" data-project-img="ptut-lms-attendance">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">PTUT LMS + Attendance &amp; Risk</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">MongoDB LMS with swipe attendance and RAG.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">1,161 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="ptut-lms-attendance">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 22 -->
+          <article class="archive-card" data-slug="aica-erp" data-domain="Desktop &amp; ERP">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/22_aica_erp.webp" alt="AICA AI Chartered Accountant dual-mode ERP desktop OS" width="1344" height="756" loading="lazy" data-project-img="aica-erp">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">AICA: AI Chartered Accountant</h3>
+                <span class="status-badge status-badge--rd">R&amp;D Prototype</span>
+              </div>
+              <p class="archive-card__desc">Dual-mode accounting OS with draft-and-confirm AI.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">988 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="aica-erp">Graph</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 23 -->
+          <article class="archive-card" data-slug="aquadrop" data-domain="Web &amp; Logistics">
+            <figure class="archive-card__media">
+              <img src="assets/mockups/23_aquadrop.webp" alt="AquaDrop multi-role water delivery dispatch dashboard" width="1344" height="756" loading="lazy" data-project-img="aquadrop">
+            </figure>
+            <div class="archive-card__body">
+              <div class="archive-card__top">
+                <h3 class="archive-card__title">AquaDrop</h3>
+                <span class="status-badge status-badge--live">Live</span>
+              </div>
+              <p class="archive-card__desc">Four-role water dispatch with AJAX order tracking.</p>
+              <div class="archive-card__foot">
+                <span class="archive-card__domain">157 modules</span>
+                <button class="archive-card__trigger" type="button" data-open-drawer="aquadrop">Graph</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 8: The Route, 5-Station AI SDLC Workbench -->
+    <section id="the-route" class="atlas-section atlas-section--well sdlc-section" data-sc-act="flow" aria-labelledby="route-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="route-title">The Route: raw idea to live software</h2>
+          </div>
+          <p class="section-head__lede">Five-station spec workflow taught at PTUT ASTC and HEC.</p>
+        </div>
+
+        <div class="sdlc-rail" role="tablist" aria-label="Five SDLC stations">
+          <button class="sdlc-station-tab" type="button" role="tab" aria-selected="true" aria-controls="sdlc-panel-1" data-station-tab="1">
+            <span class="sdlc-station-tab__num">01</span>
+            <span class="sdlc-station-tab__name">Specs</span>
+          </button>
+          <button class="sdlc-station-tab" type="button" role="tab" aria-selected="false" aria-controls="sdlc-panel-2" data-station-tab="2">
+            <span class="sdlc-station-tab__num">02</span>
+            <span class="sdlc-station-tab__name">Design</span>
+          </button>
+          <button class="sdlc-station-tab" type="button" role="tab" aria-selected="false" aria-controls="sdlc-panel-3" data-station-tab="3">
+            <span class="sdlc-station-tab__num">03</span>
+            <span class="sdlc-station-tab__name">MVP</span>
+          </button>
+          <button class="sdlc-station-tab" type="button" role="tab" aria-selected="false" aria-controls="sdlc-panel-4" data-station-tab="4">
+            <span class="sdlc-station-tab__num">04</span>
+            <span class="sdlc-station-tab__name">Your machine</span>
+          </button>
+          <button class="sdlc-station-tab" type="button" role="tab" aria-selected="false" aria-controls="sdlc-panel-5" data-station-tab="5">
+            <span class="sdlc-station-tab__num">05</span>
+            <span class="sdlc-station-tab__name">Keep it alive</span>
+          </button>
+        </div>
+
+        <!-- Station 1: Dump the Idea + 50-Question Prompt + 10 Spec Files -->
+        <div id="sdlc-panel-1" class="sdlc-workbench sdlc-station-panel" role="tabpanel" data-station-panel="1" data-sc-reveal="up">
+          <div class="sdlc-panel">
+            <label class="sdlc-label" for="sdlc-idea">Raw idea</label>
+            <textarea id="sdlc-idea" class="sdlc-input" rows="2">Study-group matcher for exams</textarea>
+
+            <label class="sdlc-label" for="sdlc-prompt">50-question prompt</label>
+            <textarea id="sdlc-prompt" class="sdlc-prompt" rows="10" readonly placeholder="50-question interviewer prompt generating all 10 markdown specification files."></textarea>
+
+            <div class="sdlc-prompt-actions">
+              <button class="btn btn--quiet" type="button" data-copy-target="sdlc-prompt" data-copy-status="sdlc-copy-1">Copy prompt</button>
+              <span id="sdlc-copy-1" class="sdlc-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="sdlc-panel">
+            <span class="sdlc-label">Ten spec files</span>
+            <div class="sdlc-files-grid" role="group" aria-label="Specification files">
+              <button class="sdlc-file-item" type="button" aria-pressed="true" data-spec-file="conversation.md">conversation.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="product.md">product.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="product-design.md">product-design.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="architecture.md">architecture.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="database.md">database.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="PRD.md">PRD.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="non-functional-requirements.md">non-functional-requirements.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="development.md">development.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="security.md">security.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-spec-file="memory.md">memory.md</button>
+            </div>
+            <div class="sdlc-file-inspector" aria-live="polite">
+              <span class="sdlc-file-inspector__name" data-spec-name>conversation.md</span>
+              <p class="sdlc-file-inspector__desc" data-spec-desc>All 50 discovery questions and chosen answers.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Station 2: Stitch Design Handoff -->
+        <div id="sdlc-panel-2" class="sdlc-workbench sdlc-station-panel" role="tabpanel" data-station-panel="2" hidden>
+          <div class="sdlc-panel">
+            <h3>Stitch screens from product-design.md</h3>
+            <label class="sdlc-label" for="sdlc-prompt-2">Stitch handoff prompt</label>
+            <textarea id="sdlc-prompt-2" class="sdlc-prompt" rows="7" readonly>Generate the primary screens in product-design.md. Keep hierarchy, states, and accessibility locked without extra promotional panels.</textarea>
+            <div class="sdlc-prompt-actions">
+              <button class="btn btn--quiet" type="button" data-copy-target="sdlc-prompt-2" data-copy-status="sdlc-copy-2">Copy prompt</button>
+              <span id="sdlc-copy-2" class="sdlc-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="sdlc-panel">
+            <span class="sdlc-label">Export targets</span>
+            <div class="sdlc-file-inspector">
+              <span class="sdlc-file-inspector__name">Figma, Code, AI Studio, Antigravity</span>
+              <p class="sdlc-file-inspector__desc">Refine screens in Stitch by conversation, then export directly into Build mode or your local IDE.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Station 3: AI Studio Build MVP -->
+        <div id="sdlc-panel-3" class="sdlc-workbench sdlc-station-panel" role="tabpanel" data-station-panel="3" hidden>
+          <div class="sdlc-panel">
+            <h3>Generate the MVP in Google AI Studio</h3>
+            <label class="sdlc-label" for="sdlc-prompt-3">MVP constraint prompt</label>
+            <textarea id="sdlc-prompt-3" class="sdlc-prompt" rows="7" readonly>Follow the Stitch visual design strictly. Implement routes, schemas, and auth from PRD.md, architecture.md, database.md, and security.md.</textarea>
+            <div class="sdlc-prompt-actions">
+              <button class="btn btn--quiet" type="button" data-copy-target="sdlc-prompt-3" data-copy-status="sdlc-copy-3">Copy prompt</button>
+              <span id="sdlc-copy-3" class="sdlc-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="sdlc-panel">
+            <span class="sdlc-label">Default MVP layout</span>
+            <div class="sdlc-file-inspector">
+              <span class="sdlc-file-inspector__name">src/App.tsx and server.ts</span>
+              <p class="sdlc-file-inspector__desc">Produces a live React UI and Node.js server. Say “follow the Stitch design exactly” if layout drifts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Station 4: Your Machine (Antigravity) -->
+        <div id="sdlc-panel-4" class="sdlc-workbench sdlc-station-panel" role="tabpanel" data-station-panel="4" hidden>
+          <div class="sdlc-panel">
+            <h3>Own the codebase in Antigravity</h3>
+            <label class="sdlc-label" for="sdlc-prompt-4">Local agent prompt</label>
+            <textarea id="sdlc-prompt-4" class="sdlc-prompt" rows="7" readonly>Read memory.md and docs/*.md first. List gaps versus PRD.md and security.md, and update memory.md after every task.</textarea>
+            <div class="sdlc-prompt-actions">
+              <button class="btn btn--quiet" type="button" data-copy-target="sdlc-prompt-4" data-copy-status="sdlc-copy-4">Copy prompt</button>
+              <span id="sdlc-copy-4" class="sdlc-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="sdlc-panel">
+            <span class="sdlc-label">Local workspace</span>
+            <div class="sdlc-file-inspector">
+              <span class="sdlc-file-inspector__name">docs/*.md + root memory.md</span>
+              <p class="sdlc-file-inspector__desc">Sync via GitHub or ZIP, copy nine specs into docs/, keep memory.md at project root, and run locally.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Station 5: Keep It Alive (Maintain + Audit) -->
+        <div id="sdlc-panel-5" class="sdlc-workbench sdlc-station-panel" role="tabpanel" data-station-panel="5" hidden>
+          <div class="sdlc-panel">
+            <h3>Audit against written specs</h3>
+            <label class="sdlc-label" for="sdlc-prompt-5">Recurring audit prompt</label>
+            <textarea id="sdlc-prompt-5" class="sdlc-prompt" rows="7" readonly>Audit this repository against docs/PRD.md, docs/security.md, and docs/non-functional-requirements.md. Report gaps and stale memory.md items.</textarea>
+            <div class="sdlc-prompt-actions">
+              <button class="btn btn--quiet" type="button" data-copy-target="sdlc-prompt-5" data-copy-status="sdlc-copy-5">Copy prompt</button>
+              <span id="sdlc-copy-5" class="sdlc-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="sdlc-panel">
+            <span class="sdlc-label">Maintenance cadence</span>
+            <div class="sdlc-files-grid" role="group" aria-label="Audit checklist">
+              <button class="sdlc-file-item" type="button" aria-pressed="true" data-audit-item>Weekly PRD diff</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="true" data-audit-item>Update memory.md</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-audit-item>Monthly OWASP pass</button>
+              <button class="sdlc-file-item" type="button" aria-pressed="false" data-audit-item>Backup restore test</button>
+            </div>
+            <div class="sdlc-file-inspector" aria-live="polite">
+              <span class="sdlc-file-inspector__name" data-audit-score>2 of 4 maintenance gates active (50%)</span>
+              <p class="sdlc-file-inspector__desc">Toggle cadence gates to track production readiness.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sdlc-teaching">
+          <p>Taught at PTUT ASTC and HEC.</p>
+          <a class="text-link" href="?track=training#router" data-select-track="training">Book workshop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 9: Galaxy IV, The Record and Beyond the Screen -->
+    <section id="record" class="atlas-section atlas-section--archival record-section" data-sc-act="flow" aria-labelledby="record-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="record-title">Milestones across PTUT and Axovion</h2>
+          </div>
+          <p class="section-head__lede">Verified dates and craft beyond software.</p>
+        </div>
+
+        <div class="record-grid">
+          <ol class="milestone-list" data-sc-stagger="60">
+            <li class="milestone-row" data-record-id="rec-axovion-2025" data-sc-in>
+              <span class="milestone-row__date">2025</span>
+              <div class="milestone-row__body">
+                <h3 class="milestone-row__title">Co-Founder, Axovion.io</h3>
+                <p class="milestone-row__detail">45+ pipelines and multi-tenant CRMs.</p>
+              </div>
+            </li>
+            <li class="milestone-row" data-record-id="rec-astc-2026" data-sc-in>
+              <span class="milestone-row__date">Jul 2026</span>
+              <div class="milestone-row__body">
+                <h3 class="milestone-row__title">ASTC PTUT Technologist</h3>
+                <p class="milestone-row__detail">astc.ptut.edu.pk and project.ptut.edu.pk.</p>
+              </div>
+            </li>
+            <li class="milestone-row" data-record-id="rec-galaxai-2026" data-sc-in>
+              <span class="milestone-row__date">Jul 2026</span>
+              <div class="milestone-row__body">
+                <h3 class="milestone-row__title">GalaxAI Cohort</h3>
+                <p class="milestone-row__detail">On-premise sovereign RAG and agents.</p>
+              </div>
+            </li>
+            <li class="milestone-row" data-record-id="rec-practicum-2026" data-sc-in>
+              <span class="milestone-row__date">Aug 2026</span>
+              <div class="milestone-row__body">
+                <h3 class="milestone-row__title">72h Agents Practicum</h3>
+                <p class="milestone-row__detail">Spec-first delivery at ASTC.</p>
+              </div>
+            </li>
+            <li class="milestone-row" data-record-id="rec-aspire-2026" data-sc-in>
+              <span class="milestone-row__date">Oct 2026</span>
+              <div class="milestone-row__body">
+                <h3 class="milestone-row__title">Aspire Leaders Fellow</h3>
+                <p class="milestone-row__detail">Cohort 4 leadership fellow.</p>
+              </div>
+            </li>
+            <li class="milestone-row" data-record-id="rec-hec-trainer" data-sc-in>
+              <span class="milestone-row__date">2026</span>
+              <div class="milestone-row__body">
+                <h3 class="milestone-row__title">HEC Applied AI Trainer</h3>
+                <p class="milestone-row__detail">Officer workshops on automation.</p>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="beyond-column" aria-labelledby="beyond-title">
+            <h3 id="beyond-title">Power packs, 3D talks, axovian.si</h3>
+            <dl class="beyond-list">
+              <div class="beyond-item">
+                <dt class="beyond-item__term">Power electronics</dt>
+                <dd class="beyond-item__desc">Custom 18650 lithium packs.</dd>
+              </div>
+              <div class="beyond-item">
+                <dt class="beyond-item__term">3D talks</dt>
+                <dd class="beyond-item__desc">Three.js scroll-world presentations.</dd>
+              </div>
+              <div class="beyond-item">
+                <dt class="beyond-item__term">axovian.si</dt>
+                <dd class="beyond-item__desc">YouTube AI architecture breakdowns.</dd>
+              </div>
+              <div class="beyond-item">
+                <dt class="beyond-item__term">BeyondArtist</dt>
+                <dd class="beyond-item__desc">Swiss grids, clean typography.</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act 10: Close, 3-Track Intent Router -->
+    <section id="router" class="atlas-section router-section" data-sc-act="flow" aria-labelledby="router-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <h2 id="router-title">Commission, train, or build together</h2>
+          </div>
+          <p class="section-head__lede">Pick a track to prefill your brief.</p>
+        </div>
+
+        <div class="router-layout">
+          <fieldset class="router-tracks">
+            <legend class="sr-only">Choose your collaboration route</legend>
+
+            <input class="router-track__input" type="radio" name="intent-track" id="track-clients" value="clients" checked>
+            <label class="router-track" for="track-clients">
+              <span class="router-track__title">Build with Axovion.io</span>
+              <span class="router-track__audience">AI agents, omnichannel automations, or full-stack and desktop builds.</span>
+            </label>
+
+            <input class="router-track__input" type="radio" name="intent-track" id="track-training" value="training">
+            <label class="router-track" for="track-training">
+              <span class="router-track__title">Book applied AI training</span>
+              <span class="router-track__audience">AI fluency workshops and sovereign university deployments.</span>
+            </label>
+
+            <input class="router-track__input" type="radio" name="intent-track" id="track-ventures" value="ventures">
+            <label class="router-track" for="track-ventures">
+              <span class="router-track__title">Ventures and hackathons</span>
+              <span class="router-track__audience">Technical co-founders, grant programs, and engineering partnerships.</span>
+            </label>
+          </fieldset>
+
+          <div class="router-desk">
+            <form class="router-form" method="post" data-endpoint="" novalidate data-router-form>
+              <input type="hidden" name="track" value="Build with Axovion.io" data-track-input>
+
+              <div class="form-field">
+                <label class="form-label" for="brief-name">Your name</label>
+                <input id="brief-name" name="name" type="text" class="form-input" autocomplete="name" required>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="brief-email">Email address</label>
+                <input id="brief-email" name="email" type="email" class="form-input" autocomplete="email" required>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="brief-message">Project or workshop brief</label>
+                <textarea id="brief-message" name="message" class="form-textarea" rows="4" required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit" data-router-submit>Book a discovery call</button>
+                <a class="btn btn--quiet" href="mailto:muneebptut@gmail.com" data-router-mailto>Email directly</a>
+              </div>
+
+              <p class="form-help" data-form-help aria-live="polite"></p>
+            </form>
+
+            <ul class="router-direct-links" data-direct-links>
+              <li><a class="text-link" href="mailto:muneebptut@gmail.com" data-config-email>muneebptut@gmail.com</a></li>
+              <li><a class="text-link" href="https://axovian.io" target="_blank" rel="noopener noreferrer" data-config-link="axovion">axovian.io</a></li>
+              <li><a class="text-link" href="https://linkedin.com/in/muneeb-rehman-403369255" target="_blank" rel="noopener noreferrer" data-config-link="linkedin">LinkedIn</a></li>
+              <li><a class="text-link" href="https://github.com/muneeb-8055" target="_blank" rel="noopener noreferrer" data-config-link="github">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Archival Colophon Footer -->
+    <footer id="site-footer" class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__colophon">
+          <span class="site-footer__name">Muneeb Ur Rehman</span>
+          <p class="site-footer__note">Lahore, Pakistan. Available globally for remote AI engineering, desktop software, and institutional training.</p>
+        </div>
+
+        <ul class="site-footer__links">
+          <li><a href="https://axovian.io" target="_blank" rel="noopener noreferrer" data-config-link="axovion">axovian.io</a></li>
+          <li><a href="https://astc.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="astc">astc.ptut.edu.pk</a></li>
+          <li><a href="https://project.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="projects100">project.ptut.edu.pk</a></li>
+          <li><a href="https://sited.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="sited">sited.ptut.edu.pk</a></li>
+          <li><a href="https://pourify.pk" target="_blank" rel="noopener noreferrer" data-config-link="pourify">pourify.pk</a></li>
+          <li><a href="https://github.com/muneeb-8055" target="_blank" rel="noopener noreferrer" data-config-link="github">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/muneeb-rehman-403369255" target="_blank" rel="noopener noreferrer" data-config-link="linkedin">LinkedIn</a></li>
+          <li><a href="mailto:muneebptut@gmail.com" data-config-email>muneebptut@gmail.com</a></li>
+        </ul>
+      </div>
+    </footer>
+    </div>
+  </main>
+
+  <!-- Slide-Over Archive Detail Drawer -->
+  <dialog id="project-drawer" class="project-drawer" aria-labelledby="drawer-title">
+    <div class="project-drawer__header">
+      <div class="project-drawer__title-group">
+        <h2 id="drawer-title" data-drawer-title>System Dossier</h2>
+        <span class="status-badge status-badge--live" data-drawer-status>Live</span>
+      </div>
+      <button class="project-drawer__close" type="button" data-drawer-close>Close</button>
+    </div>
+
+    <div class="project-drawer__body">
+      <figure class="project-drawer__media">
+        <img src="assets/mockups/11_axovion_crm.webp" alt="Selected project preview" width="1344" height="756" data-drawer-img>
+      </figure>
+      <p class="atlas-coord" data-drawer-caption>Product render</p>
+
+      <div class="project-drawer__constellation" data-drawer-constellation role="region" aria-label="Interactive project module constellation"></div>
+      <p class="atlas-coord" data-drawer-star aria-live="polite">Drag to orbit, click any star to inspect its source file.</p>
+
+      <p class="flagship-plate__summary" data-drawer-summary></p>
+
+      <div class="project-drawer__meta" data-drawer-meta></div>
+      <ul class="project-drawer__stack" data-drawer-stack></ul>
+      <div class="project-drawer__actions" data-drawer-actions></div>
+    </div>
+  </dialog>
+
+  <div class="file-protocol-banner" role="status" data-file-notice hidden>
+    3D modules require a local web server: double-click START-PORTFOLIO.bat or open http://localhost:4524.
+  </div>
+  <script>
+    if (window.location.protocol === 'file:') {
+      var fileNotice = document.querySelector('[data-file-notice]');
+      if (fileNotice) fileNotice.hidden = false;
+    }
+  </script>
+  <script src="engine/scrollcraft.js"></script>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

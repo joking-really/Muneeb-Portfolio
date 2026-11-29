@@ -1,0 +1,166 @@
+/* Hallmark · shape: Cartographic Atlas · genre: editorial · theme: custom · job: hire · idea: "A two-stop dark-cosmos and archival-paper portfolio opening with a clean portrait header, followed by a scrollable lit 3D codebase universe and light archival editorial spreads." · vibe: "Dark-cosmos 3D observatory with studio portrait entry and archival Swiss editorial spreads"
+ * paper: oklch(96.8% 0.008 82) · cosmos: oklch(13.5% 0.014 248) · accent: oklch(50.5% 0.205 26) · display: Rethink Sans · body: IBM Plex Sans · hero: dark-cosmos two-column portrait header with Muneeb studio headshot beside clean editorial copy · nav: adaptive transparent-to-surface survey bar without resting hairline · footer: two-column archival colophon · imagery: studio portrait in dark suit plus twenty-three 16:9 product mockups and lit 3D Graphify star graphs · signature: scrollable five-chapter 3D Graphify codebase universe with drag-to-orbit, fly-inside inspection, and clean exit into the editorial portfolio
+ * posture: restrained · axes: dark-cosmos-and-paper/grotesk-sans/chromatic-vermilion · contrast: pass · fold: pass · hero-review: fix · 5 findings · 5 resolved · finish-review: subagent · 7 findings · 7 resolved · gap: none · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, removed hero SaaS stat row, floating inspector shadow, closed viewport box, and pastel live pill in favor of open archival registration ticks and a flat hairline legend strip */
+
+:root {
+  color-scheme: light;
+
+  /* Spacing scale (4px base, Hallmark Floor tokens) */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  /* Type ramp (3 weights max across page: 400, 500, 700) */
+  --font-display: "Rethink Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, monospace;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --display-weight: 700;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.5rem;
+  --text-display-s: clamp(2.125rem, 3.4vw + 0.5rem, 3.5rem);
+  --text-display: clamp(2.5rem, 4.2vw + 0.65rem, 4.5rem);
+  --text-section: clamp(2rem, 2.6vw + 0.85rem, 3.25rem);
+  --text-title: clamp(1.25rem, 0.7vw + 0.9rem, 1.5625rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.25rem);
+
+  --tracking-display: -0.025em;
+  --tracking-snug: -0.015em;
+  --tracking-body: 0em;
+
+  /* Warm archival paper surface ladder (OKLCH, tinted neutrals >= 0.006 chroma) */
+  --color-paper: oklch(96.8% 0.008 82);
+  --color-paper-2: oklch(93.8% 0.010 82);
+  --color-paper-3: oklch(90.5% 0.012 82);
+  --color-paper-veil: oklch(96.8% 0.008 82 / 0.84);
+  --color-paper-scrim-strong: oklch(96.8% 0.008 82 / 0.96);
+  --color-paper-scrim-mid: oklch(96.8% 0.008 82 / 0.80);
+  --color-paper-scrim-soft: oklch(96.8% 0.008 82 / 0.24);
+  --color-backdrop: oklch(18.5% 0.010 250 / 0.44);
+
+  /* Survey graphite ink ladder (all verified >= 4.5:1 on paper and paper-2) */
+  --color-ink: oklch(18.5% 0.010 250);
+  --color-ink-2: oklch(38% 0.012 250);
+  --color-muted: oklch(45.5% 0.011 250);
+  --color-rule: oklch(84% 0.012 82);
+  --color-rule-strong: oklch(68% 0.014 82);
+  --color-field-border: oklch(54% 0.014 250);
+
+  /* Signal accent: Swiss Survey Vermilion (5.96:1 on paper, 6.09:1 with accent-ink) */
+  --color-accent: oklch(50.5% 0.205 26);
+  --color-accent-hover: oklch(44.5% 0.200 26);
+  --color-accent-soft: oklch(94.5% 0.022 26);
+  --color-accent-ink: oklch(97.5% 0.006 82);
+  --color-focus: oklch(50.5% 0.215 26);
+
+  /* Semantic state and Swiss archival lifecycle badge tokens (all >= 7.5:1 on paper) */
+  --color-error: oklch(48% 0.190 27);
+  --color-success: oklch(44% 0.120 150);
+  --color-status-live-ink: oklch(41% 0.175 26);
+  --color-status-dev-bg: oklch(93.8% 0.010 82);
+  --color-status-dev-ink: oklch(18.5% 0.010 250);
+  --color-status-rd-ink: oklch(38% 0.012 250);
+
+  /* Dark-Cosmos Observatory tokens (two-stop system paired with light paper; >= 5.3:1 accent & >= 6.4:1 muted) */
+  --color-cosmos: oklch(13.5% 0.014 248);
+  --color-cosmos-surface: oklch(18.5% 0.016 248);
+  --color-cosmos-elevated: oklch(23.5% 0.018 248);
+  --color-cosmos-veil: oklch(13.5% 0.014 248 / 0.86);
+  --color-cosmos-scrim-strong: oklch(13.5% 0.014 248 / 0.94);
+  --color-cosmos-ink: oklch(94.8% 0.008 82);
+  --color-cosmos-ink-2: oklch(78% 0.014 82);
+  --color-cosmos-muted: oklch(68% 0.014 248);
+  --color-cosmos-rule: oklch(30% 0.016 248);
+  --color-cosmos-rule-strong: oklch(44% 0.018 248);
+  --color-cosmos-accent: oklch(65.5% 0.195 26);
+  --color-cosmos-accent-ink: oklch(13.5% 0.014 248);
+  --color-cosmos-warm: oklch(75% 0.14 75);
+  --color-cosmos-shadow: oklch(8% 0.012 248 / 0.98);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-med: 320ms;
+  --dur-long: 420ms;
+
+  /* Swiss architectural geometry and container invariants */
+  --container: 90rem;
+  --container-max: var(--container);
+  --gutter: clamp(1rem, 4.2vw, 4rem);
+  --gap-columns: var(--space-xl);
+  --nav-h: 4rem;
+  --nav-offset: calc(var(--nav-h) + var(--space-md));
+  --section-gap-s: 7.5rem;
+  --section-gap: 9rem;
+  --section-gap-l: 11rem;
+
+  --radius-badge: 2px;
+  --radius-media: 0px;
+  --radius-card: 2px;
+  --radius-plate: 4px;
+  --radius-control: 4px;
+  --radius-input: 4px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+
+  --shadow-card: 0 1px 2px oklch(20% 0.010 82 / 0.06);
+  --shadow-raised: 0 4px 14px -2px oklch(20% 0.010 82 / 0.10);
+  --shadow-drawer: -12px 0 32px -8px oklch(18.5% 0.010 250 / 0.18);
+  --shadow-nav: 0 1px 0 oklch(84% 0.012 82 / 1), 0 4px 16px -4px oklch(20% 0.010 82 / 0.06);
+  --drawer-constellation-h: 18rem;
+
+  /* Z-index ladder */
+  --z-atlas: 1;
+  --z-base: 2;
+  --z-raised: 10;
+  --z-portal: 15;
+  --z-opaque: 30;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Scroll-Craft token bridge (single source of truth) */
+  --sc-canvas: var(--color-paper);
+  --sc-surface: var(--color-paper-2);
+  --sc-ink: var(--color-ink);
+  --sc-ink-soft: var(--color-ink-2);
+  --sc-accent: var(--color-accent);
+  --sc-accent-ink: var(--color-accent-ink);
+  --sc-hairline: var(--color-rule);
+  --sc-hairline-strong: var(--color-rule-strong);
+  --sc-font-display: var(--font-display);
+  --sc-font-text: var(--font-body);
+  --sc-font-mono: var(--font-outlier);
+  --sc-maxw: var(--container);
+  --sc-gutter: var(--gutter);
+  --sc-section: var(--section-gap);
+  --sc-r-sm: var(--radius-badge);
+  --sc-r-md: var(--radius-card);
+  --sc-r-lg: var(--radius-plate);
+  --sc-r-pill: var(--radius-pill);
+  --sc-z-stage: 1;
+  --sc-z-copy: 20;
+  --sc-z-chrome: 310;
+}

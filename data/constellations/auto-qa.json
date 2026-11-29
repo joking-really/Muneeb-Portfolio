@@ -1,0 +1,7696 @@
+{
+  "slug": "auto-qa",
+  "name": "Auto QA",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "In Development",
+  "graphSource": "Auto QA.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 514,
+    "links": 1095,
+    "communities": 19,
+    "files": 70
+  },
+  "counts": {
+    "dirs": 13,
+    "files": 70,
+    "symbols": 196,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "auto-qa-repo",
+      "kind": "repo",
+      "label": "Auto QA",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "package.json",
+      "nodeCount": 514,
+      "dirCount": 13,
+      "fileCount": 70,
+      "linkCount": 1095
+    },
+    {
+      "id": "auto-qa-dir-0",
+      "kind": "dir",
+      "label": "src/components/ui",
+      "dir": "src/components/ui",
+      "parentIdx": 0,
+      "orbitRadius": 4.366,
+      "orbitAngle": 0.332,
+      "orbitTilt": 0.784,
+      "orbitSpeed": 0.047,
+      "x": 4.128,
+      "y": 1.007,
+      "z": 1.003,
+      "weight": 0.757,
+      "file": "src/components/ui/card.tsx",
+      "fileCount": 14,
+      "nodeCount": 68
+    },
+    {
+      "id": "auto-qa-dir-1",
+      "kind": "dir",
+      "label": "api",
+      "dir": "api",
+      "parentIdx": 0,
+      "orbitRadius": 4.685,
+      "orbitAngle": 2.732,
+      "orbitTilt": -0.659,
+      "orbitSpeed": -0.055,
+      "x": -4.296,
+      "y": 1.476,
+      "z": -1.144,
+      "weight": 0.727,
+      "file": "api/middleware.ts",
+      "fileCount": 13,
+      "nodeCount": 36
+    },
+    {
+      "id": "auto-qa-dir-2",
+      "kind": "dir",
+      "label": "src/pages",
+      "dir": "src/pages",
+      "parentIdx": 0,
+      "orbitRadius": 5.012,
+      "orbitAngle": 5.132,
+      "orbitTilt": 0.782,
+      "orbitSpeed": 0.035,
+      "x": 2.04,
+      "y": -3.247,
+      "z": -3.227,
+      "weight": 0.707,
+      "file": "src/pages/ScorecardDetail.tsx",
+      "fileCount": 8,
+      "nodeCount": 30
+    },
+    {
+      "id": "auto-qa-dir-3",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 5.286,
+      "orbitAngle": 1.248,
+      "orbitTilt": -0.509,
+      "orbitSpeed": -0.06,
+      "x": 1.675,
+      "y": 4.379,
+      "z": -2.443,
+      "weight": 0.84,
+      "file": "package.json",
+      "fileCount": 13,
+      "nodeCount": 292
+    },
+    {
+      "id": "auto-qa-dir-4",
+      "kind": "dir",
+      "label": "src/lib",
+      "dir": "src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 6.114,
+      "orbitAngle": 3.648,
+      "orbitTilt": 0.265,
+      "orbitSpeed": 0.061,
+      "x": -5.346,
+      "y": -2.863,
+      "z": -0.777,
+      "weight": 0.612,
+      "file": "src/lib/utils.ts",
+      "fileCount": 2,
+      "nodeCount": 7
+    },
+    {
+      "id": "auto-qa-dir-5",
+      "kind": "dir",
+      "label": "db",
+      "dir": "db",
+      "parentIdx": 0,
+      "orbitRadius": 6.456,
+      "orbitAngle": 6.048,
+      "orbitTilt": -0.277,
+      "orbitSpeed": -0.062,
+      "x": 6.279,
+      "y": -1.446,
+      "z": 0.411,
+      "weight": 0.671,
+      "file": "db/schema.ts",
+      "fileCount": 3,
+      "nodeCount": 21
+    },
+    {
+      "id": "auto-qa-dir-6",
+      "kind": "dir",
+      "label": "api/kimi",
+      "dir": "api/kimi",
+      "parentIdx": 0,
+      "orbitRadius": 6.822,
+      "orbitAngle": 2.165,
+      "orbitTilt": 0.411,
+      "orbitSpeed": 0.053,
+      "x": -3.819,
+      "y": 5.182,
+      "z": 2.258,
+      "weight": 0.663,
+      "file": "api/kimi/auth.ts",
+      "fileCount": 4,
+      "nodeCount": 16
+    },
+    {
+      "id": "auto-qa-dir-7",
+      "kind": "dir",
+      "label": "api/lib",
+      "dir": "api/lib",
+      "parentIdx": 0,
+      "orbitRadius": 6.815,
+      "orbitAngle": 4.565,
+      "orbitTilt": -0.786,
+      "orbitSpeed": -0.034,
+      "x": -1.001,
+      "y": -4.766,
+      "z": 4.767,
+      "weight": 0.663,
+      "file": "api/lib/env.ts",
+      "fileCount": 4,
+      "nodeCount": 16
+    },
+    {
+      "id": "auto-qa-dir-8",
+      "kind": "dir",
+      "label": "api/queries",
+      "dir": "api/queries",
+      "parentIdx": 0,
+      "orbitRadius": 6.99,
+      "orbitAngle": 0.682,
+      "orbitTilt": 0.431,
+      "orbitSpeed": 0.035,
+      "x": 5.428,
+      "y": 4.002,
+      "z": 1.84,
+      "weight": 0.606,
+      "file": "api/queries/connection.ts",
+      "fileCount": 2,
+      "nodeCount": 6
+    },
+    {
+      "id": "auto-qa-dir-9",
+      "kind": "dir",
+      "label": "contracts",
+      "dir": "contracts",
+      "parentIdx": 0,
+      "orbitRadius": 7.519,
+      "orbitAngle": 3.082,
+      "orbitTilt": -0.78,
+      "orbitSpeed": -0.05,
+      "x": -7.505,
+      "y": 0.32,
+      "z": -0.316,
+      "weight": 0.628,
+      "file": "contracts/constants.ts",
+      "fileCount": 3,
+      "nodeCount": 8
+    },
+    {
+      "id": "auto-qa-dir-10",
+      "kind": "dir",
+      "label": "src",
+      "dir": "src",
+      "parentIdx": 0,
+      "orbitRadius": 8.167,
+      "orbitAngle": 5.482,
+      "orbitTilt": 0.6,
+      "orbitSpeed": 0.047,
+      "x": 5.681,
+      "y": -4.841,
+      "z": -3.315,
+      "weight": 0.584,
+      "file": "src/App.tsx",
+      "fileCount": 2,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-dir-11",
+      "kind": "dir",
+      "label": "src/components",
+      "dir": "src/components",
+      "parentIdx": 0,
+      "orbitRadius": 8.063,
+      "orbitAngle": 1.598,
+      "orbitTilt": -0.746,
+      "orbitSpeed": -0.044,
+      "x": -0.223,
+      "y": 5.92,
+      "z": -5.47,
+      "weight": 0.564,
+      "file": "src/components/Layout.tsx",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-dir-12",
+      "kind": "dir",
+      "label": "@hono",
+      "dir": "@hono",
+      "parentIdx": 0,
+      "orbitRadius": 8.751,
+      "orbitAngle": 3.998,
+      "orbitTilt": 0.359,
+      "orbitSpeed": 0.043,
+      "x": -5.731,
+      "y": -6.191,
+      "z": -2.326,
+      "weight": 0.536,
+      "file": "@hono/node-server",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-0",
+      "kind": "file",
+      "label": "Lib / Utils",
+      "dir": "src/lib",
+      "parentIdx": 5,
+      "file": "src/lib/utils.ts",
+      "symbols": [
+        "cn()",
+        "formatScore()"
+      ],
+      "orbitRadius": 5.106,
+      "orbitSpeed": 0.124,
+      "x": -0.435,
+      "y": -1.622,
+      "z": -1.421,
+      "weight": 0.453,
+      "nodeCount": 5
+    },
+    {
+      "id": "auto-qa-file-1",
+      "kind": "file",
+      "label": "Db / Schema",
+      "dir": "db",
+      "parentIdx": 6,
+      "file": "db/schema.ts",
+      "symbols": [
+        "calls",
+        "criteria"
+      ],
+      "orbitRadius": 4.294,
+      "orbitSpeed": -0.082,
+      "x": 2.184,
+      "y": -0.251,
+      "z": -0.084,
+      "weight": 0.423,
+      "nodeCount": 11
+    },
+    {
+      "id": "auto-qa-file-2",
+      "kind": "file",
+      "label": "Ui / Card",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/card.tsx",
+      "symbols": [
+        "CardContent",
+        "CardHeader"
+      ],
+      "orbitRadius": 2.546,
+      "orbitSpeed": 0.09,
+      "x": 2.729,
+      "y": -0.288,
+      "z": -0.685,
+      "weight": 0.419,
+      "nodeCount": 7
+    },
+    {
+      "id": "auto-qa-file-3",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "package.json",
+      "symbols": [
+        "react",
+        "lucide-react"
+      ],
+      "orbitRadius": 3.27,
+      "orbitSpeed": -0.075,
+      "x": 1.14,
+      "y": 1.364,
+      "z": -1.297,
+      "weight": 0.52,
+      "nodeCount": 191
+    },
+    {
+      "id": "auto-qa-file-4",
+      "kind": "file",
+      "label": "Ui / Alert Dialog",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/alert-dialog.tsx",
+      "symbols": [
+        "AlertDialogAction",
+        "AlertDialogCancel"
+      ],
+      "orbitRadius": 2.154,
+      "orbitSpeed": 0.101,
+      "x": 2.278,
+      "y": 0.764,
+      "z": -0.072,
+      "weight": 0.411,
+      "nodeCount": 9
+    },
+    {
+      "id": "auto-qa-file-5",
+      "kind": "file",
+      "label": "Pages / ScorecardDetail",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/ScorecardDetail.tsx",
+      "symbols": [
+        "AnswerType",
+        "CriterionForm"
+      ],
+      "orbitRadius": 2.574,
+      "orbitSpeed": -0.143,
+      "x": 2.594,
+      "y": -1.098,
+      "z": -1.923,
+      "weight": 0.407,
+      "nodeCount": 6
+    },
+    {
+      "id": "auto-qa-file-6",
+      "kind": "file",
+      "label": "Pages / Scorecards",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/Scorecards.tsx",
+      "symbols": [
+        "Scorecards()"
+      ],
+      "orbitRadius": 2.692,
+      "orbitSpeed": 0.122,
+      "x": 2.019,
+      "y": -1.245,
+      "z": -1.428,
+      "weight": 0.4,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-7",
+      "kind": "file",
+      "label": "Pages / Calls",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/Calls.tsx",
+      "symbols": [
+        "Calls()",
+        "CallStatus"
+      ],
+      "orbitRadius": 2.458,
+      "orbitSpeed": -0.107,
+      "x": 1.811,
+      "y": -1.025,
+      "z": -2.202,
+      "weight": 0.4,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-8",
+      "kind": "file",
+      "label": "Api / Middleware",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/middleware.ts",
+      "symbols": [
+        "createRouter",
+        "publicQuery"
+      ],
+      "orbitRadius": 1.288,
+      "orbitSpeed": 0.09,
+      "x": -3.82,
+      "y": 2.671,
+      "z": -1.085,
+      "weight": 0.4,
+      "nodeCount": 8
+    },
+    {
+      "id": "auto-qa-file-9",
+      "kind": "file",
+      "label": "Queries / Connection",
+      "dir": "api/queries",
+      "parentIdx": 9,
+      "file": "api/queries/connection.ts",
+      "symbols": [
+        "getDb()",
+        "fullSchema"
+      ],
+      "orbitRadius": 4.058,
+      "orbitSpeed": -0.077,
+      "x": 1.896,
+      "y": 2.352,
+      "z": 0.715,
+      "weight": 0.396,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-10",
+      "kind": "file",
+      "label": "Ui / Dialog",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/dialog.tsx",
+      "symbols": [
+        "DialogHeader()",
+        "DialogContent"
+      ],
+      "orbitRadius": 2.277,
+      "orbitSpeed": 0.118,
+      "x": 2.987,
+      "y": 0.469,
+      "z": -0.893,
+      "weight": 0.393,
+      "nodeCount": 7
+    },
+    {
+      "id": "auto-qa-file-11",
+      "kind": "file",
+      "label": "Ui / Select",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/select.tsx",
+      "symbols": [
+        "SelectContent",
+        "SelectItem"
+      ],
+      "orbitRadius": 1.877,
+      "orbitSpeed": -0.1,
+      "x": 2.878,
+      "y": 0.329,
+      "z": -0.222,
+      "weight": 0.393,
+      "nodeCount": 8
+    },
+    {
+      "id": "auto-qa-file-12",
+      "kind": "file",
+      "label": "Pages / CallDetail",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/CallDetail.tsx",
+      "symbols": [
+        "CallDetail()",
+        "ScoreBar()"
+      ],
+      "orbitRadius": 2.094,
+      "orbitSpeed": 0.111,
+      "x": 2.172,
+      "y": -1.683,
+      "z": -1.841,
+      "weight": 0.39,
+      "nodeCount": 5
+    },
+    {
+      "id": "auto-qa-file-13",
+      "kind": "file",
+      "label": "Pages / ReviewQueue",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/ReviewQueue.tsx",
+      "symbols": [
+        "ReviewQueue()",
+        "ReviewItem"
+      ],
+      "orbitRadius": 2.129,
+      "orbitSpeed": -0.131,
+      "x": 1.53,
+      "y": -1.62,
+      "z": -1.952,
+      "weight": 0.388,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-14",
+      "kind": "file",
+      "label": "Kimi / Auth",
+      "dir": "api/kimi",
+      "parentIdx": 7,
+      "file": "api/kimi/auth.ts",
+      "symbols": [
+        "createOAuthCallbackHandler()",
+        "authenticateRequest()"
+      ],
+      "orbitRadius": 2.179,
+      "orbitSpeed": 0.079,
+      "x": -2.649,
+      "y": 3.377,
+      "z": 1.907,
+      "weight": 0.386,
+      "nodeCount": 6
+    },
+    {
+      "id": "auto-qa-file-15",
+      "kind": "file",
+      "label": "Src / App",
+      "dir": "src",
+      "parentIdx": 11,
+      "file": "src/App.tsx",
+      "symbols": [
+        "App()"
+      ],
+      "orbitRadius": 2.919,
+      "orbitSpeed": -0.082,
+      "x": 3.723,
+      "y": -2.741,
+      "z": -2.789,
+      "weight": 0.382,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-16",
+      "kind": "file",
+      "label": "Ui / Button",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/button.tsx",
+      "symbols": [
+        "buttonVariants",
+        "ButtonProps"
+      ],
+      "orbitRadius": 2.562,
+      "orbitSpeed": 0.106,
+      "x": 2.263,
+      "y": 0.325,
+      "z": -0.616,
+      "weight": 0.382,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-17",
+      "kind": "file",
+      "label": "Api / Boot",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/boot.ts",
+      "symbols": [
+        "app"
+      ],
+      "orbitRadius": 2.386,
+      "orbitSpeed": -0.115,
+      "x": -2.296,
+      "y": 0.762,
+      "z": -0.057,
+      "weight": 0.378,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-18",
+      "kind": "file",
+      "label": "Pages / Dashboard",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/Dashboard.tsx",
+      "symbols": [
+        "Dashboard()",
+        "StatusBadge()"
+      ],
+      "orbitRadius": 1.883,
+      "orbitSpeed": 0.082,
+      "x": 2.259,
+      "y": -1.528,
+      "z": -2.491,
+      "weight": 0.378,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-19",
+      "kind": "file",
+      "label": "Pages / Settings",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/Settings.tsx",
+      "symbols": [
+        "SettingItem",
+        "Settings()"
+      ],
+      "orbitRadius": 2.256,
+      "orbitSpeed": -0.096,
+      "x": 1.943,
+      "y": -2.062,
+      "z": -1.31,
+      "weight": 0.374,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-20",
+      "kind": "file",
+      "label": "Api / Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/router.ts",
+      "symbols": [
+        "AppRouter"
+      ],
+      "orbitRadius": 1.125,
+      "orbitSpeed": 0.079,
+      "x": -4.124,
+      "y": 2.125,
+      "z": -2.047,
+      "weight": 0.372,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-21",
+      "kind": "file",
+      "label": "Lib / Trpc",
+      "dir": "src/lib",
+      "parentIdx": 5,
+      "file": "src/lib/trpc.ts",
+      "symbols": [],
+      "orbitRadius": 3.628,
+      "orbitSpeed": -0.102,
+      "x": -1.924,
+      "y": -1.913,
+      "z": -1.52,
+      "weight": 0.372,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-22",
+      "kind": "file",
+      "label": "Pages / Team",
+      "dir": "src/pages",
+      "parentIdx": 3,
+      "file": "src/pages/Team.tsx",
+      "symbols": [
+        "Team()",
+        "TeamMember"
+      ],
+      "orbitRadius": 1.92,
+      "orbitSpeed": 0.093,
+      "x": 2.591,
+      "y": -2.099,
+      "z": -1.79,
+      "weight": 0.372,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-23",
+      "kind": "file",
+      "label": "Queries / Users",
+      "dir": "api/queries",
+      "parentIdx": 9,
+      "file": "api/queries/users.ts",
+      "symbols": [
+        "findUserByUnionId()",
+        "upsertUser()"
+      ],
+      "orbitRadius": 2.818,
+      "orbitSpeed": -0.08,
+      "x": 2.869,
+      "y": 2.855,
+      "z": 1.569,
+      "weight": 0.367,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-24",
+      "kind": "file",
+      "label": "Ui / Badge",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/badge.tsx",
+      "symbols": [
+        "Badge()",
+        "BadgeProps"
+      ],
+      "orbitRadius": 2.165,
+      "orbitSpeed": 0.103,
+      "x": 3.511,
+      "y": 0.084,
+      "z": -0.856,
+      "weight": 0.367,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-25",
+      "kind": "file",
+      "label": "Api / Local Auth",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/local-auth.ts",
+      "symbols": [
+        "authenticateLocal()",
+        "ensureLocalUser()"
+      ],
+      "orbitRadius": 2.43,
+      "orbitSpeed": -0.099,
+      "x": -2.148,
+      "y": 1.872,
+      "z": -0.079,
+      "weight": 0.365,
+      "nodeCount": 5
+    },
+    {
+      "id": "auto-qa-file-26",
+      "kind": "file",
+      "label": "Ui / Dropdown Menu",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/dropdown-menu.tsx",
+      "symbols": [
+        "DropdownMenuShortcut()",
+        "DropdownMenuCheckboxItem"
+      ],
+      "orbitRadius": 1.819,
+      "orbitSpeed": 0.136,
+      "x": 2.341,
+      "y": 0.859,
+      "z": 1.313,
+      "weight": 0.37,
+      "nodeCount": 10
+    },
+    {
+      "id": "auto-qa-file-27",
+      "kind": "file",
+      "label": "Components / Layout",
+      "dir": "src/components",
+      "parentIdx": 12,
+      "file": "src/components/Layout.tsx",
+      "symbols": [
+        "Layout()",
+        "navItems"
+      ],
+      "orbitRadius": 3.113,
+      "orbitSpeed": -0.08,
+      "x": 0.559,
+      "y": 3.381,
+      "z": -3.846,
+      "weight": 0.359,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-28",
+      "kind": "file",
+      "label": "Api / Call Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/call-router.ts",
+      "symbols": [
+        "callRouter"
+      ],
+      "orbitRadius": 1.931,
+      "orbitSpeed": 0.136,
+      "x": -2.599,
+      "y": 2.232,
+      "z": -0.618,
+      "weight": 0.354,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-29",
+      "kind": "file",
+      "label": "Ui / Avatar",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/avatar.tsx",
+      "symbols": [
+        "AvatarFallback",
+        "AvatarImage"
+      ],
+      "orbitRadius": 2.378,
+      "orbitSpeed": -0.143,
+      "x": 2.568,
+      "y": 1.047,
+      "z": -0.791,
+      "weight": 0.357,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-30",
+      "kind": "file",
+      "label": "Lib / Env",
+      "dir": "api/lib",
+      "parentIdx": 8,
+      "file": "api/lib/env.ts",
+      "symbols": [
+        "required()"
+      ],
+      "orbitRadius": 3.541,
+      "orbitSpeed": 0.122,
+      "x": -1.147,
+      "y": -1.509,
+      "z": 3.384,
+      "weight": 0.354,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-31",
+      "kind": "file",
+      "label": "Ui / Label",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/label.tsx",
+      "symbols": [
+        "labelVariants"
+      ],
+      "orbitRadius": 1.769,
+      "orbitSpeed": -0.085,
+      "x": 3.858,
+      "y": -0.292,
+      "z": -0.167,
+      "weight": 0.35,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-32",
+      "kind": "file",
+      "label": "Api / Dashboard Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/dashboard-router.ts",
+      "symbols": [
+        "dashboardRouter"
+      ],
+      "orbitRadius": 2.164,
+      "orbitSpeed": 0.111,
+      "x": -2.184,
+      "y": 1.912,
+      "z": -1.316,
+      "weight": 0.343,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-33",
+      "kind": "file",
+      "label": "Api / Review Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/review-router.ts",
+      "symbols": [
+        "reviewRouter"
+      ],
+      "orbitRadius": 1.914,
+      "orbitSpeed": -0.148,
+      "x": -2.791,
+      "y": 1.696,
+      "z": 0.017,
+      "weight": 0.343,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-34",
+      "kind": "file",
+      "label": "Api / Scorecard Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/scorecard-router.ts",
+      "symbols": [
+        "scorecardRouter"
+      ],
+      "orbitRadius": 1.823,
+      "orbitSpeed": 0.111,
+      "x": -2.673,
+      "y": 1.629,
+      "z": -1.959,
+      "weight": 0.343,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-35",
+      "kind": "file",
+      "label": "Db / Relations",
+      "dir": "db",
+      "parentIdx": 6,
+      "file": "db/relations.ts",
+      "symbols": [
+        "callsRelations",
+        "criteriaRelations"
+      ],
+      "orbitRadius": 1.839,
+      "orbitSpeed": -0.143,
+      "x": 4.772,
+      "y": -0.71,
+      "z": 1.166,
+      "weight": 0.354,
+      "nodeCount": 8
+    },
+    {
+      "id": "auto-qa-file-36",
+      "kind": "file",
+      "label": "Ui / Input",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/input.tsx",
+      "symbols": [
+        "InputProps"
+      ],
+      "orbitRadius": 2.007,
+      "orbitSpeed": 0.1,
+      "x": 2.382,
+      "y": 0.166,
+      "z": 0.48,
+      "weight": 0.343,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-37",
+      "kind": "file",
+      "label": "Ui / Textarea",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/textarea.tsx",
+      "symbols": [
+        "TextareaProps"
+      ],
+      "orbitRadius": 2.132,
+      "orbitSpeed": -0.097,
+      "x": 3.301,
+      "y": -0.381,
+      "z": -0.389,
+      "weight": 0.343,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-38",
+      "kind": "file",
+      "label": "Api / Notification Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/notification-router.ts",
+      "symbols": [
+        "notificationRouter"
+      ],
+      "orbitRadius": 2.108,
+      "orbitSpeed": 0.066,
+      "x": -2.233,
+      "y": 1.429,
+      "z": -0.717,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-39",
+      "kind": "file",
+      "label": "Api / Settings Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/settings-router.ts",
+      "symbols": [
+        "settingsRouter"
+      ],
+      "orbitRadius": 1.464,
+      "orbitSpeed": -0.076,
+      "x": -3.444,
+      "y": 0.942,
+      "z": -0.08,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-40",
+      "kind": "file",
+      "label": "Api / Team Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/team-router.ts",
+      "symbols": [
+        "teamRouter"
+      ],
+      "orbitRadius": 2.016,
+      "orbitSpeed": 0.084,
+      "x": -2.336,
+      "y": 1.126,
+      "z": -1.457,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-41",
+      "kind": "file",
+      "label": "Api / Auth Router",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/auth-router.ts",
+      "symbols": [
+        "authRouter"
+      ],
+      "orbitRadius": 1.702,
+      "orbitSpeed": -0.101,
+      "x": -4.118,
+      "y": 0.27,
+      "z": 0.044,
+      "weight": 0.336,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-42",
+      "kind": "file",
+      "label": "Db / Seed",
+      "dir": "db",
+      "parentIdx": 6,
+      "file": "db/seed.ts",
+      "symbols": [
+        "seed()"
+      ],
+      "orbitRadius": 1.306,
+      "orbitSpeed": 0.124,
+      "x": 5.392,
+      "y": -2.403,
+      "z": 0.459,
+      "weight": 0.336,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-43",
+      "kind": "file",
+      "label": "Api / Context",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/context.ts",
+      "symbols": [
+        "createContext()",
+        "TrpcContext"
+      ],
+      "orbitRadius": 1.672,
+      "orbitSpeed": -0.093,
+      "x": -3.167,
+      "y": 0.26,
+      "z": -0.936,
+      "weight": 0.336,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-44",
+      "kind": "file",
+      "label": "Kimi / Session",
+      "dir": "api/kimi",
+      "parentIdx": 7,
+      "file": "api/kimi/session.ts",
+      "symbols": [
+        "signSessionToken()",
+        "verifySessionToken()"
+      ],
+      "orbitRadius": 1.213,
+      "orbitSpeed": 0.082,
+      "x": -4.466,
+      "y": 4.717,
+      "z": 3.173,
+      "weight": 0.336,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-45",
+      "kind": "file",
+      "label": "Lib / Cookies",
+      "dir": "api/lib",
+      "parentIdx": 8,
+      "file": "api/lib/cookies.ts",
+      "symbols": [
+        "getSessionCookieOptions()",
+        "isLocalhost()"
+      ],
+      "orbitRadius": 2.64,
+      "orbitSpeed": -0.136,
+      "x": -1.89,
+      "y": -2.523,
+      "z": 3.697,
+      "weight": 0.331,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-46",
+      "kind": "file",
+      "label": "Ui / Switch",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/switch.tsx",
+      "symbols": [],
+      "orbitRadius": 1.726,
+      "orbitSpeed": 0.066,
+      "x": 3.36,
+      "y": -0.539,
+      "z": 1.023,
+      "weight": 0.326,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-47",
+      "kind": "file",
+      "label": "Kimi / Types",
+      "dir": "api/kimi",
+      "parentIdx": 7,
+      "file": "api/kimi/types.ts",
+      "symbols": [
+        "kimi/types.ts",
+        "SessionPayload"
+      ],
+      "orbitRadius": 1.473,
+      "orbitSpeed": -0.122,
+      "x": -4.661,
+      "y": 5.201,
+      "z": 1.049,
+      "weight": 0.321,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-48",
+      "kind": "file",
+      "label": "Contracts / Constants",
+      "dir": "contracts",
+      "parentIdx": 10,
+      "file": "contracts/constants.ts",
+      "symbols": [
+        "Session",
+        "ErrorMessages"
+      ],
+      "orbitRadius": 1.783,
+      "orbitSpeed": 0.087,
+      "x": -6.87,
+      "y": 1.974,
+      "z": -0.112,
+      "weight": 0.321,
+      "nodeCount": 4
+    },
+    {
+      "id": "auto-qa-file-49",
+      "kind": "file",
+      "label": "Ui / Separator",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/separator.tsx",
+      "symbols": [],
+      "orbitRadius": 2.008,
+      "orbitSpeed": -0.147,
+      "x": 2.83,
+      "y": -0.31,
+      "z": 0.22,
+      "weight": 0.316,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-50",
+      "kind": "file",
+      "label": "Kimi / Platform",
+      "dir": "api/kimi",
+      "parentIdx": 7,
+      "file": "api/kimi/platform.ts",
+      "symbols": [
+        "kimiRequest()",
+        "users"
+      ],
+      "orbitRadius": 1.806,
+      "orbitSpeed": 0.098,
+      "x": -3.817,
+      "y": 3.393,
+      "z": 2.503,
+      "weight": 0.316,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-51",
+      "kind": "file",
+      "label": "Ui / Tooltip",
+      "dir": "src/components/ui",
+      "parentIdx": 1,
+      "file": "src/components/ui/tooltip.tsx",
+      "symbols": [
+        "TooltipContent"
+      ],
+      "orbitRadius": 1.837,
+      "orbitSpeed": -0.105,
+      "x": 3.401,
+      "y": -0.559,
+      "z": 0.375,
+      "weight": 0.303,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-52",
+      "kind": "file",
+      "label": "Lib / Vite",
+      "dir": "api/lib",
+      "parentIdx": 8,
+      "file": "api/lib/vite.ts",
+      "symbols": [
+        "App",
+        "serveStaticFiles()"
+      ],
+      "orbitRadius": 1.968,
+      "orbitSpeed": 0.122,
+      "x": -1.043,
+      "y": -4.145,
+      "z": 2.9,
+      "weight": 0.295,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-53",
+      "kind": "file",
+      "label": "Contracts / Errors",
+      "dir": "contracts",
+      "parentIdx": 10,
+      "file": "contracts/errors.ts",
+      "symbols": [
+        "AppError"
+      ],
+      "orbitRadius": 1.506,
+      "orbitSpeed": -0.138,
+      "x": -8.364,
+      "y": 0.998,
+      "z": 0.718,
+      "weight": 0.295,
+      "nodeCount": 3
+    },
+    {
+      "id": "auto-qa-file-54",
+      "kind": "file",
+      "label": "Src / Main",
+      "dir": "src",
+      "parentIdx": 11,
+      "file": "src/main.tsx",
+      "symbols": [],
+      "orbitRadius": 1.129,
+      "orbitSpeed": 0.111,
+      "x": 5.327,
+      "y": -5.904,
+      "z": -3.181,
+      "weight": 0.286,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-55",
+      "kind": "file",
+      "label": "Lib / Http",
+      "dir": "api/lib",
+      "parentIdx": 8,
+      "file": "api/lib/http.ts",
+      "symbols": [
+        "HttpClient",
+        "Http.request()"
+      ],
+      "orbitRadius": 1.674,
+      "orbitSpeed": -0.108,
+      "x": -1.079,
+      "y": -6.418,
+      "z": 5.026,
+      "weight": 0.303,
+      "nodeCount": 7
+    },
+    {
+      "id": "auto-qa-file-56",
+      "kind": "file",
+      "label": "Vite.config",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "vite.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.498,
+      "orbitSpeed": 0.142,
+      "x": 1.236,
+      "y": 5.714,
+      "z": -1.925,
+      "weight": 0.275,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-57",
+      "kind": "file",
+      "label": "Tsconfig.app",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "tsconfig.app.json",
+      "symbols": [
+        "paths",
+        "@contracts/*"
+      ],
+      "orbitRadius": 1.701,
+      "orbitSpeed": -0.13,
+      "x": 2.12,
+      "y": 5.716,
+      "z": -3.395,
+      "weight": 0.374,
+      "nodeCount": 26
+    },
+    {
+      "id": "auto-qa-file-58",
+      "kind": "file",
+      "label": "Contracts / Types",
+      "dir": "contracts",
+      "parentIdx": 10,
+      "file": "contracts/types.ts",
+      "symbols": [
+        "contracts/types.ts"
+      ],
+      "orbitRadius": 1.566,
+      "orbitSpeed": 0.119,
+      "x": -7.182,
+      "y": -1.212,
+      "z": -0.267,
+      "weight": 0.262,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-59",
+      "kind": "file",
+      "label": "Drizzle.config",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "drizzle.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.55,
+      "orbitSpeed": -0.142,
+      "x": 2.651,
+      "y": 5.32,
+      "z": -1.69,
+      "weight": 0.262,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-60",
+      "kind": "file",
+      "label": "Tsconfig.node",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "tsconfig.node.json",
+      "symbols": [
+        "allowImportingTsExtensions",
+        "erasableSyntaxOnly"
+      ],
+      "orbitRadius": 1.677,
+      "orbitSpeed": 0.11,
+      "x": 0.395,
+      "y": 5.343,
+      "z": -2.936,
+      "weight": 0.359,
+      "nodeCount": 20
+    },
+    {
+      "id": "auto-qa-file-61",
+      "kind": "file",
+      "label": "Tsconfig.server",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "tsconfig.server.json",
+      "symbols": [
+        "paths",
+        "@contracts/*"
+      ],
+      "orbitRadius": 1.715,
+      "orbitSpeed": -0.089,
+      "x": 3.019,
+      "y": 4.982,
+      "z": -3.322,
+      "weight": 0.359,
+      "nodeCount": 20
+    },
+    {
+      "id": "auto-qa-file-62",
+      "kind": "file",
+      "label": "Vitest.config",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "vitest.config.ts",
+      "symbols": [
+        "templateRoot"
+      ],
+      "orbitRadius": 1.603,
+      "orbitSpeed": 0.14,
+      "x": 1.702,
+      "y": 4.863,
+      "z": -0.915,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "auto-qa-file-63",
+      "kind": "file",
+      "label": "Components",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "components.json",
+      "symbols": [
+        "aliases",
+        "tailwind"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.095,
+      "x": 0.916,
+      "y": 4.729,
+      "z": -3.83,
+      "weight": 0.357,
+      "nodeCount": 19
+    },
+    {
+      "id": "auto-qa-file-64",
+      "kind": "file",
+      "label": "@hono / Node Server",
+      "dir": "@hono",
+      "parentIdx": 13,
+      "file": "@hono/node-server",
+      "symbols": [
+        "@hono/node-server"
+      ],
+      "orbitRadius": 1.642,
+      "orbitSpeed": 0.07,
+      "x": -4.164,
+      "y": -5.78,
+      "z": -2.596,
+      "weight": 0.245,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-65",
+      "kind": "file",
+      "label": "Eslint.config",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "eslint.config.js",
+      "symbols": [],
+      "orbitRadius": 1.622,
+      "orbitSpeed": -0.114,
+      "x": 3.056,
+      "y": 3.862,
+      "z": -1.767,
+      "weight": 0.303,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-66",
+      "kind": "file",
+      "label": "Tsconfig",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "tsconfig.json",
+      "symbols": [
+        "paths",
+        "@contracts/*"
+      ],
+      "orbitRadius": 1.667,
+      "orbitSpeed": 0.136,
+      "x": 0.216,
+      "y": 3.765,
+      "z": -1.919,
+      "weight": 0.31,
+      "nodeCount": 8
+    },
+    {
+      "id": "auto-qa-file-67",
+      "kind": "file",
+      "label": "Tailwind.config",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "tailwind.config.js",
+      "symbols": [],
+      "orbitRadius": 1.637,
+      "orbitSpeed": -0.098,
+      "x": 2.394,
+      "y": 3.557,
+      "z": -3.662,
+      "weight": 0.245,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-68",
+      "kind": "file",
+      "label": "Tailwindcss",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "tailwindcss",
+      "symbols": [],
+      "orbitRadius": 1.63,
+      "orbitSpeed": 0.078,
+      "x": 2.162,
+      "y": 2.992,
+      "z": -1.737,
+      "weight": 0.245,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-file-69",
+      "kind": "file",
+      "label": "Postcss.config",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "postcss.config.js",
+      "symbols": [],
+      "orbitRadius": 1.644,
+      "orbitSpeed": -0.144,
+      "x": 1.893,
+      "y": 2.764,
+      "z": -2.662,
+      "weight": 0.221,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-0",
+      "kind": "symbol",
+      "label": "cn()",
+      "dir": "src/lib",
+      "parentIdx": 14,
+      "file": "src/lib/utils.ts",
+      "x": -0.435,
+      "y": -0.922,
+      "z": -1.421,
+      "weight": 0.252,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-1",
+      "kind": "symbol",
+      "label": "schema.ts",
+      "dir": "db",
+      "parentIdx": 15,
+      "file": "db/schema.ts",
+      "x": 1.838,
+      "y": 0.168,
+      "z": 0.153,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-2",
+      "kind": "symbol",
+      "label": "card.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 16,
+      "file": "src/components/ui/card.tsx",
+      "x": 2.8,
+      "y": 0.001,
+      "z": -1.296,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-3",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "package.json",
+      "x": 1.732,
+      "y": 1.364,
+      "z": -0.718,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-4",
+      "kind": "symbol",
+      "label": "alert-dialog.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 18,
+      "file": "src/components/ui/alert-dialog.tsx",
+      "x": 1.798,
+      "y": 0.592,
+      "z": -0.136,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-5",
+      "kind": "symbol",
+      "label": "ScorecardDetail.tsx",
+      "dir": "src/pages",
+      "parentIdx": 19,
+      "file": "src/pages/ScorecardDetail.tsx",
+      "x": 3.016,
+      "y": -1.545,
+      "z": -2.124,
+      "weight": 0.223,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-6",
+      "kind": "symbol",
+      "label": "Scorecards.tsx",
+      "dir": "src/pages",
+      "parentIdx": 20,
+      "file": "src/pages/Scorecards.tsx",
+      "x": 2.019,
+      "y": -1.795,
+      "z": -1.428,
+      "weight": 0.211,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-7",
+      "kind": "symbol",
+      "label": "Calls.tsx",
+      "dir": "src/pages",
+      "parentIdx": 21,
+      "file": "src/pages/Calls.tsx",
+      "x": 1.811,
+      "y": 0.026,
+      "z": -2.202,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-8",
+      "kind": "symbol",
+      "label": "middleware.ts",
+      "dir": "api",
+      "parentIdx": 22,
+      "file": "api/middleware.ts",
+      "x": -3.32,
+      "y": 3.148,
+      "z": -0.948,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-9",
+      "kind": "symbol",
+      "label": "getDb()",
+      "dir": "api/queries",
+      "parentIdx": 23,
+      "file": "api/queries/connection.ts",
+      "x": 1.39,
+      "y": 2.546,
+      "z": 0.872,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-10",
+      "kind": "symbol",
+      "label": "dialog.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 24,
+      "file": "src/components/ui/dialog.tsx",
+      "x": 3.302,
+      "y": 0.469,
+      "z": -1.398,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-11",
+      "kind": "symbol",
+      "label": "select.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 25,
+      "file": "src/components/ui/select.tsx",
+      "x": 3.059,
+      "y": 0.115,
+      "z": 0.212,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-12",
+      "kind": "symbol",
+      "label": "CallDetail.tsx",
+      "dir": "src/pages",
+      "parentIdx": 26,
+      "file": "src/pages/CallDetail.tsx",
+      "x": 1.828,
+      "y": -2.039,
+      "z": -1.991,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-13",
+      "kind": "symbol",
+      "label": "ReviewQueue.tsx",
+      "dir": "src/pages",
+      "parentIdx": 27,
+      "file": "src/pages/ReviewQueue.tsx",
+      "x": 1.53,
+      "y": -2.439,
+      "z": -1.952,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-14",
+      "kind": "symbol",
+      "label": "auth.ts",
+      "dir": "api/kimi",
+      "parentIdx": 28,
+      "file": "api/kimi/auth.ts",
+      "x": -2.649,
+      "y": 4.158,
+      "z": 1.907,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-15",
+      "kind": "symbol",
+      "label": "App.tsx",
+      "dir": "src",
+      "parentIdx": 29,
+      "file": "src/App.tsx",
+      "x": 3.674,
+      "y": -2.401,
+      "z": -3.072,
+      "weight": 0.188,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-16",
+      "kind": "symbol",
+      "label": "button.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 30,
+      "file": "src/components/ui/button.tsx",
+      "x": 2.619,
+      "y": 0.489,
+      "z": -0.391,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-17",
+      "kind": "symbol",
+      "label": "boot.ts",
+      "dir": "api",
+      "parentIdx": 31,
+      "file": "api/boot.ts",
+      "x": -2.749,
+      "y": 0.762,
+      "z": -0.043,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-18",
+      "kind": "symbol",
+      "label": "Dashboard.tsx",
+      "dir": "src/pages",
+      "parentIdx": 32,
+      "file": "src/pages/Dashboard.tsx",
+      "x": 2.817,
+      "y": -1.806,
+      "z": -2.908,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-19",
+      "kind": "symbol",
+      "label": "Settings.tsx",
+      "dir": "src/pages",
+      "parentIdx": 33,
+      "file": "src/pages/Settings.tsx",
+      "x": 1.921,
+      "y": -2.489,
+      "z": -0.952,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-20",
+      "kind": "symbol",
+      "label": "router.ts",
+      "dir": "api",
+      "parentIdx": 34,
+      "file": "api/router.ts",
+      "x": -4.124,
+      "y": 1.256,
+      "z": -2.047,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-21",
+      "kind": "symbol",
+      "label": "trpc.ts",
+      "dir": "src/lib",
+      "parentIdx": 35,
+      "file": "src/lib/trpc.ts",
+      "x": -1.924,
+      "y": -0.836,
+      "z": -1.52,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-22",
+      "kind": "symbol",
+      "label": "Team.tsx",
+      "dir": "src/pages",
+      "parentIdx": 36,
+      "file": "src/pages/Team.tsx",
+      "x": 2.162,
+      "y": -1.632,
+      "z": -1.566,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-23",
+      "kind": "symbol",
+      "label": "users.ts",
+      "dir": "api/queries",
+      "parentIdx": 37,
+      "file": "api/queries/users.ts",
+      "x": 2.986,
+      "y": 3.044,
+      "z": 1.178,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-24",
+      "kind": "symbol",
+      "label": "badge.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 38,
+      "file": "src/components/ui/badge.tsx",
+      "x": 3.778,
+      "y": 0.084,
+      "z": -0.506,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-25",
+      "kind": "symbol",
+      "label": "local-auth.ts",
+      "dir": "api",
+      "parentIdx": 39,
+      "file": "api/local-auth.ts",
+      "x": -2.741,
+      "y": 1.652,
+      "z": -0.221,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-26",
+      "kind": "symbol",
+      "label": "dropdown-menu.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 40,
+      "file": "src/components/ui/dropdown-menu.tsx",
+      "x": 2.809,
+      "y": 0.398,
+      "z": 1.151,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-27",
+      "kind": "symbol",
+      "label": "Layout.tsx",
+      "dir": "src/components",
+      "parentIdx": 41,
+      "file": "src/components/Layout.tsx",
+      "x": 0.559,
+      "y": 2.408,
+      "z": -3.846,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-28",
+      "kind": "symbol",
+      "label": "call-router.ts",
+      "dir": "api",
+      "parentIdx": 42,
+      "file": "api/call-router.ts",
+      "x": -2.599,
+      "y": 3.033,
+      "z": -0.618,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-29",
+      "kind": "symbol",
+      "label": "avatar.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 43,
+      "file": "src/components/ui/avatar.tsx",
+      "x": 2.926,
+      "y": 1.409,
+      "z": -0.65,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-30",
+      "kind": "symbol",
+      "label": "env.ts",
+      "dir": "api/lib",
+      "parentIdx": 44,
+      "file": "api/lib/env.ts",
+      "x": -2.073,
+      "y": -1.17,
+      "z": 3.567,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-31",
+      "kind": "symbol",
+      "label": "label.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 45,
+      "file": "src/components/ui/label.tsx",
+      "x": 4.264,
+      "y": -0.292,
+      "z": -0.64,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-32",
+      "kind": "symbol",
+      "label": "dashboard-router.ts",
+      "dir": "api",
+      "parentIdx": 46,
+      "file": "api/dashboard-router.ts",
+      "x": -2.088,
+      "y": 1.712,
+      "z": -0.898,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-33",
+      "kind": "symbol",
+      "label": "review-router.ts",
+      "dir": "api",
+      "parentIdx": 47,
+      "file": "api/review-router.ts",
+      "x": -3.345,
+      "y": 1.069,
+      "z": -0.305,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-34",
+      "kind": "symbol",
+      "label": "scorecard-router.ts",
+      "dir": "api",
+      "parentIdx": 48,
+      "file": "api/scorecard-router.ts",
+      "x": -2.673,
+      "y": 0.889,
+      "z": -1.959,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-35",
+      "kind": "symbol",
+      "label": "relations.ts",
+      "dir": "db",
+      "parentIdx": 49,
+      "file": "db/relations.ts",
+      "x": 4.772,
+      "y": -0.254,
+      "z": 1.166,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-36",
+      "kind": "symbol",
+      "label": "input.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 50,
+      "file": "src/components/ui/input.tsx",
+      "x": 2.385,
+      "y": 0.684,
+      "z": 0.046,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-37",
+      "kind": "symbol",
+      "label": "textarea.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 51,
+      "file": "src/components/ui/textarea.tsx",
+      "x": 3.656,
+      "y": -0.194,
+      "z": -0.095,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-38",
+      "kind": "symbol",
+      "label": "notification-router.ts",
+      "dir": "api",
+      "parentIdx": 52,
+      "file": "api/notification-router.ts",
+      "x": -3.02,
+      "y": 1.429,
+      "z": -0.772,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-39",
+      "kind": "symbol",
+      "label": "settings-router.ts",
+      "dir": "api",
+      "parentIdx": 53,
+      "file": "api/settings-router.ts",
+      "x": -2.81,
+      "y": 0.661,
+      "z": -0.441,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-40",
+      "kind": "symbol",
+      "label": "team-router.ts",
+      "dir": "api",
+      "parentIdx": 54,
+      "file": "api/team-router.ts",
+      "x": -2.426,
+      "y": 0.676,
+      "z": -1.085,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-41",
+      "kind": "symbol",
+      "label": "auth-router.ts",
+      "dir": "api",
+      "parentIdx": 55,
+      "file": "api/auth-router.ts",
+      "x": -4.118,
+      "y": -0.574,
+      "z": 0.044,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-42",
+      "kind": "symbol",
+      "label": "seed.ts",
+      "dir": "db",
+      "parentIdx": 56,
+      "file": "db/seed.ts",
+      "x": 5.392,
+      "y": -1.36,
+      "z": 0.459,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-43",
+      "kind": "symbol",
+      "label": "context.ts",
+      "dir": "api",
+      "parentIdx": 57,
+      "file": "api/context.ts",
+      "x": -3.492,
+      "y": 0.587,
+      "z": -0.811,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-44",
+      "kind": "symbol",
+      "label": "session.ts",
+      "dir": "api/kimi",
+      "parentIdx": 58,
+      "file": "api/kimi/session.ts",
+      "x": -4.163,
+      "y": 5.026,
+      "z": 2.559,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-45",
+      "kind": "symbol",
+      "label": "getSessionCookieOptions()",
+      "dir": "api/lib",
+      "parentIdx": 59,
+      "file": "api/lib/cookies.ts",
+      "x": -1.518,
+      "y": -2.523,
+      "z": 4.382,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-46",
+      "kind": "symbol",
+      "label": "switch.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 60,
+      "file": "src/components/ui/switch.tsx",
+      "x": 2.681,
+      "y": -0.805,
+      "z": 0.782,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-47",
+      "kind": "symbol",
+      "label": "kimi/types.ts",
+      "dir": "api/kimi",
+      "parentIdx": 61,
+      "file": "api/kimi/types.ts",
+      "x": -4.062,
+      "y": 4.641,
+      "z": 0.911,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-48",
+      "kind": "symbol",
+      "label": "constants.ts",
+      "dir": "contracts",
+      "parentIdx": 62,
+      "file": "contracts/constants.ts",
+      "x": -6.87,
+      "y": 1.212,
+      "z": -0.112,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-49",
+      "kind": "symbol",
+      "label": "separator.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 63,
+      "file": "src/components/ui/separator.tsx",
+      "x": 2.83,
+      "y": 0.614,
+      "z": 0.22,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-50",
+      "kind": "symbol",
+      "label": "platform.ts",
+      "dir": "api/kimi",
+      "parentIdx": 64,
+      "file": "api/kimi/platform.ts",
+      "x": -3.179,
+      "y": 4.093,
+      "z": 2.843,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-51",
+      "kind": "symbol",
+      "label": "tooltip.tsx",
+      "dir": "src/components/ui",
+      "parentIdx": 65,
+      "file": "src/components/ui/tooltip.tsx",
+      "x": 2.38,
+      "y": -0.195,
+      "z": 0.47,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-52",
+      "kind": "symbol",
+      "label": "vite.ts",
+      "dir": "api/lib",
+      "parentIdx": 66,
+      "file": "api/lib/vite.ts",
+      "x": -0.411,
+      "y": -4.145,
+      "z": 2.343,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-53",
+      "kind": "symbol",
+      "label": "errors.ts",
+      "dir": "contracts",
+      "parentIdx": 67,
+      "file": "contracts/errors.ts",
+      "x": -8.345,
+      "y": 0.814,
+      "z": 1.109,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-54",
+      "kind": "symbol",
+      "label": "main.tsx",
+      "dir": "src",
+      "parentIdx": 68,
+      "file": "src/main.tsx",
+      "x": 4.987,
+      "y": -6.338,
+      "z": -3.44,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-55",
+      "kind": "symbol",
+      "label": "HttpClient",
+      "dir": "api/lib",
+      "parentIdx": 69,
+      "file": "api/lib/http.ts",
+      "x": -1.079,
+      "y": -6.967,
+      "z": 5.026,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-56",
+      "kind": "symbol",
+      "label": "vite.config.ts",
+      "dir": "(root)",
+      "parentIdx": 70,
+      "file": "vite.config.ts",
+      "x": 1.236,
+      "y": 6.716,
+      "z": -1.925,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-57",
+      "kind": "symbol",
+      "label": "paths",
+      "dir": "(root)",
+      "parentIdx": 71,
+      "file": "tsconfig.app.json",
+      "x": 2.217,
+      "y": 6.342,
+      "z": -3.915,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-58",
+      "kind": "symbol",
+      "label": "contracts/types.ts",
+      "dir": "contracts",
+      "parentIdx": 72,
+      "file": "contracts/types.ts",
+      "x": -6.659,
+      "y": -0.886,
+      "z": 0.303,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-59",
+      "kind": "symbol",
+      "label": "drizzle.config.ts",
+      "dir": "(root)",
+      "parentIdx": 73,
+      "file": "drizzle.config.ts",
+      "x": 1.635,
+      "y": 5.32,
+      "z": -1.865,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-60",
+      "kind": "symbol",
+      "label": "tsconfig.node.json",
+      "dir": "(root)",
+      "parentIdx": 74,
+      "file": "tsconfig.node.json",
+      "x": 1.062,
+      "y": 5.072,
+      "z": -3.219,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-61",
+      "kind": "symbol",
+      "label": "paths",
+      "dir": "(root)",
+      "parentIdx": 75,
+      "file": "tsconfig.server.json",
+      "x": 2.775,
+      "y": 4.276,
+      "z": -2.759,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-62",
+      "kind": "symbol",
+      "label": "vitest.config.ts",
+      "dir": "(root)",
+      "parentIdx": 76,
+      "file": "vitest.config.ts",
+      "x": 1.702,
+      "y": 4.302,
+      "z": -0.915,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-63",
+      "kind": "symbol",
+      "label": "components.json",
+      "dir": "(root)",
+      "parentIdx": 77,
+      "file": "components.json",
+      "x": 0.916,
+      "y": 5.708,
+      "z": -3.83,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-64",
+      "kind": "symbol",
+      "label": "@hono/node-server",
+      "dir": "@hono",
+      "parentIdx": 78,
+      "file": "@hono/node-server",
+      "x": -4.749,
+      "y": -5.225,
+      "z": -2.441,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-65",
+      "kind": "symbol",
+      "label": "eslint.config.js",
+      "dir": "(root)",
+      "parentIdx": 79,
+      "file": "eslint.config.js",
+      "x": 3.484,
+      "y": 4.184,
+      "z": -2.371,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-66",
+      "kind": "symbol",
+      "label": "paths",
+      "dir": "(root)",
+      "parentIdx": 80,
+      "file": "tsconfig.json",
+      "x": 0.368,
+      "y": 3.765,
+      "z": -1.478,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-67",
+      "kind": "symbol",
+      "label": "tailwind.config.js",
+      "dir": "(root)",
+      "parentIdx": 81,
+      "file": "tailwind.config.js",
+      "x": 1.943,
+      "y": 3.367,
+      "z": -3.882,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-68",
+      "kind": "symbol",
+      "label": "tailwindcss",
+      "dir": "(root)",
+      "parentIdx": 82,
+      "file": "tailwindcss",
+      "x": 2.784,
+      "y": 2.428,
+      "z": -1.815,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-69",
+      "kind": "symbol",
+      "label": "postcss.config.js",
+      "dir": "(root)",
+      "parentIdx": 83,
+      "file": "postcss.config.js",
+      "x": 1.893,
+      "y": 1.897,
+      "z": -2.662,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-70",
+      "kind": "symbol",
+      "label": "utils.ts",
+      "dir": "src/lib",
+      "parentIdx": 14,
+      "file": "src/lib/utils.ts",
+      "x": -0.435,
+      "y": -1.079,
+      "z": -1.421,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-71",
+      "kind": "symbol",
+      "label": "calls",
+      "dir": "db",
+      "parentIdx": 15,
+      "file": "db/schema.ts",
+      "x": 2.713,
+      "y": 0.396,
+      "z": 0.286,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-72",
+      "kind": "symbol",
+      "label": "Card",
+      "dir": "src/components/ui",
+      "parentIdx": 16,
+      "file": "src/components/ui/card.tsx",
+      "x": 2.279,
+      "y": -0.129,
+      "z": -0.688,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-73",
+      "kind": "symbol",
+      "label": "react",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "package.json",
+      "x": 1.853,
+      "y": 1.364,
+      "z": -1.777,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-74",
+      "kind": "symbol",
+      "label": "AlertDialogAction",
+      "dir": "src/components/ui",
+      "parentIdx": 18,
+      "file": "src/components/ui/alert-dialog.tsx",
+      "x": 2.204,
+      "y": 0.493,
+      "z": 0.5,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-75",
+      "kind": "symbol",
+      "label": "AnswerType",
+      "dir": "src/pages",
+      "parentIdx": 19,
+      "file": "src/pages/ScorecardDetail.tsx",
+      "x": 2.28,
+      "y": -1.566,
+      "z": -2.237,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-76",
+      "kind": "symbol",
+      "label": "Scorecards()",
+      "dir": "src/pages",
+      "parentIdx": 20,
+      "file": "src/pages/Scorecards.tsx",
+      "x": 2.019,
+      "y": -1.99,
+      "z": -1.428,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-77",
+      "kind": "symbol",
+      "label": "Calls()",
+      "dir": "src/pages",
+      "parentIdx": 21,
+      "file": "src/pages/Calls.tsx",
+      "x": 1.811,
+      "y": -0.144,
+      "z": -2.202,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-78",
+      "kind": "symbol",
+      "label": "createRouter",
+      "dir": "api",
+      "parentIdx": 22,
+      "file": "api/middleware.ts",
+      "x": -3.67,
+      "y": 3.17,
+      "z": -1.488,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-79",
+      "kind": "symbol",
+      "label": "connection.ts",
+      "dir": "api/queries",
+      "parentIdx": 23,
+      "file": "api/queries/connection.ts",
+      "x": 2.298,
+      "y": 2.666,
+      "z": 1.31,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-80",
+      "kind": "symbol",
+      "label": "DialogHeader()",
+      "dir": "src/components/ui",
+      "parentIdx": 24,
+      "file": "src/components/ui/dialog.tsx",
+      "x": 2.465,
+      "y": 0.469,
+      "z": -1.04,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-81",
+      "kind": "symbol",
+      "label": "SelectContent",
+      "dir": "src/components/ui",
+      "parentIdx": 25,
+      "file": "src/components/ui/select.tsx",
+      "x": 3.415,
+      "y": 0.124,
+      "z": -0.384,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-82",
+      "kind": "symbol",
+      "label": "CallDetail()",
+      "dir": "src/pages",
+      "parentIdx": 26,
+      "file": "src/pages/CallDetail.tsx",
+      "x": 1.896,
+      "y": -2.253,
+      "z": -1.41,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-83",
+      "kind": "symbol",
+      "label": "ReviewQueue()",
+      "dir": "src/pages",
+      "parentIdx": 27,
+      "file": "src/pages/ReviewQueue.tsx",
+      "x": 1.53,
+      "y": -2.471,
+      "z": -1.952,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-84",
+      "kind": "symbol",
+      "label": "createOAuthCallbackHandler()",
+      "dir": "api/kimi",
+      "parentIdx": 28,
+      "file": "api/kimi/auth.ts",
+      "x": -2.649,
+      "y": 4.233,
+      "z": 1.907,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-85",
+      "kind": "symbol",
+      "label": "App()",
+      "dir": "src",
+      "parentIdx": 29,
+      "file": "src/App.tsx",
+      "x": 3.377,
+      "y": -2.425,
+      "z": -2.735,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-86",
+      "kind": "symbol",
+      "label": "Button",
+      "dir": "src/components/ui",
+      "parentIdx": 30,
+      "file": "src/components/ui/button.tsx",
+      "x": 2.776,
+      "y": 0.636,
+      "z": -1.153,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-87",
+      "kind": "symbol",
+      "label": "app",
+      "dir": "api",
+      "parentIdx": 31,
+      "file": "api/boot.ts",
+      "x": -2.193,
+      "y": 0.762,
+      "z": 0.588,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-88",
+      "kind": "symbol",
+      "label": "Dashboard()",
+      "dir": "src/pages",
+      "parentIdx": 32,
+      "file": "src/pages/Dashboard.tsx",
+      "x": 1.573,
+      "y": -1.848,
+      "z": -2.933,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-89",
+      "kind": "symbol",
+      "label": "SettingItem",
+      "dir": "src/pages",
+      "parentIdx": 33,
+      "file": "src/pages/Settings.tsx",
+      "x": 2.702,
+      "y": -2.741,
+      "z": -1.328,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-90",
+      "kind": "symbol",
+      "label": "AppRouter",
+      "dir": "api",
+      "parentIdx": 34,
+      "file": "api/router.ts",
+      "x": -4.124,
+      "y": 1.135,
+      "z": -2.047,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-91",
+      "kind": "symbol",
+      "label": "trpc",
+      "dir": "src/lib",
+      "parentIdx": 35,
+      "file": "src/lib/trpc.ts",
+      "x": -1.924,
+      "y": -1.179,
+      "z": -1.52,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-92",
+      "kind": "symbol",
+      "label": "Team()",
+      "dir": "src/pages",
+      "parentIdx": 36,
+      "file": "src/pages/Team.tsx",
+      "x": 3.051,
+      "y": -1.449,
+      "z": -1.368,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-93",
+      "kind": "symbol",
+      "label": "findUserByUnionId()",
+      "dir": "api/queries",
+      "parentIdx": 37,
+      "file": "api/queries/users.ts",
+      "x": 1.958,
+      "y": 3.18,
+      "z": 1.47,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-94",
+      "kind": "symbol",
+      "label": "Badge()",
+      "dir": "src/components/ui",
+      "parentIdx": 38,
+      "file": "src/components/ui/badge.tsx",
+      "x": 4.204,
+      "y": 0.084,
+      "z": -1.21,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-95",
+      "kind": "symbol",
+      "label": "authenticateLocal()",
+      "dir": "api",
+      "parentIdx": 39,
+      "file": "api/local-auth.ts",
+      "x": -2.25,
+      "y": 1.715,
+      "z": 0.245,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-96",
+      "kind": "symbol",
+      "label": "DropdownMenuShortcut()",
+      "dir": "src/components/ui",
+      "parentIdx": 40,
+      "file": "src/components/ui/dropdown-menu.tsx",
+      "x": 2.055,
+      "y": 0.336,
+      "z": 0.931,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-97",
+      "kind": "symbol",
+      "label": "Layout()",
+      "dir": "src/components",
+      "parentIdx": 41,
+      "file": "src/components/Layout.tsx",
+      "x": 0.559,
+      "y": 2.917,
+      "z": -3.846,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-98",
+      "kind": "symbol",
+      "label": "callRouter",
+      "dir": "api",
+      "parentIdx": 42,
+      "file": "api/call-router.ts",
+      "x": -2.599,
+      "y": 2.76,
+      "z": -0.618,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-99",
+      "kind": "symbol",
+      "label": "Avatar",
+      "dir": "src/components/ui",
+      "parentIdx": 43,
+      "file": "src/components/ui/avatar.tsx",
+      "x": 2.877,
+      "y": 1.747,
+      "z": -1.33,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-100",
+      "kind": "symbol",
+      "label": "env",
+      "dir": "api/lib",
+      "parentIdx": 44,
+      "file": "api/lib/env.ts",
+      "x": -0.89,
+      "y": -1.233,
+      "z": 3.938,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-101",
+      "kind": "symbol",
+      "label": "Label",
+      "dir": "src/components/ui",
+      "parentIdx": 45,
+      "file": "src/components/ui/label.tsx",
+      "x": 3.423,
+      "y": -0.292,
+      "z": -0.342,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-102",
+      "kind": "symbol",
+      "label": "dashboardRouter",
+      "dir": "api",
+      "parentIdx": 46,
+      "file": "api/dashboard-router.ts",
+      "x": -1.721,
+      "y": 1.743,
+      "z": -1.404,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-103",
+      "kind": "symbol",
+      "label": "reviewRouter",
+      "dir": "api",
+      "parentIdx": 47,
+      "file": "api/review-router.ts",
+      "x": -3.016,
+      "y": 1.33,
+      "z": 0.273,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-104",
+      "kind": "symbol",
+      "label": "scorecardRouter",
+      "dir": "api",
+      "parentIdx": 48,
+      "file": "api/scorecard-router.ts",
+      "x": -2.673,
+      "y": 0.991,
+      "z": -1.959,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-105",
+      "kind": "symbol",
+      "label": "callsRelations",
+      "dir": "db",
+      "parentIdx": 49,
+      "file": "db/relations.ts",
+      "x": 4.772,
+      "y": 0.283,
+      "z": 1.166,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-106",
+      "kind": "symbol",
+      "label": "Input",
+      "dir": "src/components/ui",
+      "parentIdx": 50,
+      "file": "src/components/ui/input.tsx",
+      "x": 1.756,
+      "y": 0.727,
+      "z": 0.514,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-107",
+      "kind": "symbol",
+      "label": "Textarea",
+      "dir": "src/components/ui",
+      "parentIdx": 51,
+      "file": "src/components/ui/textarea.tsx",
+      "x": 3.665,
+      "y": -0.193,
+      "z": -0.678,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-108",
+      "kind": "symbol",
+      "label": "notificationRouter",
+      "dir": "api",
+      "parentIdx": 52,
+      "file": "api/notification-router.ts",
+      "x": -2.249,
+      "y": 1.429,
+      "z": 0.097,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-109",
+      "kind": "symbol",
+      "label": "settingsRouter",
+      "dir": "api",
+      "parentIdx": 53,
+      "file": "api/settings-router.ts",
+      "x": -4.13,
+      "y": 0.577,
+      "z": -0.658,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-110",
+      "kind": "symbol",
+      "label": "teamRouter",
+      "dir": "api",
+      "parentIdx": 54,
+      "file": "api/team-router.ts",
+      "x": -1.645,
+      "y": 0.505,
+      "z": -1.404,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-111",
+      "kind": "symbol",
+      "label": "authRouter",
+      "dir": "api",
+      "parentIdx": 55,
+      "file": "api/auth-router.ts",
+      "x": -4.118,
+      "y": -0.757,
+      "z": 0.044,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-112",
+      "kind": "symbol",
+      "label": "seed()",
+      "dir": "db",
+      "parentIdx": 56,
+      "file": "db/seed.ts",
+      "x": 5.392,
+      "y": -1.568,
+      "z": 0.459,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-113",
+      "kind": "symbol",
+      "label": "createContext()",
+      "dir": "api",
+      "parentIdx": 57,
+      "file": "api/context.ts",
+      "x": -2.751,
+      "y": 0.969,
+      "z": -0.43,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-114",
+      "kind": "symbol",
+      "label": "signSessionToken()",
+      "dir": "api/kimi",
+      "parentIdx": 58,
+      "file": "api/kimi/session.ts",
+      "x": -4.984,
+      "y": 4.908,
+      "z": 3.062,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-115",
+      "kind": "symbol",
+      "label": "cookies.ts",
+      "dir": "api/lib",
+      "parentIdx": 59,
+      "file": "api/lib/cookies.ts",
+      "x": -1.406,
+      "y": -2.523,
+      "z": 3.515,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-116",
+      "kind": "symbol",
+      "label": "Switch",
+      "dir": "src/components/ui",
+      "parentIdx": 60,
+      "file": "src/components/ui/switch.tsx",
+      "x": 3.202,
+      "y": -0.696,
+      "z": 1.333,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-117",
+      "kind": "symbol",
+      "label": "SessionPayload",
+      "dir": "api/kimi",
+      "parentIdx": 61,
+      "file": "api/kimi/types.ts",
+      "x": -4.937,
+      "y": 4.531,
+      "z": 0.527,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-118",
+      "kind": "symbol",
+      "label": "Session",
+      "dir": "contracts",
+      "parentIdx": 62,
+      "file": "contracts/constants.ts",
+      "x": -6.87,
+      "y": 1.2,
+      "z": -0.112,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-119",
+      "kind": "symbol",
+      "label": "Separator",
+      "dir": "src/components/ui",
+      "parentIdx": 63,
+      "file": "src/components/ui/separator.tsx",
+      "x": 2.83,
+      "y": 0.207,
+      "z": 0.22,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-120",
+      "kind": "symbol",
+      "label": "kimiRequest()",
+      "dir": "api/kimi",
+      "parentIdx": 64,
+      "file": "api/kimi/platform.ts",
+      "x": -3.613,
+      "y": 3.748,
+      "z": 2.247,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-121",
+      "kind": "symbol",
+      "label": "TooltipContent",
+      "dir": "src/components/ui",
+      "parentIdx": 65,
+      "file": "src/components/ui/tooltip.tsx",
+      "x": 3.525,
+      "y": -0.34,
+      "z": 0.83,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-122",
+      "kind": "symbol",
+      "label": "App",
+      "dir": "api/lib",
+      "parentIdx": 66,
+      "file": "api/lib/vite.ts",
+      "x": -1.888,
+      "y": -4.145,
+      "z": 2.441,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-123",
+      "kind": "symbol",
+      "label": "AppError",
+      "dir": "contracts",
+      "parentIdx": 67,
+      "file": "contracts/errors.ts",
+      "x": -7.582,
+      "y": 0.72,
+      "z": 0.651,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-124",
+      "kind": "symbol",
+      "label": "Http.request()",
+      "dir": "api/lib",
+      "parentIdx": 69,
+      "file": "api/lib/http.ts",
+      "x": -1.49,
+      "y": -6.978,
+      "z": 5.381,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-125",
+      "kind": "symbol",
+      "label": "tsconfig.app.json",
+      "dir": "(root)",
+      "parentIdx": 71,
+      "file": "tsconfig.app.json",
+      "x": 2.12,
+      "y": 5.244,
+      "z": -3.395,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-126",
+      "kind": "symbol",
+      "label": "allowImportingTsExtensions",
+      "dir": "(root)",
+      "parentIdx": 74,
+      "file": "tsconfig.node.json",
+      "x": 0.395,
+      "y": 6.385,
+      "z": -2.936,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-127",
+      "kind": "symbol",
+      "label": "tsconfig.server.json",
+      "dir": "(root)",
+      "parentIdx": 75,
+      "file": "tsconfig.server.json",
+      "x": 2.296,
+      "y": 5.63,
+      "z": -3.355,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-128",
+      "kind": "symbol",
+      "label": "templateRoot",
+      "dir": "(root)",
+      "parentIdx": 76,
+      "file": "vitest.config.ts",
+      "x": 2.3,
+      "y": 5.135,
+      "z": -1.278,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-129",
+      "kind": "symbol",
+      "label": "aliases",
+      "dir": "(root)",
+      "parentIdx": 77,
+      "file": "components.json",
+      "x": 0.759,
+      "y": 4.729,
+      "z": -3.04,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-130",
+      "kind": "symbol",
+      "label": "tsconfig.json",
+      "dir": "(root)",
+      "parentIdx": 80,
+      "file": "tsconfig.json",
+      "x": -0.152,
+      "y": 3.532,
+      "z": -2.329,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-131",
+      "kind": "symbol",
+      "label": "formatScore()",
+      "dir": "src/lib",
+      "parentIdx": 14,
+      "file": "src/lib/utils.ts",
+      "x": 0.26,
+      "y": -2.261,
+      "z": -1.296,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-132",
+      "kind": "symbol",
+      "label": "criteria",
+      "dir": "db",
+      "parentIdx": 15,
+      "file": "db/schema.ts",
+      "x": 2.184,
+      "y": -0.856,
+      "z": -0.084,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-133",
+      "kind": "symbol",
+      "label": "CardContent",
+      "dir": "src/components/ui",
+      "parentIdx": 16,
+      "file": "src/components/ui/card.tsx",
+      "x": 2.729,
+      "y": 0.458,
+      "z": -0.685,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-134",
+      "kind": "symbol",
+      "label": "lucide-react",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "package.json",
+      "x": 1.344,
+      "y": 1.813,
+      "z": -0.953,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-135",
+      "kind": "symbol",
+      "label": "AlertDialogCancel",
+      "dir": "src/components/ui",
+      "parentIdx": 18,
+      "file": "src/components/ui/alert-dialog.tsx",
+      "x": 1.723,
+      "y": 0.978,
+      "z": -0.253,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-136",
+      "kind": "symbol",
+      "label": "CriterionForm",
+      "dir": "src/pages",
+      "parentIdx": 19,
+      "file": "src/pages/ScorecardDetail.tsx",
+      "x": 3.186,
+      "y": -1.098,
+      "z": -2.076,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-137",
+      "kind": "symbol",
+      "label": "CallStatus",
+      "dir": "src/pages",
+      "parentIdx": 21,
+      "file": "src/pages/Calls.tsx",
+      "x": 1.547,
+      "y": -1.22,
+      "z": -1.839,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-138",
+      "kind": "symbol",
+      "label": "publicQuery",
+      "dir": "api",
+      "parentIdx": 22,
+      "file": "api/middleware.ts",
+      "x": -3.914,
+      "y": 2.322,
+      "z": -1.369,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-139",
+      "kind": "symbol",
+      "label": "fullSchema",
+      "dir": "api/queries",
+      "parentIdx": 23,
+      "file": "api/queries/connection.ts",
+      "x": 1.896,
+      "y": 1.413,
+      "z": 0.715,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-140",
+      "kind": "symbol",
+      "label": "DialogContent",
+      "dir": "src/components/ui",
+      "parentIdx": 24,
+      "file": "src/components/ui/dialog.tsx",
+      "x": 2.987,
+      "y": 1.089,
+      "z": -0.893,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-141",
+      "kind": "symbol",
+      "label": "SelectItem",
+      "dir": "src/components/ui",
+      "parentIdx": 25,
+      "file": "src/components/ui/select.tsx",
+      "x": 3.367,
+      "y": 1.03,
+      "z": -0.681,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-142",
+      "kind": "symbol",
+      "label": "ScoreBar()",
+      "dir": "src/pages",
+      "parentIdx": 26,
+      "file": "src/pages/CallDetail.tsx",
+      "x": 2.206,
+      "y": -1.506,
+      "z": -1.467,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-143",
+      "kind": "symbol",
+      "label": "ReviewItem",
+      "dir": "src/pages",
+      "parentIdx": 27,
+      "file": "src/pages/ReviewQueue.tsx",
+      "x": 1.028,
+      "y": -1.62,
+      "z": -2.311,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-144",
+      "kind": "symbol",
+      "label": "authenticateRequest()",
+      "dir": "api/kimi",
+      "parentIdx": 28,
+      "file": "api/kimi/auth.ts",
+      "x": -1.927,
+      "y": 3.122,
+      "z": 1.918,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-145",
+      "kind": "symbol",
+      "label": "buttonVariants",
+      "dir": "src/components/ui",
+      "parentIdx": 30,
+      "file": "src/components/ui/button.tsx",
+      "x": 1.827,
+      "y": -0.195,
+      "z": -0.328,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-146",
+      "kind": "symbol",
+      "label": "StatusBadge()",
+      "dir": "src/pages",
+      "parentIdx": 32,
+      "file": "src/pages/Dashboard.tsx",
+      "x": 2.259,
+      "y": -2.144,
+      "z": -2.491,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-147",
+      "kind": "symbol",
+      "label": "Settings()",
+      "dir": "src/pages",
+      "parentIdx": 33,
+      "file": "src/pages/Settings.tsx",
+      "x": 1.943,
+      "y": -1.379,
+      "z": -1.31,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-148",
+      "kind": "symbol",
+      "label": "TeamMember",
+      "dir": "src/pages",
+      "parentIdx": 36,
+      "file": "src/pages/Team.tsx",
+      "x": 1.788,
+      "y": -1.367,
+      "z": -1.909,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-149",
+      "kind": "symbol",
+      "label": "upsertUser()",
+      "dir": "api/queries",
+      "parentIdx": 37,
+      "file": "api/queries/users.ts",
+      "x": 3.365,
+      "y": 3.06,
+      "z": 1.342,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-150",
+      "kind": "symbol",
+      "label": "BadgeProps",
+      "dir": "src/components/ui",
+      "parentIdx": 38,
+      "file": "src/components/ui/badge.tsx",
+      "x": 3.219,
+      "y": 0.084,
+      "z": -0.099,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-151",
+      "kind": "symbol",
+      "label": "ensureLocalUser()",
+      "dir": "api",
+      "parentIdx": 39,
+      "file": "api/local-auth.ts",
+      "x": -2.34,
+      "y": 1.719,
+      "z": -0.37,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-152",
+      "kind": "symbol",
+      "label": "DropdownMenuCheckboxItem",
+      "dir": "src/components/ui",
+      "parentIdx": 40,
+      "file": "src/components/ui/dropdown-menu.tsx",
+      "x": 2.844,
+      "y": 0.376,
+      "z": 1.459,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-153",
+      "kind": "symbol",
+      "label": "navItems",
+      "dir": "src/components",
+      "parentIdx": 41,
+      "file": "src/components/Layout.tsx",
+      "x": 0.559,
+      "y": 2.504,
+      "z": -3.846,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-154",
+      "kind": "symbol",
+      "label": "AvatarFallback",
+      "dir": "src/components/ui",
+      "parentIdx": 43,
+      "file": "src/components/ui/avatar.tsx",
+      "x": 2.568,
+      "y": 1.901,
+      "z": -0.791,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-155",
+      "kind": "symbol",
+      "label": "required()",
+      "dir": "api/lib",
+      "parentIdx": 44,
+      "file": "api/lib/env.ts",
+      "x": -1.021,
+      "y": -1.108,
+      "z": 3.707,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-156",
+      "kind": "symbol",
+      "label": "labelVariants",
+      "dir": "src/components/ui",
+      "parentIdx": 45,
+      "file": "src/components/ui/label.tsx",
+      "x": 3.232,
+      "y": -0.033,
+      "z": -0.452,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-157",
+      "kind": "symbol",
+      "label": "criteriaRelations",
+      "dir": "db",
+      "parentIdx": 49,
+      "file": "db/relations.ts",
+      "x": 5.545,
+      "y": -0.71,
+      "z": 1.05,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-158",
+      "kind": "symbol",
+      "label": "InputProps",
+      "dir": "src/components/ui",
+      "parentIdx": 50,
+      "file": "src/components/ui/input.tsx",
+      "x": 2.066,
+      "y": -0.023,
+      "z": 0.803,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-159",
+      "kind": "symbol",
+      "label": "TextareaProps",
+      "dir": "src/components/ui",
+      "parentIdx": 51,
+      "file": "src/components/ui/textarea.tsx",
+      "x": 3.242,
+      "y": -0.868,
+      "z": -0.795,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-160",
+      "kind": "symbol",
+      "label": "TrpcContext",
+      "dir": "api",
+      "parentIdx": 57,
+      "file": "api/context.ts",
+      "x": -3.167,
+      "y": -0.816,
+      "z": -0.936,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-161",
+      "kind": "symbol",
+      "label": "verifySessionToken()",
+      "dir": "api/kimi",
+      "parentIdx": 58,
+      "file": "api/kimi/session.ts",
+      "x": -4.466,
+      "y": 5.437,
+      "z": 3.173,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-162",
+      "kind": "symbol",
+      "label": "isLocalhost()",
+      "dir": "api/lib",
+      "parentIdx": 59,
+      "file": "api/lib/cookies.ts",
+      "x": -1.51,
+      "y": -2.053,
+      "z": 3.424,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-163",
+      "kind": "symbol",
+      "label": "TokenResponse",
+      "dir": "api/kimi",
+      "parentIdx": 61,
+      "file": "api/kimi/types.ts",
+      "x": -4.706,
+      "y": 5.443,
+      "z": 1.561,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-164",
+      "kind": "symbol",
+      "label": "ErrorMessages",
+      "dir": "contracts",
+      "parentIdx": 62,
+      "file": "contracts/constants.ts",
+      "x": -7.266,
+      "y": 1.974,
+      "z": -0.483,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-165",
+      "kind": "symbol",
+      "label": "users",
+      "dir": "api/kimi",
+      "parentIdx": 64,
+      "file": "api/kimi/platform.ts",
+      "x": -3.231,
+      "y": 3.184,
+      "z": 2.571,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-166",
+      "kind": "symbol",
+      "label": "serveStaticFiles()",
+      "dir": "api/lib",
+      "parentIdx": 66,
+      "file": "api/lib/vite.ts",
+      "x": -1.715,
+      "y": -4.867,
+      "z": 3.236,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-167",
+      "kind": "symbol",
+      "label": "Errors",
+      "dir": "contracts",
+      "parentIdx": 67,
+      "file": "contracts/errors.ts",
+      "x": -8.364,
+      "y": 0.519,
+      "z": 0.718,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-168",
+      "kind": "symbol",
+      "label": "Http.get()",
+      "dir": "api/lib",
+      "parentIdx": 69,
+      "file": "api/lib/http.ts",
+      "x": -1.079,
+      "y": -5.91,
+      "z": 5.026,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-169",
+      "kind": "symbol",
+      "label": "@contracts/*",
+      "dir": "(root)",
+      "parentIdx": 71,
+      "file": "tsconfig.app.json",
+      "x": 1.412,
+      "y": 6.385,
+      "z": -3.576,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-170",
+      "kind": "symbol",
+      "label": "erasableSyntaxOnly",
+      "dir": "(root)",
+      "parentIdx": 74,
+      "file": "tsconfig.node.json",
+      "x": 0.848,
+      "y": 5.518,
+      "z": -3.085,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-171",
+      "kind": "symbol",
+      "label": "@contracts/*",
+      "dir": "(root)",
+      "parentIdx": 75,
+      "file": "tsconfig.server.json",
+      "x": 2.615,
+      "y": 4.982,
+      "z": -2.637,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-172",
+      "kind": "symbol",
+      "label": "tailwind",
+      "dir": "(root)",
+      "parentIdx": 77,
+      "file": "components.json",
+      "x": 0.703,
+      "y": 4.493,
+      "z": -4.304,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-173",
+      "kind": "symbol",
+      "label": "@contracts/*",
+      "dir": "(root)",
+      "parentIdx": 80,
+      "file": "tsconfig.json",
+      "x": 0.861,
+      "y": 3.106,
+      "z": -1.653,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-174",
+      "kind": "symbol",
+      "label": "formatDuration()",
+      "dir": "src/lib",
+      "parentIdx": 14,
+      "file": "src/lib/utils.ts",
+      "x": -0.435,
+      "y": -2.337,
+      "z": -1.421,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-175",
+      "kind": "symbol",
+      "label": "reviews",
+      "dir": "db",
+      "parentIdx": 15,
+      "file": "db/schema.ts",
+      "x": 2.184,
+      "y": 0.824,
+      "z": -0.084,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-176",
+      "kind": "symbol",
+      "label": "CardHeader",
+      "dir": "src/components/ui",
+      "parentIdx": 16,
+      "file": "src/components/ui/card.tsx",
+      "x": 2.799,
+      "y": 0.126,
+      "z": -0.342,
+      "weight": 0.157,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-177",
+      "kind": "symbol",
+      "label": "sonner",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "package.json",
+      "x": 0.455,
+      "y": 1.675,
+      "z": -1.711,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-178",
+      "kind": "symbol",
+      "label": "AlertDialogFooter()",
+      "dir": "src/components/ui",
+      "parentIdx": 18,
+      "file": "src/components/ui/alert-dialog.tsx",
+      "x": 2.773,
+      "y": 0.764,
+      "z": -0.095,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-179",
+      "kind": "symbol",
+      "label": "ScorecardDetail()",
+      "dir": "src/pages",
+      "parentIdx": 19,
+      "file": "src/pages/ScorecardDetail.tsx",
+      "x": 1.931,
+      "y": -1.436,
+      "z": -1.406,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-180",
+      "kind": "symbol",
+      "label": "StatusBadge()",
+      "dir": "src/pages",
+      "parentIdx": 21,
+      "file": "src/pages/Calls.tsx",
+      "x": 1.821,
+      "y": -1.406,
+      "z": -2.522,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-181",
+      "kind": "symbol",
+      "label": "authedQuery",
+      "dir": "api",
+      "parentIdx": 22,
+      "file": "api/middleware.ts",
+      "x": -3.82,
+      "y": 2.216,
+      "z": -1.085,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-182",
+      "kind": "symbol",
+      "label": "DialogTitle",
+      "dir": "src/components/ui",
+      "parentIdx": 24,
+      "file": "src/components/ui/dialog.tsx",
+      "x": 2.987,
+      "y": 1.497,
+      "z": -0.893,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-183",
+      "kind": "symbol",
+      "label": "SelectTrigger",
+      "dir": "src/components/ui",
+      "parentIdx": 25,
+      "file": "src/components/ui/select.tsx",
+      "x": 3.502,
+      "y": 1.02,
+      "z": -0.563,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-184",
+      "kind": "symbol",
+      "label": "ScoreCircle()",
+      "dir": "src/pages",
+      "parentIdx": 26,
+      "file": "src/pages/CallDetail.tsx",
+      "x": 2.071,
+      "y": -1.503,
+      "z": -1.466,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-185",
+      "kind": "symbol",
+      "label": "StatusBadge()",
+      "dir": "src/pages",
+      "parentIdx": 27,
+      "file": "src/pages/ReviewQueue.tsx",
+      "x": 1.106,
+      "y": -1.62,
+      "z": -2.479,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-186",
+      "kind": "symbol",
+      "label": "exchangeAuthCode()",
+      "dir": "api/kimi",
+      "parentIdx": 28,
+      "file": "api/kimi/auth.ts",
+      "x": -2.13,
+      "y": 3.186,
+      "z": 2.022,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-187",
+      "kind": "symbol",
+      "label": "ButtonProps",
+      "dir": "src/components/ui",
+      "parentIdx": 30,
+      "file": "src/components/ui/button.tsx",
+      "x": 1.567,
+      "y": -0.368,
+      "z": -0.361,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-188",
+      "kind": "symbol",
+      "label": "badgeVariants",
+      "dir": "src/components/ui",
+      "parentIdx": 38,
+      "file": "src/components/ui/badge.tsx",
+      "x": 3.511,
+      "y": -0.816,
+      "z": -0.856,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-189",
+      "kind": "symbol",
+      "label": "verifyLocalToken()",
+      "dir": "api",
+      "parentIdx": 39,
+      "file": "api/local-auth.ts",
+      "x": -2.148,
+      "y": 2.486,
+      "z": -0.079,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-190",
+      "kind": "symbol",
+      "label": "DropdownMenuContent",
+      "dir": "src/components/ui",
+      "parentIdx": 40,
+      "file": "src/components/ui/dropdown-menu.tsx",
+      "x": 1.801,
+      "y": 1.398,
+      "z": 1.111,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-191",
+      "kind": "symbol",
+      "label": "AvatarImage",
+      "dir": "src/components/ui",
+      "parentIdx": 43,
+      "file": "src/components/ui/avatar.tsx",
+      "x": 3.254,
+      "y": 1.299,
+      "z": -0.939,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-192",
+      "kind": "symbol",
+      "label": "notificationsRelations",
+      "dir": "db",
+      "parentIdx": 49,
+      "file": "db/relations.ts",
+      "x": 4.492,
+      "y": -0.71,
+      "z": 1.509,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-193",
+      "kind": "symbol",
+      "label": "UserProfile",
+      "dir": "api/kimi",
+      "parentIdx": 61,
+      "file": "api/kimi/types.ts",
+      "x": -4.766,
+      "y": 5.006,
+      "z": 0.642,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-194",
+      "kind": "symbol",
+      "label": "Paths",
+      "dir": "contracts",
+      "parentIdx": 62,
+      "file": "contracts/constants.ts",
+      "x": -6.297,
+      "y": 1.336,
+      "z": 0.206,
+      "weight": 0.142,
+      "nodeCount": 1
+    },
+    {
+      "id": "auto-qa-sym-195",
+      "kind": "symbol",
+      "label": "Http.post()",
+      "dir": "api/lib",
+      "parentIdx": 69,
+      "file": "api/lib/http.ts",
+      "x": -1.079,
+      "y": -7.141,
+      "z": 5.026,
+      "weight": 0.145,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.9,
+      0
+    ],
+    [
+      0,
+      2,
+      0.87,
+      0
+    ],
+    [
+      0,
+      3,
+      0.72,
+      0
+    ],
+    [
+      0,
+      4,
+      0.87,
+      0
+    ],
+    [
+      0,
+      5,
+      0.54,
+      0
+    ],
+    [
+      0,
+      6,
+      0.57,
+      0
+    ],
+    [
+      0,
+      7,
+      0.6,
+      0
+    ],
+    [
+      0,
+      8,
+      0.6,
+      0
+    ],
+    [
+      0,
+      9,
+      0.54,
+      0
+    ],
+    [
+      0,
+      10,
+      0.57,
+      0
+    ],
+    [
+      0,
+      11,
+      0.54,
+      0
+    ],
+    [
+      0,
+      12,
+      0.51,
+      0
+    ],
+    [
+      0,
+      13,
+      0.51,
+      0
+    ],
+    [
+      5,
+      14,
+      0.44,
+      0
+    ],
+    [
+      6,
+      15,
+      0.56,
+      0
+    ],
+    [
+      1,
+      16,
+      0.48,
+      0
+    ],
+    [
+      4,
+      17,
+      0.78,
+      0
+    ],
+    [
+      1,
+      18,
+      0.52,
+      0
+    ],
+    [
+      3,
+      19,
+      0.46,
+      0
+    ],
+    [
+      3,
+      20,
+      0.38,
+      0
+    ],
+    [
+      3,
+      21,
+      0.42,
+      0
+    ],
+    [
+      2,
+      22,
+      0.5,
+      0
+    ],
+    [
+      9,
+      23,
+      0.4,
+      0
+    ],
+    [
+      1,
+      24,
+      0.48,
+      0
+    ],
+    [
+      1,
+      25,
+      0.5,
+      0
+    ],
+    [
+      3,
+      26,
+      0.44,
+      0
+    ],
+    [
+      3,
+      27,
+      0.42,
+      0
+    ],
+    [
+      7,
+      28,
+      0.46,
+      0
+    ],
+    [
+      11,
+      29,
+      0.38,
+      0
+    ],
+    [
+      1,
+      30,
+      0.42,
+      0
+    ],
+    [
+      2,
+      31,
+      0.38,
+      0
+    ],
+    [
+      3,
+      32,
+      0.4,
+      0
+    ],
+    [
+      3,
+      33,
+      0.4,
+      0
+    ],
+    [
+      2,
+      34,
+      0.38,
+      0
+    ],
+    [
+      5,
+      35,
+      0.38,
+      0
+    ],
+    [
+      3,
+      36,
+      0.4,
+      0
+    ],
+    [
+      9,
+      37,
+      0.4,
+      0
+    ],
+    [
+      1,
+      38,
+      0.42,
+      0
+    ],
+    [
+      2,
+      39,
+      0.44,
+      0
+    ],
+    [
+      1,
+      40,
+      0.54,
+      0
+    ],
+    [
+      12,
+      41,
+      0.4,
+      0
+    ],
+    [
+      2,
+      42,
+      0.38,
+      0
+    ],
+    [
+      1,
+      43,
+      0.42,
+      0
+    ],
+    [
+      8,
+      44,
+      0.4,
+      0
+    ],
+    [
+      1,
+      45,
+      0.4,
+      0
+    ],
+    [
+      2,
+      46,
+      0.38,
+      0
+    ],
+    [
+      2,
+      47,
+      0.38,
+      0
+    ],
+    [
+      2,
+      48,
+      0.38,
+      0
+    ],
+    [
+      6,
+      49,
+      0.5,
+      0
+    ],
+    [
+      1,
+      50,
+      0.4,
+      0
+    ],
+    [
+      1,
+      51,
+      0.4,
+      0
+    ],
+    [
+      2,
+      52,
+      0.38,
+      0
+    ],
+    [
+      2,
+      53,
+      0.38,
+      0
+    ],
+    [
+      2,
+      54,
+      0.38,
+      0
+    ],
+    [
+      2,
+      55,
+      0.38,
+      0
+    ],
+    [
+      6,
+      56,
+      0.38,
+      0
+    ],
+    [
+      2,
+      57,
+      0.4,
+      0
+    ],
+    [
+      7,
+      58,
+      0.4,
+      0
+    ],
+    [
+      8,
+      59,
+      0.4,
+      0
+    ],
+    [
+      1,
+      60,
+      0.38,
+      0
+    ],
+    [
+      7,
+      61,
+      0.42,
+      0
+    ],
+    [
+      10,
+      62,
+      0.42,
+      0
+    ],
+    [
+      1,
+      63,
+      0.38,
+      0
+    ],
+    [
+      7,
+      64,
+      0.4,
+      0
+    ],
+    [
+      1,
+      65,
+      0.38,
+      0
+    ],
+    [
+      8,
+      66,
+      0.4,
+      0
+    ],
+    [
+      10,
+      67,
+      0.4,
+      0
+    ],
+    [
+      11,
+      68,
+      0.36,
+      0
+    ],
+    [
+      8,
+      69,
+      0.48,
+      0
+    ],
+    [
+      4,
+      70,
+      0.36,
+      0
+    ],
+    [
+      4,
+      71,
+      0.78,
+      0
+    ],
+    [
+      10,
+      72,
+      0.36,
+      0
+    ],
+    [
+      4,
+      73,
+      0.36,
+      0
+    ],
+    [
+      4,
+      74,
+      0.74,
+      0
+    ],
+    [
+      4,
+      75,
+      0.74,
+      0
+    ],
+    [
+      4,
+      76,
+      0.38,
+      0
+    ],
+    [
+      4,
+      77,
+      0.72,
+      0
+    ],
+    [
+      13,
+      78,
+      0.36,
+      0
+    ],
+    [
+      4,
+      79,
+      0.36,
+      0
+    ],
+    [
+      4,
+      80,
+      0.5,
+      0
+    ],
+    [
+      4,
+      81,
+      0.36,
+      0
+    ],
+    [
+      4,
+      82,
+      0.36,
+      0
+    ],
+    [
+      4,
+      83,
+      0.36,
+      0
+    ],
+    [
+      14,
+      84,
+      0.28,
+      0
+    ],
+    [
+      15,
+      85,
+      0.28,
+      0
+    ],
+    [
+      16,
+      86,
+      0.28,
+      0
+    ],
+    [
+      17,
+      87,
+      0.28,
+      0
+    ],
+    [
+      18,
+      88,
+      0.28,
+      0
+    ],
+    [
+      19,
+      89,
+      0.28,
+      0
+    ],
+    [
+      20,
+      90,
+      0.28,
+      0
+    ],
+    [
+      21,
+      91,
+      0.28,
+      0
+    ],
+    [
+      22,
+      92,
+      0.28,
+      0
+    ],
+    [
+      23,
+      93,
+      0.28,
+      0
+    ],
+    [
+      24,
+      94,
+      0.28,
+      0
+    ],
+    [
+      25,
+      95,
+      0.28,
+      0
+    ],
+    [
+      26,
+      96,
+      0.28,
+      0
+    ],
+    [
+      27,
+      97,
+      0.28,
+      0
+    ],
+    [
+      28,
+      98,
+      0.28,
+      0
+    ],
+    [
+      29,
+      99,
+      0.28,
+      0
+    ],
+    [
+      30,
+      100,
+      0.28,
+      0
+    ],
+    [
+      31,
+      101,
+      0.28,
+      0
+    ],
+    [
+      32,
+      102,
+      0.28,
+      0
+    ],
+    [
+      33,
+      103,
+      0.28,
+      0
+    ],
+    [
+      34,
+      104,
+      0.28,
+      0
+    ],
+    [
+      35,
+      105,
+      0.28,
+      0
+    ],
+    [
+      36,
+      106,
+      0.28,
+      0
+    ],
+    [
+      37,
+      107,
+      0.28,
+      0
+    ],
+    [
+      38,
+      108,
+      0.28,
+      0
+    ],
+    [
+      39,
+      109,
+      0.28,
+      0
+    ],
+    [
+      40,
+      110,
+      0.28,
+      0
+    ],
+    [
+      41,
+      111,
+      0.28,
+      0
+    ],
+    [
+      42,
+      112,
+      0.28,
+      0
+    ],
+    [
+      43,
+      113,
+      0.28,
+      0
+    ],
+    [
+      44,
+      114,
+      0.28,
+      0
+    ],
+    [
+      45,
+      115,
+      0.28,
+      0
+    ],
+    [
+      46,
+      116,
+      0.28,
+      0
+    ],
+    [
+      47,
+      117,
+      0.28,
+      0
+    ],
+    [
+      48,
+      118,
+      0.28,
+      0
+    ],
+    [
+      49,
+      119,
+      0.28,
+      0
+    ],
+    [
+      50,
+      120,
+      0.28,
+      0
+    ],
+    [
+      51,
+      121,
+      0.28,
+      0
+    ],
+    [
+      52,
+      122,
+      0.28,
+      0
+    ],
+    [
+      53,
+      123,
+      0.28,
+      0
+    ],
+    [
+      54,
+      124,
+      0.28,
+      0
+    ],
+    [
+      55,
+      125,
+      0.28,
+      0
+    ],
+    [
+      56,
+      126,
+      0.28,
+      0
+    ],
+    [
+      57,
+      127,
+      0.28,
+      0
+    ],
+    [
+      58,
+      128,
+      0.28,
+      0
+    ],
+    [
+      59,
+      129,
+      0.28,
+      0
+    ],
+    [
+      60,
+      130,
+      0.28,
+      0
+    ],
+    [
+      61,
+      131,
+      0.28,
+      0
+    ],
+    [
+      62,
+      132,
+      0.28,
+      0
+    ],
+    [
+      63,
+      133,
+      0.28,
+      0
+    ],
+    [
+      64,
+      134,
+      0.28,
+      0
+    ],
+    [
+      65,
+      135,
+      0.28,
+      0
+    ],
+    [
+      66,
+      136,
+      0.28,
+      0
+    ],
+    [
+      67,
+      137,
+      0.28,
+      0
+    ],
+    [
+      68,
+      138,
+      0.28,
+      0
+    ],
+    [
+      69,
+      139,
+      0.28,
+      0
+    ],
+    [
+      70,
+      140,
+      0.28,
+      0
+    ],
+    [
+      71,
+      141,
+      0.28,
+      0
+    ],
+    [
+      72,
+      142,
+      0.28,
+      0
+    ],
+    [
+      73,
+      143,
+      0.28,
+      0
+    ],
+    [
+      74,
+      144,
+      0.28,
+      0
+    ],
+    [
+      75,
+      145,
+      0.28,
+      0
+    ],
+    [
+      76,
+      146,
+      0.28,
+      0
+    ],
+    [
+      77,
+      147,
+      0.28,
+      0
+    ],
+    [
+      78,
+      148,
+      0.28,
+      0
+    ],
+    [
+      79,
+      149,
+      0.28,
+      0
+    ],
+    [
+      80,
+      150,
+      0.28,
+      0
+    ],
+    [
+      81,
+      151,
+      0.28,
+      0
+    ],
+    [
+      82,
+      152,
+      0.28,
+      0
+    ],
+    [
+      83,
+      153,
+      0.28,
+      0
+    ],
+    [
+      14,
+      154,
+      0.28,
+      0
+    ],
+    [
+      15,
+      155,
+      0.28,
+      0
+    ],
+    [
+      16,
+      156,
+      0.28,
+      0
+    ],
+    [
+      17,
+      157,
+      0.28,
+      0
+    ],
+    [
+      18,
+      158,
+      0.28,
+      0
+    ],
+    [
+      19,
+      159,
+      0.28,
+      0
+    ],
+    [
+      20,
+      160,
+      0.28,
+      0
+    ],
+    [
+      21,
+      161,
+      0.28,
+      0
+    ],
+    [
+      22,
+      162,
+      0.28,
+      0
+    ],
+    [
+      23,
+      163,
+      0.28,
+      0
+    ],
+    [
+      24,
+      164,
+      0.28,
+      0
+    ],
+    [
+      25,
+      165,
+      0.28,
+      0
+    ],
+    [
+      26,
+      166,
+      0.28,
+      0
+    ],
+    [
+      27,
+      167,
+      0.28,
+      0
+    ],
+    [
+      28,
+      168,
+      0.28,
+      0
+    ],
+    [
+      29,
+      169,
+      0.28,
+      0
+    ],
+    [
+      30,
+      170,
+      0.28,
+      0
+    ],
+    [
+      31,
+      171,
+      0.28,
+      0
+    ],
+    [
+      32,
+      172,
+      0.28,
+      0
+    ],
+    [
+      33,
+      173,
+      0.28,
+      0
+    ],
+    [
+      34,
+      174,
+      0.28,
+      0
+    ],
+    [
+      35,
+      175,
+      0.28,
+      0
+    ],
+    [
+      36,
+      176,
+      0.28,
+      0
+    ],
+    [
+      37,
+      177,
+      0.28,
+      0
+    ],
+    [
+      38,
+      178,
+      0.28,
+      0
+    ],
+    [
+      39,
+      179,
+      0.28,
+      0
+    ],
+    [
+      40,
+      180,
+      0.28,
+      0
+    ],
+    [
+      41,
+      181,
+      0.28,
+      0
+    ],
+    [
+      42,
+      182,
+      0.28,
+      0
+    ],
+    [
+      43,
+      183,
+      0.28,
+      0
+    ],
+    [
+      44,
+      184,
+      0.28,
+      0
+    ],
+    [
+      45,
+      185,
+      0.28,
+      0
+    ],
+    [
+      46,
+      186,
+      0.28,
+      0
+    ],
+    [
+      47,
+      187,
+      0.28,
+      0
+    ],
+    [
+      48,
+      188,
+      0.28,
+      0
+    ],
+    [
+      49,
+      189,
+      0.28,
+      0
+    ],
+    [
+      50,
+      190,
+      0.28,
+      0
+    ],
+    [
+      51,
+      191,
+      0.28,
+      0
+    ],
+    [
+      52,
+      192,
+      0.28,
+      0
+    ],
+    [
+      53,
+      193,
+      0.28,
+      0
+    ],
+    [
+      54,
+      194,
+      0.28,
+      0
+    ],
+    [
+      55,
+      195,
+      0.28,
+      0
+    ],
+    [
+      56,
+      196,
+      0.28,
+      0
+    ],
+    [
+      57,
+      197,
+      0.28,
+      0
+    ],
+    [
+      58,
+      198,
+      0.28,
+      0
+    ],
+    [
+      59,
+      199,
+      0.28,
+      0
+    ],
+    [
+      60,
+      200,
+      0.28,
+      0
+    ],
+    [
+      61,
+      201,
+      0.28,
+      0
+    ],
+    [
+      62,
+      202,
+      0.28,
+      0
+    ],
+    [
+      63,
+      203,
+      0.28,
+      0
+    ],
+    [
+      64,
+      204,
+      0.28,
+      0
+    ],
+    [
+      65,
+      205,
+      0.28,
+      0
+    ],
+    [
+      66,
+      206,
+      0.28,
+      0
+    ],
+    [
+      67,
+      207,
+      0.28,
+      0
+    ],
+    [
+      69,
+      208,
+      0.28,
+      0
+    ],
+    [
+      71,
+      209,
+      0.28,
+      0
+    ],
+    [
+      74,
+      210,
+      0.28,
+      0
+    ],
+    [
+      75,
+      211,
+      0.28,
+      0
+    ],
+    [
+      76,
+      212,
+      0.28,
+      0
+    ],
+    [
+      77,
+      213,
+      0.28,
+      0
+    ],
+    [
+      80,
+      214,
+      0.28,
+      0
+    ],
+    [
+      14,
+      215,
+      0.28,
+      0
+    ],
+    [
+      15,
+      216,
+      0.28,
+      0
+    ],
+    [
+      16,
+      217,
+      0.28,
+      0
+    ],
+    [
+      17,
+      218,
+      0.28,
+      0
+    ],
+    [
+      18,
+      219,
+      0.28,
+      0
+    ],
+    [
+      19,
+      220,
+      0.28,
+      0
+    ],
+    [
+      21,
+      221,
+      0.28,
+      0
+    ],
+    [
+      22,
+      222,
+      0.28,
+      0
+    ],
+    [
+      23,
+      223,
+      0.28,
+      0
+    ],
+    [
+      24,
+      224,
+      0.28,
+      0
+    ],
+    [
+      25,
+      225,
+      0.28,
+      0
+    ],
+    [
+      26,
+      226,
+      0.28,
+      0
+    ],
+    [
+      27,
+      227,
+      0.28,
+      0
+    ],
+    [
+      28,
+      228,
+      0.28,
+      0
+    ],
+    [
+      30,
+      229,
+      0.28,
+      0
+    ],
+    [
+      32,
+      230,
+      0.28,
+      0
+    ],
+    [
+      33,
+      231,
+      0.28,
+      0
+    ],
+    [
+      36,
+      232,
+      0.28,
+      0
+    ],
+    [
+      37,
+      233,
+      0.28,
+      0
+    ],
+    [
+      38,
+      234,
+      0.28,
+      0
+    ],
+    [
+      39,
+      235,
+      0.28,
+      0
+    ],
+    [
+      40,
+      236,
+      0.28,
+      0
+    ],
+    [
+      41,
+      237,
+      0.28,
+      0
+    ],
+    [
+      43,
+      238,
+      0.28,
+      0
+    ],
+    [
+      44,
+      239,
+      0.28,
+      0
+    ],
+    [
+      45,
+      240,
+      0.28,
+      0
+    ],
+    [
+      49,
+      241,
+      0.28,
+      0
+    ],
+    [
+      50,
+      242,
+      0.28,
+      0
+    ],
+    [
+      51,
+      243,
+      0.28,
+      0
+    ],
+    [
+      57,
+      244,
+      0.28,
+      0
+    ],
+    [
+      58,
+      245,
+      0.28,
+      0
+    ],
+    [
+      59,
+      246,
+      0.28,
+      0
+    ],
+    [
+      61,
+      247,
+      0.28,
+      0
+    ],
+    [
+      62,
+      248,
+      0.28,
+      0
+    ],
+    [
+      64,
+      249,
+      0.28,
+      0
+    ],
+    [
+      66,
+      250,
+      0.28,
+      0
+    ],
+    [
+      67,
+      251,
+      0.28,
+      0
+    ],
+    [
+      69,
+      252,
+      0.28,
+      0
+    ],
+    [
+      71,
+      253,
+      0.28,
+      0
+    ],
+    [
+      74,
+      254,
+      0.28,
+      0
+    ],
+    [
+      75,
+      255,
+      0.28,
+      0
+    ],
+    [
+      77,
+      256,
+      0.28,
+      0
+    ],
+    [
+      80,
+      257,
+      0.28,
+      0
+    ],
+    [
+      14,
+      258,
+      0.28,
+      0
+    ],
+    [
+      15,
+      259,
+      0.28,
+      0
+    ],
+    [
+      16,
+      260,
+      0.28,
+      0
+    ],
+    [
+      17,
+      261,
+      0.28,
+      0
+    ],
+    [
+      18,
+      262,
+      0.28,
+      0
+    ],
+    [
+      19,
+      263,
+      0.28,
+      0
+    ],
+    [
+      21,
+      264,
+      0.28,
+      0
+    ],
+    [
+      22,
+      265,
+      0.28,
+      0
+    ],
+    [
+      24,
+      266,
+      0.28,
+      0
+    ],
+    [
+      25,
+      267,
+      0.28,
+      0
+    ],
+    [
+      26,
+      268,
+      0.28,
+      0
+    ],
+    [
+      27,
+      269,
+      0.28,
+      0
+    ],
+    [
+      28,
+      270,
+      0.28,
+      0
+    ],
+    [
+      30,
+      271,
+      0.28,
+      0
+    ],
+    [
+      38,
+      272,
+      0.28,
+      0
+    ],
+    [
+      39,
+      273,
+      0.28,
+      0
+    ],
+    [
+      40,
+      274,
+      0.28,
+      0
+    ],
+    [
+      43,
+      275,
+      0.28,
+      0
+    ],
+    [
+      49,
+      276,
+      0.28,
+      0
+    ],
+    [
+      61,
+      277,
+      0.28,
+      0
+    ],
+    [
+      62,
+      278,
+      0.28,
+      0
+    ],
+    [
+      69,
+      279,
+      0.28,
+      0
+    ],
+    [
+      1,
+      3,
+      1,
+      1
+    ],
+    [
+      1,
+      5,
+      0.89,
+      1
+    ],
+    [
+      4,
+      3,
+      0.781,
+      1
+    ],
+    [
+      5,
+      3,
+      0.769,
+      1
+    ],
+    [
+      4,
+      1,
+      0.759,
+      1
+    ],
+    [
+      2,
+      9,
+      0.755,
+      1
+    ],
+    [
+      2,
+      6,
+      0.755,
+      1
+    ],
+    [
+      4,
+      2,
+      0.728,
+      1
+    ],
+    [
+      11,
+      3,
+      0.672,
+      1
+    ],
+    [
+      2,
+      8,
+      0.609,
+      1
+    ],
+    [
+      7,
+      8,
+      0.595,
+      1
+    ],
+    [
+      4,
+      11,
+      0.58,
+      1
+    ],
+    [
+      9,
+      6,
+      0.562,
+      1
+    ],
+    [
+      12,
+      1,
+      0.543,
+      1
+    ],
+    [
+      7,
+      9,
+      0.521,
+      1
+    ],
+    [
+      12,
+      5,
+      0.521,
+      1
+    ],
+    [
+      2,
+      10,
+      0.494,
+      1
+    ],
+    [
+      7,
+      10,
+      0.494,
+      1
+    ],
+    [
+      8,
+      9,
+      0.494,
+      1
+    ],
+    [
+      4,
+      7,
+      0.494,
+      1
+    ],
+    [
+      4,
+      8,
+      0.494,
+      1
+    ],
+    [
+      4,
+      12,
+      0.494,
+      1
+    ],
+    [
+      4,
+      5,
+      0.462,
+      1
+    ],
+    [
+      11,
+      5,
+      0.42,
+      1
+    ],
+    [
+      11,
+      12,
+      0.42,
+      1
+    ],
+    [
+      2,
+      5,
+      0.42,
+      1
+    ],
+    [
+      4,
+      9,
+      0.42,
+      1
+    ],
+    [
+      4,
+      6,
+      0.42,
+      1
+    ],
+    [
+      10,
+      6,
+      0.361,
+      1
+    ],
+    [
+      13,
+      2,
+      0.361,
+      1
+    ],
+    [
+      40,
+      14,
+      0.601,
+      1
+    ],
+    [
+      18,
+      14,
+      0.588,
+      1
+    ],
+    [
+      25,
+      14,
+      0.573,
+      1
+    ],
+    [
+      16,
+      14,
+      0.557,
+      1
+    ],
+    [
+      24,
+      14,
+      0.557,
+      1
+    ],
+    [
+      49,
+      15,
+      0.557,
+      1
+    ],
+    [
+      15,
+      56,
+      0.557,
+      1
+    ],
+    [
+      18,
+      21,
+      0.557,
+      1
+    ],
+    [
+      18,
+      19,
+      0.557,
+      1
+    ],
+    [
+      18,
+      20,
+      0.557,
+      1
+    ],
+    [
+      39,
+      37,
+      0.518,
+      1
+    ],
+    [
+      31,
+      15,
+      0.518,
+      1
+    ],
+    [
+      42,
+      15,
+      0.518,
+      1
+    ],
+    [
+      16,
+      33,
+      0.518,
+      1
+    ],
+    [
+      79,
+      17,
+      0.518,
+      1
+    ],
+    [
+      17,
+      29,
+      0.518,
+      1
+    ],
+    [
+      28,
+      58,
+      0.495,
+      1
+    ],
+    [
+      43,
+      14,
+      0.495,
+      1
+    ],
+    [
+      14,
+      26,
+      0.495,
+      1
+    ],
+    [
+      16,
+      32,
+      0.495,
+      1
+    ],
+    [
+      16,
+      27,
+      0.495,
+      1
+    ],
+    [
+      16,
+      36,
+      0.495,
+      1
+    ],
+    [
+      23,
+      37,
+      0.467,
+      1
+    ],
+    [
+      18,
+      30,
+      0.467,
+      1
+    ],
+    [
+      41,
+      43,
+      0.467,
+      1
+    ],
+    [
+      55,
+      59,
+      0.433,
+      1
+    ],
+    [
+      57,
+      39,
+      0.433,
+      1
+    ],
+    [
+      46,
+      23,
+      0.433,
+      1
+    ],
+    [
+      52,
+      23,
+      0.433,
+      1
+    ],
+    [
+      23,
+      47,
+      0.433,
+      1
+    ],
+    [
+      23,
+      48,
+      0.433,
+      1
+    ],
+    [
+      23,
+      53,
+      0.433,
+      1
+    ],
+    [
+      23,
+      54,
+      0.433,
+      1
+    ],
+    [
+      38,
+      14,
+      0.433,
+      1
+    ],
+    [
+      50,
+      14,
+      0.433,
+      1
+    ],
+    [
+      45,
+      14,
+      0.433,
+      1
+    ],
+    [
+      63,
+      14,
+      0.433,
+      1
+    ],
+    [
+      60,
+      14,
+      0.433,
+      1
+    ],
+    [
+      51,
+      14,
+      0.433,
+      1
+    ],
+    [
+      65,
+      14,
+      0.433,
+      1
+    ],
+    [
+      55,
+      22,
+      0.433,
+      1
+    ],
+    [
+      22,
+      34,
+      0.433,
+      1
+    ],
+    [
+      17,
+      70,
+      0.433,
+      1
+    ],
+    [
+      55,
+      62,
+      0.388,
+      1
+    ],
+    [
+      31,
+      44,
+      0.388,
+      1
+    ],
+    [
+      28,
+      64,
+      0.388,
+      1
+    ],
+    [
+      28,
+      61,
+      0.388,
+      1
+    ],
+    [
+      28,
+      67,
+      0.388,
+      1
+    ],
+    [
+      29,
+      35,
+      0.388,
+      1
+    ],
+    [
+      29,
+      68,
+      0.388,
+      1
+    ],
+    [
+      66,
+      17,
+      0.388,
+      1
+    ],
+    [
+      73,
+      17,
+      0.388,
+      1
+    ],
+    [
+      72,
+      15,
+      0.326,
+      1
+    ],
+    [
+      17,
+      76,
+      0.326,
+      1
+    ],
+    [
+      78,
+      31,
+      0.326,
+      1
+    ],
+    [
+      81,
+      82,
+      0.326,
+      1
+    ],
+    [
+      28,
+      37,
+      0.495,
+      1
+    ],
+    [
+      14,
+      21,
+      0.495,
+      1
+    ],
+    [
+      16,
+      26,
+      0.495,
+      1
+    ],
+    [
+      16,
+      21,
+      0.495,
+      1
+    ],
+    [
+      24,
+      19,
+      0.495,
+      1
+    ],
+    [
+      16,
+      19,
+      0.495,
+      1
+    ],
+    [
+      24,
+      20,
+      0.495,
+      1
+    ],
+    [
+      16,
+      20,
+      0.495,
+      1
+    ],
+    [
+      17,
+      26,
+      0.495,
+      1
+    ],
+    [
+      17,
+      21,
+      0.495,
+      1
+    ],
+    [
+      17,
+      32,
+      0.495,
+      1
+    ],
+    [
+      17,
+      27,
+      0.495,
+      1
+    ],
+    [
+      17,
+      20,
+      0.495,
+      1
+    ],
+    [
+      31,
+      39,
+      0.467,
+      1
+    ],
+    [
+      25,
+      26,
+      0.467,
+      1
+    ],
+    [
+      25,
+      21,
+      0.467,
+      1
+    ],
+    [
+      24,
+      32,
+      0.467,
+      1
+    ],
+    [
+      24,
+      27,
+      0.467,
+      1
+    ],
+    [
+      25,
+      19,
+      0.467,
+      1
+    ],
+    [
+      25,
+      36,
+      0.467,
+      1
+    ],
+    [
+      43,
+      36,
+      0.467,
+      1
+    ],
+    [
+      31,
+      17,
+      0.467,
+      1
+    ],
+    [
+      17,
+      41,
+      0.467,
+      1
+    ],
+    [
+      17,
+      19,
+      0.467,
+      1
+    ],
+    [
+      42,
+      23,
+      0.433,
+      1
+    ],
+    [
+      28,
+      59,
+      0.433,
+      1
+    ],
+    [
+      23,
+      56,
+      0.433,
+      1
+    ],
+    [
+      41,
+      14,
+      0.433,
+      1
+    ],
+    [
+      30,
+      14,
+      0.433,
+      1
+    ],
+    [
+      14,
+      32,
+      0.433,
+      1
+    ],
+    [
+      14,
+      27,
+      0.433,
+      1
+    ],
+    [
+      42,
+      22,
+      0.433,
+      1
+    ],
+    [
+      46,
+      22,
+      0.433,
+      1
+    ],
+    [
+      46,
+      15,
+      0.433,
+      1
+    ],
+    [
+      22,
+      52,
+      0.433,
+      1
+    ],
+    [
+      22,
+      47,
+      0.433,
+      1
+    ],
+    [
+      47,
+      15,
+      0.433,
+      1
+    ],
+    [
+      22,
+      48,
+      0.433,
+      1
+    ],
+    [
+      48,
+      15,
+      0.433,
+      1
+    ],
+    [
+      22,
+      53,
+      0.433,
+      1
+    ],
+    [
+      22,
+      54,
+      0.433,
+      1
+    ],
+    [
+      28,
+      17,
+      0.433,
+      1
+    ],
+    [
+      17,
+      30,
+      0.433,
+      1
+    ],
+    [
+      17,
+      24,
+      0.433,
+      1
+    ],
+    [
+      17,
+      40,
+      0.433,
+      1
+    ],
+    [
+      17,
+      45,
+      0.433,
+      1
+    ],
+    [
+      17,
+      25,
+      0.433,
+      1
+    ],
+    [
+      17,
+      33,
+      0.433,
+      1
+    ],
+    [
+      17,
+      36,
+      0.433,
+      1
+    ],
+    [
+      31,
+      59,
+      0.388,
+      1
+    ],
+    [
+      31,
+      34,
+      0.388,
+      1
+    ],
+    [
+      31,
+      23,
+      0.388,
+      1
+    ],
+    [
+      57,
+      15,
+      0.388,
+      1
+    ],
+    [
+      28,
+      44,
+      0.388,
+      1
+    ],
+    [
+      28,
+      62,
+      0.388,
+      1
+    ],
+    [
+      64,
+      44,
+      0.388,
+      1
+    ],
+    [
+      64,
+      61,
+      0.388,
+      1
+    ],
+    [
+      58,
+      44,
+      0.388,
+      1
+    ],
+    [
+      58,
+      61,
+      0.388,
+      1
+    ],
+    [
+      44,
+      39,
+      0.388,
+      1
+    ],
+    [
+      22,
+      62,
+      0.388,
+      1
+    ],
+    [
+      57,
+      22,
+      0.388,
+      1
+    ],
+    [
+      52,
+      15,
+      0.388,
+      1
+    ],
+    [
+      44,
+      23,
+      0.388,
+      1
+    ],
+    [
+      37,
+      15,
+      0.388,
+      1
+    ],
+    [
+      44,
+      37,
+      0.388,
+      1
+    ],
+    [
+      55,
+      34,
+      0.388,
+      1
+    ],
+    [
+      42,
+      34,
+      0.388,
+      1
+    ],
+    [
+      34,
+      48,
+      0.388,
+      1
+    ],
+    [
+      47,
+      34,
+      0.388,
+      1
+    ],
+    [
+      52,
+      34,
+      0.388,
+      1
+    ],
+    [
+      46,
+      34,
+      0.388,
+      1
+    ],
+    [
+      34,
+      53,
+      0.388,
+      1
+    ],
+    [
+      34,
+      54,
+      0.388,
+      1
+    ],
+    [
+      53,
+      15,
+      0.388,
+      1
+    ],
+    [
+      54,
+      15,
+      0.388,
+      1
+    ],
+    [
+      29,
+      21,
+      0.388,
+      1
+    ],
+    [
+      29,
+      26,
+      0.388,
+      1
+    ],
+    [
+      29,
+      27,
+      0.388,
+      1
+    ],
+    [
+      29,
+      20,
+      0.388,
+      1
+    ],
+    [
+      29,
+      19,
+      0.388,
+      1
+    ],
+    [
+      29,
+      36,
+      0.388,
+      1
+    ],
+    [
+      29,
+      33,
+      0.388,
+      1
+    ],
+    [
+      29,
+      41,
+      0.388,
+      1
+    ],
+    [
+      29,
+      32,
+      0.388,
+      1
+    ],
+    [
+      41,
+      35,
+      0.388,
+      1
+    ],
+    [
+      41,
+      30,
+      0.388,
+      1
+    ],
+    [
+      34,
+      35,
+      0.388,
+      1
+    ],
+    [
+      35,
+      26,
+      0.388,
+      1
+    ],
+    [
+      30,
+      26,
+      0.388,
+      1
+    ],
+    [
+      38,
+      26,
+      0.388,
+      1
+    ],
+    [
+      51,
+      26,
+      0.388,
+      1
+    ],
+    [
+      35,
+      21,
+      0.388,
+      1
+    ],
+    [
+      30,
+      21,
+      0.388,
+      1
+    ],
+    [
+      50,
+      21,
+      0.388,
+      1
+    ],
+    [
+      38,
+      21,
+      0.388,
+      1
+    ],
+    [
+      35,
+      32,
+      0.388,
+      1
+    ],
+    [
+      30,
+      32,
+      0.388,
+      1
+    ],
+    [
+      38,
+      32,
+      0.388,
+      1
+    ],
+    [
+      51,
+      27,
+      0.388,
+      1
+    ],
+    [
+      45,
+      27,
+      0.388,
+      1
+    ],
+    [
+      35,
+      27,
+      0.388,
+      1
+    ],
+    [
+      30,
+      27,
+      0.388,
+      1
+    ],
+    [
+      38,
+      27,
+      0.388,
+      1
+    ],
+    [
+      45,
+      19,
+      0.388,
+      1
+    ],
+    [
+      51,
+      19,
+      0.388,
+      1
+    ],
+    [
+      35,
+      19,
+      0.388,
+      1
+    ],
+    [
+      30,
+      19,
+      0.388,
+      1
+    ],
+    [
+      38,
+      19,
+      0.388,
+      1
+    ],
+    [
+      50,
+      19,
+      0.388,
+      1
+    ],
+    [
+      45,
+      20,
+      0.388,
+      1
+    ],
+    [
+      51,
+      20,
+      0.388,
+      1
+    ],
+    [
+      60,
+      20,
+      0.388,
+      1
+    ],
+    [
+      35,
+      20,
+      0.388,
+      1
+    ],
+    [
+      30,
+      20,
+      0.388,
+      1
+    ],
+    [
+      38,
+      20,
+      0.388,
+      1
+    ],
+    [
+      50,
+      20,
+      0.388,
+      1
+    ],
+    [
+      63,
+      33,
+      0.388,
+      1
+    ],
+    [
+      35,
+      33,
+      0.388,
+      1
+    ],
+    [
+      30,
+      33,
+      0.388,
+      1
+    ],
+    [
+      50,
+      33,
+      0.388,
+      1
+    ],
+    [
+      45,
+      33,
+      0.388,
+      1
+    ],
+    [
+      60,
+      33,
+      0.388,
+      1
+    ],
+    [
+      35,
+      36,
+      0.388,
+      1
+    ],
+    [
+      38,
+      36,
+      0.388,
+      1
+    ],
+    [
+      31,
+      57,
+      0.388,
+      1
+    ],
+    [
+      42,
+      17,
+      0.388,
+      1
+    ],
+    [
+      46,
+      17,
+      0.388,
+      1
+    ],
+    [
+      39,
+      17,
+      0.388,
+      1
+    ],
+    [
+      22,
+      17,
+      0.388,
+      1
+    ],
+    [
+      52,
+      17,
+      0.388,
+      1
+    ],
+    [
+      47,
+      17,
+      0.388,
+      1
+    ],
+    [
+      48,
+      17,
+      0.388,
+      1
+    ],
+    [
+      53,
+      17,
+      0.388,
+      1
+    ],
+    [
+      54,
+      17,
+      0.388,
+      1
+    ],
+    [
+      17,
+      18,
+      0.388,
+      1
+    ],
+    [
+      17,
+      43,
+      0.388,
+      1
+    ],
+    [
+      17,
+      38,
+      0.388,
+      1
+    ],
+    [
+      17,
+      63,
+      0.388,
+      1
+    ],
+    [
+      17,
+      60,
+      0.388,
+      1
+    ],
+    [
+      17,
+      65,
+      0.388,
+      1
+    ],
+    [
+      17,
+      14,
+      0.388,
+      1
+    ],
+    [
+      17,
+      68,
+      0.388,
+      1
+    ],
+    [
+      67,
+      72,
+      0.326,
+      1
+    ],
+    [
+      55,
+      17,
+      0.326,
+      1
+    ],
+    [
+      57,
+      17,
+      0.326,
+      1
+    ],
+    [
+      58,
+      17,
+      0.326,
+      1
+    ],
+    [
+      59,
+      17,
+      0.326,
+      1
+    ],
+    [
+      44,
+      17,
+      0.326,
+      1
+    ],
+    [
+      23,
+      17,
+      0.326,
+      1
+    ],
+    [
+      23,
+      15,
+      0.326,
+      1
+    ],
+    [
+      23,
+      49,
+      0.326,
+      1
+    ],
+    [
+      37,
+      17,
+      0.326,
+      1
+    ],
+    [
+      49,
+      17,
+      0.326,
+      1
+    ],
+    [
+      15,
+      17,
+      0.326,
+      1
+    ],
+    [
+      17,
+      16,
+      0.326,
+      1
+    ],
+    [
+      17,
+      50,
+      0.326,
+      1
+    ],
+    [
+      17,
+      51,
+      0.326,
+      1
+    ],
+    [
+      17,
+      35,
+      0.326,
+      1
+    ],
+    [
+      31,
+      66,
+      0.326,
+      1
+    ],
+    [
+      129,
+      195,
+      0.8,
+      1
+    ],
+    [
+      93,
+      182,
+      0.8,
+      1
+    ],
+    [
+      179,
+      197,
+      0.8,
+      1
+    ],
+    [
+      93,
+      186,
+      0.8,
+      1
+    ],
+    [
+      228,
+      245,
+      0.8,
+      1
+    ],
+    [
+      177,
+      228,
+      0.8,
+      1
+    ],
+    [
+      168,
+      233,
+      0.8,
+      1
+    ],
+    [
+      168,
+      198,
+      0.8,
+      1
+    ],
+    [
+      129,
+      168,
+      0.8,
+      1
+    ],
+    [
+      168,
+      270,
+      0.8,
+      1
+    ],
+    [
+      129,
+      246,
+      0.8,
+      1
+    ],
+    [
+      208,
+      252,
+      0.8,
+      1
+    ],
+    [
+      208,
+      279,
+      0.8,
+      1
+    ],
+    [
+      179,
+      273,
+      0.8,
+      1
+    ],
+    [
+      233,
+      235,
+      0.8,
+      1
+    ],
+    [
+      177,
+      235,
+      0.8,
+      1
+    ],
+    [
+      177,
+      273,
+      0.8,
+      1
+    ],
+    [
+      93,
+      192,
+      0.8,
+      1
+    ],
+    [
+      93,
+      177,
+      0.8,
+      1
+    ],
+    [
+      93,
+      233,
+      0.8,
+      1
+    ],
+    [
+      93,
+      187,
+      0.8,
+      1
+    ],
+    [
+      93,
+      188,
+      0.8,
+      1
+    ],
+    [
+      93,
+      193,
+      0.8,
+      1
+    ],
+    [
+      93,
+      194,
+      0.8,
+      1
+    ],
+    [
+      93,
+      196,
+      0.8,
+      1
+    ],
+    [
+      84,
+      181,
+      0.8,
+      1
+    ],
+    [
+      158,
+      229,
+      0.8,
+      1
+    ],
+    [
+      84,
+      158,
+      0.8,
+      1
+    ],
+    [
+      219,
+      229,
+      0.8,
+      1
+    ],
+    [
+      84,
+      219,
+      0.8,
+      1
+    ],
+    [
+      84,
+      262,
+      0.8,
+      1
+    ],
+    [
+      84,
+      183,
+      0.8,
+      1
+    ],
+    [
+      84,
+      238,
+      0.8,
+      1
+    ],
+    [
+      84,
+      275,
+      0.8,
+      1
+    ],
+    [
+      178,
+      272,
+      0.8,
+      1
+    ],
+    [
+      84,
+      178,
+      0.8,
+      1
+    ],
+    [
+      170,
+      229,
+      0.8,
+      1
+    ],
+    [
+      84,
+      170,
+      0.8,
+      1
+    ],
+    [
+      84,
+      156,
+      0.8,
+      1
+    ],
+    [
+      84,
+      217,
+      0.8,
+      1
+    ],
+    [
+      84,
+      260,
+      0.8,
+      1
+    ],
+    [
+      84,
+      224,
+      0.8,
+      1
+    ],
+    [
+      84,
+      164,
+      0.8,
+      1
+    ],
+    [
+      84,
+      266,
+      0.8,
+      1
+    ],
+    [
+      84,
+      236,
+      0.8,
+      1
+    ],
+    [
+      84,
+      274,
+      0.8,
+      1
+    ],
+    [
+      84,
+      180,
+      0.8,
+      1
+    ],
+    [
+      84,
+      190,
+      0.8,
+      1
+    ],
+    [
+      185,
+      240,
+      0.8,
+      1
+    ],
+    [
+      84,
+      185,
+      0.8,
+      1
+    ],
+    [
+      84,
+      165,
+      0.8,
+      1
+    ],
+    [
+      84,
+      225,
+      0.8,
+      1
+    ],
+    [
+      84,
+      267,
+      0.8,
+      1
+    ],
+    [
+      84,
+      203,
+      0.8,
+      1
+    ],
+    [
+      84,
+      200,
+      0.8,
+      1
+    ],
+    [
+      84,
+      191,
+      0.8,
+      1
+    ],
+    [
+      84,
+      205,
+      0.8,
+      1
+    ],
+    [
+      166,
+      258,
+      0.8,
+      1
+    ],
+    [
+      161,
+      258,
+      0.8,
+      1
+    ],
+    [
+      161,
+      215,
+      0.8,
+      1
+    ],
+    [
+      172,
+      215,
+      0.8,
+      1
+    ],
+    [
+      167,
+      215,
+      0.8,
+      1
+    ],
+    [
+      85,
+      142,
+      0.8,
+      1
+    ],
+    [
+      137,
+      142,
+      0.8,
+      1
+    ],
+    [
+      125,
+      202,
+      0.8,
+      1
+    ],
+    [
+      125,
+      129,
+      0.8,
+      1
+    ],
+    [
+      125,
+      265,
+      0.8,
+      1
+    ],
+    [
+      125,
+      162,
+      0.8,
+      1
+    ],
+    [
+      101,
+      155,
+      0.8,
+      1
+    ],
+    [
+      101,
+      216,
+      0.8,
+      1
+    ],
+    [
+      101,
+      179,
+      0.8,
+      1
+    ],
+    [
+      101,
+      235,
+      0.8,
+      1
+    ],
+    [
+      101,
+      129,
+      0.8,
+      1
+    ],
+    [
+      101,
+      174,
+      0.8,
+      1
+    ]
+  ]
+}

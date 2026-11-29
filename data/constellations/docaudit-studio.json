@@ -1,0 +1,7652 @@
+{
+  "slug": "docaudit-studio",
+  "name": "DocAudit Studio v2.0",
+  "galaxy": "systems",
+  "domain": "Desktop & ERP",
+  "status": "R&D Prototype",
+  "graphSource": "DocAuditor.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 481,
+    "links": 891,
+    "communities": 33,
+    "files": 59
+  },
+  "counts": {
+    "dirs": 14,
+    "files": 59,
+    "symbols": 206,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "docaudit-studio-repo",
+      "kind": "repo",
+      "label": "DocAudit Studio v2.0",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "src/types/index.ts",
+      "nodeCount": 481,
+      "dirCount": 14,
+      "fileCount": 59,
+      "linkCount": 891
+    },
+    {
+      "id": "docaudit-studio-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.354,
+      "orbitAngle": 0.087,
+      "orbitTilt": 0.67,
+      "orbitSpeed": 0.071,
+      "x": 4.337,
+      "y": 0.297,
+      "z": 0.236,
+      "weight": 0.84,
+      "file": "package.json",
+      "fileCount": 13,
+      "nodeCount": 111
+    },
+    {
+      "id": "docaudit-studio-dir-1",
+      "kind": "dir",
+      "label": "src/services",
+      "dir": "src/services",
+      "parentIdx": 0,
+      "orbitRadius": 4.601,
+      "orbitAngle": 2.487,
+      "orbitTilt": -0.56,
+      "orbitSpeed": -0.034,
+      "x": -3.651,
+      "y": 2.373,
+      "z": -1.488,
+      "weight": 0.794,
+      "file": "src/services/db.ts",
+      "fileCount": 5,
+      "nodeCount": 67
+    },
+    {
+      "id": "docaudit-studio-dir-2",
+      "kind": "dir",
+      "label": "src/components",
+      "dir": "src/components",
+      "parentIdx": 0,
+      "orbitRadius": 4.742,
+      "orbitAngle": 4.887,
+      "orbitTilt": 0.499,
+      "orbitSpeed": 0.035,
+      "x": 0.825,
+      "y": -4.1,
+      "z": -2.235,
+      "weight": 0.737,
+      "file": "src/components/KiraPanel.tsx",
+      "fileCount": 7,
+      "nodeCount": 24
+    },
+    {
+      "id": "docaudit-studio-dir-3",
+      "kind": "dir",
+      "label": "src-tauri/src",
+      "dir": "src-tauri/src",
+      "parentIdx": 0,
+      "orbitRadius": 5.472,
+      "orbitAngle": 1.004,
+      "orbitTilt": -0.286,
+      "orbitSpeed": -0.057,
+      "x": 2.938,
+      "y": 4.429,
+      "z": -1.3,
+      "weight": 0.815,
+      "file": "src-tauri/src/lib.rs",
+      "fileCount": 7,
+      "nodeCount": 86
+    },
+    {
+      "id": "docaudit-studio-dir-4",
+      "kind": "dir",
+      "label": "src/types",
+      "dir": "src/types",
+      "parentIdx": 0,
+      "orbitRadius": 5.559,
+      "orbitAngle": 3.404,
+      "orbitTilt": 0.75,
+      "orbitSpeed": 0.06,
+      "x": -5.369,
+      "y": -1.055,
+      "z": -0.982,
+      "weight": 0.66,
+      "file": "src/types/index.ts",
+      "fileCount": 1,
+      "nodeCount": 12
+    },
+    {
+      "id": "docaudit-studio-dir-5",
+      "kind": "dir",
+      "label": "src/views",
+      "dir": "src/views",
+      "parentIdx": 0,
+      "orbitRadius": 5.742,
+      "orbitAngle": 5.804,
+      "orbitTilt": -0.446,
+      "orbitSpeed": -0.039,
+      "x": 5.095,
+      "y": -2.389,
+      "z": 1.142,
+      "weight": 0.698,
+      "file": "src/views/Dashboard.tsx",
+      "fileCount": 4,
+      "nodeCount": 15
+    },
+    {
+      "id": "docaudit-studio-dir-6",
+      "kind": "dir",
+      "label": "scripts",
+      "dir": "scripts",
+      "parentIdx": 0,
+      "orbitRadius": 6.255,
+      "orbitAngle": 1.921,
+      "orbitTilt": 0.616,
+      "orbitSpeed": 0.031,
+      "x": -2.144,
+      "y": 4.796,
+      "z": 3.396,
+      "weight": 0.719,
+      "file": "scripts/verify-full-audit.cjs",
+      "fileCount": 7,
+      "nodeCount": 16
+    },
+    {
+      "id": "docaudit-studio-dir-7",
+      "kind": "dir",
+      "label": "src-tauri/src/audit",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 0,
+      "orbitRadius": 6.578,
+      "orbitAngle": 4.321,
+      "orbitTilt": -0.584,
+      "orbitSpeed": -0.048,
+      "x": -2.511,
+      "y": -5.071,
+      "z": 3.353,
+      "weight": 0.716,
+      "file": "src-tauri/src/audit/engine.rs",
+      "fileCount": 4,
+      "nodeCount": 21
+    },
+    {
+      "id": "docaudit-studio-dir-8",
+      "kind": "dir",
+      "label": "src",
+      "dir": "src",
+      "parentIdx": 0,
+      "orbitRadius": 6.61,
+      "orbitAngle": 0.437,
+      "orbitTilt": 0.648,
+      "orbitSpeed": 0.034,
+      "x": 5.987,
+      "y": 2.232,
+      "z": 1.69,
+      "weight": 0.609,
+      "file": "src/App.tsx",
+      "fileCount": 2,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-dir-9",
+      "kind": "dir",
+      "label": "src-tauri",
+      "dir": "src-tauri",
+      "parentIdx": 0,
+      "orbitRadius": 7.013,
+      "orbitAngle": 2.837,
+      "orbitTilt": -0.662,
+      "orbitSpeed": -0.063,
+      "x": -6.691,
+      "y": 1.657,
+      "z": -1.291,
+      "weight": 0.711,
+      "file": "src-tauri/tauri.conf.json",
+      "fileCount": 3,
+      "nodeCount": 21
+    },
+    {
+      "id": "docaudit-studio-dir-10",
+      "kind": "dir",
+      "label": "src-tauri/icons",
+      "dir": "src-tauri/icons",
+      "parentIdx": 0,
+      "orbitRadius": 7.681,
+      "orbitAngle": 5.237,
+      "orbitTilt": 0.481,
+      "orbitSpeed": 0.058,
+      "x": 3.85,
+      "y": -5.894,
+      "z": -3.073,
+      "weight": 0.675,
+      "file": "src-tauri/icons/128x128@2x.png",
+      "fileCount": 3,
+      "nodeCount": 11
+    },
+    {
+      "id": "docaudit-studio-dir-11",
+      "kind": "dir",
+      "label": "launcher",
+      "dir": "launcher",
+      "parentIdx": 0,
+      "orbitRadius": 7.913,
+      "orbitAngle": 1.354,
+      "orbitTilt": -0.649,
+      "orbitSpeed": -0.042,
+      "x": 1.701,
+      "y": 6.156,
+      "z": -4.671,
+      "weight": 0.642,
+      "file": "launcher/DocAuditStudio.cs",
+      "fileCount": 1,
+      "nodeCount": 9
+    },
+    {
+      "id": "docaudit-studio-dir-12",
+      "kind": "dir",
+      "label": "public",
+      "dir": "public",
+      "parentIdx": 0,
+      "orbitRadius": 8.166,
+      "orbitAngle": 3.754,
+      "orbitTilt": 0.512,
+      "orbitSpeed": 0.036,
+      "x": -6.682,
+      "y": -4.093,
+      "z": -2.3,
+      "weight": 0.598,
+      "file": "public/shield.svg",
+      "fileCount": 1,
+      "nodeCount": 4
+    },
+    {
+      "id": "docaudit-studio-dir-13",
+      "kind": "dir",
+      "label": "DocAuditStudio-Portable",
+      "dir": "DocAuditStudio-Portable",
+      "parentIdx": 0,
+      "orbitRadius": 8.227,
+      "orbitAngle": 6.154,
+      "orbitTilt": -0.313,
+      "orbitSpeed": -0.028,
+      "x": 8.158,
+      "y": -1.008,
+      "z": 0.326,
+      "weight": 0.553,
+      "file": "DocAuditStudio-Portable/README-USB.txt",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-0",
+      "kind": "file",
+      "label": "Types / Index",
+      "dir": "src/types",
+      "parentIdx": 5,
+      "file": "src/types/index.ts",
+      "symbols": [
+        "DocumentRecord",
+        "AuditRun"
+      ],
+      "orbitRadius": 3.862,
+      "orbitSpeed": 0.07,
+      "x": -1.511,
+      "y": -1.229,
+      "z": -1.022,
+      "weight": 0.52,
+      "nodeCount": 12
+    },
+    {
+      "id": "docaudit-studio-file-1",
+      "kind": "file",
+      "label": "Services / Db",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/db.ts",
+      "symbols": [
+        "TauriNativeDatabase",
+        "isTauriEnvironment()"
+      ],
+      "orbitRadius": 2.552,
+      "orbitSpeed": -0.115,
+      "x": -1.33,
+      "y": 1.41,
+      "z": -1.042,
+      "weight": 0.484,
+      "nodeCount": 37
+    },
+    {
+      "id": "docaudit-studio-file-2",
+      "kind": "file",
+      "label": "Services / AuditEngine",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/auditEngine.ts",
+      "symbols": [
+        "AuditProgressEvent",
+        "Auditengine.runLocalFallbackAudit()"
+      ],
+      "orbitRadius": 2.475,
+      "orbitSpeed": 0.15,
+      "x": -1.796,
+      "y": 0.816,
+      "z": -0.973,
+      "weight": 0.454,
+      "nodeCount": 12
+    },
+    {
+      "id": "docaudit-studio-file-3",
+      "kind": "file",
+      "label": "Src / App",
+      "dir": "src",
+      "parentIdx": 9,
+      "file": "src/App.tsx",
+      "symbols": [
+        "App()"
+      ],
+      "orbitRadius": 3.584,
+      "orbitSpeed": -0.073,
+      "x": 3.244,
+      "y": 0.403,
+      "z": 0.285,
+      "weight": 0.44,
+      "nodeCount": 2
+    },
+    {
+      "id": "docaudit-studio-file-4",
+      "kind": "file",
+      "label": "Views / Dashboard",
+      "dir": "src/views",
+      "parentIdx": 6,
+      "file": "src/views/Dashboard.tsx",
+      "symbols": [
+        "Dashboard()",
+        "DashboardProps"
+      ],
+      "orbitRadius": 2.897,
+      "orbitSpeed": 0.121,
+      "x": 2.636,
+      "y": -1.434,
+      "z": -0.056,
+      "weight": 0.422,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-5",
+      "kind": "file",
+      "label": "Views / RuleManager",
+      "dir": "src/views",
+      "parentIdx": 6,
+      "file": "src/views/RuleManager.tsx",
+      "symbols": [
+        "RuleManager()",
+        "RuleManagerProps"
+      ],
+      "orbitRadius": 3.063,
+      "orbitSpeed": -0.148,
+      "x": 2.324,
+      "y": -1.199,
+      "z": 0.602,
+      "weight": 0.415,
+      "nodeCount": 6
+    },
+    {
+      "id": "docaudit-studio-file-6",
+      "kind": "file",
+      "label": "Services / ExportService",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/exportService.ts",
+      "symbols": [
+        "Exportservice.exportExcel()",
+        "Exportservice.exportPDF()"
+      ],
+      "orbitRadius": 2.801,
+      "orbitSpeed": 0.079,
+      "x": -1.313,
+      "y": 0.832,
+      "z": -1.559,
+      "weight": 0.408,
+      "nodeCount": 5
+    },
+    {
+      "id": "docaudit-studio-file-7",
+      "kind": "file",
+      "label": "Src Tauri / Lib",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/lib.rs",
+      "symbols": [
+        "AppState",
+        "start_audit()"
+      ],
+      "orbitRadius": 1.13,
+      "orbitSpeed": -0.113,
+      "x": 2.748,
+      "y": 5.452,
+      "z": -0.86,
+      "weight": 0.428,
+      "nodeCount": 26
+    },
+    {
+      "id": "docaudit-studio-file-8",
+      "kind": "file",
+      "label": "Components / KiraPanel",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/KiraPanel.tsx",
+      "symbols": [
+        "KiraPanel()",
+        "KiraPanelProps"
+      ],
+      "orbitRadius": 2.22,
+      "orbitSpeed": 0.094,
+      "x": 0.469,
+      "y": -1.936,
+      "z": -1.893,
+      "weight": 0.4,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-9",
+      "kind": "file",
+      "label": "Components / DocumentUploadModal",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/DocumentUploadModal.tsx",
+      "symbols": [
+        "DocumentUploadModal()",
+        "DocumentUploadModalProps"
+      ],
+      "orbitRadius": 2.146,
+      "orbitSpeed": -0.137,
+      "x": 0.033,
+      "y": -2.283,
+      "z": -1.414,
+      "weight": 0.397,
+      "nodeCount": 5
+    },
+    {
+      "id": "docaudit-studio-file-10",
+      "kind": "file",
+      "label": "Services / Bm25",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/bm25.ts",
+      "symbols": [
+        "BM25Index",
+        "Bm25.buildIndex()"
+      ],
+      "orbitRadius": 2.08,
+      "orbitSpeed": 0.108,
+      "x": -2.43,
+      "y": 1.041,
+      "z": -0.458,
+      "weight": 0.397,
+      "nodeCount": 7
+    },
+    {
+      "id": "docaudit-studio-file-11",
+      "kind": "file",
+      "label": "Services / AiRuleExtractor",
+      "dir": "src/services",
+      "parentIdx": 2,
+      "file": "src/services/aiRuleExtractor.ts",
+      "symbols": [
+        "extractRulesFromDocument()",
+        "ExtractionResult"
+      ],
+      "orbitRadius": 2.255,
+      "orbitSpeed": -0.1,
+      "x": -2.347,
+      "y": 0.552,
+      "z": -1.22,
+      "weight": 0.387,
+      "nodeCount": 6
+    },
+    {
+      "id": "docaudit-studio-file-12",
+      "kind": "file",
+      "label": "Architecture",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "architecture.md",
+      "symbols": [
+        "Two-Stage Hierarchical Audit Engine (Rust...",
+        "Selective Ingestion & Text Normalization ..."
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": 0.145,
+      "x": 5.152,
+      "y": 1.759,
+      "z": 0.233,
+      "weight": 0.383,
+      "nodeCount": 7
+    },
+    {
+      "id": "docaudit-studio-file-13",
+      "kind": "file",
+      "label": "Src Tauri / Models",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/models.rs",
+      "symbols": [
+        "Severity",
+        "FindingStatus"
+      ],
+      "orbitRadius": 1.777,
+      "orbitSpeed": -0.08,
+      "x": 2.331,
+      "y": 5.942,
+      "z": -0.593,
+      "weight": 0.402,
+      "nodeCount": 20
+    },
+    {
+      "id": "docaudit-studio-file-14",
+      "kind": "file",
+      "label": "Components / Header",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/Header.tsx",
+      "symbols": [
+        "HeaderProps",
+        "Header()"
+      ],
+      "orbitRadius": 1.772,
+      "orbitSpeed": 0.07,
+      "x": 0.957,
+      "y": -2.372,
+      "z": -2.604,
+      "weight": 0.372,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-15",
+      "kind": "file",
+      "label": "Views / History",
+      "dir": "src/views",
+      "parentIdx": 6,
+      "file": "src/views/History.tsx",
+      "symbols": [
+        "History()",
+        "HistoryProps"
+      ],
+      "orbitRadius": 2.234,
+      "orbitSpeed": -0.107,
+      "x": 3.435,
+      "y": -1.676,
+      "z": -0.172,
+      "weight": 0.372,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-16",
+      "kind": "file",
+      "label": "PRD",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "PRD.md",
+      "symbols": [
+        "DocAudit Studio (PRD v2.0)",
+        "Dual-Mode Installer (installer.iss)"
+      ],
+      "orbitRadius": 1.609,
+      "orbitSpeed": 0.143,
+      "x": 4.556,
+      "y": 1.753,
+      "z": 0.884,
+      "weight": 0.38,
+      "nodeCount": 8
+    },
+    {
+      "id": "docaudit-studio-file-17",
+      "kind": "file",
+      "label": "Src Tauri / Db",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/db.rs",
+      "symbols": [
+        "Database",
+        "Db.new()"
+      ],
+      "orbitRadius": 1.615,
+      "orbitSpeed": -0.135,
+      "x": 3.471,
+      "y": 5.508,
+      "z": -2.378,
+      "weight": 0.397,
+      "nodeCount": 18
+    },
+    {
+      "id": "docaudit-studio-file-18",
+      "kind": "file",
+      "label": "Components / DocumentViewer",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/DocumentViewer.tsx",
+      "symbols": [
+        "DocumentViewerProps",
+        "DocumentViewer()"
+      ],
+      "orbitRadius": 1.691,
+      "orbitSpeed": 0.14,
+      "x": 1.641,
+      "y": -3.223,
+      "z": -1.042,
+      "weight": 0.367,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-19",
+      "kind": "file",
+      "label": "Views / Settings",
+      "dir": "src/views",
+      "parentIdx": 6,
+      "file": "src/views/Settings.tsx",
+      "symbols": [
+        "Settings()",
+        "SettingsProps"
+      ],
+      "orbitRadius": 2.087,
+      "orbitSpeed": -0.108,
+      "x": 3.17,
+      "y": -2.195,
+      "z": 0.36,
+      "weight": 0.367,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-20",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "package.json",
+      "symbols": [
+        "react",
+        "lucide-react"
+      ],
+      "orbitRadius": 2.466,
+      "orbitSpeed": 0.127,
+      "x": 2.348,
+      "y": -0.763,
+      "z": -0.765,
+      "weight": 0.489,
+      "nodeCount": 54
+    },
+    {
+      "id": "docaudit-studio-file-21",
+      "kind": "file",
+      "label": "Components / Sidebar",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/Sidebar.tsx",
+      "symbols": [
+        "NavRoute",
+        "Sidebar()"
+      ],
+      "orbitRadius": 1.575,
+      "orbitSpeed": -0.109,
+      "x": -0.165,
+      "y": -3.067,
+      "z": -1.576,
+      "weight": 0.362,
+      "nodeCount": 4
+    },
+    {
+      "id": "docaudit-studio-file-22",
+      "kind": "file",
+      "label": "Audit / Engine",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 8,
+      "file": "src-tauri/src/audit/engine.rs",
+      "symbols": [
+        "AuditEngineController",
+        "Engine.run_audit()"
+      ],
+      "orbitRadius": 2.511,
+      "orbitSpeed": 0.121,
+      "x": -1.573,
+      "y": -2.824,
+      "z": 2.743,
+      "weight": 0.372,
+      "nodeCount": 9
+    },
+    {
+      "id": "docaudit-studio-file-23",
+      "kind": "file",
+      "label": "Rules",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "rules.md",
+      "symbols": [
+        "Stage 1 BM25 Lexical Triage Algorithm",
+        "Relational SQLite Schema (docaudit.db)"
+      ],
+      "orbitRadius": 1.613,
+      "orbitSpeed": -0.096,
+      "x": 5.548,
+      "y": 1.139,
+      "z": 0.889,
+      "weight": 0.362,
+      "nodeCount": 6
+    },
+    {
+      "id": "docaudit-studio-file-24",
+      "kind": "file",
+      "label": "Memory",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "memory.md",
+      "symbols": [
+        "Project Memory & Execution State Tracker ...",
+        "Phase 4 Two-Stage Audit Engine Implementa..."
+      ],
+      "orbitRadius": 1.387,
+      "orbitSpeed": 0.074,
+      "x": 3.606,
+      "y": 1.375,
+      "z": -0.245,
+      "weight": 0.352,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-25",
+      "kind": "file",
+      "label": "Components / ClauseViolationModal",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/ClauseViolationModal.tsx",
+      "symbols": [
+        "ClauseViolationModal()",
+        "ClauseViolationModalProps"
+      ],
+      "orbitRadius": 1.503,
+      "orbitSpeed": -0.106,
+      "x": 2.212,
+      "y": -3.537,
+      "z": -2.1,
+      "weight": 0.352,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-26",
+      "kind": "file",
+      "label": "Src Tauri / Tauri.conf",
+      "dir": "src-tauri",
+      "parentIdx": 10,
+      "file": "src-tauri/tauri.conf.json",
+      "symbols": [
+        "build",
+        "bundle"
+      ],
+      "orbitRadius": 1.66,
+      "orbitSpeed": 0.094,
+      "x": -7.257,
+      "y": 3.216,
+      "z": -1.366,
+      "weight": 0.383,
+      "nodeCount": 18
+    },
+    {
+      "id": "docaudit-studio-file-27",
+      "kind": "file",
+      "label": "Src Tauri / Telemetry",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/telemetry.rs",
+      "symbols": [
+        "get_telemetry()",
+        "purge_system_memory()"
+      ],
+      "orbitRadius": 1.641,
+      "orbitSpeed": -0.101,
+      "x": 3.355,
+      "y": 3.843,
+      "z": 0.174,
+      "weight": 0.346,
+      "nodeCount": 5
+    },
+    {
+      "id": "docaudit-studio-file-28",
+      "kind": "file",
+      "label": "Design",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "design.md",
+      "symbols": [
+        "Compliance & Audit Studio Design System (...",
+        "Fixed Header, Sidebar, Dynamic Canvas & L..."
+      ],
+      "orbitRadius": 1.537,
+      "orbitSpeed": 0.076,
+      "x": 5.761,
+      "y": 0.655,
+      "z": -0.217,
+      "weight": 0.332,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-29",
+      "kind": "file",
+      "label": "Components / LiveExecutionDrawer",
+      "dir": "src/components",
+      "parentIdx": 3,
+      "file": "src/components/LiveExecutionDrawer.tsx",
+      "symbols": [
+        "LiveExecutionDrawerProps",
+        "LiveExecutionDrawer()"
+      ],
+      "orbitRadius": 1.108,
+      "orbitSpeed": -0.08,
+      "x": 0.42,
+      "y": -5.05,
+      "z": -1.833,
+      "weight": 0.332,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-30",
+      "kind": "file",
+      "label": "Src Tauri / Ingest",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/ingest.rs",
+      "symbols": [
+        "Ingest.ingest()",
+        "chunk_text()"
+      ],
+      "orbitRadius": 1.575,
+      "orbitSpeed": 0.111,
+      "x": 1.377,
+      "y": 4.348,
+      "z": -1.489,
+      "weight": 0.346,
+      "nodeCount": 8
+    },
+    {
+      "id": "docaudit-studio-file-31",
+      "kind": "file",
+      "label": "Launcher / DocAuditStudio.cs",
+      "dir": "launcher",
+      "parentIdx": 12,
+      "file": "launcher/DocAuditStudio.cs",
+      "symbols": [
+        "Program",
+        "Program.HandleRequest()"
+      ],
+      "orbitRadius": 1.652,
+      "orbitSpeed": -0.073,
+      "x": 3.085,
+      "y": 6.978,
+      "z": -5.041,
+      "weight": 0.339,
+      "nodeCount": 9
+    },
+    {
+      "id": "docaudit-studio-file-32",
+      "kind": "file",
+      "label": "Audit / Cloud",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 8,
+      "file": "src-tauri/src/audit/cloud.rs",
+      "symbols": [
+        "Cloud.evaluate_rule()",
+        "Cloud.call_provider()"
+      ],
+      "orbitRadius": 1.517,
+      "orbitSpeed": 0.11,
+      "x": -3.448,
+      "y": -3.952,
+      "z": 3.769,
+      "weight": 0.324,
+      "nodeCount": 5
+    },
+    {
+      "id": "docaudit-studio-file-33",
+      "kind": "file",
+      "label": "Src Tauri / Vault",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/vault.rs",
+      "symbols": [
+        "SecureVault",
+        "Vault.get_key()"
+      ],
+      "orbitRadius": 1.702,
+      "orbitSpeed": -0.12,
+      "x": 3.938,
+      "y": 3.057,
+      "z": -1.191,
+      "weight": 0.332,
+      "nodeCount": 7
+    },
+    {
+      "id": "docaudit-studio-file-34",
+      "kind": "file",
+      "label": "Src / Main",
+      "dir": "src",
+      "parentIdx": 9,
+      "file": "src/main.tsx",
+      "symbols": [],
+      "orbitRadius": 1.657,
+      "orbitSpeed": 0.068,
+      "x": 6.04,
+      "y": 0.604,
+      "z": 1.387,
+      "weight": 0.304,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-35",
+      "kind": "file",
+      "label": "DocAuditStudio Portable / README USB.txt",
+      "dir": "DocAuditStudio-Portable",
+      "parentIdx": 14,
+      "file": "DocAuditStudio-Portable/README-USB.txt",
+      "symbols": [
+        "DocAudit Studio v2.0 Portable USB Package"
+      ],
+      "orbitRadius": 1.388,
+      "orbitSpeed": -0.115,
+      "x": 9.051,
+      "y": 0.052,
+      "z": 0.398,
+      "weight": 0.291,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-36",
+      "kind": "file",
+      "label": "Audit / Bm25",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 8,
+      "file": "src-tauri/src/audit/bm25.rs",
+      "symbols": [
+        "BM25Index",
+        "Bm25.new()"
+      ],
+      "orbitRadius": 1.625,
+      "orbitSpeed": 0.11,
+      "x": -2.552,
+      "y": -6.332,
+      "z": 2.329,
+      "weight": 0.314,
+      "nodeCount": 6
+    },
+    {
+      "id": "docaudit-studio-file-37",
+      "kind": "file",
+      "label": "Generate Icons.cjs",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "generate-icons.cjs",
+      "symbols": [
+        "buffer",
+        "dir"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": -0.088,
+      "x": 4.199,
+      "y": 0.357,
+      "z": 1.852,
+      "weight": 0.304,
+      "nodeCount": 5
+    },
+    {
+      "id": "docaudit-studio-file-38",
+      "kind": "file",
+      "label": "Scripts / Verify Full Audit.cjs",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/verify-full-audit.cjs",
+      "symbols": [
+        "callGroqAudit()",
+        "runFullAuditVerification()"
+      ],
+      "orbitRadius": 1.684,
+      "orbitSpeed": 0.15,
+      "x": -2.315,
+      "y": 6.46,
+      "z": 3.583,
+      "weight": 0.304,
+      "nodeCount": 5
+    },
+    {
+      "id": "docaudit-studio-file-39",
+      "kind": "file",
+      "label": "Vite.config",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "vite.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.645,
+      "orbitSpeed": -0.127,
+      "x": 4.026,
+      "y": -0.105,
+      "z": -1.329,
+      "weight": 0.276,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-40",
+      "kind": "file",
+      "label": "Public / Shield.svg",
+      "dir": "public",
+      "parentIdx": 13,
+      "file": "public/shield.svg",
+      "symbols": [
+        "Shield SVG Icon (24x24)",
+        "Light Stroke Styling (#E4E4E7, 2px Rounded)"
+      ],
+      "orbitRadius": 1.599,
+      "orbitSpeed": 0.127,
+      "x": -5.209,
+      "y": -4.065,
+      "z": -2.921,
+      "weight": 0.291,
+      "nodeCount": 4
+    },
+    {
+      "id": "docaudit-studio-file-41",
+      "kind": "file",
+      "label": "Scripts / Inspect Gguf.cjs",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/inspect-gguf.cjs",
+      "symbols": [
+        "inspectGGUF()",
+        "fs"
+      ],
+      "orbitRadius": 1.68,
+      "orbitSpeed": -0.106,
+      "x": -2.96,
+      "y": 6.054,
+      "z": 4.154,
+      "weight": 0.291,
+      "nodeCount": 4
+    },
+    {
+      "id": "docaudit-studio-file-42",
+      "kind": "file",
+      "label": "Icons / 128x128@2x.png",
+      "dir": "src-tauri/icons",
+      "parentIdx": 11,
+      "file": "src-tauri/icons/128x128@2x.png",
+      "symbols": [
+        "128x128@2x Tauri App Icon",
+        "Uniform Bright Light-Green Square Canvas"
+      ],
+      "orbitRadius": 1.593,
+      "orbitSpeed": 0.085,
+      "x": 4.555,
+      "y": -4.519,
+      "z": -3.463,
+      "weight": 0.291,
+      "nodeCount": 4
+    },
+    {
+      "id": "docaudit-studio-file-43",
+      "kind": "file",
+      "label": "Icons / 32x32.png",
+      "dir": "src-tauri/icons",
+      "parentIdx": 11,
+      "file": "src-tauri/icons/32x32.png",
+      "symbols": [
+        "32x32 Tauri App Icon",
+        "Placeholder Desktop Icon Asset"
+      ],
+      "orbitRadius": 1.604,
+      "orbitSpeed": -0.097,
+      "x": 2.766,
+      "y": -6.783,
+      "z": -2.294,
+      "weight": 0.291,
+      "nodeCount": 4
+    },
+    {
+      "id": "docaudit-studio-file-44",
+      "kind": "file",
+      "label": "Tsconfig",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "tsconfig.json",
+      "symbols": [
+        "allowImportingTsExtensions",
+        "baseUrl"
+      ],
+      "orbitRadius": 1.732,
+      "orbitSpeed": 0.12,
+      "x": 5.996,
+      "y": -0.141,
+      "z": 0.469,
+      "weight": 0.39,
+      "nodeCount": 20
+    },
+    {
+      "id": "docaudit-studio-file-45",
+      "kind": "file",
+      "label": "Index",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "index.html",
+      "symbols": [
+        "index.html WebView2 Entrypoint"
+      ],
+      "orbitRadius": 1.586,
+      "orbitSpeed": -0.106,
+      "x": 3.353,
+      "y": -0.689,
+      "z": 0.992,
+      "weight": 0.256,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-46",
+      "kind": "file",
+      "label": "Icons / 128x128.png",
+      "dir": "src-tauri/icons",
+      "parentIdx": 11,
+      "file": "src-tauri/icons/128x128.png",
+      "symbols": [
+        "128x128 Tauri App Icon (128x128.png)",
+        "Placeholder Tauri Bundle Icon"
+      ],
+      "orbitRadius": 1.671,
+      "orbitSpeed": 0.125,
+      "x": 4.124,
+      "y": -7.535,
+      "z": -3.225,
+      "weight": 0.276,
+      "nodeCount": 3
+    },
+    {
+      "id": "docaudit-studio-file-47",
+      "kind": "file",
+      "label": "Audit / Mod",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 8,
+      "file": "src-tauri/src/audit/mod.rs",
+      "symbols": [],
+      "orbitRadius": 1.581,
+      "orbitSpeed": -0.113,
+      "x": -2.669,
+      "y": -6.637,
+      "z": 3.511,
+      "weight": 0.256,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-48",
+      "kind": "file",
+      "label": "Scripts / Test Groq.cjs",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/test-groq.cjs",
+      "symbols": [
+        "testGroqAudit()"
+      ],
+      "orbitRadius": 1.651,
+      "orbitSpeed": 0.133,
+      "x": -2.057,
+      "y": 5.943,
+      "z": 2.211,
+      "weight": 0.256,
+      "nodeCount": 2
+    },
+    {
+      "id": "docaudit-studio-file-49",
+      "kind": "file",
+      "label": "Scripts / Test Rule Extraction.cjs",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/test-rule-extraction.cjs",
+      "symbols": [
+        "testRuleExtraction()"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.1,
+      "x": -1.419,
+      "y": 5.374,
+      "z": 4.743,
+      "weight": 0.256,
+      "nodeCount": 2
+    },
+    {
+      "id": "docaudit-studio-file-50",
+      "kind": "file",
+      "label": "Src Tauri / Build",
+      "dir": "src-tauri",
+      "parentIdx": 10,
+      "file": "src-tauri/build.rs",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.676,
+      "orbitSpeed": 0.068,
+      "x": -8.289,
+      "y": 1.781,
+      "z": -0.801,
+      "weight": 0.256,
+      "nodeCount": 2
+    },
+    {
+      "id": "docaudit-studio-file-51",
+      "kind": "file",
+      "label": "Src Tauri / Main",
+      "dir": "src-tauri/src",
+      "parentIdx": 4,
+      "file": "src-tauri/src/main.rs",
+      "symbols": [
+        "main()"
+      ],
+      "orbitRadius": 1.622,
+      "orbitSpeed": -0.115,
+      "x": 3.263,
+      "y": 2.854,
+      "z": -1.509,
+      "weight": 0.256,
+      "nodeCount": 2
+    },
+    {
+      "id": "docaudit-studio-file-52",
+      "kind": "file",
+      "label": "Scripts / Download Models.ps1",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/download-models.ps1",
+      "symbols": [],
+      "orbitRadius": 1.639,
+      "orbitSpeed": 0.089,
+      "x": -3.781,
+      "y": 4.832,
+      "z": 3.316,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-53",
+      "kind": "file",
+      "label": "Scripts / Install Rust.ps1",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/install-rust.ps1",
+      "symbols": [],
+      "orbitRadius": 1.617,
+      "orbitSpeed": -0.11,
+      "x": -0.81,
+      "y": 3.904,
+      "z": 3.194,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-54",
+      "kind": "file",
+      "label": "Scripts / Setup Vault.ps1",
+      "dir": "scripts",
+      "parentIdx": 7,
+      "file": "scripts/setup-vault.ps1",
+      "symbols": [],
+      "orbitRadius": 1.649,
+      "orbitSpeed": 0.088,
+      "x": -2.37,
+      "y": 3.182,
+      "z": 3.643,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-55",
+      "kind": "file",
+      "label": "Src Tauri / Cargo.toml",
+      "dir": "src-tauri",
+      "parentIdx": 10,
+      "file": "src-tauri/Cargo.toml",
+      "symbols": [
+        "docaudit-studio"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": -0.13,
+      "x": -7.524,
+      "y": 0.27,
+      "z": -1.402,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-56",
+      "kind": "file",
+      "label": "Tailwind.config",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "tailwind.config.js",
+      "symbols": [],
+      "orbitRadius": 1.664,
+      "orbitSpeed": 0.081,
+      "x": 5.425,
+      "y": -0.704,
+      "z": -0.528,
+      "weight": 0.256,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-57",
+      "kind": "file",
+      "label": "Tailwindcss",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "tailwindcss",
+      "symbols": [],
+      "orbitRadius": 1.715,
+      "orbitSpeed": -0.119,
+      "x": 5.239,
+      "y": -1.002,
+      "z": 0.896,
+      "weight": 0.256,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-file-58",
+      "kind": "file",
+      "label": "Postcss.config",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "postcss.config.js",
+      "symbols": [],
+      "orbitRadius": 1.667,
+      "orbitSpeed": 0.108,
+      "x": 4.856,
+      "y": -1.285,
+      "z": 0.154,
+      "weight": 0.228,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-0",
+      "kind": "symbol",
+      "label": "index.ts",
+      "dir": "src/types",
+      "parentIdx": 15,
+      "file": "src/types/index.ts",
+      "x": -1.511,
+      "y": -0.223,
+      "z": -1.022,
+      "weight": 0.251,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-1",
+      "kind": "symbol",
+      "label": "TauriNativeDatabase",
+      "dir": "src/services",
+      "parentIdx": 16,
+      "file": "src/services/db.ts",
+      "x": -1.654,
+      "y": 1.803,
+      "z": -0.819,
+      "weight": 0.288,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-2",
+      "kind": "symbol",
+      "label": "auditEngine.ts",
+      "dir": "src/services",
+      "parentIdx": 17,
+      "file": "src/services/auditEngine.ts",
+      "x": -1.744,
+      "y": 1.028,
+      "z": -1.42,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-3",
+      "kind": "symbol",
+      "label": "App.tsx",
+      "dir": "src",
+      "parentIdx": 18,
+      "file": "src/App.tsx",
+      "x": 3.766,
+      "y": 0.403,
+      "z": 0.795,
+      "weight": 0.275,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-4",
+      "kind": "symbol",
+      "label": "Dashboard.tsx",
+      "dir": "src/views",
+      "parentIdx": 19,
+      "file": "src/views/Dashboard.tsx",
+      "x": 1.679,
+      "y": -1.778,
+      "z": -0.183,
+      "weight": 0.218,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-5",
+      "kind": "symbol",
+      "label": "RuleManager.tsx",
+      "dir": "src/views",
+      "parentIdx": 20,
+      "file": "src/views/RuleManager.tsx",
+      "x": 2.859,
+      "y": -1.766,
+      "z": 0.347,
+      "weight": 0.222,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-6",
+      "kind": "symbol",
+      "label": "ExportService",
+      "dir": "src/services",
+      "parentIdx": 21,
+      "file": "src/services/exportService.ts",
+      "x": -1.313,
+      "y": 0.344,
+      "z": -1.559,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-7",
+      "kind": "symbol",
+      "label": "lib.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 22,
+      "file": "src-tauri/src/lib.rs",
+      "x": 2.748,
+      "y": 6.137,
+      "z": -0.86,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-8",
+      "kind": "symbol",
+      "label": "KiraPanel.tsx",
+      "dir": "src/components",
+      "parentIdx": 23,
+      "file": "src/components/KiraPanel.tsx",
+      "x": 0.951,
+      "y": -1.477,
+      "z": -1.761,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-9",
+      "kind": "symbol",
+      "label": "DocumentUploadModal.tsx",
+      "dir": "src/components",
+      "parentIdx": 24,
+      "file": "src/components/DocumentUploadModal.tsx",
+      "x": -0.648,
+      "y": -2.022,
+      "z": -1.203,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-10",
+      "kind": "symbol",
+      "label": "BM25Index",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/bm25.ts",
+      "x": -2.065,
+      "y": 1.041,
+      "z": -1.042,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-11",
+      "kind": "symbol",
+      "label": "aiRuleExtractor.ts",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/aiRuleExtractor.ts",
+      "x": -2.111,
+      "y": 0.273,
+      "z": -0.656,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-12",
+      "kind": "symbol",
+      "label": "Two-Stage Hierarchical Audit Engine (Rust Core)",
+      "dir": "(root)",
+      "parentIdx": 27,
+      "file": "architecture.md",
+      "x": 4.791,
+      "y": 1.386,
+      "z": 0.076,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-13",
+      "kind": "symbol",
+      "label": "models.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 28,
+      "file": "src-tauri/src/models.rs",
+      "x": 2.331,
+      "y": 5.007,
+      "z": -0.593,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-14",
+      "kind": "symbol",
+      "label": "Header.tsx",
+      "dir": "src/components",
+      "parentIdx": 29,
+      "file": "src/components/Header.tsx",
+      "x": 0.957,
+      "y": -1.288,
+      "z": -2.604,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-15",
+      "kind": "symbol",
+      "label": "History.tsx",
+      "dir": "src/views",
+      "parentIdx": 30,
+      "file": "src/views/History.tsx",
+      "x": 3.356,
+      "y": -1.123,
+      "z": -0.632,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-16",
+      "kind": "symbol",
+      "label": "DocAudit Studio (PRD v2.0)",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "PRD.md",
+      "x": 4.948,
+      "y": 1.934,
+      "z": 1.132,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-17",
+      "kind": "symbol",
+      "label": "Database",
+      "dir": "src-tauri/src",
+      "parentIdx": 32,
+      "file": "src-tauri/src/db.rs",
+      "x": 2.388,
+      "y": 5.508,
+      "z": -2.344,
+      "weight": 0.218,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-18",
+      "kind": "symbol",
+      "label": "DocumentViewer.tsx",
+      "dir": "src/components",
+      "parentIdx": 33,
+      "file": "src/components/DocumentViewer.tsx",
+      "x": 2.018,
+      "y": -3.411,
+      "z": -1.323,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-19",
+      "kind": "symbol",
+      "label": "Settings.tsx",
+      "dir": "src/views",
+      "parentIdx": 34,
+      "file": "src/views/Settings.tsx",
+      "x": 3.139,
+      "y": -2.791,
+      "z": 0.859,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-20",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "(root)",
+      "parentIdx": 35,
+      "file": "package.json",
+      "x": 2.348,
+      "y": -1.781,
+      "z": -0.765,
+      "weight": 0.251,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-21",
+      "kind": "symbol",
+      "label": "Sidebar.tsx",
+      "dir": "src/components",
+      "parentIdx": 36,
+      "file": "src/components/Sidebar.tsx",
+      "x": -0.165,
+      "y": -2.016,
+      "z": -1.576,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-22",
+      "kind": "symbol",
+      "label": "engine.rs",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 37,
+      "file": "src-tauri/src/audit/engine.rs",
+      "x": -2,
+      "y": -2.358,
+      "z": 2.966,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-23",
+      "kind": "symbol",
+      "label": "Stage 1 BM25 Lexical Triage Algorithm",
+      "dir": "(root)",
+      "parentIdx": 38,
+      "file": "rules.md",
+      "x": 5.761,
+      "y": 1.481,
+      "z": 0.18,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-24",
+      "kind": "symbol",
+      "label": "Project Memory & Execution State Tracker (Phases ...",
+      "dir": "(root)",
+      "parentIdx": 39,
+      "file": "memory.md",
+      "x": 4.136,
+      "y": 1.375,
+      "z": 0.448,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-25",
+      "kind": "symbol",
+      "label": "ClauseViolationModal.tsx",
+      "dir": "src/components",
+      "parentIdx": 40,
+      "file": "src/components/ClauseViolationModal.tsx",
+      "x": 1.25,
+      "y": -3.894,
+      "z": -2.33,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-26",
+      "kind": "symbol",
+      "label": "tauri.conf.json",
+      "dir": "src-tauri",
+      "parentIdx": 41,
+      "file": "src-tauri/tauri.conf.json",
+      "x": -6.811,
+      "y": 2.776,
+      "z": -1.521,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-27",
+      "kind": "symbol",
+      "label": "telemetry.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 42,
+      "file": "src-tauri/src/telemetry.rs",
+      "x": 3.355,
+      "y": 2.792,
+      "z": 0.174,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-28",
+      "kind": "symbol",
+      "label": "Compliance & Audit Studio Design System (design.m...",
+      "dir": "(root)",
+      "parentIdx": 43,
+      "file": "design.md",
+      "x": 5.761,
+      "y": 1.248,
+      "z": -0.217,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-29",
+      "kind": "symbol",
+      "label": "LiveExecutionDrawer.tsx",
+      "dir": "src/components",
+      "parentIdx": 44,
+      "file": "src/components/LiveExecutionDrawer.tsx",
+      "x": 0.853,
+      "y": -4.612,
+      "z": -1.662,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-30",
+      "kind": "symbol",
+      "label": "ingest.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 45,
+      "file": "src-tauri/src/ingest.rs",
+      "x": 0.61,
+      "y": 4.628,
+      "z": -1.337,
+      "weight": 0.214,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-31",
+      "kind": "symbol",
+      "label": "DocAuditStudio.cs",
+      "dir": "launcher",
+      "parentIdx": 46,
+      "file": "launcher/DocAuditStudio.cs",
+      "x": 3.554,
+      "y": 6.978,
+      "z": -5.588,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-32",
+      "kind": "symbol",
+      "label": "cloud.rs",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 47,
+      "file": "src-tauri/src/audit/cloud.rs",
+      "x": -3.354,
+      "y": -4.149,
+      "z": 4.181,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-33",
+      "kind": "symbol",
+      "label": "SecureVault",
+      "dir": "src-tauri/src",
+      "parentIdx": 48,
+      "file": "src-tauri/src/vault.rs",
+      "x": 3.48,
+      "y": 2.539,
+      "z": -1.457,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-34",
+      "kind": "symbol",
+      "label": "main.tsx",
+      "dir": "src",
+      "parentIdx": 49,
+      "file": "src/main.tsx",
+      "x": 6.04,
+      "y": -0.134,
+      "z": 1.387,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-35",
+      "kind": "symbol",
+      "label": "DocAudit Studio v2.0 Portable USB Package",
+      "dir": "DocAuditStudio-Portable",
+      "parentIdx": 50,
+      "file": "DocAuditStudio-Portable/README-USB.txt",
+      "x": 9.051,
+      "y": 0.796,
+      "z": 0.398,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-36",
+      "kind": "symbol",
+      "label": "bm25.rs",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 51,
+      "file": "src-tauri/src/audit/bm25.rs",
+      "x": -2.549,
+      "y": -5.869,
+      "z": 1.941,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-37",
+      "kind": "symbol",
+      "label": "generate-icons.cjs",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "generate-icons.cjs",
+      "x": 4.746,
+      "y": 0.645,
+      "z": 2.304,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-38",
+      "kind": "symbol",
+      "label": "verify-full-audit.cjs",
+      "dir": "scripts",
+      "parentIdx": 53,
+      "file": "scripts/verify-full-audit.cjs",
+      "x": -3.105,
+      "y": 6.46,
+      "z": 3.528,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-39",
+      "kind": "symbol",
+      "label": "vite.config.ts",
+      "dir": "(root)",
+      "parentIdx": 54,
+      "file": "vite.config.ts",
+      "x": 4.585,
+      "y": -0.353,
+      "z": -1.647,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-40",
+      "kind": "symbol",
+      "label": "Shield SVG Icon (24x24)",
+      "dir": "public",
+      "parentIdx": 55,
+      "file": "public/shield.svg",
+      "x": -5.302,
+      "y": -4.531,
+      "z": -2.536,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-41",
+      "kind": "symbol",
+      "label": "inspect-gguf.cjs",
+      "dir": "scripts",
+      "parentIdx": 56,
+      "file": "scripts/inspect-gguf.cjs",
+      "x": -2.96,
+      "y": 5.097,
+      "z": 4.154,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-42",
+      "kind": "symbol",
+      "label": "128x128@2x Tauri App Icon",
+      "dir": "src-tauri/icons",
+      "parentIdx": 57,
+      "file": "src-tauri/icons/128x128@2x.png",
+      "x": 4.555,
+      "y": -4.006,
+      "z": -3.463,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-43",
+      "kind": "symbol",
+      "label": "32x32 Tauri App Icon",
+      "dir": "src-tauri/icons",
+      "parentIdx": 58,
+      "file": "src-tauri/icons/32x32.png",
+      "x": 2.176,
+      "y": -6.189,
+      "z": -2.067,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-44",
+      "kind": "symbol",
+      "label": "tsconfig.json",
+      "dir": "(root)",
+      "parentIdx": 59,
+      "file": "tsconfig.json",
+      "x": 6.204,
+      "y": 0.071,
+      "z": 0.048,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-45",
+      "kind": "symbol",
+      "label": "index.html WebView2 Entrypoint",
+      "dir": "(root)",
+      "parentIdx": 60,
+      "file": "index.html",
+      "x": 3.545,
+      "y": -0.689,
+      "z": 1.346,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-46",
+      "kind": "symbol",
+      "label": "128x128 Tauri App Icon (128x128.png)",
+      "dir": "src-tauri/icons",
+      "parentIdx": 61,
+      "file": "src-tauri/icons/128x128.png",
+      "x": 3.672,
+      "y": -7.712,
+      "z": -3.386,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-47",
+      "kind": "symbol",
+      "label": "mod.rs",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 62,
+      "file": "src-tauri/src/audit/mod.rs",
+      "x": -2.304,
+      "y": -6.979,
+      "z": 3.427,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-48",
+      "kind": "symbol",
+      "label": "testGroqAudit()",
+      "dir": "scripts",
+      "parentIdx": 63,
+      "file": "scripts/test-groq.cjs",
+      "x": -2.057,
+      "y": 5.376,
+      "z": 2.211,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-49",
+      "kind": "symbol",
+      "label": "testRuleExtraction()",
+      "dir": "scripts",
+      "parentIdx": 64,
+      "file": "scripts/test-rule-extraction.cjs",
+      "x": -1.419,
+      "y": 6.114,
+      "z": 4.743,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-50",
+      "kind": "symbol",
+      "label": "build.rs",
+      "dir": "src-tauri",
+      "parentIdx": 65,
+      "file": "src-tauri/build.rs",
+      "x": -7.951,
+      "y": 2.152,
+      "z": -0.621,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-51",
+      "kind": "symbol",
+      "label": "main.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 66,
+      "file": "src-tauri/src/main.rs",
+      "x": 2.444,
+      "y": 3.146,
+      "z": -1.432,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-52",
+      "kind": "symbol",
+      "label": "download-models.ps1",
+      "dir": "scripts",
+      "parentIdx": 67,
+      "file": "scripts/download-models.ps1",
+      "x": -3.208,
+      "y": 4.832,
+      "z": 2.811,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-53",
+      "kind": "symbol",
+      "label": "install-rust.ps1",
+      "dir": "scripts",
+      "parentIdx": 68,
+      "file": "scripts/install-rust.ps1",
+      "x": -0.793,
+      "y": 3.74,
+      "z": 3.541,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-54",
+      "kind": "symbol",
+      "label": "setup-vault.ps1",
+      "dir": "scripts",
+      "parentIdx": 69,
+      "file": "scripts/setup-vault.ps1",
+      "x": -2.738,
+      "y": 2.713,
+      "z": 3.363,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-55",
+      "kind": "symbol",
+      "label": "docaudit-studio",
+      "dir": "src-tauri",
+      "parentIdx": 70,
+      "file": "src-tauri/Cargo.toml",
+      "x": -7.524,
+      "y": -0.794,
+      "z": -1.402,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-56",
+      "kind": "symbol",
+      "label": "tailwind.config.js",
+      "dir": "(root)",
+      "parentIdx": 71,
+      "file": "tailwind.config.js",
+      "x": 5.425,
+      "y": -0.067,
+      "z": -0.528,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-57",
+      "kind": "symbol",
+      "label": "tailwindcss",
+      "dir": "(root)",
+      "parentIdx": 72,
+      "file": "tailwindcss",
+      "x": 5.332,
+      "y": -0.4,
+      "z": 0.396,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-58",
+      "kind": "symbol",
+      "label": "postcss.config.js",
+      "dir": "(root)",
+      "parentIdx": 73,
+      "file": "postcss.config.js",
+      "x": 5.248,
+      "y": -1.04,
+      "z": 0.581,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-59",
+      "kind": "symbol",
+      "label": "DocumentRecord",
+      "dir": "src/types",
+      "parentIdx": 15,
+      "file": "src/types/index.ts",
+      "x": -2.53,
+      "y": -1.229,
+      "z": -1.198,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-60",
+      "kind": "symbol",
+      "label": "isTauriEnvironment()",
+      "dir": "src/services",
+      "parentIdx": 16,
+      "file": "src/services/db.ts",
+      "x": -0.626,
+      "y": 1.124,
+      "z": -1.341,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-61",
+      "kind": "symbol",
+      "label": "AuditProgressEvent",
+      "dir": "src/services",
+      "parentIdx": 17,
+      "file": "src/services/auditEngine.ts",
+      "x": -1.948,
+      "y": 0.376,
+      "z": -0.622,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-62",
+      "kind": "symbol",
+      "label": "App()",
+      "dir": "src",
+      "parentIdx": 18,
+      "file": "src/App.tsx",
+      "x": 3.244,
+      "y": -0.264,
+      "z": 0.285,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-63",
+      "kind": "symbol",
+      "label": "Dashboard()",
+      "dir": "src/views",
+      "parentIdx": 19,
+      "file": "src/views/Dashboard.tsx",
+      "x": 2.636,
+      "y": -0.856,
+      "z": -0.056,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-64",
+      "kind": "symbol",
+      "label": "RuleManager()",
+      "dir": "src/views",
+      "parentIdx": 20,
+      "file": "src/views/RuleManager.tsx",
+      "x": 1.574,
+      "y": -0.488,
+      "z": 0.801,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-65",
+      "kind": "symbol",
+      "label": "exportService.ts",
+      "dir": "src/services",
+      "parentIdx": 21,
+      "file": "src/services/exportService.ts",
+      "x": -1.104,
+      "y": 0.989,
+      "z": -1.854,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-66",
+      "kind": "symbol",
+      "label": "AppState",
+      "dir": "src-tauri/src",
+      "parentIdx": 22,
+      "file": "src-tauri/src/lib.rs",
+      "x": 2.929,
+      "y": 5.452,
+      "z": -0.333,
+      "weight": 0.222,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-67",
+      "kind": "symbol",
+      "label": "KiraPanel()",
+      "dir": "src/components",
+      "parentIdx": 23,
+      "file": "src/components/KiraPanel.tsx",
+      "x": -0.119,
+      "y": -2.184,
+      "z": -2.18,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-68",
+      "kind": "symbol",
+      "label": "DocumentUploadModal()",
+      "dir": "src/components",
+      "parentIdx": 24,
+      "file": "src/components/DocumentUploadModal.tsx",
+      "x": 0.46,
+      "y": -2.671,
+      "z": -1.467,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-69",
+      "kind": "symbol",
+      "label": "bm25.ts",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/bm25.ts",
+      "x": -2.43,
+      "y": -0.011,
+      "z": -0.458,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-70",
+      "kind": "symbol",
+      "label": "extractRulesFromDocument()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/aiRuleExtractor.ts",
+      "x": -2.347,
+      "y": 1.467,
+      "z": -1.22,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-71",
+      "kind": "symbol",
+      "label": "Selective Ingestion & Text Normalization Pipeline",
+      "dir": "(root)",
+      "parentIdx": 27,
+      "file": "architecture.md",
+      "x": 5.474,
+      "y": 2.153,
+      "z": 0.459,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-72",
+      "kind": "symbol",
+      "label": "Severity",
+      "dir": "src-tauri/src",
+      "parentIdx": 28,
+      "file": "src-tauri/src/models.rs",
+      "x": 1.888,
+      "y": 6.099,
+      "z": -0.596,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-73",
+      "kind": "symbol",
+      "label": "HeaderProps",
+      "dir": "src/components",
+      "parentIdx": 29,
+      "file": "src/components/Header.tsx",
+      "x": 1.756,
+      "y": -2.372,
+      "z": -3.142,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-74",
+      "kind": "symbol",
+      "label": "History()",
+      "dir": "src/views",
+      "parentIdx": 30,
+      "file": "src/views/History.tsx",
+      "x": 3.359,
+      "y": -1.952,
+      "z": 0.41,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-75",
+      "kind": "symbol",
+      "label": "Dual-Mode Installer (installer.iss)",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "PRD.md",
+      "x": 4.326,
+      "y": 1.41,
+      "z": 0.654,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-76",
+      "kind": "symbol",
+      "label": "db.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 32,
+      "file": "src-tauri/src/db.rs",
+      "x": 3.471,
+      "y": 4.517,
+      "z": -2.378,
+      "weight": 0.214,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-77",
+      "kind": "symbol",
+      "label": "DocumentViewerProps",
+      "dir": "src/components",
+      "parentIdx": 33,
+      "file": "src/components/DocumentViewer.tsx",
+      "x": 1.641,
+      "y": -2.434,
+      "z": -1.042,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-78",
+      "kind": "symbol",
+      "label": "Settings()",
+      "dir": "src/views",
+      "parentIdx": 34,
+      "file": "src/views/Settings.tsx",
+      "x": 3.295,
+      "y": -1.78,
+      "z": 0.025,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-79",
+      "kind": "symbol",
+      "label": "react",
+      "dir": "(root)",
+      "parentIdx": 35,
+      "file": "package.json",
+      "x": 2.577,
+      "y": -0.584,
+      "z": -0.426,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-80",
+      "kind": "symbol",
+      "label": "NavRoute",
+      "dir": "src/components",
+      "parentIdx": 36,
+      "file": "src/components/Sidebar.tsx",
+      "x": -0.878,
+      "y": -3.067,
+      "z": -1.777,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-81",
+      "kind": "symbol",
+      "label": "AuditEngineController",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 37,
+      "file": "src-tauri/src/audit/engine.rs",
+      "x": -0.727,
+      "y": -3.146,
+      "z": 2.488,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-82",
+      "kind": "symbol",
+      "label": "Relational SQLite Schema (docaudit.db)",
+      "dir": "(root)",
+      "parentIdx": 38,
+      "file": "rules.md",
+      "x": 5.341,
+      "y": 0.711,
+      "z": 1.213,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-83",
+      "kind": "symbol",
+      "label": "Phase 4 Two-Stage Audit Engine Implementation",
+      "dir": "(root)",
+      "parentIdx": 39,
+      "file": "memory.md",
+      "x": 3.606,
+      "y": 0.746,
+      "z": -0.245,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-84",
+      "kind": "symbol",
+      "label": "ClauseViolationModal()",
+      "dir": "src/components",
+      "parentIdx": 40,
+      "file": "src/components/ClauseViolationModal.tsx",
+      "x": 2.212,
+      "y": -2.633,
+      "z": -2.1,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-85",
+      "kind": "symbol",
+      "label": "build",
+      "dir": "src-tauri",
+      "parentIdx": 41,
+      "file": "src-tauri/tauri.conf.json",
+      "x": -7.619,
+      "y": 3.546,
+      "z": -1.309,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-86",
+      "kind": "symbol",
+      "label": "get_telemetry()",
+      "dir": "src-tauri/src",
+      "parentIdx": 42,
+      "file": "src-tauri/src/telemetry.rs",
+      "x": 3.651,
+      "y": 4.022,
+      "z": -0.135,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-87",
+      "kind": "symbol",
+      "label": "Fixed Header, Sidebar, Dynamic Canvas & Live Stat...",
+      "dir": "(root)",
+      "parentIdx": 43,
+      "file": "design.md",
+      "x": 5.859,
+      "y": 0.655,
+      "z": 0.397,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-88",
+      "kind": "symbol",
+      "label": "LiveExecutionDrawerProps",
+      "dir": "src/components",
+      "parentIdx": 44,
+      "file": "src/components/LiveExecutionDrawer.tsx",
+      "x": -0.199,
+      "y": -5.338,
+      "z": -2.232,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-89",
+      "kind": "symbol",
+      "label": "Ingest.ingest()",
+      "dir": "src-tauri/src",
+      "parentIdx": 45,
+      "file": "src-tauri/src/ingest.rs",
+      "x": 1.972,
+      "y": 3.816,
+      "z": -1.503,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-90",
+      "kind": "symbol",
+      "label": "Program",
+      "dir": "launcher",
+      "parentIdx": 46,
+      "file": "launcher/DocAuditStudio.cs",
+      "x": 3.085,
+      "y": 6.072,
+      "z": -5.041,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-91",
+      "kind": "symbol",
+      "label": "Cloud.evaluate_rule()",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 47,
+      "file": "src-tauri/src/audit/cloud.rs",
+      "x": -3.448,
+      "y": -3.478,
+      "z": 3.769,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-92",
+      "kind": "symbol",
+      "label": "vault.rs",
+      "dir": "src-tauri/src",
+      "parentIdx": 48,
+      "file": "src-tauri/src/vault.rs",
+      "x": 4.438,
+      "y": 3.763,
+      "z": -0.733,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-93",
+      "kind": "symbol",
+      "label": "BM25Index",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 51,
+      "file": "src-tauri/src/audit/bm25.rs",
+      "x": -3.467,
+      "y": -6.005,
+      "z": 2.23,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-94",
+      "kind": "symbol",
+      "label": "buffer",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "generate-icons.cjs",
+      "x": 4.704,
+      "y": 0.357,
+      "z": 1.594,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-95",
+      "kind": "symbol",
+      "label": "callGroqAudit()",
+      "dir": "scripts",
+      "parentIdx": 53,
+      "file": "scripts/verify-full-audit.cjs",
+      "x": -2.464,
+      "y": 6.229,
+      "z": 4.059,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-96",
+      "kind": "symbol",
+      "label": "Light Stroke Styling (#E4E4E7, 2px Rounded)",
+      "dir": "public",
+      "parentIdx": 55,
+      "file": "public/shield.svg",
+      "x": -5.443,
+      "y": -4.494,
+      "z": -3.235,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-97",
+      "kind": "symbol",
+      "label": "inspectGGUF()",
+      "dir": "scripts",
+      "parentIdx": 56,
+      "file": "scripts/inspect-gguf.cjs",
+      "x": -2.96,
+      "y": 5.017,
+      "z": 4.154,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-98",
+      "kind": "symbol",
+      "label": "Uniform Bright Light-Green Square Canvas",
+      "dir": "src-tauri/icons",
+      "parentIdx": 57,
+      "file": "src-tauri/icons/128x128@2x.png",
+      "x": 4.555,
+      "y": -3.9,
+      "z": -3.463,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-99",
+      "kind": "symbol",
+      "label": "Placeholder Desktop Icon Asset",
+      "dir": "src-tauri/icons",
+      "parentIdx": 58,
+      "file": "src-tauri/icons/32x32.png",
+      "x": 3.056,
+      "y": -6.125,
+      "z": -2.801,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-100",
+      "kind": "symbol",
+      "label": "allowImportingTsExtensions",
+      "dir": "(root)",
+      "parentIdx": 59,
+      "file": "tsconfig.json",
+      "x": 6.211,
+      "y": 0.09,
+      "z": 0.932,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-101",
+      "kind": "symbol",
+      "label": "Placeholder Tauri Bundle Icon",
+      "dir": "src-tauri/icons",
+      "parentIdx": 61,
+      "file": "src-tauri/icons/128x128.png",
+      "x": 3.379,
+      "y": -7.535,
+      "z": -3.526,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-102",
+      "kind": "symbol",
+      "label": "test-groq.cjs",
+      "dir": "scripts",
+      "parentIdx": 63,
+      "file": "scripts/test-groq.cjs",
+      "x": -1.474,
+      "y": 5.73,
+      "z": 2.1,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-103",
+      "kind": "symbol",
+      "label": "test-rule-extraction.cjs",
+      "dir": "scripts",
+      "parentIdx": 64,
+      "file": "scripts/test-rule-extraction.cjs",
+      "x": -1.762,
+      "y": 4.816,
+      "z": 5.134,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-104",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "src-tauri",
+      "parentIdx": 65,
+      "file": "src-tauri/build.rs",
+      "x": -8.289,
+      "y": 0.988,
+      "z": -0.801,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-105",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "src-tauri/src",
+      "parentIdx": 66,
+      "file": "src-tauri/src/main.rs",
+      "x": 3.263,
+      "y": 3.675,
+      "z": -1.509,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-106",
+      "kind": "symbol",
+      "label": "AuditRun",
+      "dir": "src/types",
+      "parentIdx": 15,
+      "file": "src/types/index.ts",
+      "x": -2.045,
+      "y": -0.75,
+      "z": -0.993,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-107",
+      "kind": "symbol",
+      "label": "db.ts",
+      "dir": "src/services",
+      "parentIdx": 16,
+      "file": "src/services/db.ts",
+      "x": -0.842,
+      "y": 1.662,
+      "z": -1.43,
+      "weight": 0.218,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-108",
+      "kind": "symbol",
+      "label": "AuditEngine.runLocalFallbackAudit()",
+      "dir": "src/services",
+      "parentIdx": 17,
+      "file": "src/services/auditEngine.ts",
+      "x": -1.811,
+      "y": 0.816,
+      "z": -0.217,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-109",
+      "kind": "symbol",
+      "label": "DashboardProps",
+      "dir": "src/views",
+      "parentIdx": 19,
+      "file": "src/views/Dashboard.tsx",
+      "x": 2.216,
+      "y": -1.657,
+      "z": -0.41,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-110",
+      "kind": "symbol",
+      "label": "RuleManagerProps",
+      "dir": "src/views",
+      "parentIdx": 20,
+      "file": "src/views/RuleManager.tsx",
+      "x": 2.776,
+      "y": -1.605,
+      "z": 0.637,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-111",
+      "kind": "symbol",
+      "label": "ExportService.exportExcel()",
+      "dir": "src/services",
+      "parentIdx": 21,
+      "file": "src/services/exportService.ts",
+      "x": -1.313,
+      "y": 0.09,
+      "z": -1.559,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-112",
+      "kind": "symbol",
+      "label": "start_audit()",
+      "dir": "src-tauri/src",
+      "parentIdx": 22,
+      "file": "src-tauri/src/lib.rs",
+      "x": 2.748,
+      "y": 6.067,
+      "z": -0.86,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-113",
+      "kind": "symbol",
+      "label": "KiraPanelProps",
+      "dir": "src/components",
+      "parentIdx": 23,
+      "file": "src/components/KiraPanel.tsx",
+      "x": 0.735,
+      "y": -1.481,
+      "z": -1.568,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-114",
+      "kind": "symbol",
+      "label": "DocumentUploadModalProps",
+      "dir": "src/components",
+      "parentIdx": 24,
+      "file": "src/components/DocumentUploadModal.tsx",
+      "x": -0.388,
+      "y": -2.128,
+      "z": -1.504,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-115",
+      "kind": "symbol",
+      "label": "Bm25.buildIndex()",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/bm25.ts",
+      "x": -2.024,
+      "y": 1.041,
+      "z": -0.61,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-116",
+      "kind": "symbol",
+      "label": "ExtractionResult",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/aiRuleExtractor.ts",
+      "x": -2.638,
+      "y": 0.264,
+      "z": -0.649,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-117",
+      "kind": "symbol",
+      "label": "System Architecture Specification (architecture.m...",
+      "dir": "(root)",
+      "parentIdx": 27,
+      "file": "architecture.md",
+      "x": 4.983,
+      "y": 1.349,
+      "z": -0.086,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-118",
+      "kind": "symbol",
+      "label": "FindingStatus",
+      "dir": "src-tauri/src",
+      "parentIdx": 28,
+      "file": "src-tauri/src/models.rs",
+      "x": 2.331,
+      "y": 5.133,
+      "z": -0.593,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-119",
+      "kind": "symbol",
+      "label": "Header()",
+      "dir": "src/components",
+      "parentIdx": 29,
+      "file": "src/components/Header.tsx",
+      "x": 0.957,
+      "y": -1.441,
+      "z": -2.604,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-120",
+      "kind": "symbol",
+      "label": "HistoryProps",
+      "dir": "src/views",
+      "parentIdx": 30,
+      "file": "src/views/History.tsx",
+      "x": 3.77,
+      "y": -1.093,
+      "z": -0.591,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-121",
+      "kind": "symbol",
+      "label": "FR-1: Unified Multi-Format Document Ingestion",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "PRD.md",
+      "x": 4.706,
+      "y": 2.018,
+      "z": 1.435,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-122",
+      "kind": "symbol",
+      "label": "Db.new()",
+      "dir": "src-tauri/src",
+      "parentIdx": 32,
+      "file": "src-tauri/src/db.rs",
+      "x": 3.001,
+      "y": 5.508,
+      "z": -2.634,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-123",
+      "kind": "symbol",
+      "label": "DocumentViewer()",
+      "dir": "src/components",
+      "parentIdx": 33,
+      "file": "src/components/DocumentViewer.tsx",
+      "x": 2.51,
+      "y": -3.532,
+      "z": -1.117,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-124",
+      "kind": "symbol",
+      "label": "SettingsProps",
+      "dir": "src/views",
+      "parentIdx": 34,
+      "file": "src/views/Settings.tsx",
+      "x": 2.749,
+      "y": -2.769,
+      "z": 0.723,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-125",
+      "kind": "symbol",
+      "label": "lucide-react",
+      "dir": "(root)",
+      "parentIdx": 35,
+      "file": "package.json",
+      "x": 2.348,
+      "y": -1.76,
+      "z": -0.765,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-126",
+      "kind": "symbol",
+      "label": "Sidebar()",
+      "dir": "src/components",
+      "parentIdx": 36,
+      "file": "src/components/Sidebar.tsx",
+      "x": -0.165,
+      "y": -2.338,
+      "z": -1.576,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-127",
+      "kind": "symbol",
+      "label": "Engine.run_audit()",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 37,
+      "file": "src-tauri/src/audit/engine.rs",
+      "x": -2.169,
+      "y": -2.29,
+      "z": 2.716,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-128",
+      "kind": "symbol",
+      "label": "Stage 2 GBNF Grammar Specification (audit_schema....",
+      "dir": "(root)",
+      "parentIdx": 38,
+      "file": "rules.md",
+      "x": 5.968,
+      "y": 1.33,
+      "z": 0.634,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-129",
+      "kind": "symbol",
+      "label": "Phase 8 Client-Side Ingestion & Portable Dist Sync",
+      "dir": "(root)",
+      "parentIdx": 39,
+      "file": "memory.md",
+      "x": 3.527,
+      "y": 1.375,
+      "z": 0.153,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-130",
+      "kind": "symbol",
+      "label": "ClauseViolationModalProps",
+      "dir": "src/components",
+      "parentIdx": 40,
+      "file": "src/components/ClauseViolationModal.tsx",
+      "x": 1.75,
+      "y": -3.829,
+      "z": -2.614,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-131",
+      "kind": "symbol",
+      "label": "bundle",
+      "dir": "src-tauri",
+      "parentIdx": 41,
+      "file": "src-tauri/tauri.conf.json",
+      "x": -6.662,
+      "y": 2.669,
+      "z": -1.259,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-132",
+      "kind": "symbol",
+      "label": "purge_system_memory()",
+      "dir": "src-tauri/src",
+      "parentIdx": 42,
+      "file": "src-tauri/src/telemetry.rs",
+      "x": 3.355,
+      "y": 3.369,
+      "z": 0.174,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-133",
+      "kind": "symbol",
+      "label": "Stitch Design Manifest (7-Screen UI Suite)",
+      "dir": "(root)",
+      "parentIdx": 43,
+      "file": "design.md",
+      "x": 5.761,
+      "y": 1.679,
+      "z": -0.217,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-134",
+      "kind": "symbol",
+      "label": "LiveExecutionDrawer()",
+      "dir": "src/components",
+      "parentIdx": 44,
+      "file": "src/components/LiveExecutionDrawer.tsx",
+      "x": 0.721,
+      "y": -4.387,
+      "z": -1.325,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-135",
+      "kind": "symbol",
+      "label": "chunk_text()",
+      "dir": "src-tauri/src",
+      "parentIdx": 45,
+      "file": "src-tauri/src/ingest.rs",
+      "x": 0.744,
+      "y": 4.592,
+      "z": -1.696,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-136",
+      "kind": "symbol",
+      "label": "Program.HandleRequest()",
+      "dir": "launcher",
+      "parentIdx": 46,
+      "file": "launcher/DocAuditStudio.cs",
+      "x": 3.679,
+      "y": 6.978,
+      "z": -5.194,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-137",
+      "kind": "symbol",
+      "label": "Cloud.call_provider()",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 47,
+      "file": "src-tauri/src/audit/cloud.rs",
+      "x": -3.794,
+      "y": -4.207,
+      "z": 4.245,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-138",
+      "kind": "symbol",
+      "label": "Vault.get_key()",
+      "dir": "src-tauri/src",
+      "parentIdx": 48,
+      "file": "src-tauri/src/vault.rs",
+      "x": 3.766,
+      "y": 2.42,
+      "z": -1.71,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-139",
+      "kind": "symbol",
+      "label": "Bm25.new()",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 51,
+      "file": "src-tauri/src/audit/bm25.rs",
+      "x": -2.552,
+      "y": -7.135,
+      "z": 2.329,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-140",
+      "kind": "symbol",
+      "label": "dir",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "generate-icons.cjs",
+      "x": 4.199,
+      "y": 1.138,
+      "z": 1.852,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-141",
+      "kind": "symbol",
+      "label": "runFullAuditVerification()",
+      "dir": "scripts",
+      "parentIdx": 53,
+      "file": "scripts/verify-full-audit.cjs",
+      "x": -2.085,
+      "y": 6.79,
+      "z": 3.367,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-142",
+      "kind": "symbol",
+      "label": "Security and Audit Shield Motif",
+      "dir": "public",
+      "parentIdx": 55,
+      "file": "public/shield.svg",
+      "x": -5.161,
+      "y": -3.818,
+      "z": -2.397,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-143",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "scripts",
+      "parentIdx": 56,
+      "file": "scripts/inspect-gguf.cjs",
+      "x": -3.699,
+      "y": 6.054,
+      "z": 3.626,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-144",
+      "kind": "symbol",
+      "label": "HiDPI 2x Desktop Icon Placeholder",
+      "dir": "src-tauri/icons",
+      "parentIdx": 57,
+      "file": "src-tauri/icons/128x128@2x.png",
+      "x": 5.462,
+      "y": -4.84,
+      "z": -3.45,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-145",
+      "kind": "symbol",
+      "label": "Solid Bright Green Square Fill",
+      "dir": "src-tauri/icons",
+      "parentIdx": 58,
+      "file": "src-tauri/icons/32x32.png",
+      "x": 2.43,
+      "y": -7.184,
+      "z": -2.072,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-146",
+      "kind": "symbol",
+      "label": "baseUrl",
+      "dir": "(root)",
+      "parentIdx": 59,
+      "file": "tsconfig.json",
+      "x": 5.996,
+      "y": -0.643,
+      "z": 0.469,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-147",
+      "kind": "symbol",
+      "label": "Solid Bright Green Square Fill",
+      "dir": "src-tauri/icons",
+      "parentIdx": 61,
+      "file": "src-tauri/icons/128x128.png",
+      "x": 4.124,
+      "y": -6.896,
+      "z": -3.225,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-148",
+      "kind": "symbol",
+      "label": "AuditRule",
+      "dir": "src/types",
+      "parentIdx": 15,
+      "file": "src/types/index.ts",
+      "x": -2.275,
+      "y": -0.532,
+      "z": -1.135,
+      "weight": 0.222,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-149",
+      "kind": "symbol",
+      "label": "db",
+      "dir": "src/services",
+      "parentIdx": 16,
+      "file": "src/services/db.ts",
+      "x": -0.622,
+      "y": 1.703,
+      "z": -1.365,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-150",
+      "kind": "symbol",
+      "label": "AuditEngine",
+      "dir": "src/services",
+      "parentIdx": 17,
+      "file": "src/services/auditEngine.ts",
+      "x": -2.029,
+      "y": 0.816,
+      "z": -0.37,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-151",
+      "kind": "symbol",
+      "label": "IndustryRuleTemplate",
+      "dir": "src/views",
+      "parentIdx": 20,
+      "file": "src/views/RuleManager.tsx",
+      "x": 1.908,
+      "y": -1.53,
+      "z": -0.028,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-152",
+      "kind": "symbol",
+      "label": "ExportService.exportPDF()",
+      "dir": "src/services",
+      "parentIdx": 21,
+      "file": "src/services/exportService.ts",
+      "x": -0.726,
+      "y": 0.269,
+      "z": -1.388,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-153",
+      "kind": "symbol",
+      "label": "extract_rules_from_rulebook()",
+      "dir": "src-tauri/src",
+      "parentIdx": 22,
+      "file": "src-tauri/src/lib.rs",
+      "x": 2.748,
+      "y": 4.55,
+      "z": -0.86,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-154",
+      "kind": "symbol",
+      "label": "chunkTextToSections()",
+      "dir": "src/components",
+      "parentIdx": 24,
+      "file": "src/components/DocumentUploadModal.tsx",
+      "x": 0.033,
+      "y": -1.744,
+      "z": -1.414,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-155",
+      "kind": "symbol",
+      "label": "Bm25.scoreQuery()",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/bm25.ts",
+      "x": -2.256,
+      "y": 1.595,
+      "z": -0.012,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-156",
+      "kind": "symbol",
+      "label": "extractTextFromFile()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/aiRuleExtractor.ts",
+      "x": -2.81,
+      "y": 0.743,
+      "z": -1.43,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-157",
+      "kind": "symbol",
+      "label": "Zero-Idle Memory Lifecycle Supervisor",
+      "dir": "(root)",
+      "parentIdx": 27,
+      "file": "architecture.md",
+      "x": 6.161,
+      "y": 1.759,
+      "z": 0.082,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-158",
+      "kind": "symbol",
+      "label": "RuleBook",
+      "dir": "src-tauri/src",
+      "parentIdx": 28,
+      "file": "src-tauri/src/models.rs",
+      "x": 1.958,
+      "y": 5.719,
+      "z": -0.211,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-159",
+      "kind": "symbol",
+      "label": "FR-2: Rule Management Subsystem",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "PRD.md",
+      "x": 4.498,
+      "y": 1.28,
+      "z": 0.49,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-160",
+      "kind": "symbol",
+      "label": "Db.seed_defaults_if_empty()",
+      "dir": "src-tauri/src",
+      "parentIdx": 32,
+      "file": "src-tauri/src/db.rs",
+      "x": 3.471,
+      "y": 4.561,
+      "z": -2.378,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-161",
+      "kind": "symbol",
+      "label": "@tauri-apps/api",
+      "dir": "(root)",
+      "parentIdx": 35,
+      "file": "package.json",
+      "x": 2.348,
+      "y": -0.256,
+      "z": -0.765,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-162",
+      "kind": "symbol",
+      "label": "SidebarProps",
+      "dir": "src/components",
+      "parentIdx": 36,
+      "file": "src/components/Sidebar.tsx",
+      "x": 0.327,
+      "y": -2.458,
+      "z": -1.929,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-163",
+      "kind": "symbol",
+      "label": "evaluate_chunk_locally()",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 37,
+      "file": "src-tauri/src/audit/engine.rs",
+      "x": -1.638,
+      "y": -2.473,
+      "z": 3.485,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-164",
+      "kind": "symbol",
+      "label": "DocAudit Engine LLM System & Inference Prompts",
+      "dir": "(root)",
+      "parentIdx": 38,
+      "file": "rules.md",
+      "x": 4.88,
+      "y": 1.139,
+      "z": 0.264,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-165",
+      "kind": "symbol",
+      "label": "app",
+      "dir": "src-tauri",
+      "parentIdx": 41,
+      "file": "src-tauri/tauri.conf.json",
+      "x": -6.644,
+      "y": 2.997,
+      "z": -1.295,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-166",
+      "kind": "symbol",
+      "label": "PEAK_RAM_BYTES",
+      "dir": "src-tauri/src",
+      "parentIdx": 42,
+      "file": "src-tauri/src/telemetry.rs",
+      "x": 2.9,
+      "y": 3.354,
+      "z": 0.402,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-167",
+      "kind": "symbol",
+      "label": "execute_glm_ocr_fallback()",
+      "dir": "src-tauri/src",
+      "parentIdx": 45,
+      "file": "src-tauri/src/ingest.rs",
+      "x": 1.377,
+      "y": 3.561,
+      "z": -1.489,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-168",
+      "kind": "symbol",
+      "label": "Program.Main()",
+      "dir": "launcher",
+      "parentIdx": 46,
+      "file": "launcher/DocAuditStudio.cs",
+      "x": 3.085,
+      "y": 7.627,
+      "z": -5.041,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-169",
+      "kind": "symbol",
+      "label": "CloudGateway",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 47,
+      "file": "src-tauri/src/audit/cloud.rs",
+      "x": -4.204,
+      "y": -3.238,
+      "z": 3.576,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-170",
+      "kind": "symbol",
+      "label": "Vault.save_key()",
+      "dir": "src-tauri/src",
+      "parentIdx": 48,
+      "file": "src-tauri/src/vault.rs",
+      "x": 4.373,
+      "y": 3.225,
+      "z": -1.334,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-171",
+      "kind": "symbol",
+      "label": "Bm25.score_query()",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 51,
+      "file": "src-tauri/src/audit/bm25.rs",
+      "x": -2.799,
+      "y": -6.332,
+      "z": 2.748,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-172",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "generate-icons.cjs",
+      "x": 4.046,
+      "y": 0.187,
+      "z": 1.511,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-173",
+      "kind": "symbol",
+      "label": "fs",
+      "dir": "scripts",
+      "parentIdx": 53,
+      "file": "scripts/verify-full-audit.cjs",
+      "x": -1.806,
+      "y": 5.94,
+      "z": 3.793,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-174",
+      "kind": "symbol",
+      "label": "Shield Outline Vector Path",
+      "dir": "public",
+      "parentIdx": 55,
+      "file": "public/shield.svg",
+      "x": -5.209,
+      "y": -4.862,
+      "z": -2.921,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-175",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "scripts",
+      "parentIdx": 56,
+      "file": "scripts/inspect-gguf.cjs",
+      "x": -2.96,
+      "y": 6.53,
+      "z": 4.154,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-176",
+      "kind": "symbol",
+      "label": "Unbranded Flat Monochrome Placeholder Design",
+      "dir": "src-tauri/icons",
+      "parentIdx": 57,
+      "file": "src-tauri/icons/128x128@2x.png",
+      "x": 4.617,
+      "y": -4.152,
+      "z": -3.159,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-177",
+      "kind": "symbol",
+      "label": "Tauri Bundle Icon Set",
+      "dir": "src-tauri/icons",
+      "parentIdx": 58,
+      "file": "src-tauri/icons/32x32.png",
+      "x": 2.06,
+      "y": -6.463,
+      "z": -2.721,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-178",
+      "kind": "symbol",
+      "label": "include",
+      "dir": "(root)",
+      "parentIdx": 59,
+      "file": "tsconfig.json",
+      "x": 6.52,
+      "y": -0.141,
+      "z": 0.444,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-179",
+      "kind": "symbol",
+      "label": "AuditFinding",
+      "dir": "src/types",
+      "parentIdx": 15,
+      "file": "src/types/index.ts",
+      "x": -1.837,
+      "y": -1.395,
+      "z": -0.768,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-180",
+      "kind": "symbol",
+      "label": "Db.constructor()",
+      "dir": "src/services",
+      "parentIdx": 16,
+      "file": "src/services/db.ts",
+      "x": -1.318,
+      "y": 0.954,
+      "z": -1.425,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-181",
+      "kind": "symbol",
+      "label": "AuditEngine.runAudit()",
+      "dir": "src/services",
+      "parentIdx": 17,
+      "file": "src/services/auditEngine.ts",
+      "x": -1.796,
+      "y": -0.016,
+      "z": -0.973,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-182",
+      "kind": "symbol",
+      "label": "TabType",
+      "dir": "src/views",
+      "parentIdx": 20,
+      "file": "src/views/RuleManager.tsx",
+      "x": 2.324,
+      "y": -0.109,
+      "z": 0.602,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-183",
+      "kind": "symbol",
+      "label": "ExportService.exportJSON()",
+      "dir": "src/services",
+      "parentIdx": 21,
+      "file": "src/services/exportService.ts",
+      "x": -0.668,
+      "y": 1.546,
+      "z": -1.911,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-184",
+      "kind": "symbol",
+      "label": "get_audit_run_by_id()",
+      "dir": "src-tauri/src",
+      "parentIdx": 22,
+      "file": "src-tauri/src/lib.rs",
+      "x": 2.544,
+      "y": 5.816,
+      "z": -0.103,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-185",
+      "kind": "symbol",
+      "label": "parseXlsxFile()",
+      "dir": "src/components",
+      "parentIdx": 24,
+      "file": "src/components/DocumentUploadModal.tsx",
+      "x": -0.453,
+      "y": -2.283,
+      "z": -2.019,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-186",
+      "kind": "symbol",
+      "label": "BM25ScoreResult",
+      "dir": "src/services",
+      "parentIdx": 25,
+      "file": "src/services/bm25.ts",
+      "x": -1.459,
+      "y": 0.683,
+      "z": -0.243,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-187",
+      "kind": "symbol",
+      "label": "extractWithGroq()",
+      "dir": "src/services",
+      "parentIdx": 26,
+      "file": "src/services/aiRuleExtractor.ts",
+      "x": -3.052,
+      "y": -0.149,
+      "z": -0.962,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-188",
+      "kind": "symbol",
+      "label": "SQLite WAL Storage Engine (rusqlite)",
+      "dir": "(root)",
+      "parentIdx": 27,
+      "file": "architecture.md",
+      "x": 5.152,
+      "y": 0.887,
+      "z": 0.233,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-189",
+      "kind": "symbol",
+      "label": "AuditFinding",
+      "dir": "src-tauri/src",
+      "parentIdx": 28,
+      "file": "src-tauri/src/models.rs",
+      "x": 2.331,
+      "y": 7.035,
+      "z": -0.593,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-190",
+      "kind": "symbol",
+      "label": "FR-3: Two-Stage Hierarchical Audit Engine",
+      "dir": "(root)",
+      "parentIdx": 31,
+      "file": "PRD.md",
+      "x": 4.113,
+      "y": 2.196,
+      "z": 0.718,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-191",
+      "kind": "symbol",
+      "label": "Db.get_audit_run_by_id()",
+      "dir": "src-tauri/src",
+      "parentIdx": 32,
+      "file": "src-tauri/src/db.rs",
+      "x": 3.942,
+      "y": 5.681,
+      "z": -2.479,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-192",
+      "kind": "symbol",
+      "label": "xlsx",
+      "dir": "(root)",
+      "parentIdx": 35,
+      "file": "package.json",
+      "x": 1.99,
+      "y": -0.763,
+      "z": -0.327,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-193",
+      "kind": "symbol",
+      "label": "AuditProgressPayload",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 37,
+      "file": "src-tauri/src/audit/engine.rs",
+      "x": -1.725,
+      "y": -3.106,
+      "z": 2.155,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-194",
+      "kind": "symbol",
+      "label": "Standard JSON Rule Definitions",
+      "dir": "(root)",
+      "parentIdx": 38,
+      "file": "rules.md",
+      "x": 5.895,
+      "y": 0.753,
+      "z": 1.082,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-195",
+      "kind": "symbol",
+      "label": "security",
+      "dir": "src-tauri",
+      "parentIdx": 41,
+      "file": "src-tauri/tauri.conf.json",
+      "x": -7.257,
+      "y": 2.188,
+      "z": -1.366,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-196",
+      "kind": "symbol",
+      "label": "lazy_static_sysinfo!",
+      "dir": "src-tauri/src",
+      "parentIdx": 42,
+      "file": "src-tauri/src/telemetry.rs",
+      "x": 3.355,
+      "y": 4.466,
+      "z": 0.174,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-197",
+      "kind": "symbol",
+      "label": "format_table_gfm()",
+      "dir": "src-tauri/src",
+      "parentIdx": 45,
+      "file": "src-tauri/src/ingest.rs",
+      "x": 1.39,
+      "y": 5.029,
+      "z": -0.918,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-198",
+      "kind": "symbol",
+      "label": "Program.FindEdgePath()",
+      "dir": "launcher",
+      "parentIdx": 46,
+      "file": "launcher/DocAuditStudio.cs",
+      "x": 2.782,
+      "y": 7.134,
+      "z": -5.28,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-199",
+      "kind": "symbol",
+      "label": "ModelAuditResponse",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 47,
+      "file": "src-tauri/src/audit/cloud.rs",
+      "x": -2.713,
+      "y": -3.952,
+      "z": 3.808,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-200",
+      "kind": "symbol",
+      "label": "Vault.vault_dir()",
+      "dir": "src-tauri/src",
+      "parentIdx": 48,
+      "file": "src-tauri/src/vault.rs",
+      "x": 3.349,
+      "y": 2.791,
+      "z": -0.84,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-201",
+      "kind": "symbol",
+      "label": "BM25Match",
+      "dir": "src-tauri/src/audit",
+      "parentIdx": 51,
+      "file": "src-tauri/src/audit/bm25.rs",
+      "x": -2.49,
+      "y": -6.685,
+      "z": 2.036,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-202",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "generate-icons.cjs",
+      "x": 4.199,
+      "y": -0.257,
+      "z": 1.852,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-203",
+      "kind": "symbol",
+      "label": "path",
+      "dir": "scripts",
+      "parentIdx": 53,
+      "file": "scripts/verify-full-audit.cjs",
+      "x": -2.315,
+      "y": 7.177,
+      "z": 3.583,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-204",
+      "kind": "symbol",
+      "label": "isolatedModules",
+      "dir": "(root)",
+      "parentIdx": 59,
+      "file": "tsconfig.json",
+      "x": 6.435,
+      "y": 0.305,
+      "z": 0.291,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "docaudit-studio-sym-205",
+      "kind": "symbol",
+      "label": "AppSettings",
+      "dir": "src/types",
+      "parentIdx": 15,
+      "file": "src/types/index.ts",
+      "x": -1.708,
+      "y": -1.016,
+      "z": -0.595,
+      "weight": 0.189,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.87,
+      0
+    ],
+    [
+      0,
+      2,
+      0.63,
+      0
+    ],
+    [
+      0,
+      3,
+      0.69,
+      0
+    ],
+    [
+      0,
+      4,
+      0.69,
+      0
+    ],
+    [
+      0,
+      5,
+      0.51,
+      0
+    ],
+    [
+      0,
+      6,
+      0.6,
+      0
+    ],
+    [
+      0,
+      7,
+      0.69,
+      0
+    ],
+    [
+      0,
+      8,
+      0.6,
+      0
+    ],
+    [
+      0,
+      9,
+      0.54,
+      0
+    ],
+    [
+      0,
+      10,
+      0.57,
+      0
+    ],
+    [
+      0,
+      11,
+      0.57,
+      0
+    ],
+    [
+      0,
+      12,
+      0.51,
+      0
+    ],
+    [
+      0,
+      13,
+      0.51,
+      0
+    ],
+    [
+      0,
+      14,
+      0.51,
+      0
+    ],
+    [
+      5,
+      15,
+      0.58,
+      0
+    ],
+    [
+      2,
+      16,
+      0.78,
+      0
+    ],
+    [
+      2,
+      17,
+      0.58,
+      0
+    ],
+    [
+      9,
+      18,
+      0.38,
+      0
+    ],
+    [
+      6,
+      19,
+      0.4,
+      0
+    ],
+    [
+      6,
+      20,
+      0.46,
+      0
+    ],
+    [
+      2,
+      21,
+      0.44,
+      0
+    ],
+    [
+      4,
+      22,
+      0.78,
+      0
+    ],
+    [
+      3,
+      23,
+      0.4,
+      0
+    ],
+    [
+      3,
+      24,
+      0.44,
+      0
+    ],
+    [
+      2,
+      25,
+      0.48,
+      0
+    ],
+    [
+      2,
+      26,
+      0.46,
+      0
+    ],
+    [
+      1,
+      27,
+      0.48,
+      0
+    ],
+    [
+      4,
+      28,
+      0.74,
+      0
+    ],
+    [
+      3,
+      29,
+      0.4,
+      0
+    ],
+    [
+      6,
+      30,
+      0.4,
+      0
+    ],
+    [
+      1,
+      31,
+      0.5,
+      0
+    ],
+    [
+      4,
+      32,
+      0.7,
+      0
+    ],
+    [
+      3,
+      33,
+      0.4,
+      0
+    ],
+    [
+      6,
+      34,
+      0.4,
+      0
+    ],
+    [
+      1,
+      35,
+      0.78,
+      0
+    ],
+    [
+      3,
+      36,
+      0.42,
+      0
+    ],
+    [
+      8,
+      37,
+      0.52,
+      0
+    ],
+    [
+      1,
+      38,
+      0.46,
+      0
+    ],
+    [
+      1,
+      39,
+      0.4,
+      0
+    ],
+    [
+      3,
+      40,
+      0.4,
+      0
+    ],
+    [
+      10,
+      41,
+      0.7,
+      0
+    ],
+    [
+      4,
+      42,
+      0.44,
+      0
+    ],
+    [
+      1,
+      43,
+      0.4,
+      0
+    ],
+    [
+      3,
+      44,
+      0.4,
+      0
+    ],
+    [
+      4,
+      45,
+      0.5,
+      0
+    ],
+    [
+      12,
+      46,
+      0.52,
+      0
+    ],
+    [
+      8,
+      47,
+      0.44,
+      0
+    ],
+    [
+      4,
+      48,
+      0.48,
+      0
+    ],
+    [
+      9,
+      49,
+      0.36,
+      0
+    ],
+    [
+      14,
+      50,
+      0.36,
+      0
+    ],
+    [
+      8,
+      51,
+      0.46,
+      0
+    ],
+    [
+      1,
+      52,
+      0.44,
+      0
+    ],
+    [
+      7,
+      53,
+      0.44,
+      0
+    ],
+    [
+      1,
+      54,
+      0.36,
+      0
+    ],
+    [
+      13,
+      55,
+      0.42,
+      0
+    ],
+    [
+      7,
+      56,
+      0.42,
+      0
+    ],
+    [
+      11,
+      57,
+      0.42,
+      0
+    ],
+    [
+      11,
+      58,
+      0.42,
+      0
+    ],
+    [
+      1,
+      59,
+      0.74,
+      0
+    ],
+    [
+      1,
+      60,
+      0.36,
+      0
+    ],
+    [
+      11,
+      61,
+      0.4,
+      0
+    ],
+    [
+      8,
+      62,
+      0.36,
+      0
+    ],
+    [
+      7,
+      63,
+      0.38,
+      0
+    ],
+    [
+      7,
+      64,
+      0.38,
+      0
+    ],
+    [
+      10,
+      65,
+      0.38,
+      0
+    ],
+    [
+      4,
+      66,
+      0.38,
+      0
+    ],
+    [
+      7,
+      67,
+      0.36,
+      0
+    ],
+    [
+      7,
+      68,
+      0.36,
+      0
+    ],
+    [
+      7,
+      69,
+      0.36,
+      0
+    ],
+    [
+      10,
+      70,
+      0.36,
+      0
+    ],
+    [
+      1,
+      71,
+      0.36,
+      0
+    ],
+    [
+      1,
+      72,
+      0.36,
+      0
+    ],
+    [
+      1,
+      73,
+      0.36,
+      0
+    ],
+    [
+      15,
+      74,
+      0.28,
+      0
+    ],
+    [
+      16,
+      75,
+      0.28,
+      0
+    ],
+    [
+      17,
+      76,
+      0.28,
+      0
+    ],
+    [
+      18,
+      77,
+      0.28,
+      0
+    ],
+    [
+      19,
+      78,
+      0.28,
+      0
+    ],
+    [
+      20,
+      79,
+      0.28,
+      0
+    ],
+    [
+      21,
+      80,
+      0.28,
+      0
+    ],
+    [
+      22,
+      81,
+      0.28,
+      0
+    ],
+    [
+      23,
+      82,
+      0.28,
+      0
+    ],
+    [
+      24,
+      83,
+      0.28,
+      0
+    ],
+    [
+      25,
+      84,
+      0.28,
+      0
+    ],
+    [
+      26,
+      85,
+      0.28,
+      0
+    ],
+    [
+      27,
+      86,
+      0.28,
+      0
+    ],
+    [
+      28,
+      87,
+      0.28,
+      0
+    ],
+    [
+      29,
+      88,
+      0.28,
+      0
+    ],
+    [
+      30,
+      89,
+      0.28,
+      0
+    ],
+    [
+      31,
+      90,
+      0.28,
+      0
+    ],
+    [
+      32,
+      91,
+      0.28,
+      0
+    ],
+    [
+      33,
+      92,
+      0.28,
+      0
+    ],
+    [
+      34,
+      93,
+      0.28,
+      0
+    ],
+    [
+      35,
+      94,
+      0.28,
+      0
+    ],
+    [
+      36,
+      95,
+      0.28,
+      0
+    ],
+    [
+      37,
+      96,
+      0.28,
+      0
+    ],
+    [
+      38,
+      97,
+      0.28,
+      0
+    ],
+    [
+      39,
+      98,
+      0.28,
+      0
+    ],
+    [
+      40,
+      99,
+      0.28,
+      0
+    ],
+    [
+      41,
+      100,
+      0.28,
+      0
+    ],
+    [
+      42,
+      101,
+      0.28,
+      0
+    ],
+    [
+      43,
+      102,
+      0.28,
+      0
+    ],
+    [
+      44,
+      103,
+      0.28,
+      0
+    ],
+    [
+      45,
+      104,
+      0.28,
+      0
+    ],
+    [
+      46,
+      105,
+      0.28,
+      0
+    ],
+    [
+      47,
+      106,
+      0.28,
+      0
+    ],
+    [
+      48,
+      107,
+      0.28,
+      0
+    ],
+    [
+      49,
+      108,
+      0.28,
+      0
+    ],
+    [
+      50,
+      109,
+      0.28,
+      0
+    ],
+    [
+      51,
+      110,
+      0.28,
+      0
+    ],
+    [
+      52,
+      111,
+      0.28,
+      0
+    ],
+    [
+      53,
+      112,
+      0.28,
+      0
+    ],
+    [
+      54,
+      113,
+      0.28,
+      0
+    ],
+    [
+      55,
+      114,
+      0.28,
+      0
+    ],
+    [
+      56,
+      115,
+      0.28,
+      0
+    ],
+    [
+      57,
+      116,
+      0.28,
+      0
+    ],
+    [
+      58,
+      117,
+      0.28,
+      0
+    ],
+    [
+      59,
+      118,
+      0.28,
+      0
+    ],
+    [
+      60,
+      119,
+      0.28,
+      0
+    ],
+    [
+      61,
+      120,
+      0.28,
+      0
+    ],
+    [
+      62,
+      121,
+      0.28,
+      0
+    ],
+    [
+      63,
+      122,
+      0.28,
+      0
+    ],
+    [
+      64,
+      123,
+      0.28,
+      0
+    ],
+    [
+      65,
+      124,
+      0.28,
+      0
+    ],
+    [
+      66,
+      125,
+      0.28,
+      0
+    ],
+    [
+      67,
+      126,
+      0.28,
+      0
+    ],
+    [
+      68,
+      127,
+      0.28,
+      0
+    ],
+    [
+      69,
+      128,
+      0.28,
+      0
+    ],
+    [
+      70,
+      129,
+      0.28,
+      0
+    ],
+    [
+      71,
+      130,
+      0.28,
+      0
+    ],
+    [
+      72,
+      131,
+      0.28,
+      0
+    ],
+    [
+      73,
+      132,
+      0.28,
+      0
+    ],
+    [
+      15,
+      133,
+      0.28,
+      0
+    ],
+    [
+      16,
+      134,
+      0.28,
+      0
+    ],
+    [
+      17,
+      135,
+      0.28,
+      0
+    ],
+    [
+      18,
+      136,
+      0.28,
+      0
+    ],
+    [
+      19,
+      137,
+      0.28,
+      0
+    ],
+    [
+      20,
+      138,
+      0.28,
+      0
+    ],
+    [
+      21,
+      139,
+      0.28,
+      0
+    ],
+    [
+      22,
+      140,
+      0.28,
+      0
+    ],
+    [
+      23,
+      141,
+      0.28,
+      0
+    ],
+    [
+      24,
+      142,
+      0.28,
+      0
+    ],
+    [
+      25,
+      143,
+      0.28,
+      0
+    ],
+    [
+      26,
+      144,
+      0.28,
+      0
+    ],
+    [
+      27,
+      145,
+      0.28,
+      0
+    ],
+    [
+      28,
+      146,
+      0.28,
+      0
+    ],
+    [
+      29,
+      147,
+      0.28,
+      0
+    ],
+    [
+      30,
+      148,
+      0.28,
+      0
+    ],
+    [
+      31,
+      149,
+      0.28,
+      0
+    ],
+    [
+      32,
+      150,
+      0.28,
+      0
+    ],
+    [
+      33,
+      151,
+      0.28,
+      0
+    ],
+    [
+      34,
+      152,
+      0.28,
+      0
+    ],
+    [
+      35,
+      153,
+      0.28,
+      0
+    ],
+    [
+      36,
+      154,
+      0.28,
+      0
+    ],
+    [
+      37,
+      155,
+      0.28,
+      0
+    ],
+    [
+      38,
+      156,
+      0.28,
+      0
+    ],
+    [
+      39,
+      157,
+      0.28,
+      0
+    ],
+    [
+      40,
+      158,
+      0.28,
+      0
+    ],
+    [
+      41,
+      159,
+      0.28,
+      0
+    ],
+    [
+      42,
+      160,
+      0.28,
+      0
+    ],
+    [
+      43,
+      161,
+      0.28,
+      0
+    ],
+    [
+      44,
+      162,
+      0.28,
+      0
+    ],
+    [
+      45,
+      163,
+      0.28,
+      0
+    ],
+    [
+      46,
+      164,
+      0.28,
+      0
+    ],
+    [
+      47,
+      165,
+      0.28,
+      0
+    ],
+    [
+      48,
+      166,
+      0.28,
+      0
+    ],
+    [
+      51,
+      167,
+      0.28,
+      0
+    ],
+    [
+      52,
+      168,
+      0.28,
+      0
+    ],
+    [
+      53,
+      169,
+      0.28,
+      0
+    ],
+    [
+      55,
+      170,
+      0.28,
+      0
+    ],
+    [
+      56,
+      171,
+      0.28,
+      0
+    ],
+    [
+      57,
+      172,
+      0.28,
+      0
+    ],
+    [
+      58,
+      173,
+      0.28,
+      0
+    ],
+    [
+      59,
+      174,
+      0.28,
+      0
+    ],
+    [
+      61,
+      175,
+      0.28,
+      0
+    ],
+    [
+      63,
+      176,
+      0.28,
+      0
+    ],
+    [
+      64,
+      177,
+      0.28,
+      0
+    ],
+    [
+      65,
+      178,
+      0.28,
+      0
+    ],
+    [
+      66,
+      179,
+      0.28,
+      0
+    ],
+    [
+      15,
+      180,
+      0.28,
+      0
+    ],
+    [
+      16,
+      181,
+      0.28,
+      0
+    ],
+    [
+      17,
+      182,
+      0.28,
+      0
+    ],
+    [
+      19,
+      183,
+      0.28,
+      0
+    ],
+    [
+      20,
+      184,
+      0.28,
+      0
+    ],
+    [
+      21,
+      185,
+      0.28,
+      0
+    ],
+    [
+      22,
+      186,
+      0.28,
+      0
+    ],
+    [
+      23,
+      187,
+      0.28,
+      0
+    ],
+    [
+      24,
+      188,
+      0.28,
+      0
+    ],
+    [
+      25,
+      189,
+      0.28,
+      0
+    ],
+    [
+      26,
+      190,
+      0.28,
+      0
+    ],
+    [
+      27,
+      191,
+      0.28,
+      0
+    ],
+    [
+      28,
+      192,
+      0.28,
+      0
+    ],
+    [
+      29,
+      193,
+      0.28,
+      0
+    ],
+    [
+      30,
+      194,
+      0.28,
+      0
+    ],
+    [
+      31,
+      195,
+      0.28,
+      0
+    ],
+    [
+      32,
+      196,
+      0.28,
+      0
+    ],
+    [
+      33,
+      197,
+      0.28,
+      0
+    ],
+    [
+      34,
+      198,
+      0.28,
+      0
+    ],
+    [
+      35,
+      199,
+      0.28,
+      0
+    ],
+    [
+      36,
+      200,
+      0.28,
+      0
+    ],
+    [
+      37,
+      201,
+      0.28,
+      0
+    ],
+    [
+      38,
+      202,
+      0.28,
+      0
+    ],
+    [
+      39,
+      203,
+      0.28,
+      0
+    ],
+    [
+      40,
+      204,
+      0.28,
+      0
+    ],
+    [
+      41,
+      205,
+      0.28,
+      0
+    ],
+    [
+      42,
+      206,
+      0.28,
+      0
+    ],
+    [
+      43,
+      207,
+      0.28,
+      0
+    ],
+    [
+      44,
+      208,
+      0.28,
+      0
+    ],
+    [
+      45,
+      209,
+      0.28,
+      0
+    ],
+    [
+      46,
+      210,
+      0.28,
+      0
+    ],
+    [
+      47,
+      211,
+      0.28,
+      0
+    ],
+    [
+      48,
+      212,
+      0.28,
+      0
+    ],
+    [
+      51,
+      213,
+      0.28,
+      0
+    ],
+    [
+      52,
+      214,
+      0.28,
+      0
+    ],
+    [
+      53,
+      215,
+      0.28,
+      0
+    ],
+    [
+      55,
+      216,
+      0.28,
+      0
+    ],
+    [
+      56,
+      217,
+      0.28,
+      0
+    ],
+    [
+      57,
+      218,
+      0.28,
+      0
+    ],
+    [
+      58,
+      219,
+      0.28,
+      0
+    ],
+    [
+      59,
+      220,
+      0.28,
+      0
+    ],
+    [
+      61,
+      221,
+      0.28,
+      0
+    ],
+    [
+      15,
+      222,
+      0.28,
+      0
+    ],
+    [
+      16,
+      223,
+      0.28,
+      0
+    ],
+    [
+      17,
+      224,
+      0.28,
+      0
+    ],
+    [
+      20,
+      225,
+      0.28,
+      0
+    ],
+    [
+      21,
+      226,
+      0.28,
+      0
+    ],
+    [
+      22,
+      227,
+      0.28,
+      0
+    ],
+    [
+      24,
+      228,
+      0.28,
+      0
+    ],
+    [
+      25,
+      229,
+      0.28,
+      0
+    ],
+    [
+      26,
+      230,
+      0.28,
+      0
+    ],
+    [
+      27,
+      231,
+      0.28,
+      0
+    ],
+    [
+      28,
+      232,
+      0.28,
+      0
+    ],
+    [
+      31,
+      233,
+      0.28,
+      0
+    ],
+    [
+      32,
+      234,
+      0.28,
+      0
+    ],
+    [
+      35,
+      235,
+      0.28,
+      0
+    ],
+    [
+      36,
+      236,
+      0.28,
+      0
+    ],
+    [
+      37,
+      237,
+      0.28,
+      0
+    ],
+    [
+      38,
+      238,
+      0.28,
+      0
+    ],
+    [
+      41,
+      239,
+      0.28,
+      0
+    ],
+    [
+      42,
+      240,
+      0.28,
+      0
+    ],
+    [
+      45,
+      241,
+      0.28,
+      0
+    ],
+    [
+      46,
+      242,
+      0.28,
+      0
+    ],
+    [
+      47,
+      243,
+      0.28,
+      0
+    ],
+    [
+      48,
+      244,
+      0.28,
+      0
+    ],
+    [
+      51,
+      245,
+      0.28,
+      0
+    ],
+    [
+      52,
+      246,
+      0.28,
+      0
+    ],
+    [
+      53,
+      247,
+      0.28,
+      0
+    ],
+    [
+      55,
+      248,
+      0.28,
+      0
+    ],
+    [
+      56,
+      249,
+      0.28,
+      0
+    ],
+    [
+      57,
+      250,
+      0.28,
+      0
+    ],
+    [
+      58,
+      251,
+      0.28,
+      0
+    ],
+    [
+      59,
+      252,
+      0.28,
+      0
+    ],
+    [
+      15,
+      253,
+      0.28,
+      0
+    ],
+    [
+      16,
+      254,
+      0.28,
+      0
+    ],
+    [
+      17,
+      255,
+      0.28,
+      0
+    ],
+    [
+      20,
+      256,
+      0.28,
+      0
+    ],
+    [
+      21,
+      257,
+      0.28,
+      0
+    ],
+    [
+      22,
+      258,
+      0.28,
+      0
+    ],
+    [
+      24,
+      259,
+      0.28,
+      0
+    ],
+    [
+      25,
+      260,
+      0.28,
+      0
+    ],
+    [
+      26,
+      261,
+      0.28,
+      0
+    ],
+    [
+      27,
+      262,
+      0.28,
+      0
+    ],
+    [
+      28,
+      263,
+      0.28,
+      0
+    ],
+    [
+      31,
+      264,
+      0.28,
+      0
+    ],
+    [
+      32,
+      265,
+      0.28,
+      0
+    ],
+    [
+      35,
+      266,
+      0.28,
+      0
+    ],
+    [
+      37,
+      267,
+      0.28,
+      0
+    ],
+    [
+      38,
+      268,
+      0.28,
+      0
+    ],
+    [
+      41,
+      269,
+      0.28,
+      0
+    ],
+    [
+      42,
+      270,
+      0.28,
+      0
+    ],
+    [
+      45,
+      271,
+      0.28,
+      0
+    ],
+    [
+      46,
+      272,
+      0.28,
+      0
+    ],
+    [
+      47,
+      273,
+      0.28,
+      0
+    ],
+    [
+      48,
+      274,
+      0.28,
+      0
+    ],
+    [
+      51,
+      275,
+      0.28,
+      0
+    ],
+    [
+      52,
+      276,
+      0.28,
+      0
+    ],
+    [
+      53,
+      277,
+      0.28,
+      0
+    ],
+    [
+      59,
+      278,
+      0.28,
+      0
+    ],
+    [
+      15,
+      279,
+      0.28,
+      0
+    ],
+    [
+      2,
+      5,
+      1,
+      1
+    ],
+    [
+      3,
+      5,
+      0.872,
+      1
+    ],
+    [
+      2,
+      6,
+      0.842,
+      1
+    ],
+    [
+      5,
+      6,
+      0.798,
+      1
+    ],
+    [
+      3,
+      2,
+      0.771,
+      1
+    ],
+    [
+      1,
+      3,
+      0.75,
+      1
+    ],
+    [
+      9,
+      6,
+      0.713,
+      1
+    ],
+    [
+      9,
+      3,
+      0.684,
+      1
+    ],
+    [
+      3,
+      6,
+      0.667,
+      1
+    ],
+    [
+      9,
+      5,
+      0.648,
+      1
+    ],
+    [
+      1,
+      6,
+      0.648,
+      1
+    ],
+    [
+      9,
+      2,
+      0.627,
+      1
+    ],
+    [
+      1,
+      2,
+      0.576,
+      1
+    ],
+    [
+      4,
+      8,
+      0.576,
+      1
+    ],
+    [
+      1,
+      9,
+      0.505,
+      1
+    ],
+    [
+      1,
+      14,
+      0.505,
+      1
+    ],
+    [
+      16,
+      15,
+      0.853,
+      1
+    ],
+    [
+      17,
+      15,
+      0.787,
+      1
+    ],
+    [
+      18,
+      15,
+      0.629,
+      1
+    ],
+    [
+      29,
+      15,
+      0.607,
+      1
+    ],
+    [
+      23,
+      15,
+      0.607,
+      1
+    ],
+    [
+      15,
+      19,
+      0.607,
+      1
+    ],
+    [
+      15,
+      20,
+      0.607,
+      1
+    ],
+    [
+      33,
+      15,
+      0.582,
+      1
+    ],
+    [
+      25,
+      15,
+      0.582,
+      1
+    ],
+    [
+      23,
+      21,
+      0.554,
+      1
+    ],
+    [
+      24,
+      15,
+      0.554,
+      1
+    ],
+    [
+      26,
+      15,
+      0.554,
+      1
+    ],
+    [
+      31,
+      27,
+      0.554,
+      1
+    ],
+    [
+      18,
+      36,
+      0.52,
+      1
+    ],
+    [
+      21,
+      30,
+      0.52,
+      1
+    ],
+    [
+      18,
+      34,
+      0.478,
+      1
+    ],
+    [
+      18,
+      40,
+      0.478,
+      1
+    ],
+    [
+      44,
+      17,
+      0.478,
+      1
+    ],
+    [
+      35,
+      24,
+      0.478,
+      1
+    ],
+    [
+      39,
+      38,
+      0.478,
+      1
+    ],
+    [
+      22,
+      42,
+      0.425,
+      1
+    ],
+    [
+      32,
+      22,
+      0.425,
+      1
+    ],
+    [
+      37,
+      22,
+      0.425,
+      1
+    ],
+    [
+      32,
+      28,
+      0.425,
+      1
+    ],
+    [
+      18,
+      49,
+      0.425,
+      1
+    ],
+    [
+      35,
+      54,
+      0.425,
+      1
+    ],
+    [
+      43,
+      39,
+      0.425,
+      1
+    ],
+    [
+      45,
+      42,
+      0.349,
+      1
+    ],
+    [
+      47,
+      48,
+      0.349,
+      1
+    ],
+    [
+      37,
+      62,
+      0.349,
+      1
+    ],
+    [
+      71,
+      72,
+      0.349,
+      1
+    ],
+    [
+      50,
+      39,
+      0.349,
+      1
+    ],
+    [
+      43,
+      60,
+      0.349,
+      1
+    ],
+    [
+      21,
+      19,
+      0.554,
+      1
+    ],
+    [
+      25,
+      20,
+      0.554,
+      1
+    ],
+    [
+      21,
+      15,
+      0.554,
+      1
+    ],
+    [
+      17,
+      25,
+      0.52,
+      1
+    ],
+    [
+      26,
+      20,
+      0.52,
+      1
+    ],
+    [
+      18,
+      17,
+      0.52,
+      1
+    ],
+    [
+      18,
+      29,
+      0.478,
+      1
+    ],
+    [
+      18,
+      19,
+      0.478,
+      1
+    ],
+    [
+      18,
+      20,
+      0.478,
+      1
+    ],
+    [
+      18,
+      30,
+      0.478,
+      1
+    ],
+    [
+      24,
+      26,
+      0.478,
+      1
+    ],
+    [
+      33,
+      19,
+      0.478,
+      1
+    ],
+    [
+      23,
+      19,
+      0.478,
+      1
+    ],
+    [
+      24,
+      19,
+      0.478,
+      1
+    ],
+    [
+      40,
+      15,
+      0.478,
+      1
+    ],
+    [
+      23,
+      17,
+      0.478,
+      1
+    ],
+    [
+      36,
+      15,
+      0.478,
+      1
+    ],
+    [
+      17,
+      19,
+      0.478,
+      1
+    ],
+    [
+      15,
+      30,
+      0.478,
+      1
+    ],
+    [
+      15,
+      34,
+      0.478,
+      1
+    ],
+    [
+      18,
+      16,
+      0.478,
+      1
+    ],
+    [
+      24,
+      16,
+      0.478,
+      1
+    ],
+    [
+      16,
+      34,
+      0.478,
+      1
+    ],
+    [
+      27,
+      38,
+      0.478,
+      1
+    ],
+    [
+      22,
+      28,
+      0.425,
+      1
+    ],
+    [
+      17,
+      16,
+      0.425,
+      1
+    ],
+    [
+      16,
+      20,
+      0.425,
+      1
+    ],
+    [
+      35,
+      40,
+      0.425,
+      1
+    ],
+    [
+      35,
+      33,
+      0.425,
+      1
+    ],
+    [
+      35,
+      29,
+      0.425,
+      1
+    ],
+    [
+      35,
+      23,
+      0.425,
+      1
+    ],
+    [
+      35,
+      44,
+      0.425,
+      1
+    ],
+    [
+      35,
+      36,
+      0.425,
+      1
+    ],
+    [
+      35,
+      49,
+      0.425,
+      1
+    ],
+    [
+      35,
+      21,
+      0.425,
+      1
+    ],
+    [
+      37,
+      42,
+      0.425,
+      1
+    ],
+    [
+      35,
+      19,
+      0.425,
+      1
+    ],
+    [
+      35,
+      30,
+      0.425,
+      1
+    ],
+    [
+      35,
+      20,
+      0.425,
+      1
+    ],
+    [
+      35,
+      34,
+      0.425,
+      1
+    ],
+    [
+      35,
+      17,
+      0.349,
+      1
+    ],
+    [
+      35,
+      18,
+      0.349,
+      1
+    ],
+    [
+      35,
+      26,
+      0.349,
+      1
+    ],
+    [
+      35,
+      16,
+      0.349,
+      1
+    ],
+    [
+      47,
+      37,
+      0.349,
+      1
+    ],
+    [
+      45,
+      22,
+      0.349,
+      1
+    ],
+    [
+      31,
+      39,
+      0.349,
+      1
+    ],
+    [
+      27,
+      39,
+      0.349,
+      1
+    ],
+    [
+      50,
+      27,
+      0.349,
+      1
+    ],
+    [
+      50,
+      31,
+      0.349,
+      1
+    ],
+    [
+      31,
+      43,
+      0.349,
+      1
+    ],
+    [
+      31,
+      38,
+      0.349,
+      1
+    ],
+    [
+      27,
+      43,
+      0.349,
+      1
+    ],
+    [
+      76,
+      235,
+      0.8,
+      1
+    ],
+    [
+      242,
+      272,
+      0.8,
+      1
+    ],
+    [
+      169,
+      215,
+      0.8,
+      1
+    ],
+    [
+      136,
+      193,
+      0.8,
+      1
+    ],
+    [
+      136,
+      200,
+      0.8,
+      1
+    ],
+    [
+      136,
+      137,
+      0.8,
+      1
+    ],
+    [
+      136,
+      138,
+      0.8,
+      1
+    ],
+    [
+      136,
+      148,
+      0.8,
+      1
+    ],
+    [
+      136,
+      152,
+      0.8,
+      1
+    ],
+    [
+      136,
+      158,
+      0.8,
+      1
+    ],
+    [
+      142,
+      259,
+      0.8,
+      1
+    ],
+    [
+      142,
+      230,
+      0.8,
+      1
+    ],
+    [
+      142,
+      228,
+      0.8,
+      1
+    ],
+    [
+      141,
+      226,
+      0.8,
+      1
+    ],
+    [
+      141,
+      185,
+      0.8,
+      1
+    ],
+    [
+      141,
+      257,
+      0.8,
+      1
+    ],
+    [
+      144,
+      230,
+      0.8,
+      1
+    ],
+    [
+      144,
+      261,
+      0.8,
+      1
+    ],
+    [
+      182,
+      255,
+      0.8,
+      1
+    ],
+    [
+      84,
+      182,
+      0.8,
+      1
+    ],
+    [
+      134,
+      254,
+      0.8,
+      1
+    ],
+    [
+      165,
+      211,
+      0.8,
+      1
+    ],
+    [
+      201,
+      237,
+      0.8,
+      1
+    ],
+    [
+      196,
+      234,
+      0.8,
+      1
+    ],
+    [
+      206,
+      241,
+      0.8,
+      1
+    ],
+    [
+      163,
+      241,
+      0.8,
+      1
+    ],
+    [
+      163,
+      209,
+      0.8,
+      1
+    ],
+    [
+      212,
+      274,
+      0.8,
+      1
+    ],
+    [
+      244,
+      274,
+      0.8,
+      1
+    ],
+    [
+      137,
+      197,
+      0.8,
+      1
+    ],
+    [
+      137,
+      141,
+      0.8,
+      1
+    ],
+    [
+      137,
+      226,
+      0.8,
+      1
+    ],
+    [
+      137,
+      185,
+      0.8,
+      1
+    ],
+    [
+      137,
+      257,
+      0.8,
+      1
+    ],
+    [
+      137,
+      142,
+      0.8,
+      1
+    ],
+    [
+      148,
+      226,
+      0.8,
+      1
+    ],
+    [
+      148,
+      185,
+      0.8,
+      1
+    ],
+    [
+      84,
+      138,
+      0.8,
+      1
+    ],
+    [
+      138,
+      144,
+      0.8,
+      1
+    ],
+    [
+      204,
+      253,
+      0.8,
+      1
+    ],
+    [
+      133,
+      188,
+      0.8,
+      1
+    ],
+    [
+      133,
+      151,
+      0.8,
+      1
+    ],
+    [
+      151,
+      253,
+      0.8,
+      1
+    ],
+    [
+      133,
+      147,
+      0.8,
+      1
+    ],
+    [
+      135,
+      187,
+      0.8,
+      1
+    ],
+    [
+      187,
+      253,
+      0.8,
+      1
+    ],
+    [
+      180,
+      187,
+      0.8,
+      1
+    ],
+    [
+      135,
+      162,
+      0.8,
+      1
+    ],
+    [
+      190,
+      222,
+      0.8,
+      1
+    ],
+    [
+      135,
+      253,
+      0.8,
+      1
+    ],
+    [
+      75,
+      222,
+      0.8,
+      1
+    ],
+    [
+      75,
+      133,
+      0.8,
+      1
+    ],
+    [
+      75,
+      180,
+      0.8,
+      1
+    ],
+    [
+      75,
+      279,
+      0.8,
+      1
+    ],
+    [
+      91,
+      140,
+      0.8,
+      1
+    ],
+    [
+      140,
+      155,
+      0.8,
+      1
+    ],
+    [
+      146,
+      263,
+      0.8,
+      1
+    ],
+    [
+      192,
+      263,
+      0.8,
+      1
+    ],
+    [
+      133,
+      183,
+      0.8,
+      1
+    ],
+    [
+      180,
+      183,
+      0.8,
+      1
+    ],
+    [
+      135,
+      183,
+      0.8,
+      1
+    ],
+    [
+      183,
+      253,
+      0.8,
+      1
+    ],
+    [
+      180,
+      194,
+      0.8,
+      1
+    ],
+    [
+      222,
+      225,
+      0.8,
+      1
+    ],
+    [
+      184,
+      222,
+      0.8,
+      1
+    ],
+    [
+      133,
+      184,
+      0.8,
+      1
+    ],
+    [
+      198,
+      279,
+      0.8,
+      1
+    ],
+    [
+      180,
+      255,
+      0.8,
+      1
+    ],
+    [
+      180,
+      182,
+      0.8,
+      1
+    ],
+    [
+      245,
+      275,
+      0.8,
+      1
+    ],
+    [
+      211,
+      273,
+      0.8,
+      1
+    ],
+    [
+      165,
+      273,
+      0.8,
+      1
+    ],
+    [
+      140,
+      227,
+      0.8,
+      1
+    ],
+    [
+      140,
+      258,
+      0.8,
+      1
+    ],
+    [
+      140,
+      186,
+      0.8,
+      1
+    ],
+    [
+      94,
+      235,
+      0.8,
+      1
+    ],
+    [
+      94,
+      199,
+      0.8,
+      1
+    ],
+    [
+      94,
+      153,
+      0.8,
+      1
+    ],
+    [
+      94,
+      266,
+      0.8,
+      1
+    ],
+    [
+      77,
+      224,
+      0.8,
+      1
+    ],
+    [
+      77,
+      135,
+      0.8,
+      1
+    ],
+    [
+      77,
+      279,
+      0.8,
+      1
+    ],
+    [
+      77,
+      253,
+      0.8,
+      1
+    ],
+    [
+      77,
+      222,
+      0.8,
+      1
+    ],
+    [
+      77,
+      180,
+      0.8,
+      1
+    ],
+    [
+      77,
+      133,
+      0.8,
+      1
+    ],
+    [
+      77,
+      193,
+      0.8,
+      1
+    ],
+    [
+      77,
+      154,
+      0.8,
+      1
+    ],
+    [
+      77,
+      200,
+      0.8,
+      1
+    ],
+    [
+      77,
+      158,
+      0.8,
+      1
+    ],
+    [
+      77,
+      137,
+      0.8,
+      1
+    ],
+    [
+      77,
+      138,
+      0.8,
+      1
+    ],
+    [
+      77,
+      148,
+      0.8,
+      1
+    ],
+    [
+      77,
+      152,
+      0.8,
+      1
+    ],
+    [
+      77,
+      223,
+      0.8,
+      1
+    ],
+    [
+      99,
+      253,
+      0.8,
+      1
+    ],
+    [
+      83,
+      133,
+      0.8,
+      1
+    ],
+    [
+      83,
+      223,
+      0.8,
+      1
+    ],
+    [
+      83,
+      230,
+      0.8,
+      1
+    ],
+    [
+      92,
+      253,
+      0.8,
+      1
+    ],
+    [
+      92,
+      133,
+      0.8,
+      1
+    ],
+    [
+      88,
+      133,
+      0.8,
+      1
+    ],
+    [
+      82,
+      253,
+      0.8,
+      1
+    ],
+    [
+      82,
+      180,
+      0.8,
+      1
+    ],
+    [
+      82,
+      135,
+      0.8,
+      1
+    ],
+    [
+      80,
+      82,
+      0.8,
+      1
+    ],
+    [
+      103,
+      135,
+      0.8,
+      1
+    ],
+    [
+      108,
+      136,
+      0.8,
+      1
+    ],
+    [
+      85,
+      279,
+      0.8,
+      1
+    ],
+    [
+      85,
+      222,
+      0.8,
+      1
+    ],
+    [
+      76,
+      279,
+      0.8,
+      1
+    ],
+    [
+      76,
+      253,
+      0.8,
+      1
+    ],
+    [
+      76,
+      222,
+      0.8,
+      1
+    ],
+    [
+      76,
+      180,
+      0.8,
+      1
+    ],
+    [
+      76,
+      133,
+      0.8,
+      1
+    ],
+    [
+      76,
+      84,
+      0.8,
+      1
+    ],
+    [
+      76,
+      223,
+      0.8,
+      1
+    ],
+    [
+      181,
+      279,
+      0.8,
+      1
+    ],
+    [
+      181,
+      222,
+      0.8,
+      1
+    ],
+    [
+      180,
+      181,
+      0.8,
+      1
+    ],
+    [
+      133,
+      181,
+      0.8,
+      1
+    ],
+    [
+      139,
+      180,
+      0.8,
+      1
+    ],
+    [
+      78,
+      253,
+      0.8,
+      1
+    ],
+    [
+      78,
+      180,
+      0.8,
+      1
+    ],
+    [
+      78,
+      133,
+      0.8,
+      1
+    ],
+    [
+      78,
+      135,
+      0.8,
+      1
+    ],
+    [
+      78,
+      197,
+      0.8,
+      1
+    ],
+    [
+      78,
+      141,
+      0.8,
+      1
+    ],
+    [
+      78,
+      80,
+      0.8,
+      1
+    ],
+    [
+      78,
+      142,
+      0.8,
+      1
+    ],
+    [
+      89,
+      180,
+      0.8,
+      1
+    ],
+    [
+      80,
+      89,
+      0.8,
+      1
+    ],
+    [
+      79,
+      222,
+      0.8,
+      1
+    ],
+    [
+      79,
+      133,
+      0.8,
+      1
+    ],
+    [
+      79,
+      223,
+      0.8,
+      1
+    ],
+    [
+      79,
+      84,
+      0.8,
+      1
+    ],
+    [
+      79,
+      260,
+      0.8,
+      1
+    ],
+    [
+      79,
+      190,
+      0.8,
+      1
+    ],
+    [
+      79,
+      144,
+      0.8,
+      1
+    ],
+    [
+      93,
+      279,
+      0.8,
+      1
+    ],
+    [
+      93,
+      223,
+      0.8,
+      1
+    ],
+    [
+      77,
+      153,
+      0.8,
+      1
+    ],
+    [
+      76,
+      77,
+      0.8,
+      1
+    ],
+    [
+      74,
+      77,
+      0.8,
+      1
+    ],
+    [
+      77,
+      88,
+      0.8,
+      1
+    ],
+    [
+      77,
+      95,
+      0.8,
+      1
+    ],
+    [
+      77,
+      99,
+      0.8,
+      1
+    ],
+    [
+      77,
+      78,
+      0.8,
+      1
+    ],
+    [
+      77,
+      79,
+      0.8,
+      1
+    ],
+    [
+      77,
+      89,
+      0.8,
+      1
+    ],
+    [
+      77,
+      93,
+      0.8,
+      1
+    ],
+    [
+      77,
+      181,
+      0.8,
+      1
+    ],
+    [
+      99,
+      153,
+      0.8,
+      1
+    ],
+    [
+      99,
+      199,
+      0.8,
+      1
+    ],
+    [
+      74,
+      99,
+      0.8,
+      1
+    ],
+    [
+      83,
+      153,
+      0.8,
+      1
+    ],
+    [
+      83,
+      266,
+      0.8,
+      1
+    ],
+    [
+      74,
+      83,
+      0.8,
+      1
+    ],
+    [
+      83,
+      181,
+      0.8,
+      1
+    ],
+    [
+      83,
+      85,
+      0.8,
+      1
+    ],
+    [
+      83,
+      199,
+      0.8,
+      1
+    ],
+    [
+      92,
+      153,
+      0.8,
+      1
+    ],
+    [
+      74,
+      92,
+      0.8,
+      1
+    ],
+    [
+      92,
+      199,
+      0.8,
+      1
+    ],
+    [
+      88,
+      153,
+      0.8,
+      1
+    ],
+    [
+      74,
+      88,
+      0.8,
+      1
+    ],
+    [
+      88,
+      199,
+      0.8,
+      1
+    ],
+    [
+      82,
+      153,
+      0.8,
+      1
+    ],
+    [
+      82,
+      199,
+      0.8,
+      1
+    ],
+    [
+      74,
+      82,
+      0.8,
+      1
+    ],
+    [
+      76,
+      82,
+      0.8,
+      1
+    ],
+    [
+      82,
+      139,
+      0.8,
+      1
+    ],
+    [
+      103,
+      153,
+      0.8,
+      1
+    ],
+    [
+      103,
+      199,
+      0.8,
+      1
+    ],
+    [
+      76,
+      103,
+      0.8,
+      1
+    ],
+    [
+      95,
+      153,
+      0.8,
+      1
+    ],
+    [
+      95,
+      199,
+      0.8,
+      1
+    ],
+    [
+      74,
+      95,
+      0.8,
+      1
+    ],
+    [
+      108,
+      153,
+      0.8,
+      1
+    ],
+    [
+      77,
+      108,
+      0.8,
+      1
+    ],
+    [
+      74,
+      85,
+      0.8,
+      1
+    ],
+    [
+      74,
+      76,
+      0.8,
+      1
+    ],
+    [
+      76,
+      143,
+      0.8,
+      1
+    ],
+    [
+      76,
+      181,
+      0.8,
+      1
+    ],
+    [
+      74,
+      143,
+      0.8,
+      1
+    ],
+    [
+      181,
+      235,
+      0.8,
+      1
+    ],
+    [
+      74,
+      181,
+      0.8,
+      1
+    ],
+    [
+      139,
+      266,
+      0.8,
+      1
+    ],
+    [
+      74,
+      139,
+      0.8,
+      1
+    ],
+    [
+      106,
+      107,
+      0.8,
+      1
+    ],
+    [
+      96,
+      243,
+      0.8,
+      1
+    ],
+    [
+      96,
+      160,
+      0.8,
+      1
+    ],
+    [
+      121,
+      155,
+      0.8,
+      1
+    ],
+    [
+      150,
+      232,
+      0.8,
+      1
+    ],
+    [
+      81,
+      232,
+      0.8,
+      1
+    ],
+    [
+      81,
+      155,
+      0.8,
+      1
+    ],
+    [
+      81,
+      91,
+      0.8,
+      1
+    ],
+    [
+      78,
+      153,
+      0.8,
+      1
+    ],
+    [
+      74,
+      78,
+      0.8,
+      1
+    ],
+    [
+      76,
+      78,
+      0.8,
+      1
+    ],
+    [
+      78,
+      92,
+      0.8,
+      1
+    ],
+    [
+      78,
+      199,
+      0.8,
+      1
+    ],
+    [
+      78,
+      82,
+      0.8,
+      1
+    ],
+    [
+      78,
+      139,
+      0.8,
+      1
+    ],
+    [
+      78,
+      83,
+      0.8,
+      1
+    ],
+    [
+      89,
+      153,
+      0.8,
+      1
+    ],
+    [
+      89,
+      199,
+      0.8,
+      1
+    ],
+    [
+      74,
+      89,
+      0.8,
+      1
+    ],
+    [
+      89,
+      139,
+      0.8,
+      1
+    ],
+    [
+      79,
+      153,
+      0.8,
+      1
+    ],
+    [
+      79,
+      199,
+      0.8,
+      1
+    ],
+    [
+      74,
+      79,
+      0.8,
+      1
+    ],
+    [
+      79,
+      181,
+      0.8,
+      1
+    ],
+    [
+      79,
+      143,
+      0.8,
+      1
+    ],
+    [
+      79,
+      85,
+      0.8,
+      1
+    ],
+    [
+      93,
+      153,
+      0.8,
+      1
+    ],
+    [
+      93,
+      199,
+      0.8,
+      1
+    ],
+    [
+      74,
+      93,
+      0.8,
+      1
+    ]
+  ]
+}

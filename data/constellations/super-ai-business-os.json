@@ -1,0 +1,8407 @@
+{
+  "slug": "super-ai-business-os",
+  "name": "Super: AI Business OS",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "In Development",
+  "graphSource": "super.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 744,
+    "links": 1376,
+    "communities": 51,
+    "files": 184
+  },
+  "counts": {
+    "dirs": 23,
+    "files": 184,
+    "symbols": 72,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "super-ai-business-os-repo",
+      "kind": "repo",
+      "label": "Super: AI Business OS",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "mail-wise/src/app/page.js",
+      "nodeCount": 744,
+      "dirCount": 23,
+      "fileCount": 184,
+      "linkCount": 1376
+    },
+    {
+      "id": "super-ai-business-os-dir-0",
+      "kind": "dir",
+      "label": "ai-business-os/src/app",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 4.427,
+      "orbitAngle": 0.262,
+      "orbitTilt": 0.408,
+      "orbitSpeed": 0.068,
+      "x": 4.277,
+      "y": 1.052,
+      "z": 0.455,
+      "weight": 0.84,
+      "file": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
+      "fileCount": 31,
+      "nodeCount": 93
+    },
+    {
+      "id": "super-ai-business-os-dir-1",
+      "kind": "dir",
+      "label": "ai-business-os/src/lib",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 4.264,
+      "orbitAngle": 2.662,
+      "orbitTilt": -0.379,
+      "orbitSpeed": -0.043,
+      "x": -3.782,
+      "y": 1.828,
+      "z": -0.728,
+      "weight": 0.784,
+      "file": "ai-business-os/src/lib/auth-helpers.js",
+      "fileCount": 13,
+      "nodeCount": 50
+    },
+    {
+      "id": "super-ai-business-os-dir-2",
+      "kind": "dir",
+      "label": "social-scheduler/src/app",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 4.566,
+      "orbitAngle": 5.062,
+      "orbitTilt": 0.794,
+      "orbitSpeed": 0.063,
+      "x": 1.563,
+      "y": -3.008,
+      "z": -3.058,
+      "weight": 0.796,
+      "file": "social-scheduler/src/app/api/posts/route.js",
+      "fileCount": 19,
+      "nodeCount": 50
+    },
+    {
+      "id": "super-ai-business-os-dir-3",
+      "kind": "dir",
+      "label": "ai-knowledge-base/src/app",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 4.907,
+      "orbitAngle": 1.179,
+      "orbitTilt": -0.648,
+      "orbitSpeed": -0.05,
+      "x": 1.876,
+      "y": 3.614,
+      "z": -2.739,
+      "weight": 0.787,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
+      "fileCount": 16,
+      "nodeCount": 47
+    },
+    {
+      "id": "super-ai-business-os-dir-4",
+      "kind": "dir",
+      "label": "geo-checker/src/app",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 5.134,
+      "orbitAngle": 3.578,
+      "orbitTilt": 0.673,
+      "orbitSpeed": 0.033,
+      "x": -4.651,
+      "y": -1.699,
+      "z": -1.354,
+      "weight": 0.784,
+      "file": "geo-checker/src/app/api/generation/route.js",
+      "fileCount": 16,
+      "nodeCount": 44
+    },
+    {
+      "id": "super-ai-business-os-dir-5",
+      "kind": "dir",
+      "label": "mail-wise/src/app",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 0,
+      "orbitRadius": 5.252,
+      "orbitAngle": 5.978,
+      "orbitTilt": -0.641,
+      "orbitSpeed": -0.033,
+      "x": 5.01,
+      "y": -1.263,
+      "z": 0.942,
+      "weight": 0.76,
+      "file": "mail-wise/src/app/page.js",
+      "fileCount": 12,
+      "nodeCount": 32
+    },
+    {
+      "id": "super-ai-business-os-dir-6",
+      "kind": "dir",
+      "label": "mail-wise/src/lib",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 5.587,
+      "orbitAngle": 2.095,
+      "orbitTilt": 0.577,
+      "orbitSpeed": 0.037,
+      "x": -2.797,
+      "y": 4.053,
+      "z": 2.638,
+      "weight": 0.722,
+      "file": "mail-wise/src/lib/config.js",
+      "fileCount": 7,
+      "nodeCount": 20
+    },
+    {
+      "id": "super-ai-business-os-dir-7",
+      "kind": "dir",
+      "label": "ai-knowledge-base/src/lib",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 5.932,
+      "orbitAngle": 4.495,
+      "orbitTilt": -0.281,
+      "orbitSpeed": -0.066,
+      "x": -1.279,
+      "y": -5.566,
+      "z": 1.606,
+      "weight": 0.701,
+      "file": "ai-knowledge-base/src/lib/auth.js",
+      "fileCount": 6,
+      "nodeCount": 14
+    },
+    {
+      "id": "super-ai-business-os-dir-8",
+      "kind": "dir",
+      "label": "social-scheduler/src/lib",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 6.023,
+      "orbitAngle": 0.612,
+      "orbitTilt": 0.348,
+      "orbitSpeed": 0.036,
+      "x": 4.93,
+      "y": 3.253,
+      "z": 1.18,
+      "weight": 0.701,
+      "file": "social-scheduler/src/lib/config.js",
+      "fileCount": 6,
+      "nodeCount": 14
+    },
+    {
+      "id": "super-ai-business-os-dir-9",
+      "kind": "dir",
+      "label": "mail-wise",
+      "dir": "mail-wise",
+      "parentIdx": 0,
+      "orbitRadius": 6.674,
+      "orbitAngle": 3.012,
+      "orbitTilt": -0.539,
+      "orbitSpeed": -0.059,
+      "x": -6.618,
+      "y": 0.741,
+      "z": -0.443,
+      "weight": 0.777,
+      "file": "mail-wise/package.json",
+      "fileCount": 6,
+      "nodeCount": 57
+    },
+    {
+      "id": "super-ai-business-os-dir-10",
+      "kind": "dir",
+      "label": "geo-checker/src/lib",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 0,
+      "orbitRadius": 7.046,
+      "orbitAngle": 5.412,
+      "orbitTilt": 0.476,
+      "orbitSpeed": 0.043,
+      "x": 4.536,
+      "y": -4.791,
+      "z": -2.471,
+      "weight": 0.701,
+      "file": "geo-checker/src/lib/config.js",
+      "fileCount": 6,
+      "nodeCount": 14
+    },
+    {
+      "id": "super-ai-business-os-dir-11",
+      "kind": "dir",
+      "label": "ai-business-os",
+      "dir": "ai-business-os",
+      "parentIdx": 0,
+      "orbitRadius": 6.987,
+      "orbitAngle": 1.529,
+      "orbitTilt": -0.698,
+      "orbitSpeed": -0.043,
+      "x": 0.294,
+      "y": 5.347,
+      "z": -4.488,
+      "weight": 0.805,
+      "file": "ai-business-os/package.json",
+      "fileCount": 7,
+      "nodeCount": 85
+    },
+    {
+      "id": "super-ai-business-os-dir-12",
+      "kind": "dir",
+      "label": "social-scheduler",
+      "dir": "social-scheduler",
+      "parentIdx": 0,
+      "orbitRadius": 7.371,
+      "orbitAngle": 3.929,
+      "orbitTilt": 0.355,
+      "orbitSpeed": 0.041,
+      "x": -5.204,
+      "y": -4.896,
+      "z": -1.813,
+      "weight": 0.766,
+      "file": "social-scheduler/package.json",
+      "fileCount": 6,
+      "nodeCount": 48
+    },
+    {
+      "id": "super-ai-business-os-dir-13",
+      "kind": "dir",
+      "label": "ai-knowledge-base",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 0,
+      "orbitRadius": 7.292,
+      "orbitAngle": 0.045,
+      "orbitTilt": -0.463,
+      "orbitSpeed": -0.041,
+      "x": 7.284,
+      "y": 0.296,
+      "z": -0.148,
+      "weight": 0.76,
+      "file": "ai-knowledge-base/package.json",
+      "fileCount": 6,
+      "nodeCount": 44
+    },
+    {
+      "id": "super-ai-business-os-dir-14",
+      "kind": "dir",
+      "label": "geo-checker",
+      "dir": "geo-checker",
+      "parentIdx": 0,
+      "orbitRadius": 8.087,
+      "orbitAngle": 2.445,
+      "orbitTilt": 0.578,
+      "orbitSpeed": 0.055,
+      "x": -6.205,
+      "y": 4.343,
+      "z": 2.836,
+      "weight": 0.76,
+      "file": "geo-checker/package.json",
+      "fileCount": 6,
+      "nodeCount": 44
+    },
+    {
+      "id": "super-ai-business-os-dir-15",
+      "kind": "dir",
+      "label": "mail-wise/src/components",
+      "dir": "mail-wise/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 7.978,
+      "orbitAngle": 4.845,
+      "orbitTilt": -0.37,
+      "orbitSpeed": -0.037,
+      "x": 1.057,
+      "y": -7.374,
+      "z": 2.858,
+      "weight": 0.669,
+      "file": "mail-wise/src/components/Navbar.js",
+      "fileCount": 4,
+      "nodeCount": 9
+    },
+    {
+      "id": "super-ai-business-os-dir-16",
+      "kind": "dir",
+      "label": "ai-knowledge-base/src/components",
+      "dir": "ai-knowledge-base/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 8.394,
+      "orbitAngle": 0.962,
+      "orbitTilt": 0.749,
+      "orbitSpeed": 0.046,
+      "x": 4.8,
+      "y": 5.042,
+      "z": 4.691,
+      "weight": 0.669,
+      "file": "ai-knowledge-base/src/components/Navbar.js",
+      "fileCount": 4,
+      "nodeCount": 9
+    },
+    {
+      "id": "super-ai-business-os-dir-17",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 8.609,
+      "orbitAngle": 3.362,
+      "orbitTilt": -0.677,
+      "orbitSpeed": -0.059,
+      "x": -8.4,
+      "y": -1.467,
+      "z": 1.179,
+      "weight": 0.643,
+      "file": "next",
+      "fileCount": 4,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-dir-18",
+      "kind": "dir",
+      "label": "ai-business-os/src/components",
+      "dir": "ai-business-os/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 8.637,
+      "orbitAngle": 5.762,
+      "orbitTilt": 0.65,
+      "orbitSpeed": 0.028,
+      "x": 7.49,
+      "y": -3.423,
+      "z": -2.602,
+      "weight": 0.655,
+      "file": "ai-business-os/src/components/layout/DashboardShell.jsx",
+      "fileCount": 3,
+      "nodeCount": 8
+    },
+    {
+      "id": "super-ai-business-os-dir-19",
+      "kind": "dir",
+      "label": "social-scheduler/src/components",
+      "dir": "social-scheduler/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 9.265,
+      "orbitAngle": 1.879,
+      "orbitTilt": -0.429,
+      "orbitSpeed": -0.047,
+      "x": -2.809,
+      "y": 8.03,
+      "z": -3.671,
+      "weight": 0.614,
+      "file": "social-scheduler/src/components/Navbar.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-dir-20",
+      "kind": "dir",
+      "label": "geo-checker/src/components",
+      "dir": "geo-checker/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 9.106,
+      "orbitAngle": 4.279,
+      "orbitTilt": 0.389,
+      "orbitSpeed": 0.054,
+      "x": -3.826,
+      "y": -7.646,
+      "z": -3.135,
+      "weight": 0.614,
+      "file": "geo-checker/src/components/Navbar.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-dir-21",
+      "kind": "dir",
+      "label": "ai-voice-agent",
+      "dir": "ai-voice-agent",
+      "parentIdx": 0,
+      "orbitRadius": 9.604,
+      "orbitAngle": 0.396,
+      "orbitTilt": -0.281,
+      "orbitSpeed": -0.054,
+      "x": 8.862,
+      "y": 3.555,
+      "z": -1.026,
+      "weight": 0.66,
+      "file": "ai-voice-agent/app.py",
+      "fileCount": 1,
+      "nodeCount": 13
+    },
+    {
+      "id": "super-ai-business-os-dir-22",
+      "kind": "dir",
+      "label": "ai-business-os/prisma",
+      "dir": "ai-business-os/prisma",
+      "parentIdx": 0,
+      "orbitRadius": 9.486,
+      "orbitAngle": 2.796,
+      "orbitTilt": 0.607,
+      "orbitSpeed": 0.036,
+      "x": -8.924,
+      "y": 2.644,
+      "z": 1.834,
+      "weight": 0.582,
+      "file": "ai-business-os/prisma/seed.js",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-0",
+      "kind": "file",
+      "label": "Lib / Auth Helpers",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/auth-helpers.js",
+      "symbols": [
+        "getSessionUser()",
+        "DEMO_USER"
+      ],
+      "orbitRadius": 3.82,
+      "orbitSpeed": 0.083,
+      "x": -0.007,
+      "y": 2.184,
+      "z": -0.267,
+      "weight": 0.48,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-1",
+      "kind": "file",
+      "label": "Lib / Prisma",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/prisma.js",
+      "symbols": [
+        "ai-business-os/src/lib/prisma.js",
+        "resolveDbUrl()"
+      ],
+      "orbitRadius": 2.77,
+      "orbitSpeed": -0.106,
+      "x": -1.112,
+      "y": 2.156,
+      "z": -0.065,
+      "weight": 0.45,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-2",
+      "kind": "file",
+      "label": "Ai / Brain",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/ai/brain.js",
+      "symbols": [
+        "AIBrain",
+        "Brain.chat()"
+      ],
+      "orbitRadius": 2.67,
+      "orbitSpeed": 0.089,
+      "x": -1.2,
+      "y": 2.507,
+      "z": -0.68,
+      "weight": 0.456,
+      "nodeCount": 15
+    },
+    {
+      "id": "super-ai-business-os-file-3",
+      "kind": "file",
+      "label": "Lib / Config",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/config.js",
+      "symbols": [
+        "ai-business-os/src/lib/config.js"
+      ],
+      "orbitRadius": 3.217,
+      "orbitSpeed": -0.15,
+      "x": -0.57,
+      "y": 2.001,
+      "z": -0.715,
+      "weight": 0.438,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-4",
+      "kind": "file",
+      "label": "Lib / Config",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/config.js",
+      "symbols": [
+        "mail-wise/src/lib/config.js",
+        "EMAIL_TEMPLATES"
+      ],
+      "orbitRadius": 2.912,
+      "orbitSpeed": 0.147,
+      "x": -0.325,
+      "y": 2.631,
+      "z": 2.054,
+      "weight": 0.431,
+      "nodeCount": 6
+    },
+    {
+      "id": "super-ai-business-os-file-5",
+      "kind": "file",
+      "label": "Lib / Config",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 9,
+      "file": "social-scheduler/src/lib/config.js",
+      "symbols": [
+        "social-scheduler/src/lib/config.js"
+      ],
+      "orbitRadius": 2.962,
+      "orbitSpeed": -0.083,
+      "x": 3.098,
+      "y": 2.073,
+      "z": -0.827,
+      "weight": 0.411,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-6",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 8,
+      "file": "ai-knowledge-base/src/lib/auth.js",
+      "symbols": [
+        "ai-knowledge-base/src/lib/auth.js",
+        "authOptions"
+      ],
+      "orbitRadius": 3.907,
+      "orbitSpeed": 0.077,
+      "x": -0.243,
+      "y": -2.186,
+      "z": -0.057,
+      "weight": 0.405,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-7",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 9,
+      "file": "social-scheduler/src/lib/auth.js",
+      "symbols": [
+        "social-scheduler/src/lib/auth.js",
+        "authOptions"
+      ],
+      "orbitRadius": 2.902,
+      "orbitSpeed": -0.125,
+      "x": 3.711,
+      "y": 1.207,
+      "z": -0.479,
+      "weight": 0.405,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-8",
+      "kind": "file",
+      "label": "Messages / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/kb/[id]/chat/[..."
+      ],
+      "orbitRadius": 2.755,
+      "orbitSpeed": 0.065,
+      "x": 1.943,
+      "y": 2.493,
+      "z": 0.197,
+      "weight": 0.405,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-9",
+      "kind": "file",
+      "label": "Ai / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/ai/route.js",
+      "symbols": [
+        "ai/route.js"
+      ],
+      "orbitRadius": 2.727,
+      "orbitSpeed": -0.135,
+      "x": 1.684,
+      "y": 1.894,
+      "z": 0.537,
+      "weight": 0.401,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-10",
+      "kind": "file",
+      "label": "Lib / Config",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 8,
+      "file": "ai-knowledge-base/src/lib/config.js",
+      "symbols": [
+        "ai-knowledge-base/src/lib/config.js"
+      ],
+      "orbitRadius": 3.441,
+      "orbitSpeed": 0.077,
+      "x": -0.262,
+      "y": -2.359,
+      "z": 0.883,
+      "weight": 0.397,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-11",
+      "kind": "file",
+      "label": "Lib / Prisma",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 8,
+      "file": "ai-knowledge-base/src/lib/prisma.js",
+      "symbols": [
+        "ai-knowledge-base/src/lib/prisma.js",
+        "adapter"
+      ],
+      "orbitRadius": 3.16,
+      "orbitSpeed": -0.116,
+      "x": -0.586,
+      "y": -2.863,
+      "z": 0.123,
+      "weight": 0.397,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-12",
+      "kind": "file",
+      "label": "Mail Wise / Package",
+      "dir": "mail-wise",
+      "parentIdx": 10,
+      "file": "mail-wise/package.json",
+      "symbols": [
+        "mail-wise/package.json",
+        "@prisma/adapter-pg"
+      ],
+      "orbitRadius": 2.749,
+      "orbitSpeed": 0.072,
+      "x": -4.071,
+      "y": 1.765,
+      "z": -0.573,
+      "weight": 0.52,
+      "nodeCount": 47
+    },
+    {
+      "id": "super-ai-business-os-file-13",
+      "kind": "file",
+      "label": "Services / Billing",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 8,
+      "file": "ai-knowledge-base/src/lib/services/billing.js",
+      "symbols": [
+        "ai-knowledge-base/src/lib/services/billin...",
+        "BillingService"
+      ],
+      "orbitRadius": 2.674,
+      "orbitSpeed": -0.102,
+      "x": -0.223,
+      "y": -3.258,
+      "z": 0.763,
+      "weight": 0.389,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-14",
+      "kind": "file",
+      "label": "Lib / Config",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 11,
+      "file": "geo-checker/src/lib/config.js",
+      "symbols": [
+        "geo-checker/src/lib/config.js"
+      ],
+      "orbitRadius": 2.816,
+      "orbitSpeed": 0.104,
+      "x": 2.068,
+      "y": -3.455,
+      "z": -2.252,
+      "weight": 0.389,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-15",
+      "kind": "file",
+      "label": "Services / Billing",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 11,
+      "file": "geo-checker/src/lib/services/billing.js",
+      "symbols": [
+        "geo-checker/src/lib/services/billing.js",
+        "BillingService"
+      ],
+      "orbitRadius": 2.876,
+      "orbitSpeed": -0.067,
+      "x": 1.762,
+      "y": -4.146,
+      "z": -2.069,
+      "weight": 0.389,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-16",
+      "kind": "file",
+      "label": "Services / Billing",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/services/billing.js",
+      "symbols": [
+        "mail-wise/src/lib/services/billing.js",
+        "BillingService"
+      ],
+      "orbitRadius": 2.369,
+      "orbitSpeed": 0.09,
+      "x": -0.605,
+      "y": 3.162,
+      "z": 2.741,
+      "weight": 0.389,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-17",
+      "kind": "file",
+      "label": "Services / Billing",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 9,
+      "file": "social-scheduler/src/lib/services/billing.js",
+      "symbols": [
+        "social-scheduler/src/lib/services/billing.js",
+        "BillingService"
+      ],
+      "orbitRadius": 2.409,
+      "orbitSpeed": -0.149,
+      "x": 4.422,
+      "y": 1.564,
+      "z": -0.462,
+      "weight": 0.389,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-18",
+      "kind": "file",
+      "label": "Sources / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/kb/[id]/sources/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/kb/[id]/source..."
+      ],
+      "orbitRadius": 2.508,
+      "orbitSpeed": 0.117,
+      "x": 2.16,
+      "y": 2.124,
+      "z": -0.357,
+      "weight": 0.389,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-19",
+      "kind": "file",
+      "label": "Ai / Rag",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/ai/rag.js",
+      "symbols": [
+        "indexSource()",
+        "retrieve()"
+      ],
+      "orbitRadius": 1.628,
+      "orbitSpeed": -0.136,
+      "x": -2.857,
+      "y": 3.164,
+      "z": -0.826,
+      "weight": 0.393,
+      "nodeCount": 6
+    },
+    {
+      "id": "super-ai-business-os-file-20",
+      "kind": "file",
+      "label": "Email / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/email/route.js",
+      "symbols": [
+        "email/route.js"
+      ],
+      "orbitRadius": 2.158,
+      "orbitSpeed": 0.137,
+      "x": 2.614,
+      "y": 2.426,
+      "z": 0.444,
+      "weight": 0.385,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-21",
+      "kind": "file",
+      "label": "Geo / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/geo/route.js",
+      "symbols": [
+        "geo/route.js"
+      ],
+      "orbitRadius": 2.301,
+      "orbitSpeed": -0.133,
+      "x": 2.076,
+      "y": 1.633,
+      "z": 0.123,
+      "weight": 0.385,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-22",
+      "kind": "file",
+      "label": "Marketing / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/marketing/route.js",
+      "symbols": [
+        "marketing/route.js"
+      ],
+      "orbitRadius": 1.971,
+      "orbitSpeed": 0.097,
+      "x": 2.939,
+      "y": 2.367,
+      "z": -0.15,
+      "weight": 0.385,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-23",
+      "kind": "file",
+      "label": "Services / Billing",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/services/billing.js",
+      "symbols": [
+        "ai-business-os/src/lib/services/billing.js",
+        "BillingService"
+      ],
+      "orbitRadius": 1.976,
+      "orbitSpeed": -0.125,
+      "x": -1.809,
+      "y": 1.923,
+      "z": -0.801,
+      "weight": 0.38,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-24",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 11,
+      "file": "geo-checker/src/lib/auth.js",
+      "symbols": [
+        "geo-checker/src/lib/auth.js",
+        "authOptions"
+      ],
+      "orbitRadius": 2.948,
+      "orbitSpeed": 0.097,
+      "x": 1.783,
+      "y": -3.779,
+      "z": -2.762,
+      "weight": 0.38,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-25",
+      "kind": "file",
+      "label": "Services / Ai",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/services/ai.js",
+      "symbols": [
+        "AIService"
+      ],
+      "orbitRadius": 1.562,
+      "orbitSpeed": -0.083,
+      "x": -1.984,
+      "y": 4.43,
+      "z": 1.359,
+      "weight": 0.38,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-26",
+      "kind": "file",
+      "label": "Lib / Prisma",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 11,
+      "file": "geo-checker/src/lib/prisma.js",
+      "symbols": [
+        "geo-checker/src/lib/prisma.js",
+        "adapter"
+      ],
+      "orbitRadius": 2.308,
+      "orbitSpeed": 0.113,
+      "x": 2.526,
+      "y": -4.175,
+      "z": -1.518,
+      "weight": 0.38,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-27",
+      "kind": "file",
+      "label": "Voice / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/voice/route.js",
+      "symbols": [
+        "voice/route.js"
+      ],
+      "orbitRadius": 2.001,
+      "orbitSpeed": -0.139,
+      "x": 2.788,
+      "y": 2.201,
+      "z": 1.138,
+      "weight": 0.375,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-28",
+      "kind": "file",
+      "label": "Ai / Prompts",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/ai/prompts.js",
+      "symbols": [
+        "SYSTEM_PROMPTS"
+      ],
+      "orbitRadius": 2.334,
+      "orbitSpeed": 0.142,
+      "x": -1.734,
+      "y": 2.295,
+      "z": 0.289,
+      "weight": 0.369,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-29",
+      "kind": "file",
+      "label": "Services / User",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/services/user.js",
+      "symbols": [
+        "ai-business-os/src/lib/services/user.js",
+        "UserService"
+      ],
+      "orbitRadius": 1.675,
+      "orbitSpeed": -0.083,
+      "x": -2.528,
+      "y": 2.056,
+      "z": -1.815,
+      "weight": 0.369,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-30",
+      "kind": "file",
+      "label": "Services / User",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 8,
+      "file": "ai-knowledge-base/src/lib/services/user.js",
+      "symbols": [
+        "ai-knowledge-base/src/lib/services/user.js",
+        "UserService"
+      ],
+      "orbitRadius": 2.384,
+      "orbitSpeed": 0.067,
+      "x": -1.354,
+      "y": -3.542,
+      "z": 0.348,
+      "weight": 0.369,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-31",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/auth.js",
+      "symbols": [
+        "mail-wise/src/lib/auth.js",
+        "authOptions"
+      ],
+      "orbitRadius": 2.609,
+      "orbitSpeed": -0.143,
+      "x": -0.669,
+      "y": 2.546,
+      "z": 2.725,
+      "weight": 0.369,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-32",
+      "kind": "file",
+      "label": "Ai Business Os / Package",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/package.json",
+      "symbols": [
+        "ai-business-os/package.json",
+        "dotenv"
+      ],
+      "orbitRadius": 3.1,
+      "orbitSpeed": 0.09,
+      "x": -1.76,
+      "y": 3.702,
+      "z": -2.85,
+      "weight": 0.502,
+      "nodeCount": 54
+    },
+    {
+      "id": "super-ai-business-os-file-33",
+      "kind": "file",
+      "label": "Messages / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/kb/[id]/cha...",
+        "delay()"
+      ],
+      "orbitRadius": 2.033,
+      "orbitSpeed": -0.102,
+      "x": 0.74,
+      "y": 2.441,
+      "z": -1.527,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-34",
+      "kind": "file",
+      "label": "Sources / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/sources/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/kb/[id]/sou..."
+      ],
+      "orbitRadius": 2.584,
+      "orbitSpeed": 0.11,
+      "x": 0.497,
+      "y": 1.912,
+      "z": -1.368,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-35",
+      "kind": "file",
+      "label": "Kb / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/kb/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/kb/route.js"
+      ],
+      "orbitRadius": 2.289,
+      "orbitSpeed": -0.142,
+      "x": 0.467,
+      "y": 1.901,
+      "z": -2.174,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-36",
+      "kind": "file",
+      "label": "Generation / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/generation/route.js",
+      "symbols": [
+        "generation/route.js",
+        "cleanJsonString()"
+      ],
+      "orbitRadius": 2.464,
+      "orbitSpeed": 0.148,
+      "x": -2.215,
+      "y": -1.874,
+      "z": -1.677,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-37",
+      "kind": "file",
+      "label": "Mail Wise / Page",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/page.js",
+      "symbols": [
+        "mail-wise/src/app/page.js",
+        "StudioPage()"
+      ],
+      "orbitRadius": 1.763,
+      "orbitSpeed": -0.1,
+      "x": 3.605,
+      "y": -0.591,
+      "z": 1.769,
+      "weight": 0.363,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-38",
+      "kind": "file",
+      "label": "Lib / Prisma",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/prisma.js",
+      "symbols": [
+        "mail-wise/src/lib/prisma.js",
+        "adapter"
+      ],
+      "orbitRadius": 1.286,
+      "orbitSpeed": 0.091,
+      "x": -3.626,
+      "y": 3.206,
+      "z": 2.139,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-39",
+      "kind": "file",
+      "label": "Posts / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/posts/route.js",
+      "symbols": [
+        "posts/route.js",
+        "triggerMuApiPublish()"
+      ],
+      "orbitRadius": 2.442,
+      "orbitSpeed": -0.139,
+      "x": 2.332,
+      "y": -0.884,
+      "z": -2.133,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-40",
+      "kind": "file",
+      "label": "Lib / Prisma",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 9,
+      "file": "social-scheduler/src/lib/prisma.js",
+      "symbols": [
+        "social-scheduler/src/lib/prisma.js",
+        "adapter"
+      ],
+      "orbitRadius": 1.446,
+      "orbitSpeed": 0.096,
+      "x": 5.641,
+      "y": 1.996,
+      "z": 1.261,
+      "weight": 0.369,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-41",
+      "kind": "file",
+      "label": "Creations / Route",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/api/creations/route.js",
+      "symbols": [
+        "mail-wise/src/app/api/creations/route.js"
+      ],
+      "orbitRadius": 2.782,
+      "orbitSpeed": -0.122,
+      "x": 2.936,
+      "y": 0.518,
+      "z": 1.455,
+      "weight": 0.363,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-42",
+      "kind": "file",
+      "label": "Keys / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/user/keys/route.js",
+      "symbols": [
+        "keys/route.js"
+      ],
+      "orbitRadius": 1.932,
+      "orbitSpeed": 0.082,
+      "x": 2.766,
+      "y": 1.636,
+      "z": -0.598,
+      "weight": 0.363,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-43",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Layout",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/layout.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/layout.js",
+        "RootLayout()"
+      ],
+      "orbitRadius": 1.836,
+      "orbitSpeed": -0.143,
+      "x": 2.39,
+      "y": 4.051,
+      "z": -1.031,
+      "weight": 0.363,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-44",
+      "kind": "file",
+      "label": "Geo Checker / Layout",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/layout.js",
+      "symbols": [
+        "geo-checker/src/app/layout.js",
+        "RootLayout()"
+      ],
+      "orbitRadius": 1.164,
+      "orbitSpeed": 0.105,
+      "x": -4.593,
+      "y": -0.542,
+      "z": -1.474,
+      "weight": 0.363,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-45",
+      "kind": "file",
+      "label": "Mail Wise / Layout",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/layout.js",
+      "symbols": [
+        "mail-wise/src/app/layout.js",
+        "RootLayout()"
+      ],
+      "orbitRadius": 1.553,
+      "orbitSpeed": -0.106,
+      "x": 4.521,
+      "y": 0.103,
+      "z": 0.389,
+      "weight": 0.363,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-46",
+      "kind": "file",
+      "label": "Services / Voice",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/services/voice.js",
+      "symbols": [
+        "getTwilioCreds()",
+        "getVapiKey()"
+      ],
+      "orbitRadius": 1.856,
+      "orbitSpeed": 0.089,
+      "x": -2.07,
+      "y": 1.664,
+      "z": -0.031,
+      "weight": 0.357,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-47",
+      "kind": "file",
+      "label": "Creations / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/creations/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/creations/route.js",
+        "cleanJsonString()"
+      ],
+      "orbitRadius": 2.274,
+      "orbitSpeed": -0.096,
+      "x": -2.624,
+      "y": -1.389,
+      "z": -2.337,
+      "weight": 0.357,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-48",
+      "kind": "file",
+      "label": "Social Scheduler / Layout",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/layout.js",
+      "symbols": [
+        "social-scheduler/src/app/layout.js",
+        "RootLayout()"
+      ],
+      "orbitRadius": 2.248,
+      "orbitSpeed": 0.14,
+      "x": 1.145,
+      "y": -0.829,
+      "z": -2.698,
+      "weight": 0.357,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-49",
+      "kind": "file",
+      "label": "Chat / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/kb/[id]/chat/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/kb/[id]/chat/r..."
+      ],
+      "orbitRadius": 1.524,
+      "orbitSpeed": -0.133,
+      "x": 4.295,
+      "y": 2.575,
+      "z": 0.508,
+      "weight": 0.35,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-50",
+      "kind": "file",
+      "label": "Kb / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/kb/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/kb/route.js"
+      ],
+      "orbitRadius": 1.966,
+      "orbitSpeed": 0.119,
+      "x": 2.447,
+      "y": 1.67,
+      "z": 0.824,
+      "weight": 0.35,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-51",
+      "kind": "file",
+      "label": "Apikey / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/user/apikey/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/user/apikey/ro..."
+      ],
+      "orbitRadius": 1.776,
+      "orbitSpeed": -0.086,
+      "x": 3.694,
+      "y": 1.974,
+      "z": -0.946,
+      "weight": 0.35,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-52",
+      "kind": "file",
+      "label": "Ai / File Parsers",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/ai/file-parsers.js",
+      "symbols": [
+        "extractDocxText()",
+        "extractPdfText()"
+      ],
+      "orbitRadius": 1.382,
+      "orbitSpeed": 0.065,
+      "x": -4.991,
+      "y": 1.16,
+      "z": -0.697,
+      "weight": 0.35,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-53",
+      "kind": "file",
+      "label": "Ai Voice Agent / App",
+      "dir": "ai-voice-agent",
+      "parentIdx": 22,
+      "file": "ai-voice-agent/app.py",
+      "symbols": [
+        "main()",
+        "on_message()"
+      ],
+      "orbitRadius": 1.084,
+      "orbitSpeed": -0.079,
+      "x": 9.504,
+      "y": 4.07,
+      "z": -0.321,
+      "weight": 0.38,
+      "nodeCount": 13
+    },
+    {
+      "id": "super-ai-business-os-file-54",
+      "kind": "file",
+      "label": "Layout / DashboardShell",
+      "dir": "ai-business-os/src/components",
+      "parentIdx": 19,
+      "file": "ai-business-os/src/components/layout/DashboardShell.jsx",
+      "symbols": [
+        "DashboardShell()"
+      ],
+      "orbitRadius": 1.632,
+      "orbitSpeed": 0.146,
+      "x": 7.385,
+      "y": -1.868,
+      "z": -2.119,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-55",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/auth.js",
+      "symbols": [
+        "ai-business-os/src/lib/auth.js",
+        "authOptions"
+      ],
+      "orbitRadius": 1.92,
+      "orbitSpeed": -0.071,
+      "x": -2.114,
+      "y": 1.128,
+      "z": -1.371,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-56",
+      "kind": "file",
+      "label": "Services / Keys",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/services/keys.js",
+      "symbols": [
+        "KeyService"
+      ],
+      "orbitRadius": 1.873,
+      "orbitSpeed": 0.09,
+      "x": -2.295,
+      "y": 0.922,
+      "z": -0.038,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-57",
+      "kind": "file",
+      "label": "Services / User",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 11,
+      "file": "geo-checker/src/lib/services/user.js",
+      "symbols": [
+        "geo-checker/src/lib/services/user.js",
+        "UserService"
+      ],
+      "orbitRadius": 1.806,
+      "orbitSpeed": -0.088,
+      "x": 2.81,
+      "y": -5.301,
+      "z": -2.624,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-58",
+      "kind": "file",
+      "label": "Components / Navbar",
+      "dir": "mail-wise/src/components",
+      "parentIdx": 16,
+      "file": "mail-wise/src/components/Navbar.js",
+      "symbols": [
+        "mail-wise/src/components/Navbar.js",
+        "Navbar()"
+      ],
+      "orbitRadius": 2.494,
+      "orbitSpeed": 0.111,
+      "x": 1.481,
+      "y": -4.956,
+      "z": 2.416,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-59",
+      "kind": "file",
+      "label": "Services / User",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/services/user.js",
+      "symbols": [
+        "mail-wise/src/lib/services/user.js",
+        "UserService"
+      ],
+      "orbitRadius": 1.576,
+      "orbitSpeed": -0.128,
+      "x": -1.886,
+      "y": 3.013,
+      "z": 1.882,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-60",
+      "kind": "file",
+      "label": "Components / Navbar",
+      "dir": "social-scheduler/src/components",
+      "parentIdx": 20,
+      "file": "social-scheduler/src/components/Navbar.js",
+      "symbols": [
+        "social-scheduler/src/components/Navbar.js",
+        "Navbar()"
+      ],
+      "orbitRadius": 2.207,
+      "orbitSpeed": 0.136,
+      "x": -1.123,
+      "y": 6.7,
+      "z": -3.161,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-61",
+      "kind": "file",
+      "label": "Services / User",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 9,
+      "file": "social-scheduler/src/lib/services/user.js",
+      "symbols": [
+        "social-scheduler/src/lib/services/user.js",
+        "UserService"
+      ],
+      "orbitRadius": 1.795,
+      "orbitSpeed": -0.141,
+      "x": 3.833,
+      "y": 1.943,
+      "z": 0.628,
+      "weight": 0.342,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-62",
+      "kind": "file",
+      "label": "Social Scheduler / Package",
+      "dir": "social-scheduler",
+      "parentIdx": 13,
+      "file": "social-scheduler/package.json",
+      "symbols": [
+        "social-scheduler/package.json",
+        "@next-auth/prisma-adapter"
+      ],
+      "orbitRadius": 2.484,
+      "orbitSpeed": 0.117,
+      "x": -4.947,
+      "y": -2.426,
+      "z": -1.749,
+      "weight": 0.475,
+      "nodeCount": 38
+    },
+    {
+      "id": "super-ai-business-os-file-63",
+      "kind": "file",
+      "label": "Ai Business Os / Layout",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/layout.js",
+      "symbols": [
+        "ai-business-os/src/app/layout.js",
+        "RootLayout()"
+      ],
+      "orbitRadius": 1.568,
+      "orbitSpeed": -0.115,
+      "x": 4.263,
+      "y": 1.816,
+      "z": 1.824,
+      "weight": 0.35,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-64",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/billing/checkout/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/billing/checko..."
+      ],
+      "orbitRadius": 2.001,
+      "orbitSpeed": 0.1,
+      "x": 2.444,
+      "y": 1.252,
+      "z": -0.321,
+      "weight": 0.334,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-65",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/marketing/posts/[id]/route.js",
+      "symbols": [
+        "marketing/posts/[id]/route.js"
+      ],
+      "orbitRadius": 1.089,
+      "orbitSpeed": -0.085,
+      "x": 5.05,
+      "y": 1.767,
+      "z": 0.179,
+      "weight": 0.334,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-66",
+      "kind": "file",
+      "label": "Layout / Sidebar",
+      "dir": "ai-business-os/src/components",
+      "parentIdx": 19,
+      "file": "ai-business-os/src/components/layout/Sidebar.jsx",
+      "symbols": [
+        "Sidebar()",
+        "BOTTOM_ITEMS"
+      ],
+      "orbitRadius": 1.959,
+      "orbitSpeed": 0.122,
+      "x": 5.862,
+      "y": -2.855,
+      "z": -1.672,
+      "weight": 0.342,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-67",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Package",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 14,
+      "file": "ai-knowledge-base/package.json",
+      "symbols": [
+        "ai-knowledge-base/package.json",
+        "@next-auth/prisma-adapter"
+      ],
+      "orbitRadius": 2.54,
+      "orbitSpeed": -0.122,
+      "x": 5.124,
+      "y": 1.581,
+      "z": -0.514,
+      "weight": 0.466,
+      "nodeCount": 34
+    },
+    {
+      "id": "super-ai-business-os-file-68",
+      "kind": "file",
+      "label": "Chat / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/kb/[id]/cha..."
+      ],
+      "orbitRadius": 1.808,
+      "orbitSpeed": 0.147,
+      "x": 0.233,
+      "y": 2.959,
+      "z": -2.363,
+      "weight": 0.342,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-69",
+      "kind": "file",
+      "label": "Geo Checker / Package",
+      "dir": "geo-checker",
+      "parentIdx": 15,
+      "file": "geo-checker/package.json",
+      "symbols": [
+        "geo-checker/package.json",
+        "@next-auth/prisma-adapter"
+      ],
+      "orbitRadius": 1.431,
+      "orbitSpeed": -0.091,
+      "x": -6.224,
+      "y": 5.435,
+      "z": 1.911,
+      "weight": 0.466,
+      "nodeCount": 34
+    },
+    {
+      "id": "super-ai-business-os-file-70",
+      "kind": "file",
+      "label": "Ai Business Os / Providers",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/providers.js",
+      "symbols": [
+        "ai-business-os/src/app/providers.js",
+        "Providers()"
+      ],
+      "orbitRadius": 1.768,
+      "orbitSpeed": 0.14,
+      "x": 2.915,
+      "y": 1.441,
+      "z": 1.513,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-71",
+      "kind": "file",
+      "label": "Apikey / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/user/apikey/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/user/apikey..."
+      ],
+      "orbitRadius": 1.243,
+      "orbitSpeed": -0.106,
+      "x": 2.832,
+      "y": 2.87,
+      "z": -3.019,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-72",
+      "kind": "file",
+      "label": "Next",
+      "dir": "(root)",
+      "parentIdx": 18,
+      "file": "next",
+      "symbols": [],
+      "orbitRadius": 2.225,
+      "orbitSpeed": 0.129,
+      "x": -7.031,
+      "y": 0.254,
+      "z": 0.844,
+      "weight": 0.324,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-73",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/posts/[id]/route.js",
+      "symbols": [
+        "api/posts/[id]/route.js"
+      ],
+      "orbitRadius": 1.993,
+      "orbitSpeed": -0.148,
+      "x": 2.386,
+      "y": -1.196,
+      "z": -2.956,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-74",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/social/accounts/[id]/route.js",
+      "symbols": [
+        "accounts/[id]/route.js"
+      ],
+      "orbitRadius": 1.963,
+      "orbitSpeed": 0.139,
+      "x": 2.605,
+      "y": -1.586,
+      "z": -2.196,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-75",
+      "kind": "file",
+      "label": "Pricing / Page",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/pricing/page.js",
+      "symbols": [
+        "social-scheduler/src/app/pricing/page.js",
+        "Pricing()"
+      ],
+      "orbitRadius": 2.466,
+      "orbitSpeed": -0.15,
+      "x": 0.338,
+      "y": -0.878,
+      "z": -3.271,
+      "weight": 0.334,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-76",
+      "kind": "file",
+      "label": "Layout / Topbar",
+      "dir": "ai-business-os/src/components",
+      "parentIdx": 19,
+      "file": "ai-business-os/src/components/layout/Topbar.jsx",
+      "symbols": [
+        "Topbar()"
+      ],
+      "orbitRadius": 1.391,
+      "orbitSpeed": 0.132,
+      "x": 6.599,
+      "y": -4.441,
+      "z": -2.28,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-77",
+      "kind": "file",
+      "label": "Lib / Stripe",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 2,
+      "file": "ai-business-os/src/lib/stripe.js",
+      "symbols": [
+        "ai-business-os/src/lib/stripe.js"
+      ],
+      "orbitRadius": 1.515,
+      "orbitSpeed": -0.149,
+      "x": -3.822,
+      "y": 0.314,
+      "z": -0.766,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-78",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/checkout/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/checkout/ro..."
+      ],
+      "orbitRadius": 2.098,
+      "orbitSpeed": 0.144,
+      "x": 1.263,
+      "y": 2.625,
+      "z": -0.993,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-79",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/stripe/checkout/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/stripe/chec..."
+      ],
+      "orbitRadius": 1.757,
+      "orbitSpeed": -0.082,
+      "x": 0.912,
+      "y": 2.322,
+      "z": -3.436,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-80",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Providers",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/providers.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/providers.js",
+        "Providers()"
+      ],
+      "orbitRadius": 1.697,
+      "orbitSpeed": 0.126,
+      "x": 3.049,
+      "y": 2.976,
+      "z": -1.692,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-81",
+      "kind": "file",
+      "label": "Components / Navbar",
+      "dir": "ai-knowledge-base/src/components",
+      "parentIdx": 17,
+      "file": "ai-knowledge-base/src/components/Navbar.js",
+      "symbols": [
+        "ai-knowledge-base/src/components/Navbar.js",
+        "Navbar()"
+      ],
+      "orbitRadius": 1.631,
+      "orbitSpeed": -0.149,
+      "x": 3.88,
+      "y": 5.635,
+      "z": 3.481,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-82",
+      "kind": "file",
+      "label": "Lib / Stripe",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 8,
+      "file": "ai-knowledge-base/src/lib/stripe.js",
+      "symbols": [
+        "ai-knowledge-base/src/lib/stripe.js"
+      ],
+      "orbitRadius": 1.359,
+      "orbitSpeed": 0.082,
+      "x": -1.224,
+      "y": -6.923,
+      "z": 1.642,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-83",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/checkout/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/checkout/route.js"
+      ],
+      "orbitRadius": 1.93,
+      "orbitSpeed": -0.104,
+      "x": -2.778,
+      "y": -1.511,
+      "z": -0.928,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-84",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/stripe/checkout/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/stripe/checkout/r..."
+      ],
+      "orbitRadius": 1.212,
+      "orbitSpeed": 0.077,
+      "x": -4.898,
+      "y": -1.602,
+      "z": -2.536,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-85",
+      "kind": "file",
+      "label": "Geo Checker / Providers",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/providers.js",
+      "symbols": [
+        "geo-checker/src/app/providers.js",
+        "Providers()"
+      ],
+      "orbitRadius": 1.773,
+      "orbitSpeed": -0.101,
+      "x": -3.032,
+      "y": -1.902,
+      "z": -2.046,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-86",
+      "kind": "file",
+      "label": "Components / Navbar",
+      "dir": "geo-checker/src/components",
+      "parentIdx": 21,
+      "file": "geo-checker/src/components/Navbar.js",
+      "symbols": [
+        "geo-checker/src/components/Navbar.js",
+        "Navbar()"
+      ],
+      "orbitRadius": 2.011,
+      "orbitSpeed": 0.106,
+      "x": -3.44,
+      "y": -5.679,
+      "z": -2.969,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-87",
+      "kind": "file",
+      "label": "Lib / Stripe",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 11,
+      "file": "geo-checker/src/lib/stripe.js",
+      "symbols": [
+        "geo-checker/src/lib/stripe.js"
+      ],
+      "orbitRadius": 1.468,
+      "orbitSpeed": -0.114,
+      "x": 4.444,
+      "y": -6.255,
+      "z": -2.549,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-88",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/api/billing/checkout/route.js",
+      "symbols": [
+        "mail-wise/src/app/api/billing/checkout/ro..."
+      ],
+      "orbitRadius": 1.968,
+      "orbitSpeed": 0.097,
+      "x": 4.423,
+      "y": 0.18,
+      "z": 2.145,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-89",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/api/checkout/route.js",
+      "symbols": [
+        "mail-wise/src/app/api/checkout/route.js"
+      ],
+      "orbitRadius": 2.261,
+      "orbitSpeed": -0.103,
+      "x": 2.974,
+      "y": -0.282,
+      "z": 1.013,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-90",
+      "kind": "file",
+      "label": "Mail Wise / Providers",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/providers.js",
+      "symbols": [
+        "mail-wise/src/app/providers.js",
+        "Providers()"
+      ],
+      "orbitRadius": 1.441,
+      "orbitSpeed": 0.146,
+      "x": 6.157,
+      "y": -0.439,
+      "z": 0.655,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-91",
+      "kind": "file",
+      "label": "Lib / Stripe",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 7,
+      "file": "mail-wise/src/lib/stripe.js",
+      "symbols": [
+        "mail-wise/src/lib/stripe.js"
+      ],
+      "orbitRadius": 1.53,
+      "orbitSpeed": -0.106,
+      "x": -3.093,
+      "y": 2.593,
+      "z": 2.99,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-92",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/checkout/route.js",
+      "symbols": [
+        "social-scheduler/src/app/api/checkout/rou..."
+      ],
+      "orbitRadius": 1.955,
+      "orbitSpeed": 0.135,
+      "x": 2.999,
+      "y": -1.687,
+      "z": -3.161,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-93",
+      "kind": "file",
+      "label": "Accounts / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/social/accounts/route.js",
+      "symbols": [
+        "accounts/route.js"
+      ],
+      "orbitRadius": 1.947,
+      "orbitSpeed": -0.112,
+      "x": 1.981,
+      "y": -1.72,
+      "z": -1.659,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-94",
+      "kind": "file",
+      "label": "Connect / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/social/youtube/connect/route.js",
+      "symbols": [
+        "connect/route.js"
+      ],
+      "orbitRadius": 1.686,
+      "orbitSpeed": 0.119,
+      "x": 1.314,
+      "y": -1.445,
+      "z": -3.64,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-95",
+      "kind": "file",
+      "label": "Checkout / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/stripe/checkout/route.js",
+      "symbols": [
+        "social-scheduler/src/app/api/stripe/check..."
+      ],
+      "orbitRadius": 1.969,
+      "orbitSpeed": -0.071,
+      "x": 3.189,
+      "y": -2.067,
+      "z": -2.469,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-96",
+      "kind": "file",
+      "label": "Social Scheduler / Providers",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/providers.js",
+      "symbols": [
+        "social-scheduler/src/app/providers.js",
+        "Providers()"
+      ],
+      "orbitRadius": 1.651,
+      "orbitSpeed": 0.128,
+      "x": 0.34,
+      "y": -2.378,
+      "z": -2.146,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-97",
+      "kind": "file",
+      "label": "Lib / Stripe",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 9,
+      "file": "social-scheduler/src/lib/stripe.js",
+      "symbols": [
+        "social-scheduler/src/lib/stripe.js"
+      ],
+      "orbitRadius": 1.588,
+      "orbitSpeed": -0.075,
+      "x": 5.169,
+      "y": 1.69,
+      "z": 1.033,
+      "weight": 0.324,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-98",
+      "kind": "file",
+      "label": "Dashboard / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/page.js",
+      "symbols": [
+        "dashboard/page.js",
+        "DashboardHome()"
+      ],
+      "orbitRadius": 1.689,
+      "orbitSpeed": 0.095,
+      "x": 4.096,
+      "y": 1.233,
+      "z": -1.214,
+      "weight": 0.324,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-99",
+      "kind": "file",
+      "label": "Prisma / Seed",
+      "dir": "ai-business-os/prisma",
+      "parentIdx": 23,
+      "file": "ai-business-os/prisma/seed.js",
+      "symbols": [
+        "ensureUser()",
+        "seed()"
+      ],
+      "orbitRadius": 1.957,
+      "orbitSpeed": -0.142,
+      "x": -7.148,
+      "y": 3.36,
+      "z": 1.433,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-100",
+      "kind": "file",
+      "label": "Settings / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/settings/page.js",
+      "symbols": [
+        "settings/page.js",
+        "SettingsPage()"
+      ],
+      "orbitRadius": 1.445,
+      "orbitSpeed": 0.081,
+      "x": 5.329,
+      "y": 1.018,
+      "z": 1.444,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-101",
+      "kind": "file",
+      "label": "Pricing / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/pricing/page.js",
+      "symbols": [
+        "ai-business-os/src/app/pricing/page.js",
+        "PricingPage()"
+      ],
+      "orbitRadius": 1.776,
+      "orbitSpeed": -0.095,
+      "x": 2.504,
+      "y": 0.962,
+      "z": 0.393,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-102",
+      "kind": "file",
+      "label": "Pricing / Page",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/pricing/page.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/pricing/page.js",
+        "Pricing()"
+      ],
+      "orbitRadius": 1.765,
+      "orbitSpeed": 0.125,
+      "x": 0.627,
+      "y": 3.919,
+      "z": -1.53,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-103",
+      "kind": "file",
+      "label": "Muapi / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/webhook/muapi/route.js",
+      "symbols": [
+        "muapi/route.js",
+        "cleanJsonString()"
+      ],
+      "orbitRadius": 1.574,
+      "orbitSpeed": -0.075,
+      "x": -4.316,
+      "y": -2.013,
+      "z": 0.152,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-104",
+      "kind": "file",
+      "label": "Pricing / Page",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/pricing/page.js",
+      "symbols": [
+        "geo-checker/src/app/pricing/page.js",
+        "Pricing()"
+      ],
+      "orbitRadius": 1.803,
+      "orbitSpeed": 0.147,
+      "x": -5.451,
+      "y": -2.653,
+      "z": -2.657,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-105",
+      "kind": "file",
+      "label": "Webhook / Route",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/api/billing/webhook/route.js",
+      "symbols": [
+        "billing/webhook/route.js",
+        "dynamic"
+      ],
+      "orbitRadius": 1.807,
+      "orbitSpeed": -0.117,
+      "x": 4.055,
+      "y": -0.815,
+      "z": 2.409,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-106",
+      "kind": "file",
+      "label": "Gallery / Page",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/gallery/page.js",
+      "symbols": [
+        "mail-wise/src/app/gallery/page.js",
+        "GalleryPage()"
+      ],
+      "orbitRadius": 1.731,
+      "orbitSpeed": 0.099,
+      "x": 3.999,
+      "y": -2.362,
+      "z": 0.067,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-107",
+      "kind": "file",
+      "label": "Pricing / Page",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/pricing/page.js",
+      "symbols": [
+        "mail-wise/src/app/pricing/page.js",
+        "Pricing()"
+      ],
+      "orbitRadius": 1.84,
+      "orbitSpeed": -0.068,
+      "x": 5.882,
+      "y": -2.758,
+      "z": 1.567,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-108",
+      "kind": "file",
+      "label": "Components / CustomSelect",
+      "dir": "mail-wise/src/components",
+      "parentIdx": 16,
+      "file": "mail-wise/src/components/CustomSelect.jsx",
+      "symbols": [
+        "CustomSelect()",
+        "handleClickOutside()"
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": 0.085,
+      "x": 0.283,
+      "y": -6.26,
+      "z": 3.717,
+      "weight": 0.312,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-109",
+      "kind": "file",
+      "label": "...nextauth / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/auth/[...nextauth]/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/auth/[...nexta...",
+        "handler"
+      ],
+      "orbitRadius": 1.519,
+      "orbitSpeed": -0.096,
+      "x": 5.042,
+      "y": 0.792,
+      "z": -0.831,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-110",
+      "kind": "file",
+      "label": "Webhook / Route",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/api/stripe/webhook/route.js",
+      "symbols": [
+        "ai-business-os/src/app/api/stripe/webhook..."
+      ],
+      "orbitRadius": 1.602,
+      "orbitSpeed": 0.112,
+      "x": 3.648,
+      "y": 0.746,
+      "z": 1.897,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-111",
+      "kind": "file",
+      "label": "Billing / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/billing/page.js",
+      "symbols": [
+        "billing/page.js",
+        "BillingPage()"
+      ],
+      "orbitRadius": 1.733,
+      "orbitSpeed": -0.15,
+      "x": 2.996,
+      "y": 0.672,
+      "z": -0.648,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-112",
+      "kind": "file",
+      "label": "Email / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/email/page.js",
+      "symbols": [
+        "email/page.js",
+        "EmailPage()"
+      ],
+      "orbitRadius": 1.793,
+      "orbitSpeed": 0.124,
+      "x": 5.942,
+      "y": 0.447,
+      "z": 0.732,
+      "weight": 0.324,
+      "nodeCount": 6
+    },
+    {
+      "id": "super-ai-business-os-file-113",
+      "kind": "file",
+      "label": "Dashboard / Layout",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/layout.js",
+      "symbols": [
+        "dashboard/layout.js",
+        "DashboardLayout()"
+      ],
+      "orbitRadius": 1.514,
+      "orbitSpeed": -0.114,
+      "x": 3.603,
+      "y": -0.048,
+      "z": 1.248,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-114",
+      "kind": "file",
+      "label": "...nextauth / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/auth/[...nextauth]/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/auth/[...ne...",
+        "handler"
+      ],
+      "orbitRadius": 1.627,
+      "orbitSpeed": 0.142,
+      "x": 2.556,
+      "y": 2.481,
+      "z": -3.688,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-115",
+      "kind": "file",
+      "label": "Webhook / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/stripe/webhook/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/stripe/webh..."
+      ],
+      "orbitRadius": 1.935,
+      "orbitSpeed": -0.074,
+      "x": 2.003,
+      "y": 2.275,
+      "z": -1.347,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-116",
+      "kind": "file",
+      "label": "Stripe / Route",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/api/webhook/stripe/route.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/api/webhook/str..."
+      ],
+      "orbitRadius": 1.948,
+      "orbitSpeed": 0.066,
+      "x": 0.938,
+      "y": 1.913,
+      "z": -2.879,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-117",
+      "kind": "file",
+      "label": "Components / Footer",
+      "dir": "ai-knowledge-base/src/components",
+      "parentIdx": 17,
+      "file": "ai-knowledge-base/src/components/Footer.js",
+      "symbols": [
+        "ai-knowledge-base/src/components/Footer.js",
+        "Footer()"
+      ],
+      "orbitRadius": 1.664,
+      "orbitSpeed": -0.097,
+      "x": 3.316,
+      "y": 5.79,
+      "z": 4.596,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-118",
+      "kind": "file",
+      "label": "...nextauth / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/auth/[...nextauth]/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/auth/[...nextauth...",
+        "handler"
+      ],
+      "orbitRadius": 1.875,
+      "orbitSpeed": 0.14,
+      "x": -2.869,
+      "y": -2.269,
+      "z": -1.235,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-119",
+      "kind": "file",
+      "label": "Webhook / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/stripe/webhook/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/stripe/webhook/ro..."
+      ],
+      "orbitRadius": 1.325,
+      "orbitSpeed": -0.104,
+      "x": -5.695,
+      "y": -2.51,
+      "z": -1.251,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-120",
+      "kind": "file",
+      "label": "Stripe / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/webhook/stripe/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/webhook/stripe/ro..."
+      ],
+      "orbitRadius": 1.792,
+      "orbitSpeed": 0.114,
+      "x": -3.734,
+      "y": -2.645,
+      "z": -2.568,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-121",
+      "kind": "file",
+      "label": "Components / Footer",
+      "dir": "geo-checker/src/components",
+      "parentIdx": 21,
+      "file": "geo-checker/src/components/Footer.js",
+      "symbols": [
+        "Footer()",
+        "geo-checker/src/components/Footer.js"
+      ],
+      "orbitRadius": 1.38,
+      "orbitSpeed": -0.126,
+      "x": -4.42,
+      "y": -8.889,
+      "z": -3.222,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-122",
+      "kind": "file",
+      "label": "...nextauth / Route",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/api/auth/[...nextauth]/route.js",
+      "symbols": [
+        "mail-wise/src/app/api/auth/[...nextauth]/...",
+        "handler"
+      ],
+      "orbitRadius": 1.759,
+      "orbitSpeed": 0.115,
+      "x": 3.473,
+      "y": -1.816,
+      "z": 1.595,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-123",
+      "kind": "file",
+      "label": "Stripe / Route",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/api/webhook/stripe/route.js",
+      "symbols": [
+        "mail-wise/src/app/api/webhook/stripe/rout..."
+      ],
+      "orbitRadius": 1.332,
+      "orbitSpeed": -0.106,
+      "x": 4.76,
+      "y": -2.453,
+      "z": 0.397,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-124",
+      "kind": "file",
+      "label": "Components / CustomToggle",
+      "dir": "mail-wise/src/components",
+      "parentIdx": 16,
+      "file": "mail-wise/src/components/CustomToggle.jsx",
+      "symbols": [
+        "CustomToggle()"
+      ],
+      "orbitRadius": 1.586,
+      "orbitSpeed": 0.123,
+      "x": 1.792,
+      "y": -7.438,
+      "z": 1.454,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-125",
+      "kind": "file",
+      "label": "Components / Footer",
+      "dir": "mail-wise/src/components",
+      "parentIdx": 16,
+      "file": "mail-wise/src/components/Footer.js",
+      "symbols": [
+        "Footer()",
+        "mail-wise/src/components/Footer.js"
+      ],
+      "orbitRadius": 1.495,
+      "orbitSpeed": -0.138,
+      "x": 2.002,
+      "y": -8.531,
+      "z": 2.805,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-126",
+      "kind": "file",
+      "label": "...nextauth / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/auth/[...nextauth]/route.js",
+      "symbols": [
+        "social-scheduler/src/app/api/auth/[...nex...",
+        "handler"
+      ],
+      "orbitRadius": 1.607,
+      "orbitSpeed": 0.099,
+      "x": 2.864,
+      "y": -2.8,
+      "z": -3.979,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-127",
+      "kind": "file",
+      "label": "Webhook / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/stripe/webhook/route.js",
+      "symbols": [
+        "social-scheduler/src/app/api/stripe/webho..."
+      ],
+      "orbitRadius": 1.752,
+      "orbitSpeed": -0.142,
+      "x": 2.651,
+      "y": -2.892,
+      "z": -1.69,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-128",
+      "kind": "file",
+      "label": "Upload / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/upload/route.js",
+      "symbols": [
+        "upload/route.js"
+      ],
+      "orbitRadius": 1.38,
+      "orbitSpeed": 0.123,
+      "x": 0.392,
+      "y": -3.172,
+      "z": -3.769,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-129",
+      "kind": "file",
+      "label": "Stripe / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/webhook/stripe/route.js",
+      "symbols": [
+        "social-scheduler/src/app/api/webhook/stri..."
+      ],
+      "orbitRadius": 1.72,
+      "orbitSpeed": -0.115,
+      "x": 3.272,
+      "y": -3.071,
+      "z": -3.238,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-130",
+      "kind": "file",
+      "label": "Components / Footer",
+      "dir": "social-scheduler/src/components",
+      "parentIdx": 20,
+      "file": "social-scheduler/src/components/Footer.js",
+      "symbols": [
+        "Footer()",
+        "social-scheduler/src/components/Footer.js"
+      ],
+      "orbitRadius": 1.987,
+      "orbitSpeed": 0.079,
+      "x": -2.625,
+      "y": 6.056,
+      "z": -3.8,
+      "weight": 0.299,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-131",
+      "kind": "file",
+      "label": "Dotenv",
+      "dir": "(root)",
+      "parentIdx": 18,
+      "file": "dotenv",
+      "symbols": [],
+      "orbitRadius": 1.822,
+      "orbitSpeed": -0.137,
+      "x": -7.535,
+      "y": 0.003,
+      "z": 1.819,
+      "weight": 0.282,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-132",
+      "kind": "file",
+      "label": "Social Scheduler / Page",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/page.js",
+      "symbols": [
+        "social-scheduler/src/app/page.js",
+        "WorkspaceDashboard()"
+      ],
+      "orbitRadius": 1.685,
+      "orbitSpeed": 0.121,
+      "x": 0.695,
+      "y": -4.324,
+      "z": -2.464,
+      "weight": 0.312,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-133",
+      "kind": "file",
+      "label": "Ai Business Os / Next.config.mjs",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/next.config.mjs",
+      "symbols": [
+        "ai-business-os/next.config.mjs",
+        "nextConfig"
+      ],
+      "orbitRadius": 1.759,
+      "orbitSpeed": -0.103,
+      "x": -1.023,
+      "y": 6.098,
+      "z": -3.597,
+      "weight": 0.282,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-134",
+      "kind": "file",
+      "label": "Ai Business Os / Start Server",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/start-server.js",
+      "symbols": [
+        "{ spawn }",
+        "child"
+      ],
+      "orbitRadius": 1.653,
+      "orbitSpeed": 0.147,
+      "x": 0.311,
+      "y": 6.311,
+      "z": -5.831,
+      "weight": 0.299,
+      "nodeCount": 4
+    },
+    {
+      "id": "super-ai-business-os-file-135",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Next.config.mjs",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 14,
+      "file": "ai-knowledge-base/next.config.mjs",
+      "symbols": [
+        "ai-knowledge-base/next.config.mjs",
+        "nextConfig"
+      ],
+      "orbitRadius": 1.947,
+      "orbitSpeed": -0.149,
+      "x": 5.78,
+      "y": 1.233,
+      "z": 0.658,
+      "weight": 0.282,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-136",
+      "kind": "file",
+      "label": "Geo Checker / Next.config.mjs",
+      "dir": "geo-checker",
+      "parentIdx": 15,
+      "file": "geo-checker/next.config.mjs",
+      "symbols": [
+        "geo-checker/next.config.mjs",
+        "nextConfig"
+      ],
+      "orbitRadius": 1.59,
+      "orbitSpeed": 0.109,
+      "x": -7.57,
+      "y": 5.047,
+      "z": 3.246,
+      "weight": 0.282,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-137",
+      "kind": "file",
+      "label": "Mail Wise / Next.config.mjs",
+      "dir": "mail-wise",
+      "parentIdx": 10,
+      "file": "mail-wise/next.config.mjs",
+      "symbols": [
+        "mail-wise/next.config.mjs",
+        "nextConfig"
+      ],
+      "orbitRadius": 1.687,
+      "orbitSpeed": -0.069,
+      "x": -7.987,
+      "y": 1.596,
+      "z": 0.048,
+      "weight": 0.282,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-138",
+      "kind": "file",
+      "label": "Social Scheduler / Next.config.mjs",
+      "dir": "social-scheduler",
+      "parentIdx": 13,
+      "file": "social-scheduler/next.config.mjs",
+      "symbols": [
+        "social-scheduler/next.config.mjs",
+        "nextConfig"
+      ],
+      "orbitRadius": 1.759,
+      "orbitSpeed": 0.116,
+      "x": -6.47,
+      "y": -3.993,
+      "z": -0.99,
+      "weight": 0.282,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-139",
+      "kind": "file",
+      "label": "Ai Business Os / Jsconfig",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/jsconfig.json",
+      "symbols": [
+        "ai-business-os/jsconfig.json",
+        "allowJs"
+      ],
+      "orbitRadius": 1.632,
+      "orbitSpeed": -0.078,
+      "x": 1.471,
+      "y": 5.95,
+      "z": -3.531,
+      "weight": 0.397,
+      "nodeCount": 18
+    },
+    {
+      "id": "super-ai-business-os-file-140",
+      "kind": "file",
+      "label": "Geo / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/geo/page.js",
+      "symbols": [
+        "geo/page.js",
+        "GeoPage()"
+      ],
+      "orbitRadius": 1.753,
+      "orbitSpeed": 0.139,
+      "x": 4.726,
+      "y": 0.065,
+      "z": -0.922,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-141",
+      "kind": "file",
+      "label": "Knowledge / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/knowledge/page.js",
+      "symbols": [
+        "knowledge/page.js",
+        "getKbGradient()"
+      ],
+      "orbitRadius": 1.681,
+      "orbitSpeed": -0.142,
+      "x": 5.338,
+      "y": 0.161,
+      "z": 1.407,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-142",
+      "kind": "file",
+      "label": "Marketing / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/marketing/page.js",
+      "symbols": [
+        "marketing/page.js",
+        "MarketingPage()"
+      ],
+      "orbitRadius": 1.726,
+      "orbitSpeed": 0.097,
+      "x": 3.17,
+      "y": -0.232,
+      "z": 0.125,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-143",
+      "kind": "file",
+      "label": "Voice / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/voice/page.js",
+      "symbols": [
+        "voice/page.js",
+        "VoicePage()"
+      ],
+      "orbitRadius": 1.782,
+      "orbitSpeed": -0.079,
+      "x": 5.62,
+      "y": -0.065,
+      "z": 0.099,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-144",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/login/page.js",
+      "symbols": [
+        "ai-business-os/src/app/login/page.js",
+        "Login()"
+      ],
+      "orbitRadius": 1.751,
+      "orbitSpeed": 0.098,
+      "x": 4.541,
+      "y": -0.447,
+      "z": 1.321,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-145",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Prisma.config",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 14,
+      "file": "ai-knowledge-base/prisma.config.ts",
+      "symbols": [
+        "ai-knowledge-base/prisma.config.ts"
+      ],
+      "orbitRadius": 1.695,
+      "orbitSpeed": -0.068,
+      "x": 7.174,
+      "y": 1.101,
+      "z": -1.635,
+      "weight": 0.261,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-146",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/login/page.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/login/page.js",
+        "Login()"
+      ],
+      "orbitRadius": 1.848,
+      "orbitSpeed": 0.122,
+      "x": 3.37,
+      "y": 2.569,
+      "z": -3.043,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-147",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Page",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/page.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/page.js",
+        "getKbGradient()"
+      ],
+      "orbitRadius": 1.666,
+      "orbitSpeed": -0.084,
+      "x": 1.466,
+      "y": 2.081,
+      "z": -2.231,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-148",
+      "kind": "file",
+      "label": "Layout / Navbar",
+      "dir": "ai-knowledge-base/src/components",
+      "parentIdx": 17,
+      "file": "ai-knowledge-base/src/components/layout/Navbar.jsx",
+      "symbols": [
+        "Navbar()",
+        "navLinks"
+      ],
+      "orbitRadius": 1.615,
+      "orbitSpeed": 0.082,
+      "x": 5.597,
+      "y": 4.822,
+      "z": 3.304,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-149",
+      "kind": "file",
+      "label": "Geo Checker / Prisma.config",
+      "dir": "geo-checker",
+      "parentIdx": 15,
+      "file": "geo-checker/prisma.config.ts",
+      "symbols": [
+        "geo-checker/prisma.config.ts"
+      ],
+      "orbitRadius": 1.744,
+      "orbitSpeed": -0.099,
+      "x": -6.28,
+      "y": 5.047,
+      "z": 1.242,
+      "weight": 0.261,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-150",
+      "kind": "file",
+      "label": "Scrape / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/scrape/route.js",
+      "symbols": [
+        "extractTextFromHtml()",
+        "scrape/route.js"
+      ],
+      "orbitRadius": 1.678,
+      "orbitSpeed": 0.067,
+      "x": -4.835,
+      "y": -2.796,
+      "z": -0.097,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-151",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/login/page.js",
+      "symbols": [
+        "geo-checker/src/app/login/page.js",
+        "Login()"
+      ],
+      "orbitRadius": 1.77,
+      "orbitSpeed": -0.074,
+      "x": -5.987,
+      "y": -2.668,
+      "z": -1.994,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-152",
+      "kind": "file",
+      "label": "Geo Checker / Page",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/page.js",
+      "symbols": [
+        "geo-checker/src/app/page.js",
+        "StudioPage()"
+      ],
+      "orbitRadius": 1.694,
+      "orbitSpeed": 0.096,
+      "x": -3.849,
+      "y": -3.18,
+      "z": -1.531,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-153",
+      "kind": "file",
+      "label": "Mail Wise / Prisma.config",
+      "dir": "mail-wise",
+      "parentIdx": 10,
+      "file": "mail-wise/prisma.config.ts",
+      "symbols": [
+        "mail-wise/prisma.config.ts"
+      ],
+      "orbitRadius": 1.683,
+      "orbitSpeed": -0.082,
+      "x": -6.832,
+      "y": 1.498,
+      "z": -1.931,
+      "weight": 0.261,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-154",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 6,
+      "file": "mail-wise/src/app/login/page.js",
+      "symbols": [
+        "mail-wise/src/app/login/page.js",
+        "Login()"
+      ],
+      "orbitRadius": 1.694,
+      "orbitSpeed": 0.091,
+      "x": 5.376,
+      "y": -2.917,
+      "z": 0.941,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-155",
+      "kind": "file",
+      "label": "Mammoth",
+      "dir": "(root)",
+      "parentIdx": 18,
+      "file": "mammoth",
+      "symbols": [],
+      "orbitRadius": 1.593,
+      "orbitSpeed": -0.11,
+      "x": -8.625,
+      "y": -1.991,
+      "z": -0.309,
+      "weight": 0.261,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-156",
+      "kind": "file",
+      "label": "Pdf Parse",
+      "dir": "(root)",
+      "parentIdx": 18,
+      "file": "pdf-parse",
+      "symbols": [],
+      "orbitRadius": 1.509,
+      "orbitSpeed": 0.074,
+      "x": -8.731,
+      "y": -2.935,
+      "z": 1.07,
+      "weight": 0.261,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-157",
+      "kind": "file",
+      "label": "Social Scheduler / Prisma.config",
+      "dir": "social-scheduler",
+      "parentIdx": 13,
+      "file": "social-scheduler/prisma.config.ts",
+      "symbols": [
+        "social-scheduler/prisma.config.ts"
+      ],
+      "orbitRadius": 1.727,
+      "orbitSpeed": -0.094,
+      "x": -5.385,
+      "y": -4.022,
+      "z": -3.291,
+      "weight": 0.261,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-158",
+      "kind": "file",
+      "label": "Integrations / Page",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/integrations/page.js",
+      "symbols": [
+        "integrations/page.js",
+        "IntegrationsPage()"
+      ],
+      "orbitRadius": 1.714,
+      "orbitSpeed": 0.13,
+      "x": 1.584,
+      "y": -4.325,
+      "z": -4.156,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-159",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/login/page.js",
+      "symbols": [
+        "social-scheduler/src/app/login/page.js",
+        "Login()"
+      ],
+      "orbitRadius": 1.721,
+      "orbitSpeed": -0.132,
+      "x": 2.34,
+      "y": -4.49,
+      "z": -2.655,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-160",
+      "kind": "file",
+      "label": "Analytics / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/analytics/page.js",
+      "symbols": [
+        "analytics/page.js",
+        "AnalyticsPage()"
+      ],
+      "orbitRadius": 1.731,
+      "orbitSpeed": 0.077,
+      "x": 4.55,
+      "y": -0.477,
+      "z": -0.31,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-161",
+      "kind": "file",
+      "label": "Chat / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/dashboard/chat/page.js",
+      "symbols": [
+        "chat/page.js",
+        "AIChatPage()"
+      ],
+      "orbitRadius": 1.785,
+      "orbitSpeed": -0.142,
+      "x": 5.252,
+      "y": -0.407,
+      "z": 0.783,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-162",
+      "kind": "file",
+      "label": "Ai Business Os / Page",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 1,
+      "file": "ai-business-os/src/app/page.js",
+      "symbols": [
+        "ai-business-os/src/app/page.js",
+        "HomePage()"
+      ],
+      "orbitRadius": 1.774,
+      "orbitSpeed": 0.092,
+      "x": 4.495,
+      "y": -0.708,
+      "z": 0.504,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-163",
+      "kind": "file",
+      "label": "Gallery / Page",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 4,
+      "file": "ai-knowledge-base/src/app/gallery/page.js",
+      "symbols": [
+        "ai-knowledge-base/src/app/gallery/page.js",
+        "DashboardPage()"
+      ],
+      "orbitRadius": 1.631,
+      "orbitSpeed": -0.079,
+      "x": 2.176,
+      "y": 2.04,
+      "z": -3.042,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-164",
+      "kind": "file",
+      "label": "Components / Providers",
+      "dir": "ai-knowledge-base/src/components",
+      "parentIdx": 17,
+      "file": "ai-knowledge-base/src/components/Providers.js",
+      "symbols": [
+        "Providers()"
+      ],
+      "orbitRadius": 1.636,
+      "orbitSpeed": 0.098,
+      "x": 5.227,
+      "y": 3.489,
+      "z": 4.98,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-165",
+      "kind": "file",
+      "label": "Download / Route",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/api/download/route.js",
+      "symbols": [
+        "geo-checker/src/app/api/download/route.js"
+      ],
+      "orbitRadius": 1.77,
+      "orbitSpeed": -0.075,
+      "x": -5.554,
+      "y": -3.142,
+      "z": -0.872,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-166",
+      "kind": "file",
+      "label": "Gallery / Page",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 5,
+      "file": "geo-checker/src/app/gallery/page.js",
+      "symbols": [
+        "geo-checker/src/app/gallery/page.js",
+        "GalleryPage()"
+      ],
+      "orbitRadius": 1.689,
+      "orbitSpeed": 0.067,
+      "x": -4.972,
+      "y": -3.352,
+      "z": -1.49,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-167",
+      "kind": "file",
+      "label": "Download / Route",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/api/download/route.js",
+      "symbols": [
+        "social-scheduler/src/app/api/download/rou..."
+      ],
+      "orbitRadius": 1.691,
+      "orbitSpeed": -0.105,
+      "x": 0.943,
+      "y": -4.557,
+      "z": -3.336,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-168",
+      "kind": "file",
+      "label": "Gallery / Page",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 3,
+      "file": "social-scheduler/src/app/gallery/page.js",
+      "symbols": [
+        "social-scheduler/src/app/gallery/page.js",
+        "GalleryPage()"
+      ],
+      "orbitRadius": 1.755,
+      "orbitSpeed": 0.108,
+      "x": 1.782,
+      "y": -4.737,
+      "z": -3.262,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-169",
+      "kind": "file",
+      "label": "Ai Business Os / Eslint.config.mjs",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/eslint.config.mjs",
+      "symbols": [
+        "ai-business-os/eslint.config.mjs",
+        "__dirname"
+      ],
+      "orbitRadius": 1.665,
+      "orbitSpeed": -0.149,
+      "x": -1.326,
+      "y": 5.201,
+      "z": -4.843,
+      "weight": 0.312,
+      "nodeCount": 5
+    },
+    {
+      "id": "super-ai-business-os-file-170",
+      "kind": "file",
+      "label": "Ai Business Os / Prisma.config",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/prisma.config.ts",
+      "symbols": [
+        "ai-business-os/prisma.config.ts"
+      ],
+      "orbitRadius": 1.657,
+      "orbitSpeed": 0.141,
+      "x": 1.433,
+      "y": 4.591,
+      "z": -5.426,
+      "weight": 0.231,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-file-171",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Jsconfig",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 14,
+      "file": "ai-knowledge-base/jsconfig.json",
+      "symbols": [
+        "ai-knowledge-base/jsconfig.json",
+        "paths"
+      ],
+      "orbitRadius": 1.684,
+      "orbitSpeed": -0.07,
+      "x": 8.722,
+      "y": 0.024,
+      "z": 0.685,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-172",
+      "kind": "file",
+      "label": "Geo Checker / Jsconfig",
+      "dir": "geo-checker",
+      "parentIdx": 15,
+      "file": "geo-checker/jsconfig.json",
+      "symbols": [
+        "geo-checker/jsconfig.json",
+        "paths"
+      ],
+      "orbitRadius": 1.616,
+      "orbitSpeed": 0.08,
+      "x": -5.553,
+      "y": 4.421,
+      "z": 4.313,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-173",
+      "kind": "file",
+      "label": "Mail Wise / Jsconfig",
+      "dir": "mail-wise",
+      "parentIdx": 10,
+      "file": "mail-wise/jsconfig.json",
+      "symbols": [
+        "mail-wise/jsconfig.json",
+        "paths"
+      ],
+      "orbitRadius": 1.627,
+      "orbitSpeed": -0.142,
+      "x": -5.691,
+      "y": 0.337,
+      "z": 0.832,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-174",
+      "kind": "file",
+      "label": "Social Scheduler / Jsconfig",
+      "dir": "social-scheduler",
+      "parentIdx": 13,
+      "file": "social-scheduler/jsconfig.json",
+      "symbols": [
+        "paths",
+        "social-scheduler/jsconfig.json"
+      ],
+      "orbitRadius": 1.627,
+      "orbitSpeed": 0.126,
+      "x": -4.541,
+      "y": -5.862,
+      "z": -0.683,
+      "weight": 0.282,
+      "nodeCount": 3
+    },
+    {
+      "id": "super-ai-business-os-file-175",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Eslint.config.mjs",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 14,
+      "file": "ai-knowledge-base/eslint.config.mjs",
+      "symbols": [
+        "ai-knowledge-base/eslint.config.mjs",
+        "eslintConfig"
+      ],
+      "orbitRadius": 1.642,
+      "orbitSpeed": -0.095,
+      "x": 6.21,
+      "y": -0.807,
+      "z": -0.72,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-176",
+      "kind": "file",
+      "label": "Ai Knowledge Base / Postcss.config.mjs",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 14,
+      "file": "ai-knowledge-base/postcss.config.mjs",
+      "symbols": [
+        "ai-knowledge-base/postcss.config.mjs",
+        "config"
+      ],
+      "orbitRadius": 1.638,
+      "orbitSpeed": 0.149,
+      "x": 8.069,
+      "y": -1.138,
+      "z": -0.244,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-177",
+      "kind": "file",
+      "label": "Geo Checker / Eslint.config.mjs",
+      "dir": "geo-checker",
+      "parentIdx": 15,
+      "file": "geo-checker/eslint.config.mjs",
+      "symbols": [
+        "geo-checker/eslint.config.mjs",
+        "eslintConfig"
+      ],
+      "orbitRadius": 1.683,
+      "orbitSpeed": -0.11,
+      "x": -7.767,
+      "y": 3.716,
+      "z": 2.81,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-178",
+      "kind": "file",
+      "label": "Geo Checker / Postcss.config.mjs",
+      "dir": "geo-checker",
+      "parentIdx": 15,
+      "file": "geo-checker/postcss.config.mjs",
+      "symbols": [
+        "config",
+        "geo-checker/postcss.config.mjs"
+      ],
+      "orbitRadius": 1.651,
+      "orbitSpeed": 0.132,
+      "x": -6.701,
+      "y": 2.776,
+      "z": 2.993,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-179",
+      "kind": "file",
+      "label": "Mail Wise / Eslint.config.mjs",
+      "dir": "mail-wise",
+      "parentIdx": 10,
+      "file": "mail-wise/eslint.config.mjs",
+      "symbols": [
+        "mail-wise/eslint.config.mjs",
+        "eslintConfig"
+      ],
+      "orbitRadius": 1.677,
+      "orbitSpeed": -0.078,
+      "x": -8.143,
+      "y": 0.044,
+      "z": -0.452,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-180",
+      "kind": "file",
+      "label": "Mail Wise / Postcss.config.mjs",
+      "dir": "mail-wise",
+      "parentIdx": 10,
+      "file": "mail-wise/postcss.config.mjs",
+      "symbols": [
+        "config",
+        "mail-wise/postcss.config.mjs"
+      ],
+      "orbitRadius": 1.64,
+      "orbitSpeed": 0.107,
+      "x": -7.328,
+      "y": -0.737,
+      "z": -0.476,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-181",
+      "kind": "file",
+      "label": "Social Scheduler / Eslint.config.mjs",
+      "dir": "social-scheduler",
+      "parentIdx": 13,
+      "file": "social-scheduler/eslint.config.mjs",
+      "symbols": [
+        "social-scheduler/eslint.config.mjs",
+        "eslintConfig"
+      ],
+      "orbitRadius": 1.705,
+      "orbitSpeed": -0.109,
+      "x": -6.521,
+      "y": -5.956,
+      "z": -2.035,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-182",
+      "kind": "file",
+      "label": "Social Scheduler / Postcss.config.mjs",
+      "dir": "social-scheduler",
+      "parentIdx": 13,
+      "file": "social-scheduler/postcss.config.mjs",
+      "symbols": [
+        "config",
+        "social-scheduler/postcss.config.mjs"
+      ],
+      "orbitRadius": 1.674,
+      "orbitSpeed": 0.069,
+      "x": -5.58,
+      "y": -6.525,
+      "z": -1.903,
+      "weight": 0.261,
+      "nodeCount": 2
+    },
+    {
+      "id": "super-ai-business-os-file-183",
+      "kind": "file",
+      "label": "Ai Business Os / Postcss.config.mjs",
+      "dir": "ai-business-os",
+      "parentIdx": 12,
+      "file": "ai-business-os/postcss.config.mjs",
+      "symbols": [
+        "ai-business-os/postcss.config.mjs"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": -0.082,
+      "x": 0.331,
+      "y": 3.772,
+      "z": -4.876,
+      "weight": 0.231,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-0",
+      "kind": "symbol",
+      "label": "getSessionUser()",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 24,
+      "file": "ai-business-os/src/lib/auth-helpers.js",
+      "x": -0.007,
+      "y": 2.672,
+      "z": -0.267,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-1",
+      "kind": "symbol",
+      "label": "ai-business-os/src/lib/prisma.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 25,
+      "file": "ai-business-os/src/lib/prisma.js",
+      "x": -1.65,
+      "y": 2.809,
+      "z": 0.305,
+      "weight": 0.241,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-2",
+      "kind": "symbol",
+      "label": "AIBrain",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 26,
+      "file": "ai-business-os/src/lib/ai/brain.js",
+      "x": -1.149,
+      "y": 2.715,
+      "z": -1.119,
+      "weight": 0.238,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-3",
+      "kind": "symbol",
+      "label": "ai-business-os/src/lib/config.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 27,
+      "file": "ai-business-os/src/lib/config.js",
+      "x": -0.02,
+      "y": 2.001,
+      "z": -0.177,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-4",
+      "kind": "symbol",
+      "label": "mail-wise/src/lib/config.js",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 28,
+      "file": "mail-wise/src/lib/config.js",
+      "x": -1.235,
+      "y": 2.304,
+      "z": 1.933,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-5",
+      "kind": "symbol",
+      "label": "config",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 29,
+      "file": "social-scheduler/src/lib/config.js",
+      "x": 3.708,
+      "y": 1.427,
+      "z": -1.118,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-6",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/lib/auth.js",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 30,
+      "file": "ai-knowledge-base/src/lib/auth.js",
+      "x": -0.243,
+      "y": -2.65,
+      "z": -0.057,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-7",
+      "kind": "symbol",
+      "label": "social-scheduler/src/lib/auth.js",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 31,
+      "file": "social-scheduler/src/lib/auth.js",
+      "x": 3.711,
+      "y": 1.799,
+      "z": -0.479,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-8",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/...",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 32,
+      "file": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
+      "x": 2.357,
+      "y": 2.887,
+      "z": 0.31,
+      "weight": 0.199,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-9",
+      "kind": "symbol",
+      "label": "ai/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 33,
+      "file": "ai-business-os/src/app/api/ai/route.js",
+      "x": 0.96,
+      "y": 2.171,
+      "z": 0.761,
+      "weight": 0.199,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-10",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/lib/config.js",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 34,
+      "file": "ai-knowledge-base/src/lib/config.js",
+      "x": -0.005,
+      "y": -2.359,
+      "z": 0.471,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-11",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/lib/prisma.js",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 35,
+      "file": "ai-knowledge-base/src/lib/prisma.js",
+      "x": -0.362,
+      "y": -3.127,
+      "z": 0.658,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-12",
+      "kind": "symbol",
+      "label": "mail-wise/package.json",
+      "dir": "mail-wise",
+      "parentIdx": 36,
+      "file": "mail-wise/package.json",
+      "x": -4.471,
+      "y": 1.351,
+      "z": -0.747,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-13",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/lib/services/billing.js",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 37,
+      "file": "ai-knowledge-base/src/lib/services/billing.js",
+      "x": -0.223,
+      "y": -3.76,
+      "z": 0.763,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-14",
+      "kind": "symbol",
+      "label": "config",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 38,
+      "file": "geo-checker/src/lib/config.js",
+      "x": 2.068,
+      "y": -2.52,
+      "z": -2.252,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-15",
+      "kind": "symbol",
+      "label": "geo-checker/src/lib/services/billing.js",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 39,
+      "file": "geo-checker/src/lib/services/billing.js",
+      "x": 1.666,
+      "y": -3.478,
+      "z": -2.625,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-16",
+      "kind": "symbol",
+      "label": "mail-wise/src/lib/services/billing.js",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 40,
+      "file": "mail-wise/src/lib/services/billing.js",
+      "x": -0.172,
+      "y": 3.362,
+      "z": 3.015,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-17",
+      "kind": "symbol",
+      "label": "social-scheduler/src/lib/services/billing.js",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 41,
+      "file": "social-scheduler/src/lib/services/billing.js",
+      "x": 3.787,
+      "y": 1.564,
+      "z": -0.442,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-18",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/api/kb/[id]/sources/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 42,
+      "file": "ai-business-os/src/app/api/kb/[id]/sources/route.js",
+      "x": 2.567,
+      "y": 1.921,
+      "z": -0.661,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-19",
+      "kind": "symbol",
+      "label": "rag.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 43,
+      "file": "ai-business-os/src/lib/ai/rag.js",
+      "x": -2.89,
+      "y": 2.52,
+      "z": -0.286,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-20",
+      "kind": "symbol",
+      "label": "email/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 44,
+      "file": "ai-business-os/src/app/api/email/route.js",
+      "x": 2.614,
+      "y": 1.649,
+      "z": 0.444,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-21",
+      "kind": "symbol",
+      "label": "geo/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 45,
+      "file": "ai-business-os/src/app/api/geo/route.js",
+      "x": 2.076,
+      "y": 2.709,
+      "z": 0.123,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-22",
+      "kind": "symbol",
+      "label": "marketing/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 46,
+      "file": "ai-business-os/src/app/api/marketing/route.js",
+      "x": 2.643,
+      "y": 2.69,
+      "z": 0.005,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-23",
+      "kind": "symbol",
+      "label": "ai-business-os/src/lib/services/billing.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 47,
+      "file": "ai-business-os/src/lib/services/billing.js",
+      "x": -1.608,
+      "y": 2.247,
+      "z": -1.471,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-24",
+      "kind": "symbol",
+      "label": "geo-checker/src/lib/auth.js",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 48,
+      "file": "geo-checker/src/lib/auth.js",
+      "x": 2.046,
+      "y": -3.779,
+      "z": -2.418,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-25",
+      "kind": "symbol",
+      "label": "ai.js",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 49,
+      "file": "mail-wise/src/lib/services/ai.js",
+      "x": -2.398,
+      "y": 4.276,
+      "z": 1.26,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-26",
+      "kind": "symbol",
+      "label": "geo-checker/src/lib/prisma.js",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 50,
+      "file": "geo-checker/src/lib/prisma.js",
+      "x": 3.151,
+      "y": -4.791,
+      "z": -1.735,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-27",
+      "kind": "symbol",
+      "label": "voice/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 51,
+      "file": "ai-business-os/src/app/api/voice/route.js",
+      "x": 2.788,
+      "y": 1.156,
+      "z": 1.138,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-28",
+      "kind": "symbol",
+      "label": "prompts.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 52,
+      "file": "ai-business-os/src/lib/ai/prompts.js",
+      "x": -1.734,
+      "y": 3.127,
+      "z": 0.289,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-29",
+      "kind": "symbol",
+      "label": "ai-business-os/src/lib/services/user.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 53,
+      "file": "ai-business-os/src/lib/services/user.js",
+      "x": -1.884,
+      "y": 2.707,
+      "z": -1.561,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-30",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/lib/services/user.js",
+      "dir": "ai-knowledge-base/src/lib",
+      "parentIdx": 54,
+      "file": "ai-knowledge-base/src/lib/services/user.js",
+      "x": -2.351,
+      "y": -3.177,
+      "z": 0.545,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-31",
+      "kind": "symbol",
+      "label": "mail-wise/src/lib/auth.js",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 55,
+      "file": "mail-wise/src/lib/auth.js",
+      "x": -0.344,
+      "y": 2.546,
+      "z": 2.346,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-32",
+      "kind": "symbol",
+      "label": "ai-business-os/package.json",
+      "dir": "ai-business-os",
+      "parentIdx": 56,
+      "file": "ai-business-os/package.json",
+      "x": -1.601,
+      "y": 3.371,
+      "z": -2.158,
+      "weight": 0.269,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-33",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatI...",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 57,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
+      "x": 0.414,
+      "y": 2.072,
+      "z": -1.717,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-34",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/app/api/kb/[id]/sources/rou...",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 58,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/sources/route.js",
+      "x": 0.497,
+      "y": 1.341,
+      "z": -1.368,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-35",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/app/api/kb/route.js",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 59,
+      "file": "ai-knowledge-base/src/app/api/kb/route.js",
+      "x": 0.467,
+      "y": 2.62,
+      "z": -2.174,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-36",
+      "kind": "symbol",
+      "label": "generation/route.js",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 60,
+      "file": "geo-checker/src/app/api/generation/route.js",
+      "x": -2.213,
+      "y": -1.574,
+      "z": -1.929,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-37",
+      "kind": "symbol",
+      "label": "mail-wise/src/app/page.js",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 61,
+      "file": "mail-wise/src/app/page.js",
+      "x": 4.267,
+      "y": -0.243,
+      "z": 2.316,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-38",
+      "kind": "symbol",
+      "label": "mail-wise/src/lib/prisma.js",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 62,
+      "file": "mail-wise/src/lib/prisma.js",
+      "x": -4.096,
+      "y": 3.206,
+      "z": 2.106,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-39",
+      "kind": "symbol",
+      "label": "posts/route.js",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 63,
+      "file": "social-scheduler/src/app/api/posts/route.js",
+      "x": 3.077,
+      "y": -1.214,
+      "z": -2.557,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-40",
+      "kind": "symbol",
+      "label": "social-scheduler/src/lib/prisma.js",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 64,
+      "file": "social-scheduler/src/lib/prisma.js",
+      "x": 5.561,
+      "y": 1.594,
+      "z": 1.593,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-41",
+      "kind": "symbol",
+      "label": "mail-wise/src/app/api/creations/route.js",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 65,
+      "file": "mail-wise/src/app/api/creations/route.js",
+      "x": 2.936,
+      "y": -0.033,
+      "z": 1.455,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-42",
+      "kind": "symbol",
+      "label": "keys/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 66,
+      "file": "ai-business-os/src/app/api/user/keys/route.js",
+      "x": 2.766,
+      "y": 2.371,
+      "z": -0.598,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-43",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/app/layout.js",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 67,
+      "file": "ai-knowledge-base/src/app/layout.js",
+      "x": 1.987,
+      "y": 4.456,
+      "z": -0.876,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-44",
+      "kind": "symbol",
+      "label": "geo-checker/src/app/layout.js",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 68,
+      "file": "geo-checker/src/app/layout.js",
+      "x": -4.243,
+      "y": -0.186,
+      "z": -2.182,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-45",
+      "kind": "symbol",
+      "label": "mail-wise/src/app/layout.js",
+      "dir": "mail-wise/src/app",
+      "parentIdx": 69,
+      "file": "mail-wise/src/app/layout.js",
+      "x": 4.881,
+      "y": 0.103,
+      "z": 1.053,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-46",
+      "kind": "symbol",
+      "label": "voice.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 70,
+      "file": "ai-business-os/src/lib/services/voice.js",
+      "x": -2.898,
+      "y": 1.34,
+      "z": -0.325,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-47",
+      "kind": "symbol",
+      "label": "geo-checker/src/app/api/creations/route.js",
+      "dir": "geo-checker/src/app",
+      "parentIdx": 71,
+      "file": "geo-checker/src/app/api/creations/route.js",
+      "x": -1.88,
+      "y": -2.086,
+      "z": -2.509,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-48",
+      "kind": "symbol",
+      "label": "social-scheduler/src/app/layout.js",
+      "dir": "social-scheduler/src/app",
+      "parentIdx": 72,
+      "file": "social-scheduler/src/app/layout.js",
+      "x": 1.145,
+      "y": -1.768,
+      "z": -2.698,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-49",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/api/kb/[id]/chat/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 73,
+      "file": "ai-business-os/src/app/api/kb/[id]/chat/route.js",
+      "x": 4.295,
+      "y": 3.412,
+      "z": 0.508,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-50",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/api/kb/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 74,
+      "file": "ai-business-os/src/app/api/kb/route.js",
+      "x": 2.722,
+      "y": 1.972,
+      "z": 0.97,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-51",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/api/user/apikey/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 75,
+      "file": "ai-business-os/src/app/api/user/apikey/route.js",
+      "x": 2.962,
+      "y": 2.235,
+      "z": -0.878,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-52",
+      "kind": "symbol",
+      "label": "file-parsers.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 76,
+      "file": "ai-business-os/src/lib/ai/file-parsers.js",
+      "x": -4.377,
+      "y": 1.16,
+      "z": -1.238,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-53",
+      "kind": "symbol",
+      "label": "app.py",
+      "dir": "ai-voice-agent",
+      "parentIdx": 77,
+      "file": "ai-voice-agent/app.py",
+      "x": 9.522,
+      "y": 3.893,
+      "z": 0.055,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-54",
+      "kind": "symbol",
+      "label": "DashboardShell.jsx",
+      "dir": "ai-business-os/src/components",
+      "parentIdx": 78,
+      "file": "ai-business-os/src/components/layout/DashboardShell.jsx",
+      "x": 6.839,
+      "y": -2.563,
+      "z": -2.534,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-55",
+      "kind": "symbol",
+      "label": "ai-business-os/src/lib/auth.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 79,
+      "file": "ai-business-os/src/lib/auth.js",
+      "x": -2.114,
+      "y": 0.461,
+      "z": -1.371,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-56",
+      "kind": "symbol",
+      "label": "keys.js",
+      "dir": "ai-business-os/src/lib",
+      "parentIdx": 80,
+      "file": "ai-business-os/src/lib/services/keys.js",
+      "x": -2.295,
+      "y": 1.447,
+      "z": -0.038,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-57",
+      "kind": "symbol",
+      "label": "geo-checker/src/lib/services/user.js",
+      "dir": "geo-checker/src/lib",
+      "parentIdx": 81,
+      "file": "geo-checker/src/lib/services/user.js",
+      "x": 2.882,
+      "y": -4.832,
+      "z": -3.013,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-58",
+      "kind": "symbol",
+      "label": "mail-wise/src/components/Navbar.js",
+      "dir": "mail-wise/src/components",
+      "parentIdx": 82,
+      "file": "mail-wise/src/components/Navbar.js",
+      "x": 2.043,
+      "y": -4.606,
+      "z": 3.028,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-59",
+      "kind": "symbol",
+      "label": "mail-wise/src/lib/services/user.js",
+      "dir": "mail-wise/src/lib",
+      "parentIdx": 83,
+      "file": "mail-wise/src/lib/services/user.js",
+      "x": -2.802,
+      "y": 3.013,
+      "z": 1.724,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-60",
+      "kind": "symbol",
+      "label": "social-scheduler/src/components/Navbar.js",
+      "dir": "social-scheduler/src/components",
+      "parentIdx": 84,
+      "file": "social-scheduler/src/components/Navbar.js",
+      "x": -0.227,
+      "y": 6.336,
+      "z": -3.542,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-61",
+      "kind": "symbol",
+      "label": "social-scheduler/src/lib/services/user.js",
+      "dir": "social-scheduler/src/lib",
+      "parentIdx": 85,
+      "file": "social-scheduler/src/lib/services/user.js",
+      "x": 3.723,
+      "y": 1.624,
+      "z": 0.883,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-62",
+      "kind": "symbol",
+      "label": "social-scheduler/package.json",
+      "dir": "social-scheduler",
+      "parentIdx": 86,
+      "file": "social-scheduler/package.json",
+      "x": -4.947,
+      "y": -3.193,
+      "z": -1.749,
+      "weight": 0.245,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-63",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/layout.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 87,
+      "file": "ai-business-os/src/app/layout.js",
+      "x": 4.263,
+      "y": 2.307,
+      "z": 1.824,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-64",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/api/billing/checkout/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 88,
+      "file": "ai-business-os/src/app/api/billing/checkout/route.js",
+      "x": 1.98,
+      "y": 1.692,
+      "z": -0.198,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-65",
+      "kind": "symbol",
+      "label": "marketing/posts/[id]/route.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 89,
+      "file": "ai-business-os/src/app/api/marketing/posts/[id]/route.js",
+      "x": 5.365,
+      "y": 2.004,
+      "z": -0.265,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-66",
+      "kind": "symbol",
+      "label": "Sidebar.jsx",
+      "dir": "ai-business-os/src/components",
+      "parentIdx": 90,
+      "file": "ai-business-os/src/components/layout/Sidebar.jsx",
+      "x": 6.046,
+      "y": -2.855,
+      "z": -1.137,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-67",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/package.json",
+      "dir": "ai-knowledge-base",
+      "parentIdx": 91,
+      "file": "ai-knowledge-base/package.json",
+      "x": 4.42,
+      "y": 1.284,
+      "z": -0.857,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-68",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/app/api/kb/[id]/chat/route.js",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 92,
+      "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/route.js",
+      "x": 0.783,
+      "y": 2.461,
+      "z": -2.432,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-69",
+      "kind": "symbol",
+      "label": "geo-checker/package.json",
+      "dir": "geo-checker",
+      "parentIdx": 93,
+      "file": "geo-checker/package.json",
+      "x": -6.224,
+      "y": 4.481,
+      "z": 1.911,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-70",
+      "kind": "symbol",
+      "label": "ai-business-os/src/app/providers.js",
+      "dir": "ai-business-os/src/app",
+      "parentIdx": 94,
+      "file": "ai-business-os/src/app/providers.js",
+      "x": 2.915,
+      "y": 2.251,
+      "z": 1.513,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "super-ai-business-os-sym-71",
+      "kind": "symbol",
+      "label": "ai-knowledge-base/src/app/api/user/apikey/route.js",
+      "dir": "ai-knowledge-base/src/app",
+      "parentIdx": 95,
+      "file": "ai-knowledge-base/src/app/api/user/apikey/route.js",
+      "x": 3.27,
+      "y": 3.406,
+      "z": -2.712,
+      "weight": 0.171,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.87,
+      0
+    ],
+    [
+      0,
+      3,
+      0.94,
+      0
+    ],
+    [
+      0,
+      4,
+      0.94,
+      0
+    ],
+    [
+      0,
+      5,
+      0.94,
+      0
+    ],
+    [
+      0,
+      6,
+      0.84,
+      0
+    ],
+    [
+      0,
+      7,
+      0.69,
+      0
+    ],
+    [
+      0,
+      8,
+      0.66,
+      0
+    ],
+    [
+      0,
+      9,
+      0.66,
+      0
+    ],
+    [
+      0,
+      10,
+      0.66,
+      0
+    ],
+    [
+      0,
+      11,
+      0.66,
+      0
+    ],
+    [
+      0,
+      12,
+      0.69,
+      0
+    ],
+    [
+      0,
+      13,
+      0.66,
+      0
+    ],
+    [
+      0,
+      14,
+      0.66,
+      0
+    ],
+    [
+      0,
+      15,
+      0.66,
+      0
+    ],
+    [
+      0,
+      16,
+      0.6,
+      0
+    ],
+    [
+      0,
+      17,
+      0.6,
+      0
+    ],
+    [
+      0,
+      18,
+      0.6,
+      0
+    ],
+    [
+      0,
+      19,
+      0.57,
+      0
+    ],
+    [
+      0,
+      20,
+      0.54,
+      0
+    ],
+    [
+      0,
+      21,
+      0.54,
+      0
+    ],
+    [
+      0,
+      22,
+      0.51,
+      0
+    ],
+    [
+      0,
+      23,
+      0.51,
+      0
+    ],
+    [
+      2,
+      24,
+      0.4,
+      0
+    ],
+    [
+      2,
+      25,
+      0.44,
+      0
+    ],
+    [
+      2,
+      26,
+      0.64,
+      0
+    ],
+    [
+      2,
+      27,
+      0.38,
+      0
+    ],
+    [
+      7,
+      28,
+      0.46,
+      0
+    ],
+    [
+      9,
+      29,
+      0.38,
+      0
+    ],
+    [
+      8,
+      30,
+      0.38,
+      0
+    ],
+    [
+      9,
+      31,
+      0.38,
+      0
+    ],
+    [
+      1,
+      32,
+      0.4,
+      0
+    ],
+    [
+      1,
+      33,
+      0.4,
+      0
+    ],
+    [
+      8,
+      34,
+      0.38,
+      0
+    ],
+    [
+      8,
+      35,
+      0.42,
+      0
+    ],
+    [
+      10,
+      36,
+      0.78,
+      0
+    ],
+    [
+      8,
+      37,
+      0.38,
+      0
+    ],
+    [
+      11,
+      38,
+      0.38,
+      0
+    ],
+    [
+      11,
+      39,
+      0.38,
+      0
+    ],
+    [
+      7,
+      40,
+      0.38,
+      0
+    ],
+    [
+      9,
+      41,
+      0.38,
+      0
+    ],
+    [
+      1,
+      42,
+      0.42,
+      0
+    ],
+    [
+      2,
+      43,
+      0.46,
+      0
+    ],
+    [
+      1,
+      44,
+      0.4,
+      0
+    ],
+    [
+      1,
+      45,
+      0.4,
+      0
+    ],
+    [
+      1,
+      46,
+      0.4,
+      0
+    ],
+    [
+      2,
+      47,
+      0.38,
+      0
+    ],
+    [
+      11,
+      48,
+      0.38,
+      0
+    ],
+    [
+      7,
+      49,
+      0.38,
+      0
+    ],
+    [
+      11,
+      50,
+      0.42,
+      0
+    ],
+    [
+      1,
+      51,
+      0.42,
+      0
+    ],
+    [
+      2,
+      52,
+      0.38,
+      0
+    ],
+    [
+      2,
+      53,
+      0.38,
+      0
+    ],
+    [
+      8,
+      54,
+      0.38,
+      0
+    ],
+    [
+      7,
+      55,
+      0.38,
+      0
+    ],
+    [
+      12,
+      56,
+      0.78,
+      0
+    ],
+    [
+      4,
+      57,
+      0.42,
+      0
+    ],
+    [
+      4,
+      58,
+      0.42,
+      0
+    ],
+    [
+      4,
+      59,
+      0.42,
+      0
+    ],
+    [
+      5,
+      60,
+      0.42,
+      0
+    ],
+    [
+      6,
+      61,
+      0.38,
+      0
+    ],
+    [
+      7,
+      62,
+      0.42,
+      0
+    ],
+    [
+      3,
+      63,
+      0.42,
+      0
+    ],
+    [
+      9,
+      64,
+      0.42,
+      0
+    ],
+    [
+      6,
+      65,
+      0.4,
+      0
+    ],
+    [
+      1,
+      66,
+      0.42,
+      0
+    ],
+    [
+      4,
+      67,
+      0.44,
+      0
+    ],
+    [
+      5,
+      68,
+      0.44,
+      0
+    ],
+    [
+      6,
+      69,
+      0.44,
+      0
+    ],
+    [
+      2,
+      70,
+      0.42,
+      0
+    ],
+    [
+      5,
+      71,
+      0.42,
+      0
+    ],
+    [
+      3,
+      72,
+      0.42,
+      0
+    ],
+    [
+      1,
+      73,
+      0.4,
+      0
+    ],
+    [
+      1,
+      74,
+      0.4,
+      0
+    ],
+    [
+      1,
+      75,
+      0.4,
+      0
+    ],
+    [
+      2,
+      76,
+      0.4,
+      0
+    ],
+    [
+      22,
+      77,
+      0.6,
+      0
+    ],
+    [
+      19,
+      78,
+      0.38,
+      0
+    ],
+    [
+      2,
+      79,
+      0.38,
+      0
+    ],
+    [
+      2,
+      80,
+      0.38,
+      0
+    ],
+    [
+      11,
+      81,
+      0.38,
+      0
+    ],
+    [
+      16,
+      82,
+      0.38,
+      0
+    ],
+    [
+      7,
+      83,
+      0.38,
+      0
+    ],
+    [
+      20,
+      84,
+      0.38,
+      0
+    ],
+    [
+      9,
+      85,
+      0.38,
+      0
+    ],
+    [
+      13,
+      86,
+      0.78,
+      0
+    ],
+    [
+      1,
+      87,
+      0.44,
+      0
+    ],
+    [
+      1,
+      88,
+      0.38,
+      0
+    ],
+    [
+      1,
+      89,
+      0.38,
+      0
+    ],
+    [
+      19,
+      90,
+      0.42,
+      0
+    ],
+    [
+      14,
+      91,
+      0.78,
+      0
+    ],
+    [
+      4,
+      92,
+      0.42,
+      0
+    ],
+    [
+      15,
+      93,
+      0.78,
+      0
+    ],
+    [
+      1,
+      94,
+      0.4,
+      0
+    ],
+    [
+      4,
+      95,
+      0.4,
+      0
+    ],
+    [
+      18,
+      96,
+      0.36,
+      0
+    ],
+    [
+      3,
+      97,
+      0.4,
+      0
+    ],
+    [
+      3,
+      98,
+      0.4,
+      0
+    ],
+    [
+      3,
+      99,
+      0.4,
+      0
+    ],
+    [
+      19,
+      100,
+      0.38,
+      0
+    ],
+    [
+      2,
+      101,
+      0.38,
+      0
+    ],
+    [
+      4,
+      102,
+      0.38,
+      0
+    ],
+    [
+      4,
+      103,
+      0.38,
+      0
+    ],
+    [
+      4,
+      104,
+      0.38,
+      0
+    ],
+    [
+      17,
+      105,
+      0.38,
+      0
+    ],
+    [
+      8,
+      106,
+      0.38,
+      0
+    ],
+    [
+      5,
+      107,
+      0.38,
+      0
+    ],
+    [
+      5,
+      108,
+      0.38,
+      0
+    ],
+    [
+      5,
+      109,
+      0.38,
+      0
+    ],
+    [
+      21,
+      110,
+      0.38,
+      0
+    ],
+    [
+      11,
+      111,
+      0.38,
+      0
+    ],
+    [
+      6,
+      112,
+      0.38,
+      0
+    ],
+    [
+      6,
+      113,
+      0.38,
+      0
+    ],
+    [
+      6,
+      114,
+      0.38,
+      0
+    ],
+    [
+      7,
+      115,
+      0.38,
+      0
+    ],
+    [
+      3,
+      116,
+      0.38,
+      0
+    ],
+    [
+      3,
+      117,
+      0.38,
+      0
+    ],
+    [
+      3,
+      118,
+      0.38,
+      0
+    ],
+    [
+      3,
+      119,
+      0.38,
+      0
+    ],
+    [
+      3,
+      120,
+      0.38,
+      0
+    ],
+    [
+      9,
+      121,
+      0.38,
+      0
+    ],
+    [
+      1,
+      122,
+      0.42,
+      0
+    ],
+    [
+      23,
+      123,
+      0.4,
+      0
+    ],
+    [
+      1,
+      124,
+      0.4,
+      0
+    ],
+    [
+      1,
+      125,
+      0.4,
+      0
+    ],
+    [
+      4,
+      126,
+      0.4,
+      0
+    ],
+    [
+      5,
+      127,
+      0.4,
+      0
+    ],
+    [
+      5,
+      128,
+      0.4,
+      0
+    ],
+    [
+      6,
+      129,
+      0.4,
+      0
+    ],
+    [
+      6,
+      130,
+      0.4,
+      0
+    ],
+    [
+      6,
+      131,
+      0.4,
+      0
+    ],
+    [
+      16,
+      132,
+      0.4,
+      0
+    ],
+    [
+      1,
+      133,
+      0.38,
+      0
+    ],
+    [
+      1,
+      134,
+      0.38,
+      0
+    ],
+    [
+      1,
+      135,
+      0.38,
+      0
+    ],
+    [
+      1,
+      136,
+      0.46,
+      0
+    ],
+    [
+      1,
+      137,
+      0.38,
+      0
+    ],
+    [
+      4,
+      138,
+      0.38,
+      0
+    ],
+    [
+      4,
+      139,
+      0.38,
+      0
+    ],
+    [
+      4,
+      140,
+      0.38,
+      0
+    ],
+    [
+      17,
+      141,
+      0.38,
+      0
+    ],
+    [
+      5,
+      142,
+      0.38,
+      0
+    ],
+    [
+      5,
+      143,
+      0.38,
+      0
+    ],
+    [
+      5,
+      144,
+      0.38,
+      0
+    ],
+    [
+      21,
+      145,
+      0.38,
+      0
+    ],
+    [
+      6,
+      146,
+      0.38,
+      0
+    ],
+    [
+      6,
+      147,
+      0.38,
+      0
+    ],
+    [
+      16,
+      148,
+      0.38,
+      0
+    ],
+    [
+      16,
+      149,
+      0.38,
+      0
+    ],
+    [
+      3,
+      150,
+      0.38,
+      0
+    ],
+    [
+      3,
+      151,
+      0.38,
+      0
+    ],
+    [
+      3,
+      152,
+      0.38,
+      0
+    ],
+    [
+      3,
+      153,
+      0.38,
+      0
+    ],
+    [
+      20,
+      154,
+      0.38,
+      0
+    ],
+    [
+      18,
+      155,
+      0.36,
+      0
+    ],
+    [
+      3,
+      156,
+      0.44,
+      0
+    ],
+    [
+      12,
+      157,
+      0.38,
+      0
+    ],
+    [
+      12,
+      158,
+      0.42,
+      0
+    ],
+    [
+      14,
+      159,
+      0.38,
+      0
+    ],
+    [
+      15,
+      160,
+      0.38,
+      0
+    ],
+    [
+      10,
+      161,
+      0.38,
+      0
+    ],
+    [
+      13,
+      162,
+      0.38,
+      0
+    ],
+    [
+      12,
+      163,
+      0.7,
+      0
+    ],
+    [
+      1,
+      164,
+      0.4,
+      0
+    ],
+    [
+      1,
+      165,
+      0.4,
+      0
+    ],
+    [
+      1,
+      166,
+      0.4,
+      0
+    ],
+    [
+      1,
+      167,
+      0.4,
+      0
+    ],
+    [
+      1,
+      168,
+      0.4,
+      0
+    ],
+    [
+      14,
+      169,
+      0.36,
+      0
+    ],
+    [
+      4,
+      170,
+      0.4,
+      0
+    ],
+    [
+      4,
+      171,
+      0.4,
+      0
+    ],
+    [
+      17,
+      172,
+      0.4,
+      0
+    ],
+    [
+      15,
+      173,
+      0.36,
+      0
+    ],
+    [
+      5,
+      174,
+      0.4,
+      0
+    ],
+    [
+      5,
+      175,
+      0.4,
+      0
+    ],
+    [
+      5,
+      176,
+      0.4,
+      0
+    ],
+    [
+      10,
+      177,
+      0.36,
+      0
+    ],
+    [
+      6,
+      178,
+      0.4,
+      0
+    ],
+    [
+      18,
+      179,
+      0.36,
+      0
+    ],
+    [
+      18,
+      180,
+      0.36,
+      0
+    ],
+    [
+      13,
+      181,
+      0.36,
+      0
+    ],
+    [
+      3,
+      182,
+      0.4,
+      0
+    ],
+    [
+      3,
+      183,
+      0.4,
+      0
+    ],
+    [
+      1,
+      184,
+      0.38,
+      0
+    ],
+    [
+      1,
+      185,
+      0.38,
+      0
+    ],
+    [
+      1,
+      186,
+      0.38,
+      0
+    ],
+    [
+      4,
+      187,
+      0.38,
+      0
+    ],
+    [
+      17,
+      188,
+      0.38,
+      0
+    ],
+    [
+      5,
+      189,
+      0.38,
+      0
+    ],
+    [
+      5,
+      190,
+      0.38,
+      0
+    ],
+    [
+      3,
+      191,
+      0.38,
+      0
+    ],
+    [
+      3,
+      192,
+      0.38,
+      0
+    ],
+    [
+      12,
+      193,
+      0.44,
+      0
+    ],
+    [
+      12,
+      194,
+      0.36,
+      0
+    ],
+    [
+      14,
+      195,
+      0.4,
+      0
+    ],
+    [
+      15,
+      196,
+      0.4,
+      0
+    ],
+    [
+      10,
+      197,
+      0.4,
+      0
+    ],
+    [
+      13,
+      198,
+      0.4,
+      0
+    ],
+    [
+      14,
+      199,
+      0.38,
+      0
+    ],
+    [
+      14,
+      200,
+      0.38,
+      0
+    ],
+    [
+      15,
+      201,
+      0.38,
+      0
+    ],
+    [
+      15,
+      202,
+      0.38,
+      0
+    ],
+    [
+      10,
+      203,
+      0.38,
+      0
+    ],
+    [
+      10,
+      204,
+      0.38,
+      0
+    ],
+    [
+      13,
+      205,
+      0.38,
+      0
+    ],
+    [
+      13,
+      206,
+      0.38,
+      0
+    ],
+    [
+      12,
+      207,
+      0.36,
+      0
+    ],
+    [
+      24,
+      208,
+      0.28,
+      0
+    ],
+    [
+      25,
+      209,
+      0.28,
+      0
+    ],
+    [
+      26,
+      210,
+      0.28,
+      0
+    ],
+    [
+      27,
+      211,
+      0.28,
+      0
+    ],
+    [
+      28,
+      212,
+      0.28,
+      0
+    ],
+    [
+      29,
+      213,
+      0.28,
+      0
+    ],
+    [
+      30,
+      214,
+      0.28,
+      0
+    ],
+    [
+      31,
+      215,
+      0.28,
+      0
+    ],
+    [
+      32,
+      216,
+      0.28,
+      0
+    ],
+    [
+      33,
+      217,
+      0.28,
+      0
+    ],
+    [
+      34,
+      218,
+      0.28,
+      0
+    ],
+    [
+      35,
+      219,
+      0.28,
+      0
+    ],
+    [
+      36,
+      220,
+      0.28,
+      0
+    ],
+    [
+      37,
+      221,
+      0.28,
+      0
+    ],
+    [
+      38,
+      222,
+      0.28,
+      0
+    ],
+    [
+      39,
+      223,
+      0.28,
+      0
+    ],
+    [
+      40,
+      224,
+      0.28,
+      0
+    ],
+    [
+      41,
+      225,
+      0.28,
+      0
+    ],
+    [
+      42,
+      226,
+      0.28,
+      0
+    ],
+    [
+      43,
+      227,
+      0.28,
+      0
+    ],
+    [
+      44,
+      228,
+      0.28,
+      0
+    ],
+    [
+      45,
+      229,
+      0.28,
+      0
+    ],
+    [
+      46,
+      230,
+      0.28,
+      0
+    ],
+    [
+      47,
+      231,
+      0.28,
+      0
+    ],
+    [
+      48,
+      232,
+      0.28,
+      0
+    ],
+    [
+      49,
+      233,
+      0.28,
+      0
+    ],
+    [
+      50,
+      234,
+      0.28,
+      0
+    ],
+    [
+      51,
+      235,
+      0.28,
+      0
+    ],
+    [
+      52,
+      236,
+      0.28,
+      0
+    ],
+    [
+      53,
+      237,
+      0.28,
+      0
+    ],
+    [
+      54,
+      238,
+      0.28,
+      0
+    ],
+    [
+      55,
+      239,
+      0.28,
+      0
+    ],
+    [
+      56,
+      240,
+      0.28,
+      0
+    ],
+    [
+      57,
+      241,
+      0.28,
+      0
+    ],
+    [
+      58,
+      242,
+      0.28,
+      0
+    ],
+    [
+      59,
+      243,
+      0.28,
+      0
+    ],
+    [
+      60,
+      244,
+      0.28,
+      0
+    ],
+    [
+      61,
+      245,
+      0.28,
+      0
+    ],
+    [
+      62,
+      246,
+      0.28,
+      0
+    ],
+    [
+      63,
+      247,
+      0.28,
+      0
+    ],
+    [
+      64,
+      248,
+      0.28,
+      0
+    ],
+    [
+      65,
+      249,
+      0.28,
+      0
+    ],
+    [
+      66,
+      250,
+      0.28,
+      0
+    ],
+    [
+      67,
+      251,
+      0.28,
+      0
+    ],
+    [
+      68,
+      252,
+      0.28,
+      0
+    ],
+    [
+      69,
+      253,
+      0.28,
+      0
+    ],
+    [
+      70,
+      254,
+      0.28,
+      0
+    ],
+    [
+      71,
+      255,
+      0.28,
+      0
+    ],
+    [
+      72,
+      256,
+      0.28,
+      0
+    ],
+    [
+      73,
+      257,
+      0.28,
+      0
+    ],
+    [
+      74,
+      258,
+      0.28,
+      0
+    ],
+    [
+      75,
+      259,
+      0.28,
+      0
+    ],
+    [
+      76,
+      260,
+      0.28,
+      0
+    ],
+    [
+      77,
+      261,
+      0.28,
+      0
+    ],
+    [
+      78,
+      262,
+      0.28,
+      0
+    ],
+    [
+      79,
+      263,
+      0.28,
+      0
+    ],
+    [
+      80,
+      264,
+      0.28,
+      0
+    ],
+    [
+      81,
+      265,
+      0.28,
+      0
+    ],
+    [
+      82,
+      266,
+      0.28,
+      0
+    ],
+    [
+      83,
+      267,
+      0.28,
+      0
+    ],
+    [
+      84,
+      268,
+      0.28,
+      0
+    ],
+    [
+      85,
+      269,
+      0.28,
+      0
+    ],
+    [
+      86,
+      270,
+      0.28,
+      0
+    ],
+    [
+      87,
+      271,
+      0.28,
+      0
+    ],
+    [
+      88,
+      272,
+      0.28,
+      0
+    ],
+    [
+      89,
+      273,
+      0.28,
+      0
+    ],
+    [
+      90,
+      274,
+      0.28,
+      0
+    ],
+    [
+      91,
+      275,
+      0.28,
+      0
+    ],
+    [
+      92,
+      276,
+      0.28,
+      0
+    ],
+    [
+      93,
+      277,
+      0.28,
+      0
+    ],
+    [
+      94,
+      278,
+      0.28,
+      0
+    ],
+    [
+      95,
+      279,
+      0.28,
+      0
+    ],
+    [
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      8,
+      0.847,
+      1
+    ],
+    [
+      3,
+      9,
+      0.828,
+      1
+    ],
+    [
+      5,
+      11,
+      0.791,
+      1
+    ],
+    [
+      6,
+      7,
+      0.778,
+      1
+    ],
+    [
+      12,
+      10,
+      0.664,
+      1
+    ],
+    [
+      14,
+      10,
+      0.654,
+      1
+    ],
+    [
+      15,
+      10,
+      0.654,
+      1
+    ],
+    [
+      10,
+      13,
+      0.654,
+      1
+    ],
+    [
+      6,
+      16,
+      0.618,
+      1
+    ],
+    [
+      3,
+      20,
+      0.551,
+      1
+    ],
+    [
+      19,
+      2,
+      0.5,
+      1
+    ],
+    [
+      4,
+      17,
+      0.5,
+      1
+    ],
+    [
+      5,
+      21,
+      0.5,
+      1
+    ],
+    [
+      12,
+      2,
+      0.467,
+      1
+    ],
+    [
+      12,
+      13,
+      0.467,
+      1
+    ],
+    [
+      18,
+      2,
+      0.467,
+      1
+    ],
+    [
+      1,
+      19,
+      0.424,
+      1
+    ],
+    [
+      17,
+      8,
+      0.424,
+      1
+    ],
+    [
+      21,
+      11,
+      0.424,
+      1
+    ],
+    [
+      16,
+      7,
+      0.424,
+      1
+    ],
+    [
+      20,
+      9,
+      0.424,
+      1
+    ],
+    [
+      12,
+      23,
+      0.364,
+      1
+    ],
+    [
+      12,
+      14,
+      0.364,
+      1
+    ],
+    [
+      18,
+      22,
+      0.364,
+      1
+    ],
+    [
+      12,
+      15,
+      0.364,
+      1
+    ],
+    [
+      18,
+      12,
+      0.364,
+      1
+    ],
+    [
+      23,
+      2,
+      0.364,
+      1
+    ],
+    [
+      18,
+      14,
+      0.364,
+      1
+    ],
+    [
+      18,
+      15,
+      0.364,
+      1
+    ],
+    [
+      18,
+      10,
+      0.364,
+      1
+    ],
+    [
+      18,
+      13,
+      0.364,
+      1
+    ],
+    [
+      56,
+      36,
+      0.635,
+      1
+    ],
+    [
+      91,
+      36,
+      0.635,
+      1
+    ],
+    [
+      93,
+      36,
+      0.635,
+      1
+    ],
+    [
+      36,
+      86,
+      0.635,
+      1
+    ],
+    [
+      28,
+      49,
+      0.526,
+      1
+    ],
+    [
+      33,
+      26,
+      0.502,
+      1
+    ],
+    [
+      42,
+      24,
+      0.502,
+      1
+    ],
+    [
+      66,
+      24,
+      0.502,
+      1
+    ],
+    [
+      51,
+      24,
+      0.502,
+      1
+    ],
+    [
+      61,
+      28,
+      0.502,
+      1
+    ],
+    [
+      44,
+      24,
+      0.473,
+      1
+    ],
+    [
+      45,
+      24,
+      0.473,
+      1
+    ],
+    [
+      32,
+      24,
+      0.473,
+      1
+    ],
+    [
+      73,
+      24,
+      0.473,
+      1
+    ],
+    [
+      74,
+      24,
+      0.473,
+      1
+    ],
+    [
+      46,
+      24,
+      0.473,
+      1
+    ],
+    [
+      75,
+      24,
+      0.473,
+      1
+    ],
+    [
+      88,
+      24,
+      0.438,
+      1
+    ],
+    [
+      32,
+      43,
+      0.438,
+      1
+    ],
+    [
+      89,
+      24,
+      0.438,
+      1
+    ],
+    [
+      42,
+      76,
+      0.393,
+      1
+    ],
+    [
+      33,
+      52,
+      0.393,
+      1
+    ],
+    [
+      33,
+      53,
+      0.393,
+      1
+    ],
+    [
+      33,
+      80,
+      0.393,
+      1
+    ],
+    [
+      33,
+      27,
+      0.393,
+      1
+    ],
+    [
+      133,
+      79,
+      0.393,
+      1
+    ],
+    [
+      88,
+      47,
+      0.393,
+      1
+    ],
+    [
+      44,
+      25,
+      0.393,
+      1
+    ],
+    [
+      134,
+      47,
+      0.393,
+      1
+    ],
+    [
+      51,
+      70,
+      0.393,
+      1
+    ],
+    [
+      135,
+      27,
+      0.393,
+      1
+    ],
+    [
+      137,
+      78,
+      0.393,
+      1
+    ],
+    [
+      122,
+      27,
+      0.393,
+      1
+    ],
+    [
+      124,
+      27,
+      0.393,
+      1
+    ],
+    [
+      87,
+      94,
+      0.393,
+      1
+    ],
+    [
+      125,
+      27,
+      0.393,
+      1
+    ],
+    [
+      78,
+      90,
+      0.393,
+      1
+    ],
+    [
+      78,
+      100,
+      0.393,
+      1
+    ],
+    [
+      47,
+      101,
+      0.393,
+      1
+    ],
+    [
+      138,
+      30,
+      0.393,
+      1
+    ],
+    [
+      102,
+      30,
+      0.393,
+      1
+    ],
+    [
+      102,
+      37,
+      0.393,
+      1
+    ],
+    [
+      57,
+      30,
+      0.393,
+      1
+    ],
+    [
+      57,
+      35,
+      0.393,
+      1
+    ],
+    [
+      57,
+      54,
+      0.393,
+      1
+    ],
+    [
+      57,
+      34,
+      0.393,
+      1
+    ],
+    [
+      92,
+      30,
+      0.393,
+      1
+    ],
+    [
+      58,
+      30,
+      0.393,
+      1
+    ],
+    [
+      59,
+      30,
+      0.393,
+      1
+    ],
+    [
+      103,
+      30,
+      0.393,
+      1
+    ],
+    [
+      139,
+      37,
+      0.393,
+      1
+    ],
+    [
+      95,
+      30,
+      0.393,
+      1
+    ],
+    [
+      140,
+      37,
+      0.393,
+      1
+    ],
+    [
+      67,
+      34,
+      0.393,
+      1
+    ],
+    [
+      67,
+      104,
+      0.393,
+      1
+    ],
+    [
+      67,
+      105,
+      0.393,
+      1
+    ],
+    [
+      126,
+      141,
+      0.393,
+      1
+    ],
+    [
+      37,
+      106,
+      0.393,
+      1
+    ],
+    [
+      142,
+      48,
+      0.393,
+      1
+    ],
+    [
+      107,
+      48,
+      0.393,
+      1
+    ],
+    [
+      107,
+      39,
+      0.393,
+      1
+    ],
+    [
+      71,
+      48,
+      0.393,
+      1
+    ],
+    [
+      71,
+      50,
+      0.393,
+      1
+    ],
+    [
+      71,
+      38,
+      0.393,
+      1
+    ],
+    [
+      60,
+      48,
+      0.393,
+      1
+    ],
+    [
+      60,
+      81,
+      0.393,
+      1
+    ],
+    [
+      108,
+      48,
+      0.393,
+      1
+    ],
+    [
+      143,
+      39,
+      0.393,
+      1
+    ],
+    [
+      127,
+      50,
+      0.393,
+      1
+    ],
+    [
+      144,
+      39,
+      0.393,
+      1
+    ],
+    [
+      68,
+      109,
+      0.393,
+      1
+    ],
+    [
+      68,
+      110,
+      0.393,
+      1
+    ],
+    [
+      128,
+      145,
+      0.393,
+      1
+    ],
+    [
+      39,
+      111,
+      0.393,
+      1
+    ],
+    [
+      146,
+      55,
+      0.393,
+      1
+    ],
+    [
+      112,
+      55,
+      0.393,
+      1
+    ],
+    [
+      112,
+      40,
+      0.393,
+      1
+    ],
+    [
+      129,
+      40,
+      0.393,
+      1
+    ],
+    [
+      113,
+      55,
+      0.393,
+      1
+    ],
+    [
+      65,
+      55,
+      0.393,
+      1
+    ],
+    [
+      65,
+      62,
+      0.393,
+      1
+    ],
+    [
+      147,
+      40,
+      0.393,
+      1
+    ],
+    [
+      130,
+      82,
+      0.393,
+      1
+    ],
+    [
+      69,
+      114,
+      0.393,
+      1
+    ],
+    [
+      61,
+      148,
+      0.393,
+      1
+    ],
+    [
+      61,
+      132,
+      0.393,
+      1
+    ],
+    [
+      131,
+      149,
+      0.393,
+      1
+    ],
+    [
+      49,
+      83,
+      0.393,
+      1
+    ],
+    [
+      40,
+      115,
+      0.393,
+      1
+    ],
+    [
+      150,
+      31,
+      0.393,
+      1
+    ],
+    [
+      116,
+      31,
+      0.393,
+      1
+    ],
+    [
+      116,
+      41,
+      0.393,
+      1
+    ],
+    [
+      97,
+      31,
+      0.393,
+      1
+    ],
+    [
+      97,
+      64,
+      0.393,
+      1
+    ],
+    [
+      63,
+      31,
+      0.393,
+      1
+    ],
+    [
+      63,
+      85,
+      0.393,
+      1
+    ],
+    [
+      63,
+      29,
+      0.393,
+      1
+    ],
+    [
+      98,
+      31,
+      0.393,
+      1
+    ],
+    [
+      117,
+      31,
+      0.393,
+      1
+    ],
+    [
+      118,
+      31,
+      0.393,
+      1
+    ],
+    [
+      119,
+      31,
+      0.393,
+      1
+    ],
+    [
+      151,
+      41,
+      0.393,
+      1
+    ],
+    [
+      152,
+      29,
+      0.393,
+      1
+    ],
+    [
+      153,
+      41,
+      0.393,
+      1
+    ],
+    [
+      72,
+      120,
+      0.393,
+      1
+    ],
+    [
+      72,
+      84,
+      0.393,
+      1
+    ],
+    [
+      99,
+      84,
+      0.393,
+      1
+    ],
+    [
+      99,
+      154,
+      0.393,
+      1
+    ],
+    [
+      41,
+      121,
+      0.393,
+      1
+    ],
+    [
+      56,
+      123,
+      0.329,
+      1
+    ],
+    [
+      56,
+      169,
+      0.329,
+      1
+    ],
+    [
+      77,
+      155,
+      0.329,
+      1
+    ],
+    [
+      56,
+      173,
+      0.329,
+      1
+    ],
+    [
+      56,
+      177,
+      0.329,
+      1
+    ],
+    [
+      56,
+      181,
+      0.329,
+      1
+    ],
+    [
+      157,
+      96,
+      0.329,
+      1
+    ],
+    [
+      76,
+      179,
+      0.329,
+      1
+    ],
+    [
+      76,
+      180,
+      0.329,
+      1
+    ],
+    [
+      159,
+      96,
+      0.329,
+      1
+    ],
+    [
+      160,
+      96,
+      0.329,
+      1
+    ],
+    [
+      161,
+      96,
+      0.329,
+      1
+    ],
+    [
+      96,
+      162,
+      0.329,
+      1
+    ],
+    [
+      44,
+      26,
+      0.473,
+      1
+    ],
+    [
+      45,
+      26,
+      0.473,
+      1
+    ],
+    [
+      32,
+      26,
+      0.473,
+      1
+    ],
+    [
+      46,
+      26,
+      0.473,
+      1
+    ],
+    [
+      33,
+      24,
+      0.438,
+      1
+    ],
+    [
+      42,
+      43,
+      0.438,
+      1
+    ],
+    [
+      26,
+      43,
+      0.438,
+      1
+    ],
+    [
+      56,
+      76,
+      0.393,
+      1
+    ],
+    [
+      44,
+      52,
+      0.393,
+      1
+    ],
+    [
+      45,
+      25,
+      0.393,
+      1
+    ],
+    [
+      45,
+      52,
+      0.393,
+      1
+    ],
+    [
+      32,
+      25,
+      0.393,
+      1
+    ],
+    [
+      32,
+      52,
+      0.393,
+      1
+    ],
+    [
+      32,
+      27,
+      0.393,
+      1
+    ],
+    [
+      73,
+      25,
+      0.393,
+      1
+    ],
+    [
+      42,
+      25,
+      0.393,
+      1
+    ],
+    [
+      74,
+      25,
+      0.393,
+      1
+    ],
+    [
+      89,
+      25,
+      0.393,
+      1
+    ],
+    [
+      46,
+      25,
+      0.393,
+      1
+    ],
+    [
+      46,
+      52,
+      0.393,
+      1
+    ],
+    [
+      75,
+      53,
+      0.393,
+      1
+    ],
+    [
+      66,
+      80,
+      0.393,
+      1
+    ],
+    [
+      51,
+      25,
+      0.393,
+      1
+    ],
+    [
+      87,
+      27,
+      0.393,
+      1
+    ],
+    [
+      94,
+      27,
+      0.393,
+      1
+    ],
+    [
+      90,
+      27,
+      0.393,
+      1
+    ],
+    [
+      100,
+      27,
+      0.393,
+      1
+    ],
+    [
+      26,
+      27,
+      0.393,
+      1
+    ],
+    [
+      43,
+      25,
+      0.393,
+      1
+    ],
+    [
+      79,
+      25,
+      0.393,
+      1
+    ],
+    [
+      24,
+      79,
+      0.393,
+      1
+    ],
+    [
+      27,
+      47,
+      0.393,
+      1
+    ],
+    [
+      47,
+      53,
+      0.393,
+      1
+    ],
+    [
+      25,
+      47,
+      0.393,
+      1
+    ],
+    [
+      25,
+      80,
+      0.393,
+      1
+    ],
+    [
+      25,
+      53,
+      0.393,
+      1
+    ],
+    [
+      27,
+      53,
+      0.393,
+      1
+    ],
+    [
+      25,
+      70,
+      0.393,
+      1
+    ],
+    [
+      27,
+      70,
+      0.393,
+      1
+    ],
+    [
+      27,
+      101,
+      0.393,
+      1
+    ],
+    [
+      92,
+      35,
+      0.393,
+      1
+    ],
+    [
+      58,
+      35,
+      0.393,
+      1
+    ],
+    [
+      58,
+      54,
+      0.393,
+      1
+    ],
+    [
+      58,
+      34,
+      0.393,
+      1
+    ],
+    [
+      59,
+      35,
+      0.393,
+      1
+    ],
+    [
+      59,
+      54,
+      0.393,
+      1
+    ],
+    [
+      59,
+      34,
+      0.393,
+      1
+    ],
+    [
+      103,
+      37,
+      0.393,
+      1
+    ],
+    [
+      95,
+      35,
+      0.393,
+      1
+    ],
+    [
+      104,
+      34,
+      0.393,
+      1
+    ],
+    [
+      105,
+      34,
+      0.393,
+      1
+    ],
+    [
+      30,
+      35,
+      0.393,
+      1
+    ],
+    [
+      34,
+      37,
+      0.393,
+      1
+    ],
+    [
+      37,
+      54,
+      0.393,
+      1
+    ],
+    [
+      35,
+      54,
+      0.393,
+      1
+    ],
+    [
+      34,
+      106,
+      0.393,
+      1
+    ],
+    [
+      60,
+      50,
+      0.393,
+      1
+    ],
+    [
+      60,
+      38,
+      0.393,
+      1
+    ],
+    [
+      108,
+      39,
+      0.393,
+      1
+    ],
+    [
+      68,
+      38,
+      0.393,
+      1
+    ],
+    [
+      109,
+      38,
+      0.393,
+      1
+    ],
+    [
+      110,
+      38,
+      0.393,
+      1
+    ],
+    [
+      48,
+      50,
+      0.393,
+      1
+    ],
+    [
+      38,
+      39,
+      0.393,
+      1
+    ],
+    [
+      39,
+      81,
+      0.393,
+      1
+    ],
+    [
+      50,
+      81,
+      0.393,
+      1
+    ],
+    [
+      38,
+      111,
+      0.393,
+      1
+    ],
+    [
+      113,
+      40,
+      0.393,
+      1
+    ],
+    [
+      65,
+      49,
+      0.393,
+      1
+    ],
+    [
+      65,
+      28,
+      0.393,
+      1
+    ],
+    [
+      69,
+      82,
+      0.393,
+      1
+    ],
+    [
+      69,
+      28,
+      0.393,
+      1
+    ],
+    [
+      114,
+      28,
+      0.393,
+      1
+    ],
+    [
+      82,
+      28,
+      0.393,
+      1
+    ],
+    [
+      55,
+      62,
+      0.393,
+      1
+    ],
+    [
+      62,
+      49,
+      0.393,
+      1
+    ],
+    [
+      28,
+      40,
+      0.393,
+      1
+    ],
+    [
+      40,
+      83,
+      0.393,
+      1
+    ],
+    [
+      62,
+      83,
+      0.393,
+      1
+    ],
+    [
+      28,
+      115,
+      0.393,
+      1
+    ],
+    [
+      56,
+      86,
+      0.393,
+      1
+    ],
+    [
+      63,
+      64,
+      0.393,
+      1
+    ],
+    [
+      98,
+      29,
+      0.393,
+      1
+    ],
+    [
+      117,
+      29,
+      0.393,
+      1
+    ],
+    [
+      118,
+      29,
+      0.393,
+      1
+    ],
+    [
+      119,
+      41,
+      0.393,
+      1
+    ],
+    [
+      72,
+      29,
+      0.393,
+      1
+    ],
+    [
+      120,
+      29,
+      0.393,
+      1
+    ],
+    [
+      84,
+      29,
+      0.393,
+      1
+    ],
+    [
+      31,
+      64,
+      0.393,
+      1
+    ],
+    [
+      29,
+      41,
+      0.393,
+      1
+    ],
+    [
+      41,
+      85,
+      0.393,
+      1
+    ],
+    [
+      64,
+      85,
+      0.393,
+      1
+    ],
+    [
+      29,
+      121,
+      0.393,
+      1
+    ],
+    [
+      56,
+      25,
+      0.329,
+      1
+    ],
+    [
+      123,
+      25,
+      0.329,
+      1
+    ],
+    [
+      25,
+      155,
+      0.329,
+      1
+    ],
+    [
+      208,
+      217,
+      0.8,
+      1
+    ],
+    [
+      210,
+      217,
+      0.8,
+      1
+    ],
+    [
+      208,
+      272,
+      0.8,
+      1
+    ],
+    [
+      208,
+      228,
+      0.8,
+      1
+    ],
+    [
+      210,
+      228,
+      0.8,
+      1
+    ],
+    [
+      208,
+      229,
+      0.8,
+      1
+    ],
+    [
+      210,
+      229,
+      0.8,
+      1
+    ],
+    [
+      208,
+      216,
+      0.8,
+      1
+    ],
+    [
+      210,
+      216,
+      0.8,
+      1
+    ],
+    [
+      208,
+      257,
+      0.8,
+      1
+    ],
+    [
+      208,
+      226,
+      0.8,
+      1
+    ],
+    [
+      208,
+      258,
+      0.8,
+      1
+    ],
+    [
+      208,
+      273,
+      0.8,
+      1
+    ],
+    [
+      208,
+      230,
+      0.8,
+      1
+    ],
+    [
+      210,
+      230,
+      0.8,
+      1
+    ],
+    [
+      208,
+      259,
+      0.8,
+      1
+    ],
+    [
+      208,
+      250,
+      0.8,
+      1
+    ],
+    [
+      208,
+      235,
+      0.8,
+      1
+    ],
+    [
+      210,
+      227,
+      0.8,
+      1
+    ],
+    [
+      222,
+      255,
+      0.8,
+      1
+    ],
+    [
+      222,
+      244,
+      0.8,
+      1
+    ],
+    [
+      222,
+      252,
+      0.8,
+      1
+    ],
+    [
+      222,
+      223,
+      0.8,
+      1
+    ],
+    [
+      213,
+      247,
+      0.8,
+      1
+    ],
+    [
+      213,
+      256,
+      0.8,
+      1
+    ],
+    [
+      213,
+      268,
+      0.8,
+      1
+    ],
+    [
+      213,
+      225,
+      0.8,
+      1
+    ],
+    [
+      217,
+      236,
+      0.8,
+      1
+    ],
+    [
+      217,
+      237,
+      0.8,
+      1
+    ],
+    [
+      217,
+      264,
+      0.8,
+      1
+    ],
+    [
+      211,
+      217,
+      0.8,
+      1
+    ],
+    [
+      231,
+      272,
+      0.8,
+      1
+    ],
+    [
+      209,
+      228,
+      0.8,
+      1
+    ],
+    [
+      228,
+      236,
+      0.8,
+      1
+    ],
+    [
+      209,
+      229,
+      0.8,
+      1
+    ],
+    [
+      229,
+      236,
+      0.8,
+      1
+    ],
+    [
+      209,
+      216,
+      0.8,
+      1
+    ],
+    [
+      216,
+      227,
+      0.8,
+      1
+    ],
+    [
+      216,
+      236,
+      0.8,
+      1
+    ],
+    [
+      211,
+      216,
+      0.8,
+      1
+    ],
+    [
+      209,
+      257,
+      0.8,
+      1
+    ],
+    [
+      209,
+      226,
+      0.8,
+      1
+    ],
+    [
+      226,
+      227,
+      0.8,
+      1
+    ],
+    [
+      209,
+      258,
+      0.8,
+      1
+    ],
+    [
+      209,
+      273,
+      0.8,
+      1
+    ],
+    [
+      209,
+      230,
+      0.8,
+      1
+    ],
+    [
+      230,
+      236,
+      0.8,
+      1
+    ],
+    [
+      237,
+      259,
+      0.8,
+      1
+    ],
+    [
+      250,
+      264,
+      0.8,
+      1
+    ],
+    [
+      209,
+      235,
+      0.8,
+      1
+    ],
+    [
+      235,
+      254,
+      0.8,
+      1
+    ],
+    [
+      271,
+      278,
+      0.8,
+      1
+    ],
+    [
+      211,
+      271,
+      0.8,
+      1
+    ],
+    [
+      211,
+      278,
+      0.8,
+      1
+    ],
+    [
+      262,
+      274,
+      0.8,
+      1
+    ],
+    [
+      211,
+      274,
+      0.8,
+      1
+    ],
+    [
+      209,
+      227,
+      0.8,
+      1
+    ],
+    [
+      209,
+      263,
+      0.8,
+      1
+    ],
+    [
+      211,
+      231,
+      0.8,
+      1
+    ],
+    [
+      231,
+      237,
+      0.8,
+      1
+    ],
+    [
+      209,
+      231,
+      0.8,
+      1
+    ],
+    [
+      209,
+      264,
+      0.8,
+      1
+    ],
+    [
+      209,
+      237,
+      0.8,
+      1
+    ],
+    [
+      211,
+      237,
+      0.8,
+      1
+    ],
+    [
+      209,
+      254,
+      0.8,
+      1
+    ],
+    [
+      211,
+      254,
+      0.8,
+      1
+    ],
+    [
+      214,
+      241,
+      0.8,
+      1
+    ],
+    [
+      219,
+      241,
+      0.8,
+      1
+    ],
+    [
+      238,
+      241,
+      0.8,
+      1
+    ]
+  ]
+}

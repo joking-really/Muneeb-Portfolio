@@ -1,0 +1,2728 @@
+{
+  "slug": "n8n-automation-suite",
+  "name": "n8n AI Business Automation Suite",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "Live",
+  "graphSource": "N8n automation.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 78,
+    "links": 171,
+    "communities": 9,
+    "files": 4
+  },
+  "counts": {
+    "dirs": 2,
+    "files": 4,
+    "symbols": 78,
+    "hierarchyEdges": 84,
+    "dependencyEdges": 176
+  },
+  "stars": [
+    {
+      "id": "n8n-automation-suite-repo",
+      "kind": "repo",
+      "label": "n8n AI Business Automation Suite",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "README.md",
+      "nodeCount": 78,
+      "dirCount": 2,
+      "fileCount": 4,
+      "linkCount": 171
+    },
+    {
+      "id": "n8n-automation-suite-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.857,
+      "orbitAngle": 1.955,
+      "orbitTilt": 0.542,
+      "orbitSpeed": 0.036,
+      "x": -1.82,
+      "y": 3.857,
+      "z": 2.325,
+      "weight": 0.84,
+      "file": "app.js",
+      "fileCount": 3,
+      "nodeCount": 62
+    },
+    {
+      "id": "n8n-automation-suite-dir-1",
+      "kind": "dir",
+      "label": "graphify-out/converted",
+      "dir": "graphify-out/converted",
+      "parentIdx": 0,
+      "orbitRadius": 5.889,
+      "orbitAngle": 4.355,
+      "orbitTilt": -0.48,
+      "orbitSpeed": -0.046,
+      "x": -2.062,
+      "y": -4.894,
+      "z": 2.546,
+      "weight": 0.718,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "fileCount": 1,
+      "nodeCount": 16
+    },
+    {
+      "id": "n8n-automation-suite-detail-s0",
+      "kind": "file",
+      "label": "App",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "app.js",
+      "symbols": [
+        "bindEvents()",
+        "handleSend()"
+      ],
+      "orbitRadius": 1.565,
+      "orbitSpeed": 0.141,
+      "x": -2.098,
+      "y": 5.377,
+      "z": 2.575,
+      "weight": 0.52,
+      "nodeCount": 44
+    },
+    {
+      "id": "n8n-automation-suite-file-1",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "README.md",
+      "symbols": [
+        "Primary AI Agent (Llama 4 Scout)",
+        "Input Router"
+      ],
+      "orbitRadius": 1.729,
+      "orbitSpeed": -0.071,
+      "x": -2.682,
+      "y": 2.714,
+      "z": 3.294,
+      "weight": 0.464,
+      "nodeCount": 14
+    },
+    {
+      "id": "n8n-automation-suite-file-2",
+      "kind": "file",
+      "label": "Converted / Linkedin Content Pipeline C58f51cf",
+      "dir": "graphify-out/converted",
+      "parentIdx": 2,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "symbols": [
+        "LinkedIn Content Pipeline",
+        "AI Appointment Booking Bot"
+      ],
+      "orbitRadius": 1.796,
+      "orbitSpeed": 0.105,
+      "x": -1.026,
+      "y": -3.484,
+      "z": 2.952,
+      "weight": 0.449,
+      "nodeCount": 16
+    },
+    {
+      "id": "n8n-automation-suite-detail-s12",
+      "kind": "file",
+      "label": "Index",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "index.html",
+      "symbols": [
+        "Google Agent Dashboard",
+        "Sidebar Navigation & Quick Actions"
+      ],
+      "orbitRadius": 1.552,
+      "orbitSpeed": -0.073,
+      "x": -2.231,
+      "y": 2.405,
+      "z": 2.684,
+      "weight": 0.392,
+      "nodeCount": 4
+    },
+    {
+      "id": "n8n-automation-suite-sym-0",
+      "kind": "symbol",
+      "label": "app.js",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 6.38,
+      "z": 2.575,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-detail-s6",
+      "kind": "symbol",
+      "label": "Primary AI Agent (Llama 4 Scout)",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.978,
+      "y": 3.073,
+      "z": 3.497,
+      "weight": 0.172,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-detail-s2",
+      "kind": "symbol",
+      "label": "LinkedIn Content Pipeline",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.979,
+      "y": -3.293,
+      "z": 2.548,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-3",
+      "kind": "symbol",
+      "label": "Google Agent Dashboard",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "index.html",
+      "x": -1.704,
+      "y": 2.405,
+      "z": 3.2,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-4",
+      "kind": "symbol",
+      "label": "bindEvents()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -3.048,
+      "y": 5.036,
+      "z": 2.449,
+      "weight": 0.208,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-5",
+      "kind": "symbol",
+      "label": "Input Router",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -1.997,
+      "y": 1.988,
+      "z": 2.967,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-6",
+      "kind": "symbol",
+      "label": "AI Appointment Booking Bot",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.026,
+      "y": -4.037,
+      "z": 2.952,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-7",
+      "kind": "symbol",
+      "label": "Sidebar Navigation & Quick Actions",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "index.html",
+      "x": -2.231,
+      "y": 3.085,
+      "z": 2.684,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-8",
+      "kind": "symbol",
+      "label": "handleSend()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.682,
+      "y": 5.773,
+      "z": 2.689,
+      "weight": 0.19,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-9",
+      "kind": "symbol",
+      "label": "Web Dashboard (Client UI)",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -3.28,
+      "y": 2.943,
+      "z": 3.479,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-10",
+      "kind": "symbol",
+      "label": "AI Meeting Notes and Action Items",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.568,
+      "y": -3.484,
+      "z": 2.218,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-11",
+      "kind": "symbol",
+      "label": "Multimodal Input Area",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "index.html",
+      "x": -2.073,
+      "y": 2.218,
+      "z": 3.062,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-12",
+      "kind": "symbol",
+      "label": "renderHistory()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.759,
+      "y": 4.694,
+      "z": 2.288,
+      "weight": 0.183,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-detail-s37",
+      "kind": "symbol",
+      "label": "Google Calendar Tools (4x)",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.682,
+      "y": 2.263,
+      "z": 3.294,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-14",
+      "kind": "symbol",
+      "label": "Automated Invoice Processing Pipeline",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.026,
+      "y": -3.001,
+      "z": 2.952,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-15",
+      "kind": "symbol",
+      "label": "Chat Interface & Welcome Screen",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "index.html",
+      "x": -2.3,
+      "y": 2.884,
+      "z": 2.285,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-16",
+      "kind": "symbol",
+      "label": "init()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.62,
+      "y": 5.598,
+      "z": 2.877,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-17",
+      "kind": "symbol",
+      "label": "Groq Vision (Llama 4 Scout)",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -3.487,
+      "y": 2.714,
+      "z": 3.319,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-18",
+      "kind": "symbol",
+      "label": "Smart Social Media Content Scheduler",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.489,
+      "y": -3.752,
+      "z": 2.551,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-19",
+      "kind": "symbol",
+      "label": "showToast()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.126,
+      "y": 4.833,
+      "z": 3.031,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-20",
+      "kind": "symbol",
+      "label": "Groq Whisper",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.682,
+      "y": 1.823,
+      "z": 3.294,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-21",
+      "kind": "symbol",
+      "label": "AI Content Repurposing Engine",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.026,
+      "y": -2.533,
+      "z": 2.952,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-22",
+      "kind": "symbol",
+      "label": "updateSendButtonState()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.426,
+      "y": 5.734,
+      "z": 2.746,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-23",
+      "kind": "symbol",
+      "label": "Extract Fields Node",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.534,
+      "y": 2.953,
+      "z": 2.799,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-24",
+      "kind": "symbol",
+      "label": "AI Customer Support Chatbot",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.772,
+      "y": -3.484,
+      "z": 3.285,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-25",
+      "kind": "symbol",
+      "label": "startNewChat()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -3.054,
+      "y": 5.022,
+      "z": 2.346,
+      "weight": 0.172,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-26",
+      "kind": "symbol",
+      "label": "Gmail Tools (8x)",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.11,
+      "y": 2.151,
+      "z": 3.096,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-27",
+      "kind": "symbol",
+      "label": "AI Lead Follow-Up Agent",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.026,
+      "y": -4.027,
+      "z": 2.952,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-28",
+      "kind": "symbol",
+      "label": "saveToStorage()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 5.956,
+      "z": 2.575,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-29",
+      "kind": "symbol",
+      "label": "n8n Webhook Node",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.105,
+      "y": 3.297,
+      "z": 3.521,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-30",
+      "kind": "symbol",
+      "label": "Automated SEO Audit Report Generator",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.96,
+      "y": -3.143,
+      "z": 3.137,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-31",
+      "kind": "symbol",
+      "label": "addMessage()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.535,
+      "y": 5.377,
+      "z": 1.919,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-32",
+      "kind": "symbol",
+      "label": "Prepare Attachment Node",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.597,
+      "y": 2.537,
+      "z": 3.664,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-33",
+      "kind": "symbol",
+      "label": "Cold Email Outreach Engine",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.655,
+      "y": -4.195,
+      "z": 2.587,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-34",
+      "kind": "symbol",
+      "label": "renderMessage()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 4.83,
+      "z": 2.575,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-35",
+      "kind": "symbol",
+      "label": "style.css",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.682,
+      "y": 3.236,
+      "z": 3.294,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-36",
+      "kind": "symbol",
+      "label": "Customer Onboarding Automation",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.023,
+      "y": -2.916,
+      "z": 2.476,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-37",
+      "kind": "symbol",
+      "label": "addToHistory()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.785,
+      "y": 5.542,
+      "z": 2.834,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-38",
+      "kind": "symbol",
+      "label": "Unified Multimodal Google Agent",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -3.55,
+      "y": 2.714,
+      "z": 3.234,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-39",
+      "kind": "symbol",
+      "label": "Document Approval Pipeline",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.524,
+      "y": -3.707,
+      "z": 2.666,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-40",
+      "kind": "symbol",
+      "label": "getHistory()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.161,
+      "y": 5.064,
+      "z": 2.834,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-41",
+      "kind": "symbol",
+      "label": "Unified_Google_Agent.json",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.682,
+      "y": 1.878,
+      "z": 3.294,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-42",
+      "kind": "symbol",
+      "label": "Employee Onboarding Workflow",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.026,
+      "y": -3.032,
+      "z": 2.952,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-43",
+      "kind": "symbol",
+      "label": "handleFileSelect()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.608,
+      "y": 5.89,
+      "z": 2.771,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-44",
+      "kind": "symbol",
+      "label": "Window Buffer Memory",
+      "dir": "(root)",
+      "parentIdx": 4,
+      "file": "README.md",
+      "x": -2.343,
+      "y": 3.059,
+      "z": 2.608,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-45",
+      "kind": "symbol",
+      "label": "Low Stock Alert and Auto-Reorder System",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.703,
+      "y": -3.484,
+      "z": 3.547,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-46",
+      "kind": "symbol",
+      "label": "processRecording()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.6,
+      "y": 5.181,
+      "z": 2.397,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-47",
+      "kind": "symbol",
+      "label": "Property Listing Multi-Platform Sync",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -0.568,
+      "y": -3.913,
+      "z": 2.846,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-48",
+      "kind": "symbol",
+      "label": "removeAttachedFile()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 4.897,
+      "z": 2.575,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-49",
+      "kind": "symbol",
+      "label": "WhatsApp Order Notification System",
+      "dir": "graphify-out/converted",
+      "parentIdx": 5,
+      "file": "graphify-out/converted/linkedin_content_pipeline_c58f51cf.md",
+      "x": -1.026,
+      "y": -2.896,
+      "z": 2.952,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-50",
+      "kind": "symbol",
+      "label": "stopRecording()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.556,
+      "y": 5.972,
+      "z": 2.864,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-51",
+      "kind": "symbol",
+      "label": "autoResizeTextarea()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.664,
+      "y": 5.578,
+      "z": 2.628,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-52",
+      "kind": "symbol",
+      "label": "cancelRecording()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.745,
+      "y": 5.377,
+      "z": 2.264,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-53",
+      "kind": "symbol",
+      "label": "clearHistory()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.062,
+      "y": 5.029,
+      "z": 3.314,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-54",
+      "kind": "symbol",
+      "label": "closeSidebar()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.615,
+      "y": 4.718,
+      "z": 2.181,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-55",
+      "kind": "symbol",
+      "label": "createWelcomeScreen()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 4.659,
+      "z": 2.575,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-56",
+      "kind": "symbol",
+      "label": "escapeHtml()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 6.423,
+      "z": 2.575,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-57",
+      "kind": "symbol",
+      "label": "pruneHistory()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.992,
+      "y": 6.065,
+      "z": 2.003,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-58",
+      "kind": "symbol",
+      "label": "scrollToBottom()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.535,
+      "y": 5.728,
+      "z": 3.188,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-59",
+      "kind": "symbol",
+      "label": "testConnection()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -3.139,
+      "y": 5.377,
+      "z": 2.395,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-60",
+      "kind": "symbol",
+      "label": "toggleRecording()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.248,
+      "y": 5.032,
+      "z": 2.214,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-61",
+      "kind": "symbol",
+      "label": "cleanupRecordingUI()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.221,
+      "y": 5.021,
+      "z": 2.859,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-62",
+      "kind": "symbol",
+      "label": "createMessage()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 4.644,
+      "z": 2.575,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-63",
+      "kind": "symbol",
+      "label": "exportConversation()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 6.199,
+      "z": 2.575,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-64",
+      "kind": "symbol",
+      "label": "formatContent()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.621,
+      "y": 5.873,
+      "z": 2.714,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-65",
+      "kind": "symbol",
+      "label": "formatTime()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.88,
+      "y": 5.541,
+      "z": 2.267,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-66",
+      "kind": "symbol",
+      "label": "setConnectionStatus()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.936,
+      "y": 5.377,
+      "z": 3.046,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-67",
+      "kind": "symbol",
+      "label": "showFilePreview()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.922,
+      "y": 5.029,
+      "z": 2.173,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-68",
+      "kind": "symbol",
+      "label": "showTypingIndicator()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.698,
+      "y": 5.014,
+      "z": 2.525,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-69",
+      "kind": "symbol",
+      "label": "startRecording()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 4.541,
+      "z": 2.575,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-70",
+      "kind": "symbol",
+      "label": "formatFileSize()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 5.91,
+      "z": 2.575,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-71",
+      "kind": "symbol",
+      "label": "generateId()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.728,
+      "y": 5.829,
+      "z": 2.834,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-72",
+      "kind": "symbol",
+      "label": "generateSessionId()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -3.059,
+      "y": 5.717,
+      "z": 2.568,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-73",
+      "kind": "symbol",
+      "label": "getRelativeDateLabel()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -1.701,
+      "y": 5.377,
+      "z": 2.307,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-74",
+      "kind": "symbol",
+      "label": "hideTypingIndicator()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.195,
+      "y": 5.023,
+      "z": 3.323,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-75",
+      "kind": "symbol",
+      "label": "loadFromStorage()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.551,
+      "y": 4.702,
+      "z": 2.122,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-76",
+      "kind": "symbol",
+      "label": "switchTab()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 4.856,
+      "z": 2.575,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "n8n-automation-suite-sym-77",
+      "kind": "symbol",
+      "label": "toggleSidebar()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "app.js",
+      "x": -2.098,
+      "y": 6.348,
+      "z": 2.575,
+      "weight": 0.151,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.57,
+      0
+    ],
+    [
+      0,
+      2,
+      0.51,
+      0
+    ],
+    [
+      1,
+      3,
+      0.78,
+      0
+    ],
+    [
+      1,
+      4,
+      0.62,
+      0
+    ],
+    [
+      2,
+      5,
+      0.66,
+      0
+    ],
+    [
+      1,
+      6,
+      0.42,
+      0
+    ],
+    [
+      3,
+      7,
+      0.28,
+      0
+    ],
+    [
+      4,
+      8,
+      0.28,
+      0
+    ],
+    [
+      5,
+      9,
+      0.28,
+      0
+    ],
+    [
+      6,
+      10,
+      0.28,
+      0
+    ],
+    [
+      3,
+      11,
+      0.28,
+      0
+    ],
+    [
+      4,
+      12,
+      0.28,
+      0
+    ],
+    [
+      5,
+      13,
+      0.28,
+      0
+    ],
+    [
+      6,
+      14,
+      0.28,
+      0
+    ],
+    [
+      3,
+      15,
+      0.28,
+      0
+    ],
+    [
+      4,
+      16,
+      0.28,
+      0
+    ],
+    [
+      5,
+      17,
+      0.28,
+      0
+    ],
+    [
+      6,
+      18,
+      0.28,
+      0
+    ],
+    [
+      3,
+      19,
+      0.28,
+      0
+    ],
+    [
+      4,
+      20,
+      0.28,
+      0
+    ],
+    [
+      5,
+      21,
+      0.28,
+      0
+    ],
+    [
+      6,
+      22,
+      0.28,
+      0
+    ],
+    [
+      3,
+      23,
+      0.28,
+      0
+    ],
+    [
+      4,
+      24,
+      0.28,
+      0
+    ],
+    [
+      5,
+      25,
+      0.28,
+      0
+    ],
+    [
+      3,
+      26,
+      0.28,
+      0
+    ],
+    [
+      4,
+      27,
+      0.28,
+      0
+    ],
+    [
+      5,
+      28,
+      0.28,
+      0
+    ],
+    [
+      3,
+      29,
+      0.28,
+      0
+    ],
+    [
+      4,
+      30,
+      0.28,
+      0
+    ],
+    [
+      5,
+      31,
+      0.28,
+      0
+    ],
+    [
+      3,
+      32,
+      0.28,
+      0
+    ],
+    [
+      4,
+      33,
+      0.28,
+      0
+    ],
+    [
+      5,
+      34,
+      0.28,
+      0
+    ],
+    [
+      3,
+      35,
+      0.28,
+      0
+    ],
+    [
+      4,
+      36,
+      0.28,
+      0
+    ],
+    [
+      5,
+      37,
+      0.28,
+      0
+    ],
+    [
+      3,
+      38,
+      0.28,
+      0
+    ],
+    [
+      4,
+      39,
+      0.28,
+      0
+    ],
+    [
+      5,
+      40,
+      0.28,
+      0
+    ],
+    [
+      3,
+      41,
+      0.28,
+      0
+    ],
+    [
+      4,
+      42,
+      0.28,
+      0
+    ],
+    [
+      5,
+      43,
+      0.28,
+      0
+    ],
+    [
+      3,
+      44,
+      0.28,
+      0
+    ],
+    [
+      4,
+      45,
+      0.28,
+      0
+    ],
+    [
+      5,
+      46,
+      0.28,
+      0
+    ],
+    [
+      3,
+      47,
+      0.28,
+      0
+    ],
+    [
+      4,
+      48,
+      0.28,
+      0
+    ],
+    [
+      5,
+      49,
+      0.28,
+      0
+    ],
+    [
+      3,
+      50,
+      0.28,
+      0
+    ],
+    [
+      4,
+      51,
+      0.28,
+      0
+    ],
+    [
+      5,
+      52,
+      0.28,
+      0
+    ],
+    [
+      3,
+      53,
+      0.28,
+      0
+    ],
+    [
+      5,
+      54,
+      0.28,
+      0
+    ],
+    [
+      3,
+      55,
+      0.28,
+      0
+    ],
+    [
+      5,
+      56,
+      0.28,
+      0
+    ],
+    [
+      3,
+      57,
+      0.28,
+      0
+    ],
+    [
+      3,
+      58,
+      0.28,
+      0
+    ],
+    [
+      3,
+      59,
+      0.28,
+      0
+    ],
+    [
+      3,
+      60,
+      0.28,
+      0
+    ],
+    [
+      3,
+      61,
+      0.28,
+      0
+    ],
+    [
+      3,
+      62,
+      0.28,
+      0
+    ],
+    [
+      3,
+      63,
+      0.28,
+      0
+    ],
+    [
+      3,
+      64,
+      0.28,
+      0
+    ],
+    [
+      3,
+      65,
+      0.28,
+      0
+    ],
+    [
+      3,
+      66,
+      0.28,
+      0
+    ],
+    [
+      3,
+      67,
+      0.28,
+      0
+    ],
+    [
+      3,
+      68,
+      0.28,
+      0
+    ],
+    [
+      3,
+      69,
+      0.28,
+      0
+    ],
+    [
+      3,
+      70,
+      0.28,
+      0
+    ],
+    [
+      3,
+      71,
+      0.28,
+      0
+    ],
+    [
+      3,
+      72,
+      0.28,
+      0
+    ],
+    [
+      3,
+      73,
+      0.28,
+      0
+    ],
+    [
+      3,
+      74,
+      0.28,
+      0
+    ],
+    [
+      3,
+      75,
+      0.28,
+      0
+    ],
+    [
+      3,
+      76,
+      0.28,
+      0
+    ],
+    [
+      3,
+      77,
+      0.28,
+      0
+    ],
+    [
+      3,
+      78,
+      0.28,
+      0
+    ],
+    [
+      3,
+      79,
+      0.28,
+      0
+    ],
+    [
+      3,
+      80,
+      0.28,
+      0
+    ],
+    [
+      3,
+      81,
+      0.28,
+      0
+    ],
+    [
+      3,
+      82,
+      0.28,
+      0
+    ],
+    [
+      3,
+      83,
+      0.28,
+      0
+    ],
+    [
+      3,
+      84,
+      0.28,
+      0
+    ],
+    [
+      1,
+      2,
+      0.925,
+      1
+    ],
+    [
+      4,
+      6,
+      1,
+      1
+    ],
+    [
+      4,
+      5,
+      0.921,
+      1
+    ],
+    [
+      3,
+      6,
+      0.522,
+      1
+    ],
+    [
+      4,
+      3,
+      0.522,
+      1
+    ],
+    [
+      35,
+      38,
+      0.8,
+      1
+    ],
+    [
+      38,
+      44,
+      0.8,
+      1
+    ],
+    [
+      38,
+      41,
+      0.8,
+      1
+    ],
+    [
+      38,
+      65,
+      0.8,
+      1
+    ],
+    [
+      44,
+      47,
+      0.8,
+      1
+    ],
+    [
+      35,
+      44,
+      0.8,
+      1
+    ],
+    [
+      19,
+      44,
+      0.8,
+      1
+    ],
+    [
+      11,
+      29,
+      0.8,
+      1
+    ],
+    [
+      11,
+      58,
+      0.8,
+      1
+    ],
+    [
+      11,
+      83,
+      0.8,
+      1
+    ],
+    [
+      11,
+      61,
+      0.8,
+      1
+    ],
+    [
+      11,
+      26,
+      0.8,
+      1
+    ],
+    [
+      11,
+      19,
+      0.8,
+      1
+    ],
+    [
+      59,
+      68,
+      0.8,
+      1
+    ],
+    [
+      26,
+      59,
+      0.8,
+      1
+    ],
+    [
+      35,
+      60,
+      0.8,
+      1
+    ],
+    [
+      26,
+      60,
+      0.8,
+      1
+    ],
+    [
+      69,
+      78,
+      0.8,
+      1
+    ],
+    [
+      29,
+      62,
+      0.8,
+      1
+    ],
+    [
+      15,
+      62,
+      0.8,
+      1
+    ],
+    [
+      26,
+      70,
+      0.8,
+      1
+    ],
+    [
+      63,
+      71,
+      0.8,
+      1
+    ],
+    [
+      47,
+      82,
+      0.8,
+      1
+    ],
+    [
+      26,
+      50,
+      0.8,
+      1
+    ],
+    [
+      50,
+      74,
+      0.8,
+      1
+    ],
+    [
+      29,
+      50,
+      0.8,
+      1
+    ],
+    [
+      15,
+      26,
+      0.8,
+      1
+    ],
+    [
+      15,
+      69,
+      0.8,
+      1
+    ],
+    [
+      15,
+      38,
+      0.8,
+      1
+    ],
+    [
+      15,
+      55,
+      0.8,
+      1
+    ],
+    [
+      15,
+      29,
+      0.8,
+      1
+    ],
+    [
+      15,
+      58,
+      0.8,
+      1
+    ],
+    [
+      15,
+      75,
+      0.8,
+      1
+    ],
+    [
+      15,
+      73,
+      0.8,
+      1
+    ],
+    [
+      15,
+      81,
+      0.8,
+      1
+    ],
+    [
+      23,
+      35,
+      0.8,
+      1
+    ],
+    [
+      23,
+      41,
+      0.8,
+      1
+    ],
+    [
+      23,
+      65,
+      0.8,
+      1
+    ],
+    [
+      23,
+      64,
+      0.8,
+      1
+    ],
+    [
+      19,
+      23,
+      0.8,
+      1
+    ],
+    [
+      23,
+      66,
+      0.8,
+      1
+    ],
+    [
+      11,
+      23,
+      0.8,
+      1
+    ],
+    [
+      23,
+      58,
+      0.8,
+      1
+    ],
+    [
+      26,
+      53,
+      0.8,
+      1
+    ],
+    [
+      29,
+      53,
+      0.8,
+      1
+    ],
+    [
+      15,
+      53,
+      0.8,
+      1
+    ],
+    [
+      47,
+      64,
+      0.8,
+      1
+    ],
+    [
+      35,
+      64,
+      0.8,
+      1
+    ],
+    [
+      29,
+      55,
+      0.8,
+      1
+    ],
+    [
+      19,
+      47,
+      0.8,
+      1
+    ],
+    [
+      19,
+      80,
+      0.8,
+      1
+    ],
+    [
+      19,
+      63,
+      0.8,
+      1
+    ],
+    [
+      19,
+      72,
+      0.8,
+      1
+    ],
+    [
+      19,
+      29,
+      0.8,
+      1
+    ],
+    [
+      19,
+      61,
+      0.8,
+      1
+    ],
+    [
+      41,
+      72,
+      0.8,
+      1
+    ],
+    [
+      41,
+      63,
+      0.8,
+      1
+    ],
+    [
+      41,
+      71,
+      0.8,
+      1
+    ],
+    [
+      74,
+      77,
+      0.8,
+      1
+    ],
+    [
+      65,
+      75,
+      0.8,
+      1
+    ],
+    [
+      32,
+      79,
+      0.8,
+      1
+    ],
+    [
+      32,
+      35,
+      0.8,
+      1
+    ],
+    [
+      32,
+      62,
+      0.8,
+      1
+    ],
+    [
+      32,
+      55,
+      0.8,
+      1
+    ],
+    [
+      29,
+      32,
+      0.8,
+      1
+    ],
+    [
+      32,
+      61,
+      0.8,
+      1
+    ],
+    [
+      26,
+      76,
+      0.8,
+      1
+    ],
+    [
+      53,
+      57,
+      0.8,
+      1
+    ],
+    [
+      57,
+      68,
+      0.8,
+      1
+    ],
+    [
+      66,
+      73,
+      0.8,
+      1
+    ],
+    [
+      57,
+      67,
+      0.8,
+      1
+    ],
+    [
+      67,
+      76,
+      0.8,
+      1
+    ],
+    [
+      7,
+      82,
+      0.8,
+      1
+    ],
+    [
+      7,
+      79,
+      0.8,
+      1
+    ],
+    [
+      7,
+      11,
+      0.8,
+      1
+    ],
+    [
+      7,
+      50,
+      0.8,
+      1
+    ],
+    [
+      7,
+      74,
+      0.8,
+      1
+    ],
+    [
+      7,
+      55,
+      0.8,
+      1
+    ],
+    [
+      7,
+      77,
+      0.8,
+      1
+    ],
+    [
+      7,
+      29,
+      0.8,
+      1
+    ],
+    [
+      7,
+      67,
+      0.8,
+      1
+    ],
+    [
+      7,
+      76,
+      0.8,
+      1
+    ],
+    [
+      7,
+      57,
+      0.8,
+      1
+    ],
+    [
+      7,
+      59,
+      0.8,
+      1
+    ],
+    [
+      7,
+      68,
+      0.8,
+      1
+    ],
+    [
+      7,
+      53,
+      0.8,
+      1
+    ],
+    [
+      7,
+      15,
+      0.8,
+      1
+    ],
+    [
+      7,
+      69,
+      0.8,
+      1
+    ],
+    [
+      7,
+      38,
+      0.8,
+      1
+    ],
+    [
+      7,
+      41,
+      0.8,
+      1
+    ],
+    [
+      7,
+      71,
+      0.8,
+      1
+    ],
+    [
+      7,
+      63,
+      0.8,
+      1
+    ],
+    [
+      7,
+      75,
+      0.8,
+      1
+    ],
+    [
+      7,
+      81,
+      0.8,
+      1
+    ],
+    [
+      7,
+      47,
+      0.8,
+      1
+    ],
+    [
+      7,
+      44,
+      0.8,
+      1
+    ],
+    [
+      7,
+      64,
+      0.8,
+      1
+    ],
+    [
+      7,
+      60,
+      0.8,
+      1
+    ],
+    [
+      7,
+      19,
+      0.8,
+      1
+    ],
+    [
+      7,
+      80,
+      0.8,
+      1
+    ],
+    [
+      7,
+      32,
+      0.8,
+      1
+    ],
+    [
+      7,
+      62,
+      0.8,
+      1
+    ],
+    [
+      7,
+      66,
+      0.8,
+      1
+    ],
+    [
+      7,
+      73,
+      0.8,
+      1
+    ],
+    [
+      7,
+      70,
+      0.8,
+      1
+    ],
+    [
+      7,
+      83,
+      0.8,
+      1
+    ],
+    [
+      7,
+      84,
+      0.8,
+      1
+    ],
+    [
+      7,
+      61,
+      0.8,
+      1
+    ],
+    [
+      7,
+      65,
+      0.8,
+      1
+    ],
+    [
+      7,
+      58,
+      0.8,
+      1
+    ],
+    [
+      7,
+      26,
+      0.8,
+      1
+    ],
+    [
+      7,
+      72,
+      0.8,
+      1
+    ],
+    [
+      7,
+      35,
+      0.8,
+      1
+    ],
+    [
+      7,
+      78,
+      0.8,
+      1
+    ],
+    [
+      7,
+      23,
+      0.8,
+      1
+    ],
+    [
+      11,
+      15,
+      0.8,
+      1
+    ],
+    [
+      11,
+      32,
+      0.8,
+      1
+    ],
+    [
+      11,
+      70,
+      0.8,
+      1
+    ],
+    [
+      11,
+      66,
+      0.8,
+      1
+    ],
+    [
+      11,
+      84,
+      0.8,
+      1
+    ],
+    [
+      11,
+      50,
+      0.8,
+      1
+    ],
+    [
+      11,
+      55,
+      0.8,
+      1
+    ],
+    [
+      11,
+      67,
+      0.8,
+      1
+    ],
+    [
+      11,
+      57,
+      0.8,
+      1
+    ],
+    [
+      11,
+      59,
+      0.8,
+      1
+    ],
+    [
+      19,
+      60,
+      0.8,
+      1
+    ],
+    [
+      10,
+      22,
+      0.8,
+      1
+    ],
+    [
+      10,
+      18,
+      0.8,
+      1
+    ],
+    [
+      10,
+      14,
+      0.8,
+      1
+    ],
+    [
+      45,
+      48,
+      0.8,
+      1
+    ],
+    [
+      9,
+      13,
+      0.8,
+      1
+    ],
+    [
+      9,
+      52,
+      0.8,
+      1
+    ],
+    [
+      9,
+      49,
+      0.8,
+      1
+    ],
+    [
+      9,
+      37,
+      0.8,
+      1
+    ],
+    [
+      9,
+      31,
+      0.8,
+      1
+    ],
+    [
+      9,
+      46,
+      0.8,
+      1
+    ],
+    [
+      9,
+      40,
+      0.8,
+      1
+    ],
+    [
+      9,
+      17,
+      0.8,
+      1
+    ],
+    [
+      9,
+      54,
+      0.8,
+      1
+    ],
+    [
+      9,
+      56,
+      0.8,
+      1
+    ],
+    [
+      9,
+      28,
+      0.8,
+      1
+    ],
+    [
+      9,
+      34,
+      0.8,
+      1
+    ],
+    [
+      9,
+      21,
+      0.8,
+      1
+    ],
+    [
+      9,
+      25,
+      0.8,
+      1
+    ],
+    [
+      9,
+      43,
+      0.8,
+      1
+    ],
+    [
+      7,
+      10,
+      0.8,
+      1
+    ],
+    [
+      10,
+      42,
+      0.8,
+      1
+    ],
+    [
+      7,
+      16,
+      0.8,
+      1
+    ],
+    [
+      10,
+      16,
+      0.8,
+      1
+    ],
+    [
+      16,
+      42,
+      0.8,
+      1
+    ],
+    [
+      12,
+      30,
+      0.8,
+      1
+    ],
+    [
+      8,
+      24,
+      0.8,
+      1
+    ],
+    [
+      8,
+      27,
+      0.8,
+      1
+    ],
+    [
+      12,
+      27,
+      0.8,
+      1
+    ],
+    [
+      12,
+      24,
+      0.8,
+      1
+    ],
+    [
+      12,
+      39,
+      0.8,
+      1
+    ],
+    [
+      8,
+      12,
+      0.8,
+      1
+    ],
+    [
+      30,
+      36,
+      0.8,
+      1
+    ],
+    [
+      8,
+      39,
+      0.8,
+      1
+    ],
+    [
+      8,
+      51,
+      0.8,
+      1
+    ],
+    [
+      8,
+      33,
+      0.8,
+      1
+    ],
+    [
+      8,
+      20,
+      0.8,
+      1
+    ],
+    [
+      8,
+      16,
+      0.8,
+      1
+    ],
+    [
+      16,
+      36,
+      0.8,
+      1
+    ],
+    [
+      21,
+      24,
+      0.8,
+      1
+    ],
+    [
+      8,
+      25,
+      0.8,
+      1
+    ],
+    [
+      17,
+      27,
+      0.8,
+      1
+    ],
+    [
+      13,
+      20,
+      0.8,
+      1
+    ],
+    [
+      12,
+      18,
+      0.8,
+      1
+    ],
+    [
+      14,
+      33,
+      0.8,
+      1
+    ],
+    [
+      14,
+      20,
+      0.8,
+      1
+    ]
+  ]
+}

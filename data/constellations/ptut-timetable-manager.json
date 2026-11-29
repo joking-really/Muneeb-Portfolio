@@ -1,0 +1,7602 @@
+{
+  "slug": "ptut-timetable-manager",
+  "name": "PTUT Timetable Manager",
+  "galaxy": "institutions",
+  "domain": "University & EdTech",
+  "status": "Live",
+  "graphSource": "ptut timetable.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 427,
+    "links": 970,
+    "communities": 22,
+    "files": 46
+  },
+  "counts": {
+    "dirs": 14,
+    "files": 46,
+    "symbols": 219,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "ptut-timetable-manager-repo",
+      "kind": "repo",
+      "label": "PTUT Timetable Manager",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "server/src/domain/types.ts",
+      "nodeCount": 427,
+      "dirCount": 14,
+      "fileCount": 46,
+      "linkCount": 970
+    },
+    {
+      "id": "ptut-timetable-manager-dir-0",
+      "kind": "dir",
+      "label": "server/src/solver",
+      "dir": "server/src/solver",
+      "parentIdx": 0,
+      "orbitRadius": 4.591,
+      "orbitAngle": 3.56,
+      "orbitTilt": 0.534,
+      "orbitSpeed": 0.059,
+      "x": -4.194,
+      "y": -1.607,
+      "z": -0.95,
+      "weight": 0.84,
+      "file": "server/src/solver/index.ts",
+      "fileCount": 7,
+      "nodeCount": 65
+    },
+    {
+      "id": "ptut-timetable-manager-dir-1",
+      "kind": "dir",
+      "label": "client/src/pages",
+      "dir": "client/src/pages",
+      "parentIdx": 0,
+      "orbitRadius": 4.836,
+      "orbitAngle": 5.96,
+      "orbitTilt": -0.692,
+      "orbitSpeed": -0.067,
+      "x": 4.586,
+      "y": -1.181,
+      "z": 0.978,
+      "weight": 0.812,
+      "file": "client/src/pages/Data.tsx",
+      "fileCount": 7,
+      "nodeCount": 44
+    },
+    {
+      "id": "ptut-timetable-manager-dir-2",
+      "kind": "dir",
+      "label": "server/src/domain",
+      "dir": "server/src/domain",
+      "parentIdx": 0,
+      "orbitRadius": 4.622,
+      "orbitAngle": 2.077,
+      "orbitTilt": 0.261,
+      "orbitSpeed": 0.036,
+      "x": -2.242,
+      "y": 3.904,
+      "z": 1.045,
+      "weight": 0.734,
+      "file": "server/src/domain/types.ts",
+      "fileCount": 1,
+      "nodeCount": 22
+    },
+    {
+      "id": "ptut-timetable-manager-dir-3",
+      "kind": "dir",
+      "label": "server/src",
+      "dir": "server/src",
+      "parentIdx": 0,
+      "orbitRadius": 5.158,
+      "orbitAngle": 4.477,
+      "orbitTilt": -0.419,
+      "orbitSpeed": -0.067,
+      "x": -1.202,
+      "y": -4.581,
+      "z": 2.042,
+      "weight": 0.75,
+      "file": "server/src/routes.ts",
+      "fileCount": 3,
+      "nodeCount": 23
+    },
+    {
+      "id": "ptut-timetable-manager-dir-4",
+      "kind": "dir",
+      "label": "client/src/components",
+      "dir": "client/src/components",
+      "parentIdx": 0,
+      "orbitRadius": 5.631,
+      "orbitAngle": 0.594,
+      "orbitTilt": 0.762,
+      "orbitSpeed": 0.05,
+      "x": 4.667,
+      "y": 2.28,
+      "z": 2.175,
+      "weight": 0.693,
+      "file": "client/src/components/ui.tsx",
+      "fileCount": 2,
+      "nodeCount": 11
+    },
+    {
+      "id": "ptut-timetable-manager-dir-5",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 6.083,
+      "orbitAngle": 2.994,
+      "orbitTilt": -0.582,
+      "orbitSpeed": -0.056,
+      "x": -6.017,
+      "y": 0.748,
+      "z": -0.492,
+      "weight": 0.811,
+      "file": "package.json",
+      "fileCount": 6,
+      "nodeCount": 45
+    },
+    {
+      "id": "ptut-timetable-manager-dir-6",
+      "kind": "dir",
+      "label": "client/src",
+      "dir": "client/src",
+      "parentIdx": 0,
+      "orbitRadius": 5.94,
+      "orbitAngle": 5.394,
+      "orbitTilt": 0.454,
+      "orbitSpeed": 0.05,
+      "x": 3.742,
+      "y": -4.146,
+      "z": -2.022,
+      "weight": 0.73,
+      "file": "client/src/api.ts",
+      "fileCount": 3,
+      "nodeCount": 17
+    },
+    {
+      "id": "ptut-timetable-manager-dir-7",
+      "kind": "dir",
+      "label": "server/tests",
+      "dir": "server/tests",
+      "parentIdx": 0,
+      "orbitRadius": 6.445,
+      "orbitAngle": 1.511,
+      "orbitTilt": -0.711,
+      "orbitSpeed": -0.041,
+      "x": 0.387,
+      "y": 4.875,
+      "z": -4.198,
+      "weight": 0.726,
+      "file": "server/tests/run.ts",
+      "fileCount": 3,
+      "nodeCount": 16
+    },
+    {
+      "id": "ptut-timetable-manager-dir-8",
+      "kind": "dir",
+      "label": "client",
+      "dir": "client",
+      "parentIdx": 0,
+      "orbitRadius": 6.781,
+      "orbitAngle": 3.911,
+      "orbitTilt": 0.636,
+      "orbitSpeed": 0.031,
+      "x": -4.873,
+      "y": -3.794,
+      "z": -2.8,
+      "weight": 0.811,
+      "file": "client/package.json",
+      "fileCount": 4,
+      "nodeCount": 49
+    },
+    {
+      "id": "ptut-timetable-manager-dir-9",
+      "kind": "dir",
+      "label": "server/src/seed",
+      "dir": "server/src/seed",
+      "parentIdx": 0,
+      "orbitRadius": 6.934,
+      "orbitAngle": 0.027,
+      "orbitTilt": -0.566,
+      "orbitSpeed": -0.063,
+      "x": 6.932,
+      "y": 0.16,
+      "z": -0.102,
+      "weight": 0.765,
+      "file": "server/src/seed/dataset.ts",
+      "fileCount": 3,
+      "nodeCount": 28
+    },
+    {
+      "id": "ptut-timetable-manager-dir-10",
+      "kind": "dir",
+      "label": "server/src/ai",
+      "dir": "server/src/ai",
+      "parentIdx": 0,
+      "orbitRadius": 6.999,
+      "orbitAngle": 2.427,
+      "orbitTilt": 0.679,
+      "orbitSpeed": 0.043,
+      "x": -5.288,
+      "y": 3.567,
+      "z": 2.881,
+      "weight": 0.744,
+      "file": "server/src/ai/provider.ts",
+      "fileCount": 2,
+      "nodeCount": 23
+    },
+    {
+      "id": "ptut-timetable-manager-dir-11",
+      "kind": "dir",
+      "label": "server/src/layout",
+      "dir": "server/src/layout",
+      "parentIdx": 0,
+      "orbitRadius": 7.834,
+      "orbitAngle": 4.827,
+      "orbitTilt": -0.271,
+      "orbitSpeed": -0.057,
+      "x": 0.898,
+      "y": -7.499,
+      "z": 2.083,
+      "weight": 0.709,
+      "file": "server/src/layout/timetableLayout.ts",
+      "fileCount": 1,
+      "nodeCount": 16
+    },
+    {
+      "id": "ptut-timetable-manager-dir-12",
+      "kind": "dir",
+      "label": "server/src/export",
+      "dir": "server/src/export",
+      "parentIdx": 0,
+      "orbitRadius": 8.139,
+      "orbitAngle": 0.944,
+      "orbitTilt": 0.402,
+      "orbitSpeed": 0.03,
+      "x": 4.773,
+      "y": 6.066,
+      "z": 2.58,
+      "weight": 0.674,
+      "file": "server/src/export/pdf.ts",
+      "fileCount": 2,
+      "nodeCount": 8
+    },
+    {
+      "id": "ptut-timetable-manager-dir-13",
+      "kind": "dir",
+      "label": "server",
+      "dir": "server",
+      "parentIdx": 0,
+      "orbitRadius": 8.142,
+      "orbitAngle": 3.344,
+      "orbitTilt": -0.613,
+      "orbitSpeed": -0.039,
+      "x": -7.976,
+      "y": -1.34,
+      "z": 0.942,
+      "weight": 0.814,
+      "file": "server/package.json",
+      "fileCount": 2,
+      "nodeCount": 55
+    },
+    {
+      "id": "ptut-timetable-manager-file-0",
+      "kind": "file",
+      "label": "Domain / Types",
+      "dir": "server/src/domain",
+      "parentIdx": 3,
+      "file": "server/src/domain/types.ts",
+      "symbols": [
+        "Section",
+        "Room"
+      ],
+      "orbitRadius": 2.953,
+      "orbitSpeed": 0.138,
+      "x": -1.9,
+      "y": 1.067,
+      "z": 0.301,
+      "weight": 0.52,
+      "nodeCount": 22
+    },
+    {
+      "id": "ptut-timetable-manager-file-1",
+      "kind": "file",
+      "label": "Components / Ui",
+      "dir": "client/src/components",
+      "parentIdx": 5,
+      "file": "client/src/components/ui.tsx",
+      "symbols": [
+        "Card()",
+        "ErrorNote()"
+      ],
+      "orbitRadius": 2.437,
+      "orbitSpeed": -0.144,
+      "x": 4.427,
+      "y": 0.133,
+      "z": 1.05,
+      "weight": 0.498,
+      "nodeCount": 9
+    },
+    {
+      "id": "ptut-timetable-manager-file-2",
+      "kind": "file",
+      "label": "Solver / Index",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/index.ts",
+      "symbols": [
+        "solver/index.ts",
+        "generate()"
+      ],
+      "orbitRadius": 1.788,
+      "orbitSpeed": 0.07,
+      "x": -3.348,
+      "y": -0.053,
+      "z": -0.699,
+      "weight": 0.454,
+      "nodeCount": 4
+    },
+    {
+      "id": "ptut-timetable-manager-file-3",
+      "kind": "file",
+      "label": "Server / Routes",
+      "dir": "server/src",
+      "parentIdx": 4,
+      "file": "server/src/routes.ts",
+      "symbols": [
+        "ctxFor()",
+        "fail()"
+      ],
+      "orbitRadius": 3.111,
+      "orbitSpeed": -0.079,
+      "x": -1.819,
+      "y": -1.572,
+      "z": 1.552,
+      "weight": 0.452,
+      "nodeCount": 8
+    },
+    {
+      "id": "ptut-timetable-manager-file-4",
+      "kind": "file",
+      "label": "Solver / Grid",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/grid.ts",
+      "symbols": [
+        "blockedKey()",
+        "buildGrid()"
+      ],
+      "orbitRadius": 2.172,
+      "orbitSpeed": 0.071,
+      "x": -2.312,
+      "y": -0.99,
+      "z": -0.057,
+      "weight": 0.446,
+      "nodeCount": 11
+    },
+    {
+      "id": "ptut-timetable-manager-file-5",
+      "kind": "file",
+      "label": "Pages / Data",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Data.tsx",
+      "symbols": [
+        "Rooms()",
+        "Programs()"
+      ],
+      "orbitRadius": 1.481,
+      "orbitSpeed": -0.092,
+      "x": 3.846,
+      "y": -0.237,
+      "z": 0.11,
+      "weight": 0.445,
+      "nodeCount": 10
+    },
+    {
+      "id": "ptut-timetable-manager-file-6",
+      "kind": "file",
+      "label": "Layout / TimetableLayout",
+      "dir": "server/src/layout",
+      "parentIdx": 12,
+      "file": "server/src/layout/timetableLayout.ts",
+      "symbols": [
+        "LayoutContext",
+        "commonParts()"
+      ],
+      "orbitRadius": 3.984,
+      "orbitSpeed": 0.068,
+      "x": 0.34,
+      "y": -3.616,
+      "z": 1.39,
+      "weight": 0.446,
+      "nodeCount": 16
+    },
+    {
+      "id": "ptut-timetable-manager-file-7",
+      "kind": "file",
+      "label": "Solver / Expand",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/expand.ts",
+      "symbols": [
+        "labContactHours()",
+        "theoryContactHours()"
+      ],
+      "orbitRadius": 2.228,
+      "orbitSpeed": -0.102,
+      "x": -2.958,
+      "y": 0.187,
+      "z": -1.418,
+      "weight": 0.445,
+      "nodeCount": 14
+    },
+    {
+      "id": "ptut-timetable-manager-file-8",
+      "kind": "file",
+      "label": "Server / Db",
+      "dir": "server/src",
+      "parentIdx": 4,
+      "file": "server/src/db.ts",
+      "symbols": [
+        "WorldSnapshot",
+        "loadRunSessions()"
+      ],
+      "orbitRadius": 2.092,
+      "orbitSpeed": 0.093,
+      "x": -1.617,
+      "y": -2.556,
+      "z": 1.725,
+      "weight": 0.434,
+      "nodeCount": 9
+    },
+    {
+      "id": "ptut-timetable-manager-file-9",
+      "kind": "file",
+      "label": "Tests / Run",
+      "dir": "server/tests",
+      "parentIdx": 8,
+      "file": "server/tests/run.ts",
+      "symbols": [
+        "feasibleSetup()",
+        "grid"
+      ],
+      "orbitRadius": 3.043,
+      "orbitSpeed": -0.118,
+      "x": -0.133,
+      "y": 2.52,
+      "z": -2.342,
+      "weight": 0.429,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-timetable-manager-file-10",
+      "kind": "file",
+      "label": "Seed / Dataset",
+      "dir": "server/src/seed",
+      "parentIdx": 10,
+      "file": "server/src/seed/dataset.ts",
+      "symbols": [
+        "buildDataset()",
+        "resolveCurriculumLabel()"
+      ],
+      "orbitRadius": 2.684,
+      "orbitSpeed": 0.134,
+      "x": 4.434,
+      "y": 1.105,
+      "z": -0.372,
+      "weight": 0.434,
+      "nodeCount": 15
+    },
+    {
+      "id": "ptut-timetable-manager-file-11",
+      "kind": "file",
+      "label": "Client / Api",
+      "dir": "client/src",
+      "parentIdx": 7,
+      "file": "client/src/api.ts",
+      "symbols": [
+        "download()",
+        "CapacityResponse"
+      ],
+      "orbitRadius": 2.302,
+      "orbitSpeed": -0.097,
+      "x": 4.179,
+      "y": -2.295,
+      "z": -0.727,
+      "weight": 0.431,
+      "nodeCount": 12
+    },
+    {
+      "id": "ptut-timetable-manager-file-12",
+      "kind": "file",
+      "label": "Client / App",
+      "dir": "client/src",
+      "parentIdx": 7,
+      "file": "client/src/App.tsx",
+      "symbols": [
+        "App()",
+        "NAV"
+      ],
+      "orbitRadius": 1.994,
+      "orbitSpeed": 0.126,
+      "x": 3.516,
+      "y": -2.823,
+      "z": -0.547,
+      "weight": 0.422,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-timetable-manager-file-13",
+      "kind": "file",
+      "label": "Solver / Engine",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/engine.ts",
+      "symbols": [
+        "solveOnce()",
+        "apply()"
+      ],
+      "orbitRadius": 1.665,
+      "orbitSpeed": -0.138,
+      "x": -3.357,
+      "y": -1.08,
+      "z": 0.388,
+      "weight": 0.434,
+      "nodeCount": 20
+    },
+    {
+      "id": "ptut-timetable-manager-file-14",
+      "kind": "file",
+      "label": "Pages / Generate",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Generate.tsx",
+      "symbols": [
+        "Generate()",
+        "Stat()"
+      ],
+      "orbitRadius": 1.588,
+      "orbitSpeed": 0.108,
+      "x": 3.096,
+      "y": -0.657,
+      "z": 0.815,
+      "weight": 0.41,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-timetable-manager-file-15",
+      "kind": "file",
+      "label": "Pages / Timetables",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Timetables.tsx",
+      "symbols": [
+        "Timetables()",
+        "RoomRow"
+      ],
+      "orbitRadius": 1.512,
+      "orbitSpeed": -0.149,
+      "x": 4.338,
+      "y": -0.771,
+      "z": -0.455,
+      "weight": 0.412,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-timetable-manager-file-16",
+      "kind": "file",
+      "label": "Ai / Provider",
+      "dir": "server/src/ai",
+      "parentIdx": 11,
+      "file": "server/src/ai/provider.ts",
+      "symbols": [
+        "chat()",
+        "keyStatus()"
+      ],
+      "orbitRadius": 1.749,
+      "orbitSpeed": 0.077,
+      "x": -3.815,
+      "y": 2.626,
+      "z": 2.805,
+      "weight": 0.415,
+      "nodeCount": 16
+    },
+    {
+      "id": "ptut-timetable-manager-file-17",
+      "kind": "file",
+      "label": "Solver / Diagnose",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/diagnose.ts",
+      "symbols": [
+        "diagnoseSearchFailure()",
+        "renderDiagnosis()"
+      ],
+      "orbitRadius": 1.202,
+      "orbitSpeed": -0.078,
+      "x": -5.027,
+      "y": -1.035,
+      "z": -0.3,
+      "weight": 0.401,
+      "nodeCount": 4
+    },
+    {
+      "id": "ptut-timetable-manager-file-18",
+      "kind": "file",
+      "label": "Solver / Verify",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/verify.ts",
+      "symbols": [
+        "VerifyInput",
+        "verify()"
+      ],
+      "orbitRadius": 1.775,
+      "orbitSpeed": 0.109,
+      "x": -2.479,
+      "y": -1.156,
+      "z": -1.016,
+      "weight": 0.401,
+      "nodeCount": 4
+    },
+    {
+      "id": "ptut-timetable-manager-file-19",
+      "kind": "file",
+      "label": "Pages / Dashboard",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Dashboard.tsx",
+      "symbols": [
+        "Dashboard()",
+        "ReadinessRow()"
+      ],
+      "orbitRadius": 1.059,
+      "orbitSpeed": -0.066,
+      "x": 5.135,
+      "y": -1.644,
+      "z": 1.757,
+      "weight": 0.399,
+      "nodeCount": 4
+    },
+    {
+      "id": "ptut-timetable-manager-file-20",
+      "kind": "file",
+      "label": "Solver / Precheck",
+      "dir": "server/src/solver",
+      "parentIdx": 1,
+      "file": "server/src/solver/precheck.ts",
+      "symbols": [
+        "precheck()",
+        "PrecheckReport"
+      ],
+      "orbitRadius": 1.751,
+      "orbitSpeed": 0.075,
+      "x": -2.725,
+      "y": -1.604,
+      "z": 0.001,
+      "weight": 0.404,
+      "nodeCount": 8
+    },
+    {
+      "id": "ptut-timetable-manager-file-21",
+      "kind": "file",
+      "label": "Pages / Assistant",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Assistant.tsx",
+      "symbols": [
+        "Assistant()",
+        "ChatResponse"
+      ],
+      "orbitRadius": 1.696,
+      "orbitSpeed": -0.129,
+      "x": 3.091,
+      "y": -1.613,
+      "z": 0.305,
+      "weight": 0.401,
+      "nodeCount": 8
+    },
+    {
+      "id": "ptut-timetable-manager-file-22",
+      "kind": "file",
+      "label": "Pages / Assignments",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Assignments.tsx",
+      "symbols": [
+        "Assignments()",
+        "AssignmentRow"
+      ],
+      "orbitRadius": 1.389,
+      "orbitSpeed": 0.135,
+      "x": 5.038,
+      "y": -2.186,
+      "z": 0.131,
+      "weight": 0.399,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-timetable-manager-file-23",
+      "kind": "file",
+      "label": "Tests / Fixtures",
+      "dir": "server/tests",
+      "parentIdx": 8,
+      "file": "server/tests/fixtures.ts",
+      "symbols": [
+        "draftAssignments()",
+        "teacherLoads()"
+      ],
+      "orbitRadius": 2.222,
+      "orbitSpeed": -0.111,
+      "x": -1.089,
+      "y": 3.748,
+      "z": -2.978,
+      "weight": 0.393,
+      "nodeCount": 4
+    },
+    {
+      "id": "ptut-timetable-manager-file-24",
+      "kind": "file",
+      "label": "Pages / Settings",
+      "dir": "client/src/pages",
+      "parentIdx": 2,
+      "file": "client/src/pages/Settings.tsx",
+      "symbols": [
+        "Settings()",
+        "GridSetting"
+      ],
+      "orbitRadius": 1.491,
+      "orbitSpeed": 0.126,
+      "x": 4.135,
+      "y": -2.541,
+      "z": 0.565,
+      "weight": 0.393,
+      "nodeCount": 5
+    },
+    {
+      "id": "ptut-timetable-manager-file-25",
+      "kind": "file",
+      "label": "Ai / Intent",
+      "dir": "server/src/ai",
+      "parentIdx": 11,
+      "file": "server/src/ai/intent.ts",
+      "symbols": [
+        "narrateDiagnosis()",
+        "parseIntent()"
+      ],
+      "orbitRadius": 1.836,
+      "orbitSpeed": -0.103,
+      "x": -4.878,
+      "y": 1.796,
+      "z": 2.623,
+      "weight": 0.378,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-timetable-manager-file-26",
+      "kind": "file",
+      "label": "Data / Curricula",
+      "dir": "server/src/seed",
+      "parentIdx": 10,
+      "file": "server/src/seed/data/curricula.ts",
+      "symbols": [
+        "SeedCourse",
+        "SeedCurriculum"
+      ],
+      "orbitRadius": 1.953,
+      "orbitSpeed": 0.139,
+      "x": 5.155,
+      "y": 0.498,
+      "z": 0.636,
+      "weight": 0.374,
+      "nodeCount": 11
+    },
+    {
+      "id": "ptut-timetable-manager-file-27",
+      "kind": "file",
+      "label": "Server / Index",
+      "dir": "server/src",
+      "parentIdx": 4,
+      "file": "server/src/index.ts",
+      "symbols": [
+        "src/index.ts",
+        "server"
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": -0.067,
+      "x": -2.766,
+      "y": -4.059,
+      "z": 2.324,
+      "weight": 0.362,
+      "nodeCount": 6
+    },
+    {
+      "id": "ptut-timetable-manager-file-28",
+      "kind": "file",
+      "label": "Tests / Harness",
+      "dir": "server/tests",
+      "parentIdx": 8,
+      "file": "server/tests/harness.ts",
+      "symbols": [
+        "assert()",
+        "assertEqual()"
+      ],
+      "orbitRadius": 1.59,
+      "orbitSpeed": 0.074,
+      "x": 0.406,
+      "y": 3.33,
+      "z": -4.571,
+      "weight": 0.366,
+      "nodeCount": 9
+    },
+    {
+      "id": "ptut-timetable-manager-file-29",
+      "kind": "file",
+      "label": "Export / Pdf",
+      "dir": "server/src/export",
+      "parentIdx": 13,
+      "file": "server/src/export/pdf.ts",
+      "symbols": [
+        "drawPage()",
+        "renderCombinedPdf()"
+      ],
+      "orbitRadius": 2.525,
+      "orbitSpeed": -0.111,
+      "x": 2.701,
+      "y": 4.641,
+      "z": 2.348,
+      "weight": 0.352,
+      "nodeCount": 6
+    },
+    {
+      "id": "ptut-timetable-manager-file-30",
+      "kind": "file",
+      "label": "Design",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "design.md",
+      "symbols": [
+        "AI Intent Parsing Safety Boundary",
+        "Hard Constraints H1-H8"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": 0.105,
+      "x": -6.623,
+      "y": 2.264,
+      "z": -0.581,
+      "weight": 0.357,
+      "nodeCount": 9
+    },
+    {
+      "id": "ptut-timetable-manager-file-31",
+      "kind": "file",
+      "label": "Client / Package",
+      "dir": "client",
+      "parentIdx": 9,
+      "file": "client/package.json",
+      "symbols": [
+        "client/package.json",
+        "@tanstack/react-query"
+      ],
+      "orbitRadius": 4.158,
+      "orbitSpeed": -0.145,
+      "x": -1.037,
+      "y": -2.889,
+      "z": -1.476,
+      "weight": 0.455,
+      "nodeCount": 34
+    },
+    {
+      "id": "ptut-timetable-manager-file-32",
+      "kind": "file",
+      "label": "Export / Xlsx",
+      "dir": "server/src/export",
+      "parentIdx": 13,
+      "file": "server/src/export/xlsx.ts",
+      "symbols": [
+        "buildWorkbook()"
+      ],
+      "orbitRadius": 3.12,
+      "orbitSpeed": 0.083,
+      "x": 2.929,
+      "y": 3.58,
+      "z": 2.191,
+      "weight": 0.334,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-timetable-manager-file-33",
+      "kind": "file",
+      "label": "Seed / Index",
+      "dir": "server/src/seed",
+      "parentIdx": 10,
+      "file": "server/src/seed/index.ts",
+      "symbols": [
+        "seed/index.ts",
+        "main()"
+      ],
+      "orbitRadius": 2.176,
+      "orbitSpeed": -0.13,
+      "x": 5.112,
+      "y": -1.009,
+      "z": 0.135,
+      "weight": 0.334,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-timetable-manager-file-34",
+      "kind": "file",
+      "label": "Client / Main",
+      "dir": "client/src",
+      "parentIdx": 7,
+      "file": "client/src/main.tsx",
+      "symbols": [
+        "queryClient"
+      ],
+      "orbitRadius": 1.502,
+      "orbitSpeed": 0.144,
+      "x": 2.904,
+      "y": -5.393,
+      "z": -1.996,
+      "weight": 0.327,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-timetable-manager-file-35",
+      "kind": "file",
+      "label": "Components / TimetableGrid",
+      "dir": "client/src/components",
+      "parentIdx": 5,
+      "file": "client/src/components/TimetableGrid.tsx",
+      "symbols": [
+        "TimetableGrid()"
+      ],
+      "orbitRadius": 1.795,
+      "orbitSpeed": -0.125,
+      "x": 5.15,
+      "y": 0.609,
+      "z": 1.73,
+      "weight": 0.319,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-timetable-manager-file-36",
+      "kind": "file",
+      "label": "PRD",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "PRD.md",
+      "symbols": [
+        "Lab Capacity in 3-Hour Blocks",
+        "Classroom-Only Lab Courses"
+      ],
+      "orbitRadius": 1.643,
+      "orbitSpeed": 0.082,
+      "x": -7.319,
+      "y": 1.609,
+      "z": 0.019,
+      "weight": 0.327,
+      "nodeCount": 5
+    },
+    {
+      "id": "ptut-timetable-manager-file-37",
+      "kind": "file",
+      "label": "Rules",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "rules.md",
+      "symbols": [
+        "Rules Boundary Contract",
+        "Protected Stakeholder Exclusions"
+      ],
+      "orbitRadius": 1.568,
+      "orbitSpeed": -0.134,
+      "x": -6.701,
+      "y": 1.252,
+      "z": -1.81,
+      "weight": 0.319,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-timetable-manager-file-38",
+      "kind": "file",
+      "label": "Server / Package",
+      "dir": "server",
+      "parentIdx": 14,
+      "file": "server/package.json",
+      "symbols": [
+        "server/package.json",
+        "express"
+      ],
+      "orbitRadius": 2.465,
+      "orbitSpeed": 0.102,
+      "x": -5.755,
+      "y": -0.392,
+      "z": 1.436,
+      "weight": 0.434,
+      "nodeCount": 37
+    },
+    {
+      "id": "ptut-timetable-manager-file-39",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "README.md",
+      "symbols": [
+        "PTUT Timetable Manager",
+        "Curriculum Versioning (FA23 vs FA25)"
+      ],
+      "orbitRadius": 1.419,
+      "orbitSpeed": -0.114,
+      "x": -5.774,
+      "y": -0.083,
+      "z": 0.632,
+      "weight": 0.311,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-timetable-manager-file-40",
+      "kind": "file",
+      "label": "Client / Vite.config",
+      "dir": "client",
+      "parentIdx": 9,
+      "file": "client/vite.config.ts",
+      "symbols": [],
+      "orbitRadius": 1.399,
+      "orbitSpeed": 0.144,
+      "x": -6.105,
+      "y": -3.554,
+      "z": -2.182,
+      "weight": 0.288,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-file-41",
+      "kind": "file",
+      "label": "Product Grade",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "product-grade.md",
+      "symbols": [
+        "Non-Negotiable Release Gates G1-G8",
+        "Test Matrix T1-T15"
+      ],
+      "orbitRadius": 1.667,
+      "orbitSpeed": -0.118,
+      "x": -7.52,
+      "y": 0.075,
+      "z": -0.747,
+      "weight": 0.288,
+      "nodeCount": 3
+    },
+    {
+      "id": "ptut-timetable-manager-file-42",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "package.json",
+      "symbols": [
+        "concurrently",
+        "concurrently@^9.1.0"
+      ],
+      "orbitRadius": 1.668,
+      "orbitSpeed": 0.12,
+      "x": -6.57,
+      "y": -0.825,
+      "z": -0.523,
+      "weight": 0.39,
+      "nodeCount": 22
+    },
+    {
+      "id": "ptut-timetable-manager-file-43",
+      "kind": "file",
+      "label": "Server / Tsconfig",
+      "dir": "server",
+      "parentIdx": 14,
+      "file": "server/tsconfig.json",
+      "symbols": [
+        "server/tsconfig.json",
+        "allowImportingTsExtensions"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.147,
+      "x": -8.713,
+      "y": -2.798,
+      "z": 1.002,
+      "weight": 0.378,
+      "nodeCount": 18
+    },
+    {
+      "id": "ptut-timetable-manager-file-44",
+      "kind": "file",
+      "label": "Client / Index",
+      "dir": "client",
+      "parentIdx": 9,
+      "file": "client/index.html",
+      "symbols": [
+        "Client HTML Entry (index.html)"
+      ],
+      "orbitRadius": 1.471,
+      "orbitSpeed": 0.092,
+      "x": -5.353,
+      "y": -4.415,
+      "z": -4.044,
+      "weight": 0.254,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-file-45",
+      "kind": "file",
+      "label": "Client / Tsconfig",
+      "dir": "client",
+      "parentIdx": 9,
+      "file": "client/tsconfig.json",
+      "symbols": [
+        "client/tsconfig.json",
+        "esModuleInterop"
+      ],
+      "orbitRadius": 1.672,
+      "orbitSpeed": -0.137,
+      "x": -5.262,
+      "y": -5.413,
+      "z": -2.955,
+      "weight": 0.357,
+      "nodeCount": 13
+    },
+    {
+      "id": "ptut-timetable-manager-sym-0",
+      "kind": "symbol",
+      "label": "types.ts",
+      "dir": "server/src/domain",
+      "parentIdx": 15,
+      "file": "server/src/domain/types.ts",
+      "x": -1.9,
+      "y": 1.646,
+      "z": 0.301,
+      "weight": 0.244,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-1",
+      "kind": "symbol",
+      "label": "Card()",
+      "dir": "client/src/components",
+      "parentIdx": 16,
+      "file": "client/src/components/ui.tsx",
+      "x": 3.925,
+      "y": 0.742,
+      "z": 1.395,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-2",
+      "kind": "symbol",
+      "label": "solver/index.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 17,
+      "file": "server/src/solver/index.ts",
+      "x": -3.299,
+      "y": 0.143,
+      "z": -1.114,
+      "weight": 0.244,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-3",
+      "kind": "symbol",
+      "label": "routes.ts",
+      "dir": "server/src",
+      "parentIdx": 18,
+      "file": "server/src/routes.ts",
+      "x": -1.163,
+      "y": -1.572,
+      "z": 2.194,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-4",
+      "kind": "symbol",
+      "label": "grid.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 19,
+      "file": "server/src/solver/grid.ts",
+      "x": -2.779,
+      "y": -1.158,
+      "z": -0.119,
+      "weight": 0.205,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-5",
+      "kind": "symbol",
+      "label": "Data.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 20,
+      "file": "client/src/pages/Data.tsx",
+      "x": 4.173,
+      "y": -0.584,
+      "z": -0.046,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-6",
+      "kind": "symbol",
+      "label": "timetableLayout.ts",
+      "dir": "server/src/layout",
+      "parentIdx": 21,
+      "file": "server/src/layout/timetableLayout.ts",
+      "x": 0.34,
+      "y": -4.104,
+      "z": 1.39,
+      "weight": 0.229,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-7",
+      "kind": "symbol",
+      "label": "expand.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 22,
+      "file": "server/src/solver/expand.ts",
+      "x": -2.958,
+      "y": 1.131,
+      "z": -1.418,
+      "weight": 0.205,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-8",
+      "kind": "symbol",
+      "label": "db.ts",
+      "dir": "server/src",
+      "parentIdx": 23,
+      "file": "server/src/db.ts",
+      "x": -1.277,
+      "y": -2.232,
+      "z": 1.818,
+      "weight": 0.214,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-9",
+      "kind": "symbol",
+      "label": "run.ts",
+      "dir": "server/tests",
+      "parentIdx": 24,
+      "file": "server/tests/run.ts",
+      "x": -0.737,
+      "y": 2.751,
+      "z": -2.155,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-10",
+      "kind": "symbol",
+      "label": "dataset.ts",
+      "dir": "server/src/seed",
+      "parentIdx": 25,
+      "file": "server/src/seed/dataset.ts",
+      "x": 4.716,
+      "y": 1.105,
+      "z": -0.824,
+      "weight": 0.217,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-11",
+      "kind": "symbol",
+      "label": "api.ts",
+      "dir": "client/src",
+      "parentIdx": 26,
+      "file": "client/src/api.ts",
+      "x": 4.322,
+      "y": -2.464,
+      "z": -0.385,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-12",
+      "kind": "symbol",
+      "label": "App.tsx",
+      "dir": "client/src",
+      "parentIdx": 27,
+      "file": "client/src/App.tsx",
+      "x": 2.964,
+      "y": -3.394,
+      "z": -0.787,
+      "weight": 0.211,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-13",
+      "kind": "symbol",
+      "label": "engine.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 28,
+      "file": "server/src/solver/engine.ts",
+      "x": -3.357,
+      "y": -1.948,
+      "z": 0.388,
+      "weight": 0.235,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-14",
+      "kind": "symbol",
+      "label": "Generate.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 29,
+      "file": "client/src/pages/Generate.tsx",
+      "x": 3.096,
+      "y": 0.32,
+      "z": 0.815,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-15",
+      "kind": "symbol",
+      "label": "Timetables.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 30,
+      "file": "client/src/pages/Timetables.tsx",
+      "x": 4.287,
+      "y": -0.415,
+      "z": -0.751,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-16",
+      "kind": "symbol",
+      "label": "provider.ts",
+      "dir": "server/src/ai",
+      "parentIdx": 31,
+      "file": "server/src/ai/provider.ts",
+      "x": -3.228,
+      "y": 2.897,
+      "z": 3.176,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-17",
+      "kind": "symbol",
+      "label": "diagnose.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 32,
+      "file": "server/src/solver/diagnose.ts",
+      "x": -5.636,
+      "y": -1.035,
+      "z": -0.281,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-18",
+      "kind": "symbol",
+      "label": "verify.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 33,
+      "file": "server/src/solver/verify.ts",
+      "x": -2.102,
+      "y": -1.344,
+      "z": -1.297,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-19",
+      "kind": "symbol",
+      "label": "Dashboard.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 34,
+      "file": "client/src/pages/Dashboard.tsx",
+      "x": 5.11,
+      "y": -2.13,
+      "z": 2.164,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-20",
+      "kind": "symbol",
+      "label": "precheck.ts",
+      "dir": "server/src/solver",
+      "parentIdx": 35,
+      "file": "server/src/solver/precheck.ts",
+      "x": -2.725,
+      "y": -2.357,
+      "z": 0.001,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-21",
+      "kind": "symbol",
+      "label": "Assistant.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 36,
+      "file": "client/src/pages/Assistant.tsx",
+      "x": 3.091,
+      "y": -0.962,
+      "z": 0.305,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-22",
+      "kind": "symbol",
+      "label": "Assignments.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 37,
+      "file": "client/src/pages/Assignments.tsx",
+      "x": 4.481,
+      "y": -1.579,
+      "z": 0.422,
+      "weight": 0.19,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-23",
+      "kind": "symbol",
+      "label": "fixtures.ts",
+      "dir": "server/tests",
+      "parentIdx": 38,
+      "file": "server/tests/fixtures.ts",
+      "x": -0.984,
+      "y": 3.917,
+      "z": -3.328,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-24",
+      "kind": "symbol",
+      "label": "Settings.tsx",
+      "dir": "client/src/pages",
+      "parentIdx": 39,
+      "file": "client/src/pages/Settings.tsx",
+      "x": 4.386,
+      "y": -2.541,
+      "z": 0.894,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-25",
+      "kind": "symbol",
+      "label": "intent.ts",
+      "dir": "server/src/ai",
+      "parentIdx": 40,
+      "file": "server/src/ai/intent.ts",
+      "x": -5.522,
+      "y": 1.557,
+      "z": 2.469,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-26",
+      "kind": "symbol",
+      "label": "curricula.ts",
+      "dir": "server/src/seed",
+      "parentIdx": 41,
+      "file": "server/src/seed/data/curricula.ts",
+      "x": 5.746,
+      "y": -0.084,
+      "z": 0.431,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-27",
+      "kind": "symbol",
+      "label": "src/index.ts",
+      "dir": "server/src",
+      "parentIdx": 42,
+      "file": "server/src/index.ts",
+      "x": -2.766,
+      "y": -5.088,
+      "z": 2.324,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-28",
+      "kind": "symbol",
+      "label": "harness.ts",
+      "dir": "server/tests",
+      "parentIdx": 43,
+      "file": "server/tests/harness.ts",
+      "x": 0.406,
+      "y": 3.966,
+      "z": -4.571,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-29",
+      "kind": "symbol",
+      "label": "pdf.ts",
+      "dir": "server/src/export",
+      "parentIdx": 44,
+      "file": "server/src/export/pdf.ts",
+      "x": 3.342,
+      "y": 5.289,
+      "z": 2.601,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-30",
+      "kind": "symbol",
+      "label": "AI Intent Parsing Safety Boundary",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "design.md",
+      "x": -7.446,
+      "y": 2.565,
+      "z": -0.418,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-31",
+      "kind": "symbol",
+      "label": "client/package.json",
+      "dir": "client",
+      "parentIdx": 46,
+      "file": "client/package.json",
+      "x": -0.647,
+      "y": -2.889,
+      "z": -1.931,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-32",
+      "kind": "symbol",
+      "label": "xlsx.ts",
+      "dir": "server/src/export",
+      "parentIdx": 47,
+      "file": "server/src/export/xlsx.ts",
+      "x": 3.072,
+      "y": 3.282,
+      "z": 2.814,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-33",
+      "kind": "symbol",
+      "label": "seed/index.ts",
+      "dir": "server/src/seed",
+      "parentIdx": 48,
+      "file": "server/src/seed/index.ts",
+      "x": 4.557,
+      "y": -1.636,
+      "z": -0.187,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-34",
+      "kind": "symbol",
+      "label": "main.tsx",
+      "dir": "client/src",
+      "parentIdx": 49,
+      "file": "client/src/main.tsx",
+      "x": 2.904,
+      "y": -6.435,
+      "z": -1.996,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-35",
+      "kind": "symbol",
+      "label": "TimetableGrid.tsx",
+      "dir": "client/src/components",
+      "parentIdx": 50,
+      "file": "client/src/components/TimetableGrid.tsx",
+      "x": 5.15,
+      "y": 1.589,
+      "z": 1.73,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-36",
+      "kind": "symbol",
+      "label": "Lab Capacity in 3-Hour Blocks",
+      "dir": "(root)",
+      "parentIdx": 51,
+      "file": "PRD.md",
+      "x": -7.316,
+      "y": 2.135,
+      "z": -0.422,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-37",
+      "kind": "symbol",
+      "label": "Rules Boundary Contract",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "rules.md",
+      "x": -6.048,
+      "y": 1.596,
+      "z": -1.27,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-38",
+      "kind": "symbol",
+      "label": "server/package.json",
+      "dir": "server",
+      "parentIdx": 53,
+      "file": "server/package.json",
+      "x": -6.253,
+      "y": -0.392,
+      "z": 1.401,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-39",
+      "kind": "symbol",
+      "label": "PTUT Timetable Manager",
+      "dir": "(root)",
+      "parentIdx": 54,
+      "file": "README.md",
+      "x": -5.278,
+      "y": -0.303,
+      "z": 0.35,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-40",
+      "kind": "symbol",
+      "label": "vite.config.ts",
+      "dir": "client",
+      "parentIdx": 55,
+      "file": "client/vite.config.ts",
+      "x": -6.234,
+      "y": -4.199,
+      "z": -1.65,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-41",
+      "kind": "symbol",
+      "label": "Non-Negotiable Release Gates G1-G8",
+      "dir": "(root)",
+      "parentIdx": 56,
+      "file": "product-grade.md",
+      "x": -7.52,
+      "y": -0.654,
+      "z": -0.747,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-42",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "(root)",
+      "parentIdx": 57,
+      "file": "package.json",
+      "x": -6.57,
+      "y": 0.045,
+      "z": -0.523,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-43",
+      "kind": "symbol",
+      "label": "server/tsconfig.json",
+      "dir": "server",
+      "parentIdx": 58,
+      "file": "server/tsconfig.json",
+      "x": -9.426,
+      "y": -2.081,
+      "z": 1.276,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-44",
+      "kind": "symbol",
+      "label": "Client HTML Entry (index.html)",
+      "dir": "client",
+      "parentIdx": 59,
+      "file": "client/index.html",
+      "x": -5.147,
+      "y": -4.205,
+      "z": -4.462,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-45",
+      "kind": "symbol",
+      "label": "client/tsconfig.json",
+      "dir": "client",
+      "parentIdx": 60,
+      "file": "client/tsconfig.json",
+      "x": -5.003,
+      "y": -5.413,
+      "z": -2.478,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-46",
+      "kind": "symbol",
+      "label": "Section",
+      "dir": "server/src/domain",
+      "parentIdx": 15,
+      "file": "server/src/domain/types.ts",
+      "x": -2.438,
+      "y": 0.856,
+      "z": 0.11,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-47",
+      "kind": "symbol",
+      "label": "ErrorNote()",
+      "dir": "client/src/components",
+      "parentIdx": 16,
+      "file": "client/src/components/ui.tsx",
+      "x": 4.989,
+      "y": -0.393,
+      "z": 0.92,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-48",
+      "kind": "symbol",
+      "label": "generate()",
+      "dir": "server/src/solver",
+      "parentIdx": 17,
+      "file": "server/src/solver/index.ts",
+      "x": -3.348,
+      "y": -1.014,
+      "z": -0.699,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-49",
+      "kind": "symbol",
+      "label": "ctxFor()",
+      "dir": "server/src",
+      "parentIdx": 18,
+      "file": "server/src/routes.ts",
+      "x": -1.819,
+      "y": -0.809,
+      "z": 1.552,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-50",
+      "kind": "symbol",
+      "label": "blockedKey()",
+      "dir": "server/src/solver",
+      "parentIdx": 19,
+      "file": "server/src/solver/grid.ts",
+      "x": -1.909,
+      "y": -0.548,
+      "z": 0.158,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-51",
+      "kind": "symbol",
+      "label": "Rooms()",
+      "dir": "client/src/pages",
+      "parentIdx": 20,
+      "file": "client/src/pages/Data.tsx",
+      "x": 3.379,
+      "y": -0.07,
+      "z": 0.154,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-52",
+      "kind": "symbol",
+      "label": "LayoutContext",
+      "dir": "server/src/layout",
+      "parentIdx": 21,
+      "file": "server/src/layout/timetableLayout.ts",
+      "x": 0.745,
+      "y": -3.616,
+      "z": 1.033,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-53",
+      "kind": "symbol",
+      "label": "labContactHours()",
+      "dir": "server/src/solver",
+      "parentIdx": 22,
+      "file": "server/src/solver/expand.ts",
+      "x": -2.932,
+      "y": -0.069,
+      "z": -0.875,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-54",
+      "kind": "symbol",
+      "label": "WorldSnapshot",
+      "dir": "server/src",
+      "parentIdx": 23,
+      "file": "server/src/db.ts",
+      "x": -2.107,
+      "y": -3.18,
+      "z": 1.352,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-55",
+      "kind": "symbol",
+      "label": "feasibleSetup()",
+      "dir": "server/tests",
+      "parentIdx": 24,
+      "file": "server/tests/run.ts",
+      "x": -0.133,
+      "y": 1.631,
+      "z": -2.342,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-56",
+      "kind": "symbol",
+      "label": "buildDataset()",
+      "dir": "server/src/seed",
+      "parentIdx": 25,
+      "file": "server/src/seed/dataset.ts",
+      "x": 4.434,
+      "y": 2.155,
+      "z": -0.372,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-57",
+      "kind": "symbol",
+      "label": "api",
+      "dir": "client/src",
+      "parentIdx": 26,
+      "file": "client/src/api.ts",
+      "x": 4.282,
+      "y": -1.63,
+      "z": -1.279,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-58",
+      "kind": "symbol",
+      "label": "App()",
+      "dir": "client/src",
+      "parentIdx": 27,
+      "file": "client/src/App.tsx",
+      "x": 3.761,
+      "y": -2.67,
+      "z": -0.28,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-59",
+      "kind": "symbol",
+      "label": "solveOnce()",
+      "dir": "server/src/solver",
+      "parentIdx": 28,
+      "file": "server/src/solver/engine.ts",
+      "x": -4.21,
+      "y": -1.08,
+      "z": 0.241,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-60",
+      "kind": "symbol",
+      "label": "Generate()",
+      "dir": "client/src/pages",
+      "parentIdx": 29,
+      "file": "client/src/pages/Generate.tsx",
+      "x": 3.655,
+      "y": -0.884,
+      "z": 0.577,
+      "weight": 0.179,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-61",
+      "kind": "symbol",
+      "label": "Timetables()",
+      "dir": "client/src/pages",
+      "parentIdx": 30,
+      "file": "client/src/pages/Timetables.tsx",
+      "x": 4.19,
+      "y": -1.2,
+      "z": -0.113,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-62",
+      "kind": "symbol",
+      "label": "chat()",
+      "dir": "server/src/ai",
+      "parentIdx": 31,
+      "file": "server/src/ai/provider.ts",
+      "x": -3.815,
+      "y": 1.977,
+      "z": 2.805,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-63",
+      "kind": "symbol",
+      "label": "diagnoseSearchFailure()",
+      "dir": "server/src/solver",
+      "parentIdx": 32,
+      "file": "server/src/solver/diagnose.ts",
+      "x": -5.027,
+      "y": -0.108,
+      "z": -0.3,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-64",
+      "kind": "symbol",
+      "label": "VerifyInput",
+      "dir": "server/src/solver",
+      "parentIdx": 33,
+      "file": "server/src/solver/verify.ts",
+      "x": -3.185,
+      "y": -0.486,
+      "z": -0.829,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-65",
+      "kind": "symbol",
+      "label": "Dashboard()",
+      "dir": "client/src/pages",
+      "parentIdx": 34,
+      "file": "client/src/pages/Dashboard.tsx",
+      "x": 5.41,
+      "y": -1.437,
+      "z": 1.369,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-66",
+      "kind": "symbol",
+      "label": "precheck()",
+      "dir": "server/src/solver",
+      "parentIdx": 35,
+      "file": "server/src/solver/precheck.ts",
+      "x": -2.494,
+      "y": -1.604,
+      "z": 0.671,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-67",
+      "kind": "symbol",
+      "label": "Assistant()",
+      "dir": "client/src/pages",
+      "parentIdx": 36,
+      "file": "client/src/pages/Assistant.tsx",
+      "x": 2.347,
+      "y": -1.927,
+      "z": -0.058,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-68",
+      "kind": "symbol",
+      "label": "Assignments()",
+      "dir": "client/src/pages",
+      "parentIdx": 37,
+      "file": "client/src/pages/Assignments.tsx",
+      "x": 5.506,
+      "y": -2.61,
+      "z": 0.072,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-69",
+      "kind": "symbol",
+      "label": "draftAssignments()",
+      "dir": "server/tests",
+      "parentIdx": 38,
+      "file": "server/tests/fixtures.ts",
+      "x": -1.089,
+      "y": 2.931,
+      "z": -2.978,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-70",
+      "kind": "symbol",
+      "label": "Settings()",
+      "dir": "client/src/pages",
+      "parentIdx": 39,
+      "file": "client/src/pages/Settings.tsx",
+      "x": 4.135,
+      "y": -1.535,
+      "z": 0.565,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-71",
+      "kind": "symbol",
+      "label": "narrateDiagnosis()",
+      "dir": "server/src/ai",
+      "parentIdx": 40,
+      "file": "server/src/ai/intent.ts",
+      "x": -4.55,
+      "y": 2.198,
+      "z": 2.853,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-72",
+      "kind": "symbol",
+      "label": "SeedCourse",
+      "dir": "server/src/seed",
+      "parentIdx": 41,
+      "file": "server/src/seed/data/curricula.ts",
+      "x": 4.636,
+      "y": 0.681,
+      "z": 0.632,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-73",
+      "kind": "symbol",
+      "label": "server",
+      "dir": "server/src",
+      "parentIdx": 42,
+      "file": "server/src/index.ts",
+      "x": -2.039,
+      "y": -4.059,
+      "z": 1.834,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-74",
+      "kind": "symbol",
+      "label": "assert()",
+      "dir": "server/tests",
+      "parentIdx": 43,
+      "file": "server/tests/harness.ts",
+      "x": 0.31,
+      "y": 2.979,
+      "z": -3.831,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-75",
+      "kind": "symbol",
+      "label": "drawPage()",
+      "dir": "server/src/export",
+      "parentIdx": 44,
+      "file": "server/src/export/pdf.ts",
+      "x": 2.209,
+      "y": 3.908,
+      "z": 1.857,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-76",
+      "kind": "symbol",
+      "label": "Hard Constraints H1-H8",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "design.md",
+      "x": -6.623,
+      "y": 1.688,
+      "z": -0.581,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-77",
+      "kind": "symbol",
+      "label": "@tanstack/react-query",
+      "dir": "client",
+      "parentIdx": 46,
+      "file": "client/package.json",
+      "x": -1.037,
+      "y": -2.038,
+      "z": -1.476,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-78",
+      "kind": "symbol",
+      "label": "buildWorkbook()",
+      "dir": "server/src/export",
+      "parentIdx": 47,
+      "file": "server/src/export/xlsx.ts",
+      "x": 3.092,
+      "y": 4.122,
+      "z": 1.754,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-79",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "server/src/seed",
+      "parentIdx": 48,
+      "file": "server/src/seed/index.ts",
+      "x": 5.327,
+      "y": -0.841,
+      "z": 0.453,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-80",
+      "kind": "symbol",
+      "label": "queryClient",
+      "dir": "client/src",
+      "parentIdx": 49,
+      "file": "client/src/main.tsx",
+      "x": 2.271,
+      "y": -5.393,
+      "z": -2.175,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-81",
+      "kind": "symbol",
+      "label": "TimetableGrid()",
+      "dir": "client/src/components",
+      "parentIdx": 50,
+      "file": "client/src/components/TimetableGrid.tsx",
+      "x": 5.806,
+      "y": 0.359,
+      "z": 1.532,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-82",
+      "kind": "symbol",
+      "label": "Classroom-Only Lab Courses",
+      "dir": "(root)",
+      "parentIdx": 51,
+      "file": "PRD.md",
+      "x": -7.622,
+      "y": 0.983,
+      "z": 0.492,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-83",
+      "kind": "symbol",
+      "label": "Protected Stakeholder Exclusions",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "rules.md",
+      "x": -6.701,
+      "y": 0.232,
+      "z": -1.81,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-84",
+      "kind": "symbol",
+      "label": "express",
+      "dir": "server",
+      "parentIdx": 53,
+      "file": "server/package.json",
+      "x": -5.755,
+      "y": 0.633,
+      "z": 1.436,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-85",
+      "kind": "symbol",
+      "label": "Curriculum Versioning (FA23 vs FA25)",
+      "dir": "(root)",
+      "parentIdx": 54,
+      "file": "README.md",
+      "x": -6.327,
+      "y": 0.422,
+      "z": 0.719,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-86",
+      "kind": "symbol",
+      "label": "Test Matrix T1-T15",
+      "dir": "(root)",
+      "parentIdx": 56,
+      "file": "product-grade.md",
+      "x": -7.174,
+      "y": 0.285,
+      "z": -1.108,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-87",
+      "kind": "symbol",
+      "label": "concurrently",
+      "dir": "(root)",
+      "parentIdx": 57,
+      "file": "package.json",
+      "x": -6.5,
+      "y": -0.825,
+      "z": -0.087,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-88",
+      "kind": "symbol",
+      "label": "allowImportingTsExtensions",
+      "dir": "server",
+      "parentIdx": 58,
+      "file": "server/tsconfig.json",
+      "x": -9.061,
+      "y": -2.96,
+      "z": 0.778,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-89",
+      "kind": "symbol",
+      "label": "esModuleInterop",
+      "dir": "client",
+      "parentIdx": 60,
+      "file": "client/tsconfig.json",
+      "x": -4.759,
+      "y": -5.863,
+      "z": -2.967,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-90",
+      "kind": "symbol",
+      "label": "Room",
+      "dir": "server/src/domain",
+      "parentIdx": 15,
+      "file": "server/src/domain/types.ts",
+      "x": -1.9,
+      "y": 0.157,
+      "z": 0.301,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-91",
+      "kind": "symbol",
+      "label": "Loading()",
+      "dir": "client/src/components",
+      "parentIdx": 16,
+      "file": "client/src/components/ui.tsx",
+      "x": 4.427,
+      "y": 0.831,
+      "z": 1.05,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-92",
+      "kind": "symbol",
+      "label": "GenerateRequest",
+      "dir": "server/src/solver",
+      "parentIdx": 17,
+      "file": "server/src/solver/index.ts",
+      "x": -2.831,
+      "y": 0.677,
+      "z": -0.225,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-93",
+      "kind": "symbol",
+      "label": "fail()",
+      "dir": "server/src",
+      "parentIdx": 18,
+      "file": "server/src/routes.ts",
+      "x": -2.536,
+      "y": -1.316,
+      "z": 1.474,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-94",
+      "kind": "symbol",
+      "label": "buildGrid()",
+      "dir": "server/src/solver",
+      "parentIdx": 19,
+      "file": "server/src/solver/grid.ts",
+      "x": -1.423,
+      "y": -0.99,
+      "z": -0.511,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-95",
+      "kind": "symbol",
+      "label": "Programs()",
+      "dir": "client/src/pages",
+      "parentIdx": 20,
+      "file": "client/src/pages/Data.tsx",
+      "x": 3.718,
+      "y": -0.434,
+      "z": 0.517,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-96",
+      "kind": "symbol",
+      "label": "commonParts()",
+      "dir": "server/src/layout",
+      "parentIdx": 21,
+      "file": "server/src/layout/timetableLayout.ts",
+      "x": 0.084,
+      "y": -4.085,
+      "z": 1.047,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-97",
+      "kind": "symbol",
+      "label": "theoryContactHours()",
+      "dir": "server/src/solver",
+      "parentIdx": 22,
+      "file": "server/src/solver/expand.ts",
+      "x": -2.958,
+      "y": -0.282,
+      "z": -1.418,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-98",
+      "kind": "symbol",
+      "label": "loadRunSessions()",
+      "dir": "server/src",
+      "parentIdx": 23,
+      "file": "server/src/db.ts",
+      "x": -1.617,
+      "y": -1.778,
+      "z": 1.725,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-99",
+      "kind": "symbol",
+      "label": "grid",
+      "dir": "server/tests",
+      "parentIdx": 24,
+      "file": "server/tests/run.ts",
+      "x": 0.076,
+      "y": 2.993,
+      "z": -2.707,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-100",
+      "kind": "symbol",
+      "label": "Dataset",
+      "dir": "server/src/seed",
+      "parentIdx": 25,
+      "file": "server/src/seed/dataset.ts",
+      "x": 4.752,
+      "y": 1.447,
+      "z": 0.313,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-101",
+      "kind": "symbol",
+      "label": "download()",
+      "dir": "client/src",
+      "parentIdx": 26,
+      "file": "client/src/api.ts",
+      "x": 3.366,
+      "y": -2.295,
+      "z": -1.055,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-102",
+      "kind": "symbol",
+      "label": "NAV",
+      "dir": "client/src",
+      "parentIdx": 27,
+      "file": "client/src/App.tsx",
+      "x": 4.413,
+      "y": -3.15,
+      "z": -0.717,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-103",
+      "kind": "symbol",
+      "label": "apply()",
+      "dir": "server/src/solver",
+      "parentIdx": 28,
+      "file": "server/src/solver/engine.ts",
+      "x": -3.591,
+      "y": -1.462,
+      "z": 0.656,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-104",
+      "kind": "symbol",
+      "label": "Stat()",
+      "dir": "client/src/pages",
+      "parentIdx": 29,
+      "file": "client/src/pages/Generate.tsx",
+      "x": 3.096,
+      "y": -1.124,
+      "z": 0.815,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-105",
+      "kind": "symbol",
+      "label": "RoomRow",
+      "dir": "client/src/pages",
+      "parentIdx": 30,
+      "file": "client/src/pages/Timetables.tsx",
+      "x": 4.338,
+      "y": -0.181,
+      "z": -0.455,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-106",
+      "kind": "symbol",
+      "label": "keyStatus()",
+      "dir": "server/src/ai",
+      "parentIdx": 31,
+      "file": "server/src/ai/provider.ts",
+      "x": -4.156,
+      "y": 2.932,
+      "z": 2.824,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-107",
+      "kind": "symbol",
+      "label": "renderDiagnosis()",
+      "dir": "server/src/solver",
+      "parentIdx": 32,
+      "file": "server/src/solver/diagnose.ts",
+      "x": -4.435,
+      "y": -0.73,
+      "z": -0.771,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-108",
+      "kind": "symbol",
+      "label": "verify()",
+      "dir": "server/src/solver",
+      "parentIdx": 33,
+      "file": "server/src/solver/verify.ts",
+      "x": -2.488,
+      "y": -1.156,
+      "z": -0.532,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-109",
+      "kind": "symbol",
+      "label": "ReadinessRow()",
+      "dir": "client/src/pages",
+      "parentIdx": 34,
+      "file": "client/src/pages/Dashboard.tsx",
+      "x": 4.751,
+      "y": -1.848,
+      "z": 1.433,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-110",
+      "kind": "symbol",
+      "label": "PrecheckReport",
+      "dir": "server/src/solver",
+      "parentIdx": 35,
+      "file": "server/src/solver/precheck.ts",
+      "x": -2.378,
+      "y": -1.916,
+      "z": 0.028,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-111",
+      "kind": "symbol",
+      "label": "ChatResponse",
+      "dir": "client/src/pages",
+      "parentIdx": 36,
+      "file": "client/src/pages/Assistant.tsx",
+      "x": 3.091,
+      "y": -2.603,
+      "z": 0.305,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-112",
+      "kind": "symbol",
+      "label": "AssignmentRow",
+      "dir": "client/src/pages",
+      "parentIdx": 37,
+      "file": "client/src/pages/Assignments.tsx",
+      "x": 5.038,
+      "y": -1.449,
+      "z": 0.131,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-113",
+      "kind": "symbol",
+      "label": "teacherLoads()",
+      "dir": "server/tests",
+      "parentIdx": 38,
+      "file": "server/tests/fixtures.ts",
+      "x": -0.66,
+      "y": 4.481,
+      "z": -2.455,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-114",
+      "kind": "symbol",
+      "label": "GridSetting",
+      "dir": "client/src/pages",
+      "parentIdx": 39,
+      "file": "client/src/pages/Settings.tsx",
+      "x": 3.46,
+      "y": -2.293,
+      "z": 0.421,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-115",
+      "kind": "symbol",
+      "label": "parseIntent()",
+      "dir": "server/src/ai",
+      "parentIdx": 40,
+      "file": "server/src/ai/intent.ts",
+      "x": -4.165,
+      "y": 1.796,
+      "z": 2.355,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-116",
+      "kind": "symbol",
+      "label": "SeedCurriculum",
+      "dir": "server/src/seed",
+      "parentIdx": 41,
+      "file": "server/src/seed/data/curricula.ts",
+      "x": 4.883,
+      "y": 0.228,
+      "z": 1.171,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-117",
+      "kind": "symbol",
+      "label": "shutdown()",
+      "dir": "server/src",
+      "parentIdx": 42,
+      "file": "server/src/index.ts",
+      "x": -2.895,
+      "y": -4.373,
+      "z": 2.079,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-118",
+      "kind": "symbol",
+      "label": "assertEqual()",
+      "dir": "server/tests",
+      "parentIdx": 43,
+      "file": "server/tests/harness.ts",
+      "x": 0.406,
+      "y": 2.855,
+      "z": -4.571,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-119",
+      "kind": "symbol",
+      "label": "renderCombinedPdf()",
+      "dir": "server/src/export",
+      "parentIdx": 44,
+      "file": "server/src/export/pdf.ts",
+      "x": 2.701,
+      "y": 5.374,
+      "z": 2.348,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-120",
+      "kind": "symbol",
+      "label": "Independent Constraint Verifier (verify.ts)",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "design.md",
+      "x": -6.369,
+      "y": 2.706,
+      "z": -0.899,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-121",
+      "kind": "symbol",
+      "label": "react",
+      "dir": "client",
+      "parentIdx": 46,
+      "file": "client/package.json",
+      "x": -0.93,
+      "y": -2.7,
+      "z": -1.084,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-122",
+      "kind": "symbol",
+      "label": "pdfkit PDF Renderer",
+      "dir": "(root)",
+      "parentIdx": 51,
+      "file": "PRD.md",
+      "x": -7.806,
+      "y": 1.609,
+      "z": -0.246,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-123",
+      "kind": "symbol",
+      "label": "No Silent Substitution Rule",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "rules.md",
+      "x": -5.698,
+      "y": 0.895,
+      "z": -1.896,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-124",
+      "kind": "symbol",
+      "label": "@prisma/client",
+      "dir": "server",
+      "parentIdx": 53,
+      "file": "server/package.json",
+      "x": -6.179,
+      "y": -0.971,
+      "z": 1.803,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-125",
+      "kind": "symbol",
+      "label": "Optional AI Assistant Layer",
+      "dir": "(root)",
+      "parentIdx": 54,
+      "file": "README.md",
+      "x": -5.774,
+      "y": -1.051,
+      "z": 0.632,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-126",
+      "kind": "symbol",
+      "label": "Product-Grade Standard",
+      "dir": "(root)",
+      "parentIdx": 56,
+      "file": "product-grade.md",
+      "x": -7.52,
+      "y": 1.04,
+      "z": -0.747,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-127",
+      "kind": "symbol",
+      "label": "concurrently@^9.1.0",
+      "dir": "(root)",
+      "parentIdx": 57,
+      "file": "package.json",
+      "x": -7.188,
+      "y": -0.271,
+      "z": -0.551,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-128",
+      "kind": "symbol",
+      "label": "erasableSyntaxOnly",
+      "dir": "server",
+      "parentIdx": 58,
+      "file": "server/tsconfig.json",
+      "x": -8.181,
+      "y": -2.556,
+      "z": 0.679,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-129",
+      "kind": "symbol",
+      "label": "forceConsistentCasingInFileNames",
+      "dir": "client",
+      "parentIdx": 60,
+      "file": "client/tsconfig.json",
+      "x": -5.42,
+      "y": -5.413,
+      "z": -2.16,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-130",
+      "kind": "symbol",
+      "label": "Course",
+      "dir": "server/src/domain",
+      "parentIdx": 15,
+      "file": "server/src/domain/types.ts",
+      "x": -2.448,
+      "y": 0.721,
+      "z": -0.308,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-131",
+      "kind": "symbol",
+      "label": "PageHeader()",
+      "dir": "client/src/components",
+      "parentIdx": 16,
+      "file": "client/src/components/ui.tsx",
+      "x": 5.103,
+      "y": -0.489,
+      "z": 1.172,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-132",
+      "kind": "symbol",
+      "label": "GenerateOutcome",
+      "dir": "server/src/solver",
+      "parentIdx": 17,
+      "file": "server/src/solver/index.ts",
+      "x": -3.348,
+      "y": -0.954,
+      "z": -0.699,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-133",
+      "kind": "symbol",
+      "label": "wrap()",
+      "dir": "server/src",
+      "parentIdx": 18,
+      "file": "server/src/routes.ts",
+      "x": -1.819,
+      "y": -0.85,
+      "z": 1.552,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-134",
+      "kind": "symbol",
+      "label": "viableStarts()",
+      "dir": "server/src/solver",
+      "parentIdx": 19,
+      "file": "server/src/solver/grid.ts",
+      "x": -2.075,
+      "y": -0.467,
+      "z": 0.344,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-135",
+      "kind": "symbol",
+      "label": "Sections()",
+      "dir": "client/src/pages",
+      "parentIdx": 20,
+      "file": "client/src/pages/Data.tsx",
+      "x": 3.138,
+      "y": 0.036,
+      "z": -0.121,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-136",
+      "kind": "symbol",
+      "label": "place()",
+      "dir": "server/src/layout",
+      "parentIdx": 21,
+      "file": "server/src/layout/timetableLayout.ts",
+      "x": 0.958,
+      "y": -3.616,
+      "z": 1.231,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-137",
+      "kind": "symbol",
+      "label": "expand()",
+      "dir": "server/src/solver",
+      "parentIdx": 22,
+      "file": "server/src/solver/expand.ts",
+      "x": -3.224,
+      "y": -0.01,
+      "z": -1.051,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-138",
+      "kind": "symbol",
+      "label": "loadWorld()",
+      "dir": "server/src",
+      "parentIdx": 23,
+      "file": "server/src/db.ts",
+      "x": -1.75,
+      "y": -3.051,
+      "z": 1.322,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-139",
+      "kind": "symbol",
+      "label": "resolveCurriculumLabel()",
+      "dir": "server/src/seed",
+      "parentIdx": 25,
+      "file": "server/src/seed/dataset.ts",
+      "x": 4.434,
+      "y": 0.257,
+      "z": -0.372,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-140",
+      "kind": "symbol",
+      "label": "CapacityResponse",
+      "dir": "client/src",
+      "parentIdx": 26,
+      "file": "client/src/api.ts",
+      "x": 4.179,
+      "y": -1.226,
+      "z": -0.727,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-141",
+      "kind": "symbol",
+      "label": "fits()",
+      "dir": "server/src/solver",
+      "parentIdx": 28,
+      "file": "server/src/solver/engine.ts",
+      "x": -2.963,
+      "y": -0.515,
+      "z": 0.018,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-142",
+      "kind": "symbol",
+      "label": "RunRow",
+      "dir": "client/src/pages",
+      "parentIdx": 30,
+      "file": "client/src/pages/Timetables.tsx",
+      "x": 4.394,
+      "y": -0.481,
+      "z": 0.158,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-143",
+      "kind": "symbol",
+      "label": "apiKeyFor()",
+      "dir": "server/src/ai",
+      "parentIdx": 31,
+      "file": "server/src/ai/provider.ts",
+      "x": -4.502,
+      "y": 2.626,
+      "z": 2.314,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-144",
+      "kind": "symbol",
+      "label": "assertBlockedIntegrity()",
+      "dir": "server/src/solver",
+      "parentIdx": 32,
+      "file": "server/src/solver/diagnose.ts",
+      "x": -4.493,
+      "y": -1.224,
+      "z": -0.292,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-145",
+      "kind": "symbol",
+      "label": "VerifyReport",
+      "dir": "server/src/solver",
+      "parentIdx": 33,
+      "file": "server/src/solver/verify.ts",
+      "x": -3.023,
+      "y": -1.804,
+      "z": -0.657,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-146",
+      "kind": "symbol",
+      "label": "RunRow",
+      "dir": "client/src/pages",
+      "parentIdx": 34,
+      "file": "client/src/pages/Dashboard.tsx",
+      "x": 5.135,
+      "y": -2.391,
+      "z": 1.757,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-147",
+      "kind": "symbol",
+      "label": "blockedNote()",
+      "dir": "server/src/solver",
+      "parentIdx": 35,
+      "file": "server/src/solver/precheck.ts",
+      "x": -2.725,
+      "y": -1.087,
+      "z": 0.001,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-148",
+      "kind": "symbol",
+      "label": "ModelListResult",
+      "dir": "client/src/pages",
+      "parentIdx": 36,
+      "file": "client/src/pages/Assistant.tsx",
+      "x": 2.323,
+      "y": -0.913,
+      "z": 0.192,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-149",
+      "kind": "symbol",
+      "label": "CourseRow",
+      "dir": "client/src/pages",
+      "parentIdx": 37,
+      "file": "client/src/pages/Assignments.tsx",
+      "x": 5.765,
+      "y": -1.885,
+      "z": -0.201,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-150",
+      "kind": "symbol",
+      "label": "timetableHash()",
+      "dir": "server/tests",
+      "parentIdx": 38,
+      "file": "server/tests/fixtures.ts",
+      "x": -1.254,
+      "y": 3.748,
+      "z": -2.552,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-151",
+      "kind": "symbol",
+      "label": "SettingsResponse",
+      "dir": "client/src/pages",
+      "parentIdx": 39,
+      "file": "client/src/pages/Settings.tsx",
+      "x": 3.914,
+      "y": -2.717,
+      "z": 0.229,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-152",
+      "kind": "symbol",
+      "label": "OperationKind",
+      "dir": "server/src/ai",
+      "parentIdx": 40,
+      "file": "server/src/ai/intent.ts",
+      "x": -4.166,
+      "y": 1.113,
+      "z": 2.83,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-153",
+      "kind": "symbol",
+      "label": "ALL_CURRICULA",
+      "dir": "server/src/seed",
+      "parentIdx": 41,
+      "file": "server/src/seed/data/curricula.ts",
+      "x": 5.155,
+      "y": -0.464,
+      "z": 0.636,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-154",
+      "kind": "symbol",
+      "label": "app",
+      "dir": "server/src",
+      "parentIdx": 42,
+      "file": "server/src/index.ts",
+      "x": -2.766,
+      "y": -3.005,
+      "z": 2.324,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-155",
+      "kind": "symbol",
+      "label": "assertIncludes()",
+      "dir": "server/tests",
+      "parentIdx": 43,
+      "file": "server/tests/harness.ts",
+      "x": 0.591,
+      "y": 3.919,
+      "z": -4.097,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-156",
+      "kind": "symbol",
+      "label": "renderTimetablePdf()",
+      "dir": "server/src/export",
+      "parentIdx": 44,
+      "file": "server/src/export/pdf.ts",
+      "x": 1.957,
+      "y": 4.949,
+      "z": 2.01,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-157",
+      "kind": "symbol",
+      "label": "Inward Dependency Rule",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "design.md",
+      "x": -5.928,
+      "y": 2.264,
+      "z": -0.685,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-158",
+      "kind": "symbol",
+      "label": "react-router-dom",
+      "dir": "client",
+      "parentIdx": 46,
+      "file": "client/package.json",
+      "x": -1.556,
+      "y": -3.2,
+      "z": -0.944,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-159",
+      "kind": "symbol",
+      "label": "PTUT Timetable Manager PRD",
+      "dir": "(root)",
+      "parentIdx": 51,
+      "file": "PRD.md",
+      "x": -7.4,
+      "y": 0.949,
+      "z": -0.531,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-160",
+      "kind": "symbol",
+      "label": "archiver",
+      "dir": "server",
+      "parentIdx": 53,
+      "file": "server/package.json",
+      "x": -5.755,
+      "y": -1.073,
+      "z": 1.436,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-161",
+      "kind": "symbol",
+      "label": "engines",
+      "dir": "(root)",
+      "parentIdx": 57,
+      "file": "package.json",
+      "x": -6.57,
+      "y": -0.297,
+      "z": -0.523,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-162",
+      "kind": "symbol",
+      "label": "esModuleInterop",
+      "dir": "server",
+      "parentIdx": 58,
+      "file": "server/tsconfig.json",
+      "x": -8.238,
+      "y": -2.209,
+      "z": 0.661,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-163",
+      "kind": "symbol",
+      "label": "include",
+      "dir": "client",
+      "parentIdx": 60,
+      "file": "client/tsconfig.json",
+      "x": -5.325,
+      "y": -5.073,
+      "z": -2.236,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-164",
+      "kind": "symbol",
+      "label": "Teacher",
+      "dir": "server/src/domain",
+      "parentIdx": 15,
+      "file": "server/src/domain/types.ts",
+      "x": -2.479,
+      "y": 1.067,
+      "z": -0.24,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-165",
+      "kind": "symbol",
+      "label": "ui.tsx",
+      "dir": "client/src/components",
+      "parentIdx": 16,
+      "file": "client/src/components/ui.tsx",
+      "x": 5.153,
+      "y": -0.127,
+      "z": 1.134,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-166",
+      "kind": "symbol",
+      "label": "asProvider()",
+      "dir": "server/src",
+      "parentIdx": 18,
+      "file": "server/src/routes.ts",
+      "x": -2.113,
+      "y": -1.888,
+      "z": 1.699,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-167",
+      "kind": "symbol",
+      "label": "slotEndLabel()",
+      "dir": "server/src/solver",
+      "parentIdx": 19,
+      "file": "server/src/solver/grid.ts",
+      "x": -2.312,
+      "y": -1.866,
+      "z": -0.057,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-168",
+      "kind": "symbol",
+      "label": "Teachers()",
+      "dir": "client/src/pages",
+      "parentIdx": 20,
+      "file": "client/src/pages/Data.tsx",
+      "x": 3.846,
+      "y": 0.23,
+      "z": 0.11,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-169",
+      "kind": "symbol",
+      "label": "sectionLayout()",
+      "dir": "server/src/layout",
+      "parentIdx": 21,
+      "file": "server/src/layout/timetableLayout.ts",
+      "x": 0.004,
+      "y": -3.299,
+      "z": 1.304,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-170",
+      "kind": "symbol",
+      "label": "coursesForSection()",
+      "dir": "server/src/solver",
+      "parentIdx": 22,
+      "file": "server/src/solver/expand.ts",
+      "x": -2.367,
+      "y": 0.415,
+      "z": -1.612,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-171",
+      "kind": "symbol",
+      "label": "prisma",
+      "dir": "server/src",
+      "parentIdx": 23,
+      "file": "server/src/db.ts",
+      "x": -1.994,
+      "y": -2.556,
+      "z": 2.364,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-172",
+      "kind": "symbol",
+      "label": "DatasetOptions",
+      "dir": "server/src/seed",
+      "parentIdx": 25,
+      "file": "server/src/seed/dataset.ts",
+      "x": 4.261,
+      "y": 0.913,
+      "z": -0.757,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-173",
+      "kind": "symbol",
+      "label": "TimetableLayout",
+      "dir": "client/src",
+      "parentIdx": 26,
+      "file": "client/src/api.ts",
+      "x": 4.475,
+      "y": -2.597,
+      "z": -0.605,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-174",
+      "kind": "symbol",
+      "label": "undo()",
+      "dir": "server/src/solver",
+      "parentIdx": 28,
+      "file": "server/src/solver/engine.ts",
+      "x": -3.357,
+      "y": -2.161,
+      "z": 0.388,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-175",
+      "kind": "symbol",
+      "label": "SectionRow",
+      "dir": "client/src/pages",
+      "parentIdx": 30,
+      "file": "client/src/pages/Timetables.tsx",
+      "x": 4.338,
+      "y": 0.118,
+      "z": -0.455,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-176",
+      "kind": "symbol",
+      "label": "Provider",
+      "dir": "server/src/ai",
+      "parentIdx": 31,
+      "file": "server/src/ai/provider.ts",
+      "x": -3.723,
+      "y": 3.175,
+      "z": 3.26,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-177",
+      "kind": "symbol",
+      "label": "label()",
+      "dir": "server/src/solver",
+      "parentIdx": 35,
+      "file": "server/src/solver/precheck.ts",
+      "x": -3.293,
+      "y": -1.346,
+      "z": -0.343,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-178",
+      "kind": "symbol",
+      "label": "ModelOption",
+      "dir": "client/src/pages",
+      "parentIdx": 36,
+      "file": "client/src/pages/Assistant.tsx",
+      "x": 3.893,
+      "y": -1.613,
+      "z": 0.267,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-179",
+      "kind": "symbol",
+      "label": "SectionRow",
+      "dir": "client/src/pages",
+      "parentIdx": 37,
+      "file": "client/src/pages/Assignments.tsx",
+      "x": 4.375,
+      "y": -2.524,
+      "z": 0.648,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-180",
+      "kind": "symbol",
+      "label": "WorldResponse",
+      "dir": "client/src/pages",
+      "parentIdx": 39,
+      "file": "client/src/pages/Settings.tsx",
+      "x": 4.143,
+      "y": -2.841,
+      "z": 0.313,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-181",
+      "kind": "symbol",
+      "label": "ProposedOperation",
+      "dir": "server/src/ai",
+      "parentIdx": 40,
+      "file": "server/src/ai/intent.ts",
+      "x": -4.878,
+      "y": 1.32,
+      "z": 2.623,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-182",
+      "kind": "symbol",
+      "label": "BBIT",
+      "dir": "server/src/seed",
+      "parentIdx": 41,
+      "file": "server/src/seed/data/curricula.ts",
+      "x": 5.155,
+      "y": 1.587,
+      "z": 0.636,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-183",
+      "kind": "symbol",
+      "label": "APP_PASSWORD",
+      "dir": "server/src",
+      "parentIdx": 42,
+      "file": "server/src/index.ts",
+      "x": -2.211,
+      "y": -3.445,
+      "z": 2.021,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-184",
+      "kind": "symbol",
+      "label": "runAll()",
+      "dir": "server/tests",
+      "parentIdx": 43,
+      "file": "server/tests/harness.ts",
+      "x": 0.285,
+      "y": 3.545,
+      "z": -4.123,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-185",
+      "kind": "symbol",
+      "label": "truncate()",
+      "dir": "server/src/export",
+      "parentIdx": 44,
+      "file": "server/src/export/pdf.ts",
+      "x": 2.404,
+      "y": 4.641,
+      "z": 1.978,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-186",
+      "kind": "symbol",
+      "label": "Custom TypeScript CSP Solver",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "design.md",
+      "x": -6.108,
+      "y": 2.074,
+      "z": -0.467,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-187",
+      "kind": "symbol",
+      "label": "@tailwindcss/vite",
+      "dir": "client",
+      "parentIdx": 46,
+      "file": "client/package.json",
+      "x": -1.647,
+      "y": -3.496,
+      "z": -1.253,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-188",
+      "kind": "symbol",
+      "label": "Deterministic Search Restarts",
+      "dir": "(root)",
+      "parentIdx": 51,
+      "file": "PRD.md",
+      "x": -7.319,
+      "y": 0.799,
+      "z": 0.019,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-189",
+      "kind": "symbol",
+      "label": "exceljs",
+      "dir": "server",
+      "parentIdx": 53,
+      "file": "server/package.json",
+      "x": -5.755,
+      "y": 0.385,
+      "z": 1.436,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-190",
+      "kind": "symbol",
+      "label": "build",
+      "dir": "(root)",
+      "parentIdx": 57,
+      "file": "package.json",
+      "x": -7.024,
+      "y": -0.371,
+      "z": -0.693,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-191",
+      "kind": "symbol",
+      "label": "forceConsistentCasingInFileNames",
+      "dir": "server",
+      "parentIdx": 58,
+      "file": "server/tsconfig.json",
+      "x": -7.817,
+      "y": -2.468,
+      "z": 0.809,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-192",
+      "kind": "symbol",
+      "label": "jsx",
+      "dir": "client",
+      "parentIdx": 60,
+      "file": "client/tsconfig.json",
+      "x": -5.559,
+      "y": -5.413,
+      "z": -2.592,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-193",
+      "kind": "symbol",
+      "label": "ScheduledSession",
+      "dir": "server/src/domain",
+      "parentIdx": 15,
+      "file": "server/src/domain/types.ts",
+      "x": -2.071,
+      "y": 0.75,
+      "z": -0.36,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-194",
+      "kind": "symbol",
+      "label": "Button()",
+      "dir": "client/src/components",
+      "parentIdx": 16,
+      "file": "client/src/components/ui.tsx",
+      "x": 4.739,
+      "y": -0.214,
+      "z": 1.223,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-195",
+      "kind": "symbol",
+      "label": "describe()",
+      "dir": "server/src",
+      "parentIdx": 18,
+      "file": "server/src/routes.ts",
+      "x": -1.819,
+      "y": -2.477,
+      "z": 1.552,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-196",
+      "kind": "symbol",
+      "label": "slotStartLabel()",
+      "dir": "server/src/solver",
+      "parentIdx": 19,
+      "file": "server/src/solver/grid.ts",
+      "x": -2.312,
+      "y": -0.26,
+      "z": -0.057,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-197",
+      "kind": "symbol",
+      "label": "CourseRow",
+      "dir": "client/src/pages",
+      "parentIdx": 20,
+      "file": "client/src/pages/Data.tsx",
+      "x": 3.855,
+      "y": 0.252,
+      "z": 0.52,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-198",
+      "kind": "symbol",
+      "label": "teacherLayout()",
+      "dir": "server/src/layout",
+      "parentIdx": 21,
+      "file": "server/src/layout/timetableLayout.ts",
+      "x": -0.089,
+      "y": -3.396,
+      "z": 1.051,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-199",
+      "kind": "symbol",
+      "label": "ExpandProblem",
+      "dir": "server/src/solver",
+      "parentIdx": 22,
+      "file": "server/src/solver/expand.ts",
+      "x": -1.918,
+      "y": 0.187,
+      "z": -1.363,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-200",
+      "kind": "symbol",
+      "label": "asRoomType()",
+      "dir": "server/src",
+      "parentIdx": 23,
+      "file": "server/src/db.ts",
+      "x": -2.059,
+      "y": -2.755,
+      "z": 1.988,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-201",
+      "kind": "symbol",
+      "label": "roomsWithExtraLabs()",
+      "dir": "server/src/seed",
+      "parentIdx": 25,
+      "file": "server/src/seed/dataset.ts",
+      "x": 4.533,
+      "y": 0.543,
+      "z": -0.838,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-202",
+      "kind": "symbol",
+      "label": "Diagnosis",
+      "dir": "client/src",
+      "parentIdx": 26,
+      "file": "client/src/api.ts",
+      "x": 4.179,
+      "y": -3.043,
+      "z": -0.727,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-203",
+      "kind": "symbol",
+      "label": "buildCandidates()",
+      "dir": "server/src/solver",
+      "parentIdx": 28,
+      "file": "server/src/solver/engine.ts",
+      "x": -3.357,
+      "y": -0.452,
+      "z": 0.388,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-204",
+      "kind": "symbol",
+      "label": "TeacherRow",
+      "dir": "client/src/pages",
+      "parentIdx": 30,
+      "file": "client/src/pages/Timetables.tsx",
+      "x": 4.814,
+      "y": -0.287,
+      "z": -0.648,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-205",
+      "kind": "symbol",
+      "label": "ChatMessage",
+      "dir": "server/src/ai",
+      "parentIdx": 31,
+      "file": "server/src/ai/provider.ts",
+      "x": -4.127,
+      "y": 2.963,
+      "z": 3.481,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-206",
+      "kind": "symbol",
+      "label": "pct()",
+      "dir": "server/src/solver",
+      "parentIdx": 35,
+      "file": "server/src/solver/precheck.ts",
+      "x": -2.914,
+      "y": -1.604,
+      "z": -0.326,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-207",
+      "kind": "symbol",
+      "label": "Provider",
+      "dir": "client/src/pages",
+      "parentIdx": 36,
+      "file": "client/src/pages/Assistant.tsx",
+      "x": 3.651,
+      "y": -1.83,
+      "z": 0.493,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-208",
+      "kind": "symbol",
+      "label": "TeacherRow",
+      "dir": "client/src/pages",
+      "parentIdx": 37,
+      "file": "client/src/pages/Assignments.tsx",
+      "x": 4.651,
+      "y": -2.551,
+      "z": 0.227,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-209",
+      "kind": "symbol",
+      "label": "compareRuns()",
+      "dir": "server/src/ai",
+      "parentIdx": 40,
+      "file": "server/src/ai/intent.ts",
+      "x": -4.878,
+      "y": 1.207,
+      "z": 2.623,
+      "weight": 0.146,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-210",
+      "kind": "symbol",
+      "label": "BSAI",
+      "dir": "server/src/seed",
+      "parentIdx": 41,
+      "file": "server/src/seed/data/curricula.ts",
+      "x": 5.155,
+      "y": 1.09,
+      "z": 0.636,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-211",
+      "kind": "symbol",
+      "label": "PORT",
+      "dir": "server/src",
+      "parentIdx": 42,
+      "file": "server/src/index.ts",
+      "x": -3.307,
+      "y": -3.474,
+      "z": 2.049,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-212",
+      "kind": "symbol",
+      "label": "RunSummary",
+      "dir": "server/tests",
+      "parentIdx": 43,
+      "file": "server/tests/harness.ts",
+      "x": 1.2,
+      "y": 3.614,
+      "z": -4.658,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-213",
+      "kind": "symbol",
+      "label": "A4",
+      "dir": "server/src/export",
+      "parentIdx": 44,
+      "file": "server/src/export/pdf.ts",
+      "x": 2.17,
+      "y": 4.641,
+      "z": 2.837,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-214",
+      "kind": "symbol",
+      "label": "Engineering Design Document",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "design.md",
+      "x": -6.658,
+      "y": 2.05,
+      "z": -1.034,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-215",
+      "kind": "symbol",
+      "label": "@vitejs/plugin-react",
+      "dir": "client",
+      "parentIdx": 46,
+      "file": "client/package.json",
+      "x": -0.623,
+      "y": -3.405,
+      "z": -1.175,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-216",
+      "kind": "symbol",
+      "label": "pdfkit",
+      "dir": "server",
+      "parentIdx": 53,
+      "file": "server/package.json",
+      "x": -5.755,
+      "y": -1.235,
+      "z": 1.436,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-217",
+      "kind": "symbol",
+      "label": "description",
+      "dir": "(root)",
+      "parentIdx": 57,
+      "file": "package.json",
+      "x": -6.57,
+      "y": 0.251,
+      "z": -0.523,
+      "weight": 0.143,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-timetable-manager-sym-218",
+      "kind": "symbol",
+      "label": "include",
+      "dir": "server",
+      "parentIdx": 58,
+      "file": "server/tsconfig.json",
+      "x": -8.795,
+      "y": -2.168,
+      "z": 1.526,
+      "weight": 0.143,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.69,
+      0
+    ],
+    [
+      0,
+      2,
+      0.69,
+      0
+    ],
+    [
+      0,
+      3,
+      0.51,
+      0
+    ],
+    [
+      0,
+      4,
+      0.57,
+      0
+    ],
+    [
+      0,
+      5,
+      0.54,
+      0
+    ],
+    [
+      0,
+      6,
+      0.66,
+      0
+    ],
+    [
+      0,
+      7,
+      0.57,
+      0
+    ],
+    [
+      0,
+      8,
+      0.57,
+      0
+    ],
+    [
+      0,
+      9,
+      0.6,
+      0
+    ],
+    [
+      0,
+      10,
+      0.57,
+      0
+    ],
+    [
+      0,
+      11,
+      0.54,
+      0
+    ],
+    [
+      0,
+      12,
+      0.51,
+      0
+    ],
+    [
+      0,
+      13,
+      0.54,
+      0
+    ],
+    [
+      0,
+      14,
+      0.54,
+      0
+    ],
+    [
+      3,
+      15,
+      0.78,
+      0
+    ],
+    [
+      5,
+      16,
+      0.52,
+      0
+    ],
+    [
+      1,
+      17,
+      0.42,
+      0
+    ],
+    [
+      4,
+      18,
+      0.5,
+      0
+    ],
+    [
+      1,
+      19,
+      0.56,
+      0
+    ],
+    [
+      2,
+      20,
+      0.54,
+      0
+    ],
+    [
+      12,
+      21,
+      0.66,
+      0
+    ],
+    [
+      1,
+      22,
+      0.62,
+      0
+    ],
+    [
+      4,
+      23,
+      0.52,
+      0
+    ],
+    [
+      8,
+      24,
+      0.4,
+      0
+    ],
+    [
+      10,
+      25,
+      0.64,
+      0
+    ],
+    [
+      7,
+      26,
+      0.58,
+      0
+    ],
+    [
+      7,
+      27,
+      0.4,
+      0
+    ],
+    [
+      1,
+      28,
+      0.74,
+      0
+    ],
+    [
+      2,
+      29,
+      0.4,
+      0
+    ],
+    [
+      2,
+      30,
+      0.48,
+      0
+    ],
+    [
+      11,
+      31,
+      0.66,
+      0
+    ],
+    [
+      1,
+      32,
+      0.42,
+      0
+    ],
+    [
+      1,
+      33,
+      0.42,
+      0
+    ],
+    [
+      2,
+      34,
+      0.42,
+      0
+    ],
+    [
+      1,
+      35,
+      0.5,
+      0
+    ],
+    [
+      2,
+      36,
+      0.5,
+      0
+    ],
+    [
+      2,
+      37,
+      0.48,
+      0
+    ],
+    [
+      8,
+      38,
+      0.42,
+      0
+    ],
+    [
+      2,
+      39,
+      0.44,
+      0
+    ],
+    [
+      11,
+      40,
+      0.48,
+      0
+    ],
+    [
+      10,
+      41,
+      0.56,
+      0
+    ],
+    [
+      4,
+      42,
+      0.46,
+      0
+    ],
+    [
+      8,
+      43,
+      0.52,
+      0
+    ],
+    [
+      13,
+      44,
+      0.46,
+      0
+    ],
+    [
+      6,
+      45,
+      0.52,
+      0
+    ],
+    [
+      9,
+      46,
+      0.78,
+      0
+    ],
+    [
+      13,
+      47,
+      0.38,
+      0
+    ],
+    [
+      10,
+      48,
+      0.38,
+      0
+    ],
+    [
+      7,
+      49,
+      0.38,
+      0
+    ],
+    [
+      5,
+      50,
+      0.38,
+      0
+    ],
+    [
+      6,
+      51,
+      0.44,
+      0
+    ],
+    [
+      6,
+      52,
+      0.4,
+      0
+    ],
+    [
+      14,
+      53,
+      0.78,
+      0
+    ],
+    [
+      6,
+      54,
+      0.4,
+      0
+    ],
+    [
+      9,
+      55,
+      0.36,
+      0
+    ],
+    [
+      6,
+      56,
+      0.4,
+      0
+    ],
+    [
+      6,
+      57,
+      0.78,
+      0
+    ],
+    [
+      14,
+      58,
+      0.7,
+      0
+    ],
+    [
+      9,
+      59,
+      0.36,
+      0
+    ],
+    [
+      9,
+      60,
+      0.6,
+      0
+    ],
+    [
+      15,
+      61,
+      0.28,
+      0
+    ],
+    [
+      16,
+      62,
+      0.28,
+      0
+    ],
+    [
+      17,
+      63,
+      0.28,
+      0
+    ],
+    [
+      18,
+      64,
+      0.28,
+      0
+    ],
+    [
+      19,
+      65,
+      0.28,
+      0
+    ],
+    [
+      20,
+      66,
+      0.28,
+      0
+    ],
+    [
+      21,
+      67,
+      0.28,
+      0
+    ],
+    [
+      22,
+      68,
+      0.28,
+      0
+    ],
+    [
+      23,
+      69,
+      0.28,
+      0
+    ],
+    [
+      24,
+      70,
+      0.28,
+      0
+    ],
+    [
+      25,
+      71,
+      0.28,
+      0
+    ],
+    [
+      26,
+      72,
+      0.28,
+      0
+    ],
+    [
+      27,
+      73,
+      0.28,
+      0
+    ],
+    [
+      28,
+      74,
+      0.28,
+      0
+    ],
+    [
+      29,
+      75,
+      0.28,
+      0
+    ],
+    [
+      30,
+      76,
+      0.28,
+      0
+    ],
+    [
+      31,
+      77,
+      0.28,
+      0
+    ],
+    [
+      32,
+      78,
+      0.28,
+      0
+    ],
+    [
+      33,
+      79,
+      0.28,
+      0
+    ],
+    [
+      34,
+      80,
+      0.28,
+      0
+    ],
+    [
+      35,
+      81,
+      0.28,
+      0
+    ],
+    [
+      36,
+      82,
+      0.28,
+      0
+    ],
+    [
+      37,
+      83,
+      0.28,
+      0
+    ],
+    [
+      38,
+      84,
+      0.28,
+      0
+    ],
+    [
+      39,
+      85,
+      0.28,
+      0
+    ],
+    [
+      40,
+      86,
+      0.28,
+      0
+    ],
+    [
+      41,
+      87,
+      0.28,
+      0
+    ],
+    [
+      42,
+      88,
+      0.28,
+      0
+    ],
+    [
+      43,
+      89,
+      0.28,
+      0
+    ],
+    [
+      44,
+      90,
+      0.28,
+      0
+    ],
+    [
+      45,
+      91,
+      0.28,
+      0
+    ],
+    [
+      46,
+      92,
+      0.28,
+      0
+    ],
+    [
+      47,
+      93,
+      0.28,
+      0
+    ],
+    [
+      48,
+      94,
+      0.28,
+      0
+    ],
+    [
+      49,
+      95,
+      0.28,
+      0
+    ],
+    [
+      50,
+      96,
+      0.28,
+      0
+    ],
+    [
+      51,
+      97,
+      0.28,
+      0
+    ],
+    [
+      52,
+      98,
+      0.28,
+      0
+    ],
+    [
+      53,
+      99,
+      0.28,
+      0
+    ],
+    [
+      54,
+      100,
+      0.28,
+      0
+    ],
+    [
+      55,
+      101,
+      0.28,
+      0
+    ],
+    [
+      56,
+      102,
+      0.28,
+      0
+    ],
+    [
+      57,
+      103,
+      0.28,
+      0
+    ],
+    [
+      58,
+      104,
+      0.28,
+      0
+    ],
+    [
+      59,
+      105,
+      0.28,
+      0
+    ],
+    [
+      60,
+      106,
+      0.28,
+      0
+    ],
+    [
+      15,
+      107,
+      0.28,
+      0
+    ],
+    [
+      16,
+      108,
+      0.28,
+      0
+    ],
+    [
+      17,
+      109,
+      0.28,
+      0
+    ],
+    [
+      18,
+      110,
+      0.28,
+      0
+    ],
+    [
+      19,
+      111,
+      0.28,
+      0
+    ],
+    [
+      20,
+      112,
+      0.28,
+      0
+    ],
+    [
+      21,
+      113,
+      0.28,
+      0
+    ],
+    [
+      22,
+      114,
+      0.28,
+      0
+    ],
+    [
+      23,
+      115,
+      0.28,
+      0
+    ],
+    [
+      24,
+      116,
+      0.28,
+      0
+    ],
+    [
+      25,
+      117,
+      0.28,
+      0
+    ],
+    [
+      26,
+      118,
+      0.28,
+      0
+    ],
+    [
+      27,
+      119,
+      0.28,
+      0
+    ],
+    [
+      28,
+      120,
+      0.28,
+      0
+    ],
+    [
+      29,
+      121,
+      0.28,
+      0
+    ],
+    [
+      30,
+      122,
+      0.28,
+      0
+    ],
+    [
+      31,
+      123,
+      0.28,
+      0
+    ],
+    [
+      32,
+      124,
+      0.28,
+      0
+    ],
+    [
+      33,
+      125,
+      0.28,
+      0
+    ],
+    [
+      34,
+      126,
+      0.28,
+      0
+    ],
+    [
+      35,
+      127,
+      0.28,
+      0
+    ],
+    [
+      36,
+      128,
+      0.28,
+      0
+    ],
+    [
+      37,
+      129,
+      0.28,
+      0
+    ],
+    [
+      38,
+      130,
+      0.28,
+      0
+    ],
+    [
+      39,
+      131,
+      0.28,
+      0
+    ],
+    [
+      40,
+      132,
+      0.28,
+      0
+    ],
+    [
+      41,
+      133,
+      0.28,
+      0
+    ],
+    [
+      42,
+      134,
+      0.28,
+      0
+    ],
+    [
+      43,
+      135,
+      0.28,
+      0
+    ],
+    [
+      44,
+      136,
+      0.28,
+      0
+    ],
+    [
+      45,
+      137,
+      0.28,
+      0
+    ],
+    [
+      46,
+      138,
+      0.28,
+      0
+    ],
+    [
+      47,
+      139,
+      0.28,
+      0
+    ],
+    [
+      48,
+      140,
+      0.28,
+      0
+    ],
+    [
+      49,
+      141,
+      0.28,
+      0
+    ],
+    [
+      50,
+      142,
+      0.28,
+      0
+    ],
+    [
+      51,
+      143,
+      0.28,
+      0
+    ],
+    [
+      52,
+      144,
+      0.28,
+      0
+    ],
+    [
+      53,
+      145,
+      0.28,
+      0
+    ],
+    [
+      54,
+      146,
+      0.28,
+      0
+    ],
+    [
+      56,
+      147,
+      0.28,
+      0
+    ],
+    [
+      57,
+      148,
+      0.28,
+      0
+    ],
+    [
+      58,
+      149,
+      0.28,
+      0
+    ],
+    [
+      60,
+      150,
+      0.28,
+      0
+    ],
+    [
+      15,
+      151,
+      0.28,
+      0
+    ],
+    [
+      16,
+      152,
+      0.28,
+      0
+    ],
+    [
+      17,
+      153,
+      0.28,
+      0
+    ],
+    [
+      18,
+      154,
+      0.28,
+      0
+    ],
+    [
+      19,
+      155,
+      0.28,
+      0
+    ],
+    [
+      20,
+      156,
+      0.28,
+      0
+    ],
+    [
+      21,
+      157,
+      0.28,
+      0
+    ],
+    [
+      22,
+      158,
+      0.28,
+      0
+    ],
+    [
+      23,
+      159,
+      0.28,
+      0
+    ],
+    [
+      24,
+      160,
+      0.28,
+      0
+    ],
+    [
+      25,
+      161,
+      0.28,
+      0
+    ],
+    [
+      26,
+      162,
+      0.28,
+      0
+    ],
+    [
+      27,
+      163,
+      0.28,
+      0
+    ],
+    [
+      28,
+      164,
+      0.28,
+      0
+    ],
+    [
+      29,
+      165,
+      0.28,
+      0
+    ],
+    [
+      30,
+      166,
+      0.28,
+      0
+    ],
+    [
+      31,
+      167,
+      0.28,
+      0
+    ],
+    [
+      32,
+      168,
+      0.28,
+      0
+    ],
+    [
+      33,
+      169,
+      0.28,
+      0
+    ],
+    [
+      34,
+      170,
+      0.28,
+      0
+    ],
+    [
+      35,
+      171,
+      0.28,
+      0
+    ],
+    [
+      36,
+      172,
+      0.28,
+      0
+    ],
+    [
+      37,
+      173,
+      0.28,
+      0
+    ],
+    [
+      38,
+      174,
+      0.28,
+      0
+    ],
+    [
+      39,
+      175,
+      0.28,
+      0
+    ],
+    [
+      40,
+      176,
+      0.28,
+      0
+    ],
+    [
+      41,
+      177,
+      0.28,
+      0
+    ],
+    [
+      42,
+      178,
+      0.28,
+      0
+    ],
+    [
+      43,
+      179,
+      0.28,
+      0
+    ],
+    [
+      44,
+      180,
+      0.28,
+      0
+    ],
+    [
+      45,
+      181,
+      0.28,
+      0
+    ],
+    [
+      46,
+      182,
+      0.28,
+      0
+    ],
+    [
+      51,
+      183,
+      0.28,
+      0
+    ],
+    [
+      52,
+      184,
+      0.28,
+      0
+    ],
+    [
+      53,
+      185,
+      0.28,
+      0
+    ],
+    [
+      54,
+      186,
+      0.28,
+      0
+    ],
+    [
+      56,
+      187,
+      0.28,
+      0
+    ],
+    [
+      57,
+      188,
+      0.28,
+      0
+    ],
+    [
+      58,
+      189,
+      0.28,
+      0
+    ],
+    [
+      60,
+      190,
+      0.28,
+      0
+    ],
+    [
+      15,
+      191,
+      0.28,
+      0
+    ],
+    [
+      16,
+      192,
+      0.28,
+      0
+    ],
+    [
+      17,
+      193,
+      0.28,
+      0
+    ],
+    [
+      18,
+      194,
+      0.28,
+      0
+    ],
+    [
+      19,
+      195,
+      0.28,
+      0
+    ],
+    [
+      20,
+      196,
+      0.28,
+      0
+    ],
+    [
+      21,
+      197,
+      0.28,
+      0
+    ],
+    [
+      22,
+      198,
+      0.28,
+      0
+    ],
+    [
+      23,
+      199,
+      0.28,
+      0
+    ],
+    [
+      25,
+      200,
+      0.28,
+      0
+    ],
+    [
+      26,
+      201,
+      0.28,
+      0
+    ],
+    [
+      28,
+      202,
+      0.28,
+      0
+    ],
+    [
+      30,
+      203,
+      0.28,
+      0
+    ],
+    [
+      31,
+      204,
+      0.28,
+      0
+    ],
+    [
+      32,
+      205,
+      0.28,
+      0
+    ],
+    [
+      33,
+      206,
+      0.28,
+      0
+    ],
+    [
+      34,
+      207,
+      0.28,
+      0
+    ],
+    [
+      35,
+      208,
+      0.28,
+      0
+    ],
+    [
+      36,
+      209,
+      0.28,
+      0
+    ],
+    [
+      37,
+      210,
+      0.28,
+      0
+    ],
+    [
+      38,
+      211,
+      0.28,
+      0
+    ],
+    [
+      39,
+      212,
+      0.28,
+      0
+    ],
+    [
+      40,
+      213,
+      0.28,
+      0
+    ],
+    [
+      41,
+      214,
+      0.28,
+      0
+    ],
+    [
+      42,
+      215,
+      0.28,
+      0
+    ],
+    [
+      43,
+      216,
+      0.28,
+      0
+    ],
+    [
+      44,
+      217,
+      0.28,
+      0
+    ],
+    [
+      45,
+      218,
+      0.28,
+      0
+    ],
+    [
+      46,
+      219,
+      0.28,
+      0
+    ],
+    [
+      51,
+      220,
+      0.28,
+      0
+    ],
+    [
+      53,
+      221,
+      0.28,
+      0
+    ],
+    [
+      57,
+      222,
+      0.28,
+      0
+    ],
+    [
+      58,
+      223,
+      0.28,
+      0
+    ],
+    [
+      60,
+      224,
+      0.28,
+      0
+    ],
+    [
+      15,
+      225,
+      0.28,
+      0
+    ],
+    [
+      16,
+      226,
+      0.28,
+      0
+    ],
+    [
+      18,
+      227,
+      0.28,
+      0
+    ],
+    [
+      19,
+      228,
+      0.28,
+      0
+    ],
+    [
+      20,
+      229,
+      0.28,
+      0
+    ],
+    [
+      21,
+      230,
+      0.28,
+      0
+    ],
+    [
+      22,
+      231,
+      0.28,
+      0
+    ],
+    [
+      23,
+      232,
+      0.28,
+      0
+    ],
+    [
+      25,
+      233,
+      0.28,
+      0
+    ],
+    [
+      26,
+      234,
+      0.28,
+      0
+    ],
+    [
+      28,
+      235,
+      0.28,
+      0
+    ],
+    [
+      30,
+      236,
+      0.28,
+      0
+    ],
+    [
+      31,
+      237,
+      0.28,
+      0
+    ],
+    [
+      35,
+      238,
+      0.28,
+      0
+    ],
+    [
+      36,
+      239,
+      0.28,
+      0
+    ],
+    [
+      37,
+      240,
+      0.28,
+      0
+    ],
+    [
+      39,
+      241,
+      0.28,
+      0
+    ],
+    [
+      40,
+      242,
+      0.28,
+      0
+    ],
+    [
+      41,
+      243,
+      0.28,
+      0
+    ],
+    [
+      42,
+      244,
+      0.28,
+      0
+    ],
+    [
+      43,
+      245,
+      0.28,
+      0
+    ],
+    [
+      44,
+      246,
+      0.28,
+      0
+    ],
+    [
+      45,
+      247,
+      0.28,
+      0
+    ],
+    [
+      46,
+      248,
+      0.28,
+      0
+    ],
+    [
+      51,
+      249,
+      0.28,
+      0
+    ],
+    [
+      53,
+      250,
+      0.28,
+      0
+    ],
+    [
+      57,
+      251,
+      0.28,
+      0
+    ],
+    [
+      58,
+      252,
+      0.28,
+      0
+    ],
+    [
+      60,
+      253,
+      0.28,
+      0
+    ],
+    [
+      15,
+      254,
+      0.28,
+      0
+    ],
+    [
+      16,
+      255,
+      0.28,
+      0
+    ],
+    [
+      18,
+      256,
+      0.28,
+      0
+    ],
+    [
+      19,
+      257,
+      0.28,
+      0
+    ],
+    [
+      20,
+      258,
+      0.28,
+      0
+    ],
+    [
+      21,
+      259,
+      0.28,
+      0
+    ],
+    [
+      22,
+      260,
+      0.28,
+      0
+    ],
+    [
+      23,
+      261,
+      0.28,
+      0
+    ],
+    [
+      25,
+      262,
+      0.28,
+      0
+    ],
+    [
+      26,
+      263,
+      0.28,
+      0
+    ],
+    [
+      28,
+      264,
+      0.28,
+      0
+    ],
+    [
+      30,
+      265,
+      0.28,
+      0
+    ],
+    [
+      31,
+      266,
+      0.28,
+      0
+    ],
+    [
+      35,
+      267,
+      0.28,
+      0
+    ],
+    [
+      36,
+      268,
+      0.28,
+      0
+    ],
+    [
+      37,
+      269,
+      0.28,
+      0
+    ],
+    [
+      40,
+      270,
+      0.28,
+      0
+    ],
+    [
+      41,
+      271,
+      0.28,
+      0
+    ],
+    [
+      42,
+      272,
+      0.28,
+      0
+    ],
+    [
+      43,
+      273,
+      0.28,
+      0
+    ],
+    [
+      44,
+      274,
+      0.28,
+      0
+    ],
+    [
+      45,
+      275,
+      0.28,
+      0
+    ],
+    [
+      46,
+      276,
+      0.28,
+      0
+    ],
+    [
+      53,
+      277,
+      0.28,
+      0
+    ],
+    [
+      57,
+      278,
+      0.28,
+      0
+    ],
+    [
+      58,
+      279,
+      0.28,
+      0
+    ],
+    [
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      0.954,
+      1
+    ],
+    [
+      7,
+      2,
+      0.883,
+      1
+    ],
+    [
+      1,
+      8,
+      0.753,
+      1
+    ],
+    [
+      4,
+      3,
+      0.737,
+      1
+    ],
+    [
+      4,
+      1,
+      0.729,
+      1
+    ],
+    [
+      3,
+      10,
+      0.721,
+      1
+    ],
+    [
+      9,
+      2,
+      0.702,
+      1
+    ],
+    [
+      4,
+      11,
+      0.68,
+      1
+    ],
+    [
+      3,
+      12,
+      0.68,
+      1
+    ],
+    [
+      12,
+      1,
+      0.642,
+      1
+    ],
+    [
+      10,
+      8,
+      0.61,
+      1
+    ],
+    [
+      3,
+      8,
+      0.61,
+      1
+    ],
+    [
+      4,
+      12,
+      0.57,
+      1
+    ],
+    [
+      9,
+      7,
+      0.57,
+      1
+    ],
+    [
+      7,
+      5,
+      0.545,
+      1
+    ],
+    [
+      4,
+      13,
+      0.545,
+      1
+    ],
+    [
+      13,
+      12,
+      0.516,
+      1
+    ],
+    [
+      14,
+      4,
+      0.516,
+      1
+    ],
+    [
+      12,
+      8,
+      0.481,
+      1
+    ],
+    [
+      11,
+      3,
+      0.435,
+      1
+    ],
+    [
+      13,
+      1,
+      0.435,
+      1
+    ],
+    [
+      4,
+      10,
+      0.435,
+      1
+    ],
+    [
+      10,
+      1,
+      0.435,
+      1
+    ],
+    [
+      14,
+      13,
+      0.435,
+      1
+    ],
+    [
+      9,
+      5,
+      0.37,
+      1
+    ],
+    [
+      6,
+      9,
+      0.37,
+      1
+    ],
+    [
+      16,
+      20,
+      0.786,
+      1
+    ],
+    [
+      15,
+      17,
+      0.731,
+      1
+    ],
+    [
+      23,
+      15,
+      0.723,
+      1
+    ],
+    [
+      16,
+      29,
+      0.686,
+      1
+    ],
+    [
+      15,
+      33,
+      0.686,
+      1
+    ],
+    [
+      15,
+      25,
+      0.675,
+      1
+    ],
+    [
+      16,
+      34,
+      0.663,
+      1
+    ],
+    [
+      15,
+      21,
+      0.663,
+      1
+    ],
+    [
+      16,
+      37,
+      0.637,
+      1
+    ],
+    [
+      16,
+      36,
+      0.637,
+      1
+    ],
+    [
+      16,
+      39,
+      0.637,
+      1
+    ],
+    [
+      16,
+      30,
+      0.637,
+      1
+    ],
+    [
+      15,
+      28,
+      0.637,
+      1
+    ],
+    [
+      22,
+      17,
+      0.623,
+      1
+    ],
+    [
+      21,
+      19,
+      0.623,
+      1
+    ],
+    [
+      15,
+      35,
+      0.623,
+      1
+    ],
+    [
+      27,
+      20,
+      0.607,
+      1
+    ],
+    [
+      22,
+      38,
+      0.607,
+      1
+    ],
+    [
+      23,
+      18,
+      0.589,
+      1
+    ],
+    [
+      25,
+      24,
+      0.589,
+      1
+    ],
+    [
+      15,
+      32,
+      0.589,
+      1
+    ],
+    [
+      31,
+      18,
+      0.569,
+      1
+    ],
+    [
+      26,
+      29,
+      0.547,
+      1
+    ],
+    [
+      40,
+      31,
+      0.547,
+      1
+    ],
+    [
+      43,
+      24,
+      0.547,
+      1
+    ],
+    [
+      46,
+      49,
+      0.49,
+      1
+    ],
+    [
+      50,
+      30,
+      0.453,
+      1
+    ],
+    [
+      31,
+      42,
+      0.453,
+      1
+    ],
+    [
+      25,
+      48,
+      0.453,
+      1
+    ],
+    [
+      15,
+      41,
+      0.453,
+      1
+    ],
+    [
+      44,
+      18,
+      0.453,
+      1
+    ],
+    [
+      46,
+      55,
+      0.453,
+      1
+    ],
+    [
+      47,
+      21,
+      0.405,
+      1
+    ],
+    [
+      53,
+      18,
+      0.405,
+      1
+    ],
+    [
+      45,
+      52,
+      0.405,
+      1
+    ],
+    [
+      51,
+      52,
+      0.336,
+      1
+    ],
+    [
+      45,
+      56,
+      0.336,
+      1
+    ],
+    [
+      54,
+      52,
+      0.336,
+      1
+    ],
+    [
+      54,
+      59,
+      0.336,
+      1
+    ],
+    [
+      15,
+      22,
+      0.607,
+      1
+    ],
+    [
+      28,
+      19,
+      0.569,
+      1
+    ],
+    [
+      32,
+      19,
+      0.547,
+      1
+    ],
+    [
+      21,
+      18,
+      0.547,
+      1
+    ],
+    [
+      17,
+      35,
+      0.521,
+      1
+    ],
+    [
+      26,
+      30,
+      0.521,
+      1
+    ],
+    [
+      38,
+      24,
+      0.521,
+      1
+    ],
+    [
+      18,
+      22,
+      0.521,
+      1
+    ],
+    [
+      15,
+      38,
+      0.521,
+      1
+    ],
+    [
+      32,
+      17,
+      0.49,
+      1
+    ],
+    [
+      19,
+      17,
+      0.49,
+      1
+    ],
+    [
+      15,
+      19,
+      0.49,
+      1
+    ],
+    [
+      22,
+      24,
+      0.49,
+      1
+    ],
+    [
+      17,
+      33,
+      0.453,
+      1
+    ],
+    [
+      27,
+      39,
+      0.453,
+      1
+    ],
+    [
+      27,
+      34,
+      0.453,
+      1
+    ],
+    [
+      27,
+      37,
+      0.453,
+      1
+    ],
+    [
+      27,
+      29,
+      0.453,
+      1
+    ],
+    [
+      27,
+      30,
+      0.453,
+      1
+    ],
+    [
+      27,
+      36,
+      0.453,
+      1
+    ],
+    [
+      18,
+      19,
+      0.453,
+      1
+    ],
+    [
+      28,
+      17,
+      0.453,
+      1
+    ],
+    [
+      17,
+      24,
+      0.453,
+      1
+    ],
+    [
+      26,
+      16,
+      0.453,
+      1
+    ],
+    [
+      26,
+      34,
+      0.453,
+      1
+    ],
+    [
+      40,
+      18,
+      0.453,
+      1
+    ],
+    [
+      41,
+      25,
+      0.453,
+      1
+    ],
+    [
+      19,
+      24,
+      0.453,
+      1
+    ],
+    [
+      21,
+      24,
+      0.453,
+      1
+    ],
+    [
+      15,
+      24,
+      0.453,
+      1
+    ],
+    [
+      46,
+      29,
+      0.453,
+      1
+    ],
+    [
+      27,
+      26,
+      0.405,
+      1
+    ],
+    [
+      26,
+      50,
+      0.405,
+      1
+    ],
+    [
+      27,
+      49,
+      0.405,
+      1
+    ],
+    [
+      26,
+      37,
+      0.405,
+      1
+    ],
+    [
+      26,
+      36,
+      0.405,
+      1
+    ],
+    [
+      26,
+      20,
+      0.405,
+      1
+    ],
+    [
+      26,
+      39,
+      0.405,
+      1
+    ],
+    [
+      40,
+      15,
+      0.405,
+      1
+    ],
+    [
+      23,
+      19,
+      0.405,
+      1
+    ],
+    [
+      44,
+      21,
+      0.405,
+      1
+    ],
+    [
+      47,
+      35,
+      0.405,
+      1
+    ],
+    [
+      42,
+      18,
+      0.405,
+      1
+    ],
+    [
+      23,
+      42,
+      0.405,
+      1
+    ],
+    [
+      18,
+      17,
+      0.405,
+      1
+    ],
+    [
+      18,
+      32,
+      0.405,
+      1
+    ],
+    [
+      18,
+      33,
+      0.405,
+      1
+    ],
+    [
+      18,
+      35,
+      0.405,
+      1
+    ],
+    [
+      47,
+      18,
+      0.405,
+      1
+    ],
+    [
+      23,
+      48,
+      0.405,
+      1
+    ],
+    [
+      48,
+      19,
+      0.405,
+      1
+    ],
+    [
+      32,
+      28,
+      0.405,
+      1
+    ],
+    [
+      33,
+      24,
+      0.405,
+      1
+    ],
+    [
+      46,
+      27,
+      0.405,
+      1
+    ],
+    [
+      46,
+      37,
+      0.405,
+      1
+    ],
+    [
+      46,
+      36,
+      0.405,
+      1
+    ],
+    [
+      46,
+      34,
+      0.405,
+      1
+    ],
+    [
+      46,
+      20,
+      0.405,
+      1
+    ],
+    [
+      46,
+      39,
+      0.405,
+      1
+    ],
+    [
+      46,
+      30,
+      0.405,
+      1
+    ],
+    [
+      46,
+      16,
+      0.336,
+      1
+    ],
+    [
+      53,
+      23,
+      0.336,
+      1
+    ],
+    [
+      53,
+      44,
+      0.336,
+      1
+    ],
+    [
+      53,
+      47,
+      0.336,
+      1
+    ],
+    [
+      53,
+      42,
+      0.336,
+      1
+    ],
+    [
+      51,
+      45,
+      0.336,
+      1
+    ],
+    [
+      51,
+      54,
+      0.336,
+      1
+    ],
+    [
+      63,
+      68,
+      0.8,
+      1
+    ],
+    [
+      63,
+      81,
+      0.8,
+      1
+    ],
+    [
+      63,
+      78,
+      0.8,
+      1
+    ],
+    [
+      63,
+      79,
+      0.8,
+      1
+    ],
+    [
+      63,
+      65,
+      0.8,
+      1
+    ],
+    [
+      119,
+      131,
+      0.8,
+      1
+    ],
+    [
+      119,
+      126,
+      0.8,
+      1
+    ],
+    [
+      119,
+      156,
+      0.8,
+      1
+    ],
+    [
+      119,
+      196,
+      0.8,
+      1
+    ],
+    [
+      119,
+      229,
+      0.8,
+      1
+    ],
+    [
+      112,
+      119,
+      0.8,
+      1
+    ],
+    [
+      119,
+      129,
+      0.8,
+      1
+    ],
+    [
+      119,
+      121,
+      0.8,
+      1
+    ],
+    [
+      119,
+      122,
+      0.8,
+      1
+    ],
+    [
+      119,
+      128,
+      0.8,
+      1
+    ],
+    [
+      129,
+      152,
+      0.8,
+      1
+    ],
+    [
+      108,
+      129,
+      0.8,
+      1
+    ],
+    [
+      129,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      129,
+      0.8,
+      1
+    ],
+    [
+      128,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      128,
+      0.8,
+      1
+    ],
+    [
+      108,
+      128,
+      0.8,
+      1
+    ],
+    [
+      128,
+      255,
+      0.8,
+      1
+    ],
+    [
+      128,
+      152,
+      0.8,
+      1
+    ],
+    [
+      126,
+      152,
+      0.8,
+      1
+    ],
+    [
+      108,
+      126,
+      0.8,
+      1
+    ],
+    [
+      126,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      126,
+      0.8,
+      1
+    ],
+    [
+      126,
+      170,
+      0.8,
+      1
+    ],
+    [
+      152,
+      156,
+      0.8,
+      1
+    ],
+    [
+      108,
+      156,
+      0.8,
+      1
+    ],
+    [
+      156,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      156,
+      0.8,
+      1
+    ],
+    [
+      112,
+      152,
+      0.8,
+      1
+    ],
+    [
+      108,
+      112,
+      0.8,
+      1
+    ],
+    [
+      112,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      112,
+      0.8,
+      1
+    ],
+    [
+      112,
+      255,
+      0.8,
+      1
+    ],
+    [
+      152,
+      196,
+      0.8,
+      1
+    ],
+    [
+      108,
+      196,
+      0.8,
+      1
+    ],
+    [
+      192,
+      196,
+      0.8,
+      1
+    ],
+    [
+      62,
+      196,
+      0.8,
+      1
+    ],
+    [
+      152,
+      229,
+      0.8,
+      1
+    ],
+    [
+      108,
+      229,
+      0.8,
+      1
+    ],
+    [
+      192,
+      229,
+      0.8,
+      1
+    ],
+    [
+      62,
+      229,
+      0.8,
+      1
+    ],
+    [
+      62,
+      121,
+      0.8,
+      1
+    ],
+    [
+      121,
+      165,
+      0.8,
+      1
+    ],
+    [
+      121,
+      162,
+      0.8,
+      1
+    ],
+    [
+      121,
+      152,
+      0.8,
+      1
+    ],
+    [
+      108,
+      121,
+      0.8,
+      1
+    ],
+    [
+      121,
+      192,
+      0.8,
+      1
+    ],
+    [
+      121,
+      255,
+      0.8,
+      1
+    ],
+    [
+      131,
+      255,
+      0.8,
+      1
+    ],
+    [
+      131,
+      152,
+      0.8,
+      1
+    ],
+    [
+      108,
+      131,
+      0.8,
+      1
+    ],
+    [
+      131,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      131,
+      0.8,
+      1
+    ],
+    [
+      108,
+      122,
+      0.8,
+      1
+    ],
+    [
+      122,
+      142,
+      0.8,
+      1
+    ],
+    [
+      122,
+      152,
+      0.8,
+      1
+    ],
+    [
+      122,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      122,
+      0.8,
+      1
+    ],
+    [
+      122,
+      255,
+      0.8,
+      1
+    ],
+    [
+      122,
+      162,
+      0.8,
+      1
+    ],
+    [
+      123,
+      132,
+      0.8,
+      1
+    ],
+    [
+      123,
+      176,
+      0.8,
+      1
+    ],
+    [
+      123,
+      204,
+      0.8,
+      1
+    ],
+    [
+      167,
+      204,
+      0.8,
+      1
+    ],
+    [
+      199,
+      261,
+      0.8,
+      1
+    ],
+    [
+      136,
+      246,
+      0.8,
+      1
+    ],
+    [
+      136,
+      180,
+      0.8,
+      1
+    ],
+    [
+      136,
+      217,
+      0.8,
+      1
+    ],
+    [
+      134,
+      167,
+      0.8,
+      1
+    ],
+    [
+      157,
+      228,
+      0.8,
+      1
+    ],
+    [
+      157,
+      257,
+      0.8,
+      1
+    ],
+    [
+      197,
+      228,
+      0.8,
+      1
+    ],
+    [
+      197,
+      257,
+      0.8,
+      1
+    ],
+    [
+      197,
+      230,
+      0.8,
+      1
+    ],
+    [
+      157,
+      230,
+      0.8,
+      1
+    ],
+    [
+      197,
+      259,
+      0.8,
+      1
+    ],
+    [
+      157,
+      259,
+      0.8,
+      1
+    ],
+    [
+      110,
+      155,
+      0.8,
+      1
+    ],
+    [
+      110,
+      159,
+      0.8,
+      1
+    ],
+    [
+      154,
+      194,
+      0.8,
+      1
+    ],
+    [
+      117,
+      200,
+      0.8,
+      1
+    ],
+    [
+      117,
+      140,
+      0.8,
+      1
+    ],
+    [
+      111,
+      205,
+      0.8,
+      1
+    ],
+    [
+      124,
+      195,
+      0.8,
+      1
+    ],
+    [
+      195,
+      264,
+      0.8,
+      1
+    ],
+    [
+      202,
+      264,
+      0.8,
+      1
+    ],
+    [
+      111,
+      202,
+      0.8,
+      1
+    ],
+    [
+      111,
+      120,
+      0.8,
+      1
+    ],
+    [
+      120,
+      264,
+      0.8,
+      1
+    ],
+    [
+      120,
+      164,
+      0.8,
+      1
+    ],
+    [
+      120,
+      235,
+      0.8,
+      1
+    ],
+    [
+      158,
+      198,
+      0.8,
+      1
+    ],
+    [
+      198,
+      231,
+      0.8,
+      1
+    ],
+    [
+      111,
+      155,
+      0.8,
+      1
+    ],
+    [
+      111,
+      195,
+      0.8,
+      1
+    ],
+    [
+      109,
+      127,
+      0.8,
+      1
+    ],
+    [
+      109,
+      124,
+      0.8,
+      1
+    ],
+    [
+      109,
+      169,
+      0.8,
+      1
+    ],
+    [
+      109,
+      155,
+      0.8,
+      1
+    ],
+    [
+      109,
+      198,
+      0.8,
+      1
+    ],
+    [
+      127,
+      238,
+      0.8,
+      1
+    ],
+    [
+      127,
+      267,
+      0.8,
+      1
+    ],
+    [
+      127,
+      208,
+      0.8,
+      1
+    ],
+    [
+      130,
+      231,
+      0.8,
+      1
+    ],
+    [
+      114,
+      130,
+      0.8,
+      1
+    ],
+    [
+      130,
+      158,
+      0.8,
+      1
+    ],
+    [
+      114,
+      174,
+      0.8,
+      1
+    ],
+    [
+      158,
+      174,
+      0.8,
+      1
+    ],
+    [
+      116,
+      117,
+      0.8,
+      1
+    ],
+    [
+      116,
+      262,
+      0.8,
+      1
+    ],
+    [
+      116,
+      130,
+      0.8,
+      1
+    ],
+    [
+      109,
+      116,
+      0.8,
+      1
+    ],
+    [
+      88,
+      178,
+      0.8,
+      1
+    ],
+    [
+      64,
+      154,
+      0.8,
+      1
+    ],
+    [
+      64,
+      227,
+      0.8,
+      1
+    ],
+    [
+      64,
+      256,
+      0.8,
+      1
+    ],
+    [
+      64,
+      110,
+      0.8,
+      1
+    ],
+    [
+      70,
+      116,
+      0.8,
+      1
+    ],
+    [
+      115,
+      191,
+      0.8,
+      1
+    ],
+    [
+      107,
+      115,
+      0.8,
+      1
+    ],
+    [
+      115,
+      225,
+      0.8,
+      1
+    ],
+    [
+      115,
+      151,
+      0.8,
+      1
+    ],
+    [
+      113,
+      254,
+      0.8,
+      1
+    ],
+    [
+      113,
+      151,
+      0.8,
+      1
+    ],
+    [
+      107,
+      113,
+      0.8,
+      1
+    ],
+    [
+      113,
+      225,
+      0.8,
+      1
+    ],
+    [
+      113,
+      191,
+      0.8,
+      1
+    ],
+    [
+      161,
+      191,
+      0.8,
+      1
+    ],
+    [
+      107,
+      161,
+      0.8,
+      1
+    ],
+    [
+      161,
+      225,
+      0.8,
+      1
+    ],
+    [
+      151,
+      161,
+      0.8,
+      1
+    ],
+    [
+      151,
+      233,
+      0.8,
+      1
+    ],
+    [
+      107,
+      260,
+      0.8,
+      1
+    ],
+    [
+      193,
+      254,
+      0.8,
+      1
+    ],
+    [
+      171,
+      193,
+      0.8,
+      1
+    ],
+    [
+      151,
+      153,
+      0.8,
+      1
+    ],
+    [
+      107,
+      153,
+      0.8,
+      1
+    ],
+    [
+      153,
+      225,
+      0.8,
+      1
+    ],
+    [
+      153,
+      191,
+      0.8,
+      1
+    ],
+    [
+      153,
+      254,
+      0.8,
+      1
+    ],
+    [
+      125,
+      254,
+      0.8,
+      1
+    ],
+    [
+      125,
+      151,
+      0.8,
+      1
+    ],
+    [
+      107,
+      125,
+      0.8,
+      1
+    ],
+    [
+      125,
+      225,
+      0.8,
+      1
+    ],
+    [
+      125,
+      191,
+      0.8,
+      1
+    ],
+    [
+      191,
+      260,
+      0.8,
+      1
+    ],
+    [
+      92,
+      138,
+      0.8,
+      1
+    ],
+    [
+      92,
+      182,
+      0.8,
+      1
+    ],
+    [
+      92,
+      219,
+      0.8,
+      1
+    ],
+    [
+      92,
+      248,
+      0.8,
+      1
+    ],
+    [
+      92,
+      276,
+      0.8,
+      1
+    ],
+    [
+      73,
+      131,
+      0.8,
+      1
+    ],
+    [
+      73,
+      118,
+      0.8,
+      1
+    ],
+    [
+      73,
+      126,
+      0.8,
+      1
+    ],
+    [
+      73,
+      156,
+      0.8,
+      1
+    ],
+    [
+      73,
+      112,
+      0.8,
+      1
+    ],
+    [
+      73,
+      196,
+      0.8,
+      1
+    ],
+    [
+      73,
+      229,
+      0.8,
+      1
+    ],
+    [
+      73,
+      129,
+      0.8,
+      1
+    ],
+    [
+      73,
+      121,
+      0.8,
+      1
+    ],
+    [
+      73,
+      122,
+      0.8,
+      1
+    ],
+    [
+      73,
+      128,
+      0.8,
+      1
+    ],
+    [
+      96,
+      234,
+      0.8,
+      1
+    ],
+    [
+      226,
+      263,
+      0.8,
+      1
+    ],
+    [
+      95,
+      119,
+      0.8,
+      1
+    ],
+    [
+      83,
+      118,
+      0.8,
+      1
+    ],
+    [
+      62,
+      83,
+      0.8,
+      1
+    ],
+    [
+      83,
+      108,
+      0.8,
+      1
+    ],
+    [
+      83,
+      152,
+      0.8,
+      1
+    ],
+    [
+      83,
+      192,
+      0.8,
+      1
+    ],
+    [
+      82,
+      118,
+      0.8,
+      1
+    ],
+    [
+      82,
+      255,
+      0.8,
+      1
+    ],
+    [
+      62,
+      82,
+      0.8,
+      1
+    ],
+    [
+      82,
+      108,
+      0.8,
+      1
+    ],
+    [
+      82,
+      152,
+      0.8,
+      1
+    ],
+    [
+      82,
+      192,
+      0.8,
+      1
+    ],
+    [
+      80,
+      118,
+      0.8,
+      1
+    ],
+    [
+      80,
+      201,
+      0.8,
+      1
+    ],
+    [
+      62,
+      80,
+      0.8,
+      1
+    ],
+    [
+      80,
+      108,
+      0.8,
+      1
+    ],
+    [
+      80,
+      152,
+      0.8,
+      1
+    ],
+    [
+      80,
+      192,
+      0.8,
+      1
+    ]
+  ]
+}

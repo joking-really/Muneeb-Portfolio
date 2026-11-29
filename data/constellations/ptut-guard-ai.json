@@ -1,0 +1,7422 @@
+{
+  "slug": "ptut-guard-ai",
+  "name": "PTUT Guard AI",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "Live",
+  "graphSource": "servailance.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 365,
+    "links": 704,
+    "communities": 13,
+    "files": 20
+  },
+  "counts": {
+    "dirs": 8,
+    "files": 20,
+    "symbols": 251,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "ptut-guard-ai-repo",
+      "kind": "repo",
+      "label": "PTUT Guard AI",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "app.py",
+      "nodeCount": 365,
+      "dirCount": 8,
+      "fileCount": 20,
+      "linkCount": 704
+    },
+    {
+      "id": "ptut-guard-ai-dir-0",
+      "kind": "dir",
+      "label": "models",
+      "dir": "models",
+      "parentIdx": 0,
+      "orbitRadius": 4.508,
+      "orbitAngle": 4.276,
+      "orbitTilt": 0.559,
+      "orbitSpeed": 0.067,
+      "x": -1.905,
+      "y": -3.464,
+      "z": -2.167,
+      "weight": 0.836,
+      "file": "models/postprocess.py",
+      "fileCount": 4,
+      "nodeCount": 65
+    },
+    {
+      "id": "ptut-guard-ai-dir-1",
+      "kind": "dir",
+      "label": "backend",
+      "dir": "backend",
+      "parentIdx": 0,
+      "orbitRadius": 4.865,
+      "orbitAngle": 0.393,
+      "orbitTilt": -0.293,
+      "orbitSpeed": -0.044,
+      "x": 4.494,
+      "y": 1.783,
+      "z": -0.538,
+      "weight": 0.84,
+      "file": "backend/routes.py",
+      "fileCount": 4,
+      "nodeCount": 68
+    },
+    {
+      "id": "ptut-guard-ai-dir-2",
+      "kind": "dir",
+      "label": "camera_engine",
+      "dir": "camera_engine",
+      "parentIdx": 0,
+      "orbitRadius": 5.136,
+      "orbitAngle": 2.793,
+      "orbitTilt": 0.29,
+      "orbitSpeed": 0.062,
+      "x": -4.826,
+      "y": 1.682,
+      "z": 0.503,
+      "weight": 0.802,
+      "file": "camera_engine/discovery.py",
+      "fileCount": 3,
+      "nodeCount": 44
+    },
+    {
+      "id": "ptut-guard-ai-dir-3",
+      "kind": "dir",
+      "label": "services",
+      "dir": "services",
+      "parentIdx": 0,
+      "orbitRadius": 5.328,
+      "orbitAngle": 5.193,
+      "orbitTilt": -0.418,
+      "orbitSpeed": -0.058,
+      "x": 2.462,
+      "y": -4.318,
+      "z": 1.918,
+      "weight": 0.83,
+      "file": "services/rules_engine.py",
+      "fileCount": 3,
+      "nodeCount": 62
+    },
+    {
+      "id": "ptut-guard-ai-dir-4",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 5.83,
+      "orbitAngle": 1.31,
+      "orbitTilt": 0.47,
+      "orbitSpeed": 0.042,
+      "x": 1.506,
+      "y": 5.02,
+      "z": 2.553,
+      "weight": 0.75,
+      "file": "app.py",
+      "fileCount": 2,
+      "nodeCount": 24
+    },
+    {
+      "id": "ptut-guard-ai-dir-5",
+      "kind": "dir",
+      "label": "cloud",
+      "dir": "cloud",
+      "parentIdx": 0,
+      "orbitRadius": 6.303,
+      "orbitAngle": 3.71,
+      "orbitTilt": -0.648,
+      "orbitSpeed": -0.049,
+      "x": -5.314,
+      "y": -2.702,
+      "z": 2.048,
+      "weight": 0.701,
+      "file": "cloud/modal_vlm_service.py",
+      "fileCount": 2,
+      "nodeCount": 12
+    },
+    {
+      "id": "ptut-guard-ai-dir-6",
+      "kind": "dir",
+      "label": "frontend",
+      "dir": "frontend",
+      "parentIdx": 0,
+      "orbitRadius": 7.13,
+      "orbitAngle": 6.109,
+      "orbitTilt": 0.318,
+      "orbitSpeed": 0.038,
+      "x": 7.023,
+      "y": -1.171,
+      "z": -0.385,
+      "weight": 0.756,
+      "file": "frontend/app.js",
+      "fileCount": 1,
+      "nodeCount": 28
+    },
+    {
+      "id": "ptut-guard-ai-dir-7",
+      "kind": "dir",
+      "label": "installer",
+      "dir": "installer",
+      "parentIdx": 0,
+      "orbitRadius": 7.122,
+      "orbitAngle": 2.226,
+      "orbitTilt": -0.692,
+      "orbitSpeed": -0.059,
+      "x": -4.341,
+      "y": 4.348,
+      "z": -3.602,
+      "weight": 0.669,
+      "file": "installer/build_exe.py",
+      "fileCount": 1,
+      "nodeCount": 9
+    },
+    {
+      "id": "ptut-guard-ai-detail-s1",
+      "kind": "file",
+      "label": "App",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "app.py",
+      "symbols": [
+        "Pipeline",
+        "build_state()"
+      ],
+      "orbitRadius": 3.149,
+      "orbitSpeed": 0.124,
+      "x": 0.635,
+      "y": 2.35,
+      "z": 1.128,
+      "weight": 0.52,
+      "nodeCount": 22
+    },
+    {
+      "id": "ptut-guard-ai-detail-s0",
+      "kind": "file",
+      "label": "Backend / Routes",
+      "dir": "backend",
+      "parentIdx": 2,
+      "file": "backend/routes.py",
+      "symbols": [
+        "AppState",
+        "_apply_rois_to_rules()"
+      ],
+      "orbitRadius": 2.039,
+      "orbitSpeed": -0.132,
+      "x": 2.812,
+      "y": 2.84,
+      "z": -0.076,
+      "weight": 0.513,
+      "nodeCount": 36
+    },
+    {
+      "id": "ptut-guard-ai-detail-s4",
+      "kind": "file",
+      "label": "Camera Engine / Discovery",
+      "dir": "camera_engine",
+      "parentIdx": 3,
+      "file": "camera_engine/discovery.py",
+      "symbols": [
+        "CameraInfo",
+        "discover_cameras()"
+      ],
+      "orbitRadius": 2.007,
+      "orbitSpeed": 0.113,
+      "x": -3.059,
+      "y": 2.626,
+      "z": 0.596,
+      "weight": 0.492,
+      "nodeCount": 21
+    },
+    {
+      "id": "ptut-guard-ai-detail-s11",
+      "kind": "file",
+      "label": "Services / Rules Engine",
+      "dir": "services",
+      "parentIdx": 4,
+      "file": "services/rules_engine.py",
+      "symbols": [
+        "RulesEngine",
+        "CameraRules"
+      ],
+      "orbitRadius": 1.996,
+      "orbitSpeed": -0.116,
+      "x": 1.852,
+      "y": -2.467,
+      "z": 1.491,
+      "weight": 0.491,
+      "nodeCount": 30
+    },
+    {
+      "id": "ptut-guard-ai-file-4",
+      "kind": "file",
+      "label": "Models / Postprocess",
+      "dir": "models",
+      "parentIdx": 1,
+      "file": "models/postprocess.py",
+      "symbols": [
+        "Detection",
+        "track_cleaner()"
+      ],
+      "orbitRadius": 1.501,
+      "orbitSpeed": 0.129,
+      "x": -1.46,
+      "y": -2.124,
+      "z": -1.656,
+      "weight": 0.476,
+      "nodeCount": 18
+    },
+    {
+      "id": "ptut-guard-ai-file-5",
+      "kind": "file",
+      "label": "Models / Stage1 Cv",
+      "dir": "models",
+      "parentIdx": 1,
+      "file": "models/stage1_cv.py",
+      "symbols": [
+        "Stage1Detector",
+        "_SimpleSortTracker"
+      ],
+      "orbitRadius": 1.791,
+      "orbitSpeed": -0.068,
+      "x": -2.332,
+      "y": -2.195,
+      "z": -0.977,
+      "weight": 0.479,
+      "nodeCount": 22
+    },
+    {
+      "id": "ptut-guard-ai-file-6",
+      "kind": "file",
+      "label": "Camera Engine / Stream Manager",
+      "dir": "camera_engine",
+      "parentIdx": 3,
+      "file": "camera_engine/stream_manager.py",
+      "symbols": [
+        "StreamManager",
+        "StreamTask"
+      ],
+      "orbitRadius": 1.329,
+      "orbitSpeed": 0.069,
+      "x": -5.339,
+      "y": 2.317,
+      "z": 1.551,
+      "weight": 0.469,
+      "nodeCount": 21
+    },
+    {
+      "id": "ptut-guard-ai-file-7",
+      "kind": "file",
+      "label": "Services / Alert Service",
+      "dir": "services",
+      "parentIdx": 4,
+      "file": "services/alert_service.py",
+      "symbols": [
+        "AlertService",
+        "Incident"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.109,
+      "x": 1.384,
+      "y": -3.564,
+      "z": 2.863,
+      "weight": 0.476,
+      "nodeCount": 30
+    },
+    {
+      "id": "ptut-guard-ai-file-8",
+      "kind": "file",
+      "label": "Models / Stage2 Vlm",
+      "dir": "models",
+      "parentIdx": 1,
+      "file": "models/stage2_vlm.py",
+      "symbols": [
+        "VLMVerifier",
+        "Stage2_vlm._infer_local()"
+      ],
+      "orbitRadius": 1.401,
+      "orbitSpeed": 0.069,
+      "x": -1.466,
+      "y": -2.505,
+      "z": -3.089,
+      "weight": 0.459,
+      "nodeCount": 23
+    },
+    {
+      "id": "ptut-guard-ai-file-9",
+      "kind": "file",
+      "label": "Backend / Database",
+      "dir": "backend",
+      "parentIdx": 2,
+      "file": "backend/database.py",
+      "symbols": [
+        "Camera",
+        "Database._camera_row()"
+      ],
+      "orbitRadius": 1.618,
+      "orbitSpeed": -0.143,
+      "x": 3.593,
+      "y": 2.718,
+      "z": 0.427,
+      "weight": 0.453,
+      "nodeCount": 22
+    },
+    {
+      "id": "ptut-guard-ai-file-10",
+      "kind": "file",
+      "label": "Frontend / App",
+      "dir": "frontend",
+      "parentIdx": 7,
+      "file": "frontend/app.js",
+      "symbols": [
+        "bindEvents()",
+        "onIncident()"
+      ],
+      "orbitRadius": 1.656,
+      "orbitSpeed": 0.074,
+      "x": 8.67,
+      "y": -1.003,
+      "z": -0.391,
+      "weight": 0.456,
+      "nodeCount": 28
+    },
+    {
+      "id": "ptut-guard-ai-file-11",
+      "kind": "file",
+      "label": "Models / Init",
+      "dir": "models",
+      "parentIdx": 1,
+      "file": "models/__init__.py",
+      "symbols": [
+        "models/__init__.py",
+        "Model inference layer: Stage 1 (YOLO+Byte..."
+      ],
+      "orbitRadius": 1.393,
+      "orbitSpeed": -0.105,
+      "x": -2.16,
+      "y": -4.829,
+      "z": -2.269,
+      "weight": 0.39,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-guard-ai-file-12",
+      "kind": "file",
+      "label": "Backend / Main",
+      "dir": "backend",
+      "parentIdx": 2,
+      "file": "backend/main.py",
+      "symbols": [
+        "create_app()",
+        "frames_hub()"
+      ],
+      "orbitRadius": 1.276,
+      "orbitSpeed": 0.14,
+      "x": 5.038,
+      "y": 2.099,
+      "z": -1.648,
+      "weight": 0.402,
+      "nodeCount": 8
+    },
+    {
+      "id": "ptut-guard-ai-file-13",
+      "kind": "file",
+      "label": "Camera Engine / Init",
+      "dir": "camera_engine",
+      "parentIdx": 3,
+      "file": "camera_engine/__init__.py",
+      "symbols": [
+        "camera_engine/__init__.py",
+        "PTUT Guard AI -- camera discovery & inges..."
+      ],
+      "orbitRadius": 1.409,
+      "orbitSpeed": -0.068,
+      "x": -5.504,
+      "y": 0.455,
+      "z": 0.649,
+      "weight": 0.384,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-guard-ai-file-14",
+      "kind": "file",
+      "label": "Services / Init",
+      "dir": "services",
+      "parentIdx": 4,
+      "file": "services/__init__.py",
+      "symbols": [
+        "services/__init__.py",
+        "Business logic services: rules engine + a..."
+      ],
+      "orbitRadius": 1.401,
+      "orbitSpeed": 0.142,
+      "x": 2.6,
+      "y": -5.699,
+      "z": 2.114,
+      "weight": 0.377,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-guard-ai-file-15",
+      "kind": "file",
+      "label": "Config",
+      "dir": "(root)",
+      "parentIdx": 5,
+      "file": "config.py",
+      "symbols": [
+        "PTUT Guard AI: Central Demo Configuration..."
+      ],
+      "orbitRadius": 2.272,
+      "orbitSpeed": -0.119,
+      "x": 1.056,
+      "y": 2.841,
+      "z": 2.093,
+      "weight": 0.351,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-guard-ai-file-16",
+      "kind": "file",
+      "label": "Backend / Init",
+      "dir": "backend",
+      "parentIdx": 2,
+      "file": "backend/__init__.py",
+      "symbols": [
+        "backend/__init__.py",
+        "PTUT Guard AI backend package."
+      ],
+      "orbitRadius": 1.457,
+      "orbitSpeed": 0.092,
+      "x": 5.121,
+      "y": 0.468,
+      "z": -0.515,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "ptut-guard-ai-file-17",
+      "kind": "file",
+      "label": "Installer / Build Exe",
+      "dir": "installer",
+      "parentIdx": 8,
+      "file": "installer/build_exe.py",
+      "symbols": [
+        "_spec_path()",
+        "generate_spec()"
+      ],
+      "orbitRadius": 1.623,
+      "orbitSpeed": -0.084,
+      "x": -3.097,
+      "y": 5.335,
+      "z": -3.937,
+      "weight": 0.369,
+      "nodeCount": 9
+    },
+    {
+      "id": "ptut-guard-ai-file-18",
+      "kind": "file",
+      "label": "Cloud / Modal Vlm Service",
+      "dir": "cloud",
+      "parentIdx": 6,
+      "file": "cloud/modal_vlm_service.py",
+      "symbols": [
+        "SmolVLMService",
+        "Modal_vlm_service.load_model()"
+      ],
+      "orbitRadius": 1.61,
+      "orbitSpeed": 0.115,
+      "x": -6.192,
+      "y": -1.374,
+      "z": 2.282,
+      "weight": 0.351,
+      "nodeCount": 7
+    },
+    {
+      "id": "ptut-guard-ai-file-19",
+      "kind": "file",
+      "label": "Cloud / Warm",
+      "dir": "cloud",
+      "parentIdx": 6,
+      "file": "cloud/warm.py",
+      "symbols": [
+        "main()",
+        "make_dummy_b64()"
+      ],
+      "orbitRadius": 1.405,
+      "orbitSpeed": -0.073,
+      "x": -5.2,
+      "y": -4.085,
+      "z": 2.264,
+      "weight": 0.34,
+      "nodeCount": 5
+    },
+    {
+      "id": "ptut-guard-ai-sym-0",
+      "kind": "symbol",
+      "label": "app.py",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 3.11,
+      "z": 1.128,
+      "weight": 0.277,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-1",
+      "kind": "symbol",
+      "label": "routes.py",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.482,
+      "y": 3.241,
+      "z": 0.151,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-2",
+      "kind": "symbol",
+      "label": "discovery.py",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.989,
+      "y": 2.909,
+      "z": -0.001,
+      "weight": 0.231,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-3",
+      "kind": "symbol",
+      "label": "rules_engine.py",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.357,
+      "y": -2.467,
+      "z": 1.985,
+      "weight": 0.201,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-4",
+      "kind": "symbol",
+      "label": "Detection",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -2.311,
+      "y": -2.43,
+      "z": -1.769,
+      "weight": 0.212,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-5",
+      "kind": "symbol",
+      "label": "Stage1Detector",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -1.74,
+      "y": -2.823,
+      "z": -1.26,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-6",
+      "kind": "symbol",
+      "label": "StreamManager",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 1.451,
+      "z": 1.551,
+      "weight": 0.205,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-7",
+      "kind": "symbol",
+      "label": "AlertService",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -2.963,
+      "z": 2.863,
+      "weight": 0.216,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-detail-s10",
+      "kind": "symbol",
+      "label": "VLMVerifier",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.108,
+      "y": -2.164,
+      "z": -2.991,
+      "weight": 0.212,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-9",
+      "kind": "symbol",
+      "label": "Database",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.017,
+      "y": 2.938,
+      "z": 0.605,
+      "weight": 0.216,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-10",
+      "kind": "symbol",
+      "label": "app.js",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 9.015,
+      "y": -1.003,
+      "z": -0.943,
+      "weight": 0.243,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-11",
+      "kind": "symbol",
+      "label": "models/__init__.py",
+      "dir": "models",
+      "parentIdx": 20,
+      "file": "models/__init__.py",
+      "x": -1.984,
+      "y": -5.037,
+      "z": -1.848,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-12",
+      "kind": "symbol",
+      "label": "main.py",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 4.386,
+      "y": 1.425,
+      "z": -1.932,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-13",
+      "kind": "symbol",
+      "label": "camera_engine/__init__.py",
+      "dir": "camera_engine",
+      "parentIdx": 22,
+      "file": "camera_engine/__init__.py",
+      "x": -5.504,
+      "y": -0.444,
+      "z": 0.649,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-14",
+      "kind": "symbol",
+      "label": "services/__init__.py",
+      "dir": "services",
+      "parentIdx": 23,
+      "file": "services/__init__.py",
+      "x": 2.6,
+      "y": -5.066,
+      "z": 2.114,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-15",
+      "kind": "symbol",
+      "label": "config.py",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "config.py",
+      "x": 0.961,
+      "y": 3.505,
+      "z": 1.541,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-16",
+      "kind": "symbol",
+      "label": "backend/__init__.py",
+      "dir": "backend",
+      "parentIdx": 25,
+      "file": "backend/__init__.py",
+      "x": 5.527,
+      "y": 0.656,
+      "z": -0.258,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-17",
+      "kind": "symbol",
+      "label": "build_exe.py",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.561,
+      "y": 5.335,
+      "z": -3.923,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-18",
+      "kind": "symbol",
+      "label": "modal_vlm_service.py",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -5.512,
+      "y": -1.713,
+      "z": 1.774,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-19",
+      "kind": "symbol",
+      "label": "warm.py",
+      "dir": "cloud",
+      "parentIdx": 28,
+      "file": "cloud/warm.py",
+      "x": -5.226,
+      "y": -4.587,
+      "z": 2.684,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-20",
+      "kind": "symbol",
+      "label": "Pipeline",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 1.7,
+      "z": 1.128,
+      "weight": 0.19,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-21",
+      "kind": "symbol",
+      "label": "AppState",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 3.41,
+      "z": -0.076,
+      "weight": 0.273,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-22",
+      "kind": "symbol",
+      "label": "CameraInfo",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.571,
+      "y": 3.184,
+      "z": 0.863,
+      "weight": 0.216,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-23",
+      "kind": "symbol",
+      "label": "RulesEngine",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.032,
+      "y": -2.177,
+      "z": 0.891,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-24",
+      "kind": "symbol",
+      "label": "postprocess.py",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -0.942,
+      "y": -2.124,
+      "z": -0.978,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-25",
+      "kind": "symbol",
+      "label": "stage1_cv.py",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -3.285,
+      "y": -2.549,
+      "z": -1.205,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-26",
+      "kind": "symbol",
+      "label": "stream_manager.py",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -4.976,
+      "y": 1.96,
+      "z": 1.425,
+      "weight": 0.201,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-27",
+      "kind": "symbol",
+      "label": "alert_service.py",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -4.568,
+      "z": 2.863,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-28",
+      "kind": "symbol",
+      "label": "stage2_vlm.py",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -1.637,
+      "z": -3.089,
+      "weight": 0.201,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-29",
+      "kind": "symbol",
+      "label": "database.py",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 4.024,
+      "y": 3.153,
+      "z": 0.597,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-30",
+      "kind": "symbol",
+      "label": "bindEvents()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 7.898,
+      "y": -0.721,
+      "z": -0.238,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-31",
+      "kind": "symbol",
+      "label": "Model inference layer: Stage 1 (YOLO+ByteTrack) a...",
+      "dir": "models",
+      "parentIdx": 20,
+      "file": "models/__init__.py",
+      "x": -1.798,
+      "y": -4.829,
+      "z": -2.691,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-32",
+      "kind": "symbol",
+      "label": "create_app()",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 5.124,
+      "y": 1.919,
+      "z": -1.272,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-33",
+      "kind": "symbol",
+      "label": "PTUT Guard AI -- camera discovery & ingestion eng...",
+      "dir": "camera_engine",
+      "parentIdx": 22,
+      "file": "camera_engine/__init__.py",
+      "x": -6.005,
+      "y": -0.112,
+      "z": 0.358,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-34",
+      "kind": "symbol",
+      "label": "Business logic services: rules engine + alert bro...",
+      "dir": "services",
+      "parentIdx": 23,
+      "file": "services/__init__.py",
+      "x": 2.6,
+      "y": -6.523,
+      "z": 2.114,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-35",
+      "kind": "symbol",
+      "label": "PTUT Guard AI: Central Demo Configuration. Every ...",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "config.py",
+      "x": 1.056,
+      "y": 3.301,
+      "z": 2.093,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-36",
+      "kind": "symbol",
+      "label": "PTUT Guard AI backend package.",
+      "dir": "backend",
+      "parentIdx": 25,
+      "file": "backend/__init__.py",
+      "x": 5.125,
+      "y": 1.123,
+      "z": -1.065,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-37",
+      "kind": "symbol",
+      "label": "_spec_path()",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -2.421,
+      "y": 5.691,
+      "z": -3.378,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-38",
+      "kind": "symbol",
+      "label": "SmolVLMService",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -7.159,
+      "y": -1.374,
+      "z": 2.215,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-39",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "cloud",
+      "parentIdx": 28,
+      "file": "cloud/warm.py",
+      "x": -4.406,
+      "y": -4.438,
+      "z": 1.812,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-40",
+      "kind": "symbol",
+      "label": "build_state()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.522,
+      "y": 1.785,
+      "z": 1.595,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-41",
+      "kind": "symbol",
+      "label": "_apply_rois_to_rules()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 1.876,
+      "z": -0.076,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-42",
+      "kind": "symbol",
+      "label": "discover_cameras()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.059,
+      "y": 3.661,
+      "z": 0.596,
+      "weight": 0.19,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-43",
+      "kind": "symbol",
+      "label": "CameraRules",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.186,
+      "y": -1.797,
+      "z": 1.747,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-44",
+      "kind": "symbol",
+      "label": "track_cleaner()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.257,
+      "y": -1.918,
+      "z": -2.066,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-45",
+      "kind": "symbol",
+      "label": "_SimpleSortTracker",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.06,
+      "y": -2.195,
+      "z": -0.476,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-46",
+      "kind": "symbol",
+      "label": "StreamTask",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -6.244,
+      "y": 1.963,
+      "z": 1.229,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-47",
+      "kind": "symbol",
+      "label": "Incident",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.749,
+      "y": -3.905,
+      "z": 2.779,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-48",
+      "kind": "symbol",
+      "label": "Stage2_vlm._infer_local()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -3.516,
+      "z": -3.089,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-49",
+      "kind": "symbol",
+      "label": "Camera",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.593,
+      "y": 3.234,
+      "z": 0.427,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-50",
+      "kind": "symbol",
+      "label": "onIncident()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.956,
+      "y": -0.689,
+      "z": -0.239,
+      "weight": 0.174,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-51",
+      "kind": "symbol",
+      "label": "frames_hub()",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 4.143,
+      "y": 2.418,
+      "z": -1.564,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-52",
+      "kind": "symbol",
+      "label": "generate_spec()",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -2.493,
+      "y": 5.335,
+      "z": -4.469,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-53",
+      "kind": "symbol",
+      "label": "Modal_vlm_service.load_model()",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -6.162,
+      "y": -1.664,
+      "z": 2.897,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-54",
+      "kind": "symbol",
+      "label": "make_dummy_b64()",
+      "dir": "cloud",
+      "parentIdx": 28,
+      "file": "cloud/warm.py",
+      "x": -5.744,
+      "y": -4.778,
+      "z": 1.85,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-55",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 1.551,
+      "z": 1.128,
+      "weight": 0.178,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-56",
+      "kind": "symbol",
+      "label": "create_local_camera()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 3.565,
+      "z": -0.076,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-57",
+      "kind": "symbol",
+      "label": "discover_onvif_cameras()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.968,
+      "y": 3.217,
+      "z": 0.105,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-58",
+      "kind": "symbol",
+      "label": "AnomalyEvidence",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.145,
+      "y": -2.285,
+      "z": 1.81,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-59",
+      "kind": "symbol",
+      "label": "normalize_detections()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -2.163,
+      "y": -2.124,
+      "z": -1.777,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-60",
+      "kind": "symbol",
+      "label": "Stage1_cv.detect()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -1.944,
+      "y": -2.353,
+      "z": -1.142,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-61",
+      "kind": "symbol",
+      "label": "VideoFrame",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.565,
+      "y": 1.662,
+      "z": 2.074,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-62",
+      "kind": "symbol",
+      "label": "Alert_service.report_incident()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -4.015,
+      "z": 2.863,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-63",
+      "kind": "symbol",
+      "label": "Stage2_vlm.verify_suspicious_event()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -1.597,
+      "z": -3.089,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-64",
+      "kind": "symbol",
+      "label": "Database._camera_row()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.18,
+      "y": 3.11,
+      "z": 0.537,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-65",
+      "kind": "symbol",
+      "label": "connectWs()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.993,
+      "y": -0.76,
+      "z": -0.847,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-66",
+      "kind": "symbol",
+      "label": "_reader()",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 5.223,
+      "y": 2.099,
+      "z": -1.111,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-67",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.644,
+      "y": 5.104,
+      "z": -4.204,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-68",
+      "kind": "symbol",
+      "label": "Modal_vlm_service.verify()",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -5.696,
+      "y": -1.824,
+      "z": 2.22,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-69",
+      "kind": "symbol",
+      "label": "ping_endpoint()",
+      "dir": "cloud",
+      "parentIdx": 28,
+      "file": "cloud/warm.py",
+      "x": -5.2,
+      "y": -5.18,
+      "z": 2.264,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-70",
+      "kind": "symbol",
+      "label": "auto_discover()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 3.187,
+      "z": 1.128,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-71",
+      "kind": "symbol",
+      "label": "create_camera()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 3.273,
+      "y": 3.405,
+      "z": 0.247,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-72",
+      "kind": "symbol",
+      "label": "scan_rtsp_ports()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.613,
+      "y": 2.822,
+      "z": 0.592,
+      "weight": 0.17,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-73",
+      "kind": "symbol",
+      "label": "Rules_engine.get()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.607,
+      "y": -2.467,
+      "z": 0.982,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-74",
+      "kind": "symbol",
+      "label": "apply_nms()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.506,
+      "y": -2.292,
+      "z": -1.301,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-75",
+      "kind": "symbol",
+      "label": "Stage1_cv._load()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.706,
+      "y": -2.752,
+      "z": -1.35,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-76",
+      "kind": "symbol",
+      "label": "Stream_manager._run_loop()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 1.766,
+      "z": 1.551,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-77",
+      "kind": "symbol",
+      "label": "Alert_service.report_dismissed()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -2.557,
+      "z": 2.863,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-78",
+      "kind": "symbol",
+      "label": "Stage2_vlm._infer_cloud()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.291,
+      "y": -1.923,
+      "z": -3.559,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-79",
+      "kind": "symbol",
+      "label": "Incident",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 4.01,
+      "y": 3.044,
+      "z": 1.043,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-80",
+      "kind": "symbol",
+      "label": "checkBackendHealth()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.141,
+      "y": -1.003,
+      "z": -0.54,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-81",
+      "kind": "symbol",
+      "label": "index()",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 5.603,
+      "y": 1.884,
+      "z": -1.818,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-82",
+      "kind": "symbol",
+      "label": "_data_entries()",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.249,
+      "y": 5.02,
+      "z": -3.699,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-83",
+      "kind": "symbol",
+      "label": "HTTP POST endpoint returning standardized JSON ve...",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -6.192,
+      "y": -2.399,
+      "z": 2.282,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-84",
+      "kind": "symbol",
+      "label": "Modal endpoint warming script. POSTs a small dumm...",
+      "dir": "cloud",
+      "parentIdx": 28,
+      "file": "cloud/warm.py",
+      "x": -5.2,
+      "y": -3.367,
+      "z": 2.264,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-85",
+      "kind": "symbol",
+      "label": "restore_cameras()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.229,
+      "y": 2.721,
+      "z": 1.192,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-86",
+      "kind": "symbol",
+      "label": "set_enabled()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 3.066,
+      "y": 2.994,
+      "z": -0.341,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-87",
+      "kind": "symbol",
+      "label": "_parse_probe_match()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.941,
+      "y": 2.626,
+      "z": 1.338,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-88",
+      "kind": "symbol",
+      "label": "point_in_polygon()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.523,
+      "y": -2.62,
+      "z": 1.279,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-89",
+      "kind": "symbol",
+      "label": "confidence_filter()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -0.831,
+      "y": -2.687,
+      "z": -1.671,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-90",
+      "kind": "symbol",
+      "label": "Stage1_cv.update()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.332,
+      "y": -2.867,
+      "z": -0.977,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-91",
+      "kind": "symbol",
+      "label": "Stream_manager.start()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 2.876,
+      "z": 1.551,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-92",
+      "kind": "symbol",
+      "label": "DismissedEvent",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.84,
+      "y": -2.92,
+      "z": 3.281,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-93",
+      "kind": "symbol",
+      "label": "Stage2_vlm._load_local()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -2.439,
+      "y": -2.157,
+      "z": -3.194,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-94",
+      "kind": "symbol",
+      "label": "ROI",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 4.155,
+      "y": 2.718,
+      "z": 0.14,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-95",
+      "kind": "symbol",
+      "label": "onDismissed()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.56,
+      "y": -1.174,
+      "z": -0.039,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-96",
+      "kind": "symbol",
+      "label": "websocket_hub()",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 4.815,
+      "y": 1.69,
+      "z": -1.947,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-97",
+      "kind": "symbol",
+      "label": "_default_vlm_dir()",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.097,
+      "y": 4.803,
+      "z": -3.937,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-98",
+      "kind": "symbol",
+      "label": "Load model weights and processor once when contai...",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -6.192,
+      "y": -0.556,
+      "z": 2.282,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-99",
+      "kind": "symbol",
+      "label": "_apply_rois_to_rules()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.78,
+      "y": 2.677,
+      "z": 0.876,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-100",
+      "kind": "symbol",
+      "label": "create_preset_rois()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.993,
+      "y": 3.034,
+      "z": 0.313,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-101",
+      "kind": "symbol",
+      "label": "_scan_cidr()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.469,
+      "y": 2.626,
+      "z": 0.43,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-102",
+      "kind": "symbol",
+      "label": "Rules_engine.assess()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.348,
+      "y": -2.648,
+      "z": 1.397,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-103",
+      "kind": "symbol",
+      "label": "normalize_label()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.692,
+      "y": -2.501,
+      "z": -1.392,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-104",
+      "kind": "symbol",
+      "label": "Stage1_cv._iou()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.332,
+      "y": -3.03,
+      "z": -0.977,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-105",
+      "kind": "symbol",
+      "label": "Stream_manager.read_drain()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 2.858,
+      "z": 1.551,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-106",
+      "kind": "symbol",
+      "label": "Alert_service._emit()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 0.614,
+      "y": -2.874,
+      "z": 2.905,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-107",
+      "kind": "symbol",
+      "label": "Stage2_vlm._parse_json()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -0.934,
+      "y": -2.231,
+      "z": -3.512,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-108",
+      "kind": "symbol",
+      "label": "Setting",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.586,
+      "y": 2.718,
+      "z": 0.809,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-109",
+      "kind": "symbol",
+      "label": "api()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.237,
+      "y": -1.233,
+      "z": -0.756,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-110",
+      "kind": "symbol",
+      "label": "Build the app, injecting pipeline components into...",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 5.797,
+      "y": 1.417,
+      "z": -1.59,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-111",
+      "kind": "symbol",
+      "label": "_default_yolo()",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.097,
+      "y": 4.884,
+      "z": -3.937,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-112",
+      "kind": "symbol",
+      "label": "Modal cloud service for SmolVLM-256M verification...",
+      "dir": "cloud",
+      "parentIdx": 27,
+      "file": "cloud/modal_vlm_service.py",
+      "x": -6.192,
+      "y": -0.917,
+      "z": 2.282,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-113",
+      "kind": "symbol",
+      "label": "run_server()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.99,
+      "y": 2.956,
+      "z": 1.561,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-114",
+      "kind": "symbol",
+      "label": "create_roi()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.172,
+      "y": 3.075,
+      "z": -0.213,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-115",
+      "kind": "symbol",
+      "label": "_extract_endpoints()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.563,
+      "y": 2.626,
+      "z": 0.41,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-116",
+      "kind": "symbol",
+      "label": "point_distance_to_polygon()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.53,
+      "y": -2.787,
+      "z": 2.124,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-117",
+      "kind": "symbol",
+      "label": "vanish_detector()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.73,
+      "y": -2.779,
+      "z": -2.167,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-118",
+      "kind": "symbol",
+      "label": "Stage1_cv.cuda_available()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.332,
+      "y": -3.176,
+      "z": -0.977,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-119",
+      "kind": "symbol",
+      "label": "Stream_manager.read_latest()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 2.952,
+      "z": 1.551,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-120",
+      "kind": "symbol",
+      "label": "Alert_service._save_clip()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.765,
+      "y": -2.902,
+      "z": 2.386,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-121",
+      "kind": "symbol",
+      "label": "Stage2_vlm.warmup()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.318,
+      "y": -2.243,
+      "z": -2.545,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-122",
+      "kind": "symbol",
+      "label": "Database.list_cameras()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 2.916,
+      "y": 2.718,
+      "z": 0.059,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-123",
+      "kind": "symbol",
+      "label": "escapeHtml()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 9.652,
+      "y": -1.352,
+      "z": -0.475,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-124",
+      "kind": "symbol",
+      "label": "FastAPI application: WebSockets + REST + static f...",
+      "dir": "backend",
+      "parentIdx": 21,
+      "file": "backend/main.py",
+      "x": 4.716,
+      "y": 1.659,
+      "z": -1.369,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-125",
+      "kind": "symbol",
+      "label": "Forward-slash a path for safe embedding inside a ...",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.097,
+      "y": 4.621,
+      "z": -3.937,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-126",
+      "kind": "symbol",
+      "label": "App._analyze_camera()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 3.415,
+      "z": 1.128,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-127",
+      "kind": "symbol",
+      "label": "run_discovery()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.155,
+      "y": 3.429,
+      "z": -0.106,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-128",
+      "kind": "symbol",
+      "label": "_guess_stream_path()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.68,
+      "y": 2.799,
+      "z": 0.365,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-129",
+      "kind": "symbol",
+      "label": "Rules_engine.get_asset_telemetry()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.71,
+      "y": -2.467,
+      "z": 2.204,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-130",
+      "kind": "symbol",
+      "label": "Postprocess.area()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.801,
+      "y": -2.34,
+      "z": -2.035,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-131",
+      "kind": "symbol",
+      "label": "Stage1_cv.warmup()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -1.69,
+      "y": -2.786,
+      "z": -0.861,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-132",
+      "kind": "symbol",
+      "label": "Stream_manager.stop_all()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 1.72,
+      "z": 1.551,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-133",
+      "kind": "symbol",
+      "label": "Alert_service.get_stats()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -2.613,
+      "z": 2.863,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-134",
+      "kind": "symbol",
+      "label": "_default_verdict()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.161,
+      "y": -1.834,
+      "z": -2.575,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-135",
+      "kind": "symbol",
+      "label": "Database.set_camera_enabled()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.179,
+      "y": 2.878,
+      "z": 0.292,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-136",
+      "kind": "symbol",
+      "label": "init()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 9.695,
+      "y": -1.003,
+      "z": -0.655,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-137",
+      "kind": "symbol",
+      "label": "PyInstaller packager for PTUT Guard AI. Generates...",
+      "dir": "installer",
+      "parentIdx": 26,
+      "file": "installer/build_exe.py",
+      "x": -3.332,
+      "y": 5.161,
+      "z": -3.614,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-138",
+      "kind": "symbol",
+      "label": "App._loop()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.501,
+      "y": 1.853,
+      "z": 0.723,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-139",
+      "kind": "symbol",
+      "label": "CameraCreate",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 1.874,
+      "z": -0.076,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-140",
+      "kind": "symbol",
+      "label": "_build_probe()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.059,
+      "y": 3.654,
+      "z": 0.596,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-141",
+      "kind": "symbol",
+      "label": "Rules_engine.get_dwell_telemetry()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.285,
+      "y": -1.847,
+      "z": 1.085,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-142",
+      "kind": "symbol",
+      "label": "Postprocess.center()",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.414,
+      "y": -1.886,
+      "z": -1.152,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-143",
+      "kind": "symbol",
+      "label": "Stage1_cv._load_onnx()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -3.117,
+      "y": -2.195,
+      "z": -1.538,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-144",
+      "kind": "symbol",
+      "label": "Stream_manager.stop()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -4.547,
+      "y": 2.037,
+      "z": 1.563,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-145",
+      "kind": "symbol",
+      "label": "Alert_service.notify_candidate()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 0.96,
+      "y": -4.07,
+      "z": 3.143,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-146",
+      "kind": "symbol",
+      "label": "Stage2_vlm.__init__()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -3.302,
+      "z": -3.089,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-147",
+      "kind": "symbol",
+      "label": "Database.set_setting()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.593,
+      "y": 3.248,
+      "z": 0.427,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-148",
+      "kind": "symbol",
+      "label": "onTelemetry()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.304,
+      "y": -0.669,
+      "z": -0.445,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-149",
+      "kind": "symbol",
+      "label": "_run()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 1.52,
+      "y": 2.716,
+      "z": 0.724,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-150",
+      "kind": "symbol",
+      "label": "CameraEnable",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.589,
+      "y": 2.84,
+      "z": 0.501,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-151",
+      "kind": "symbol",
+      "label": "_default_subnet()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.438,
+      "y": 2.324,
+      "z": 0.022,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-152",
+      "kind": "symbol",
+      "label": "Rules_engine.get_telemetry()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.172,
+      "y": -2.774,
+      "z": 1.584,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-153",
+      "kind": "symbol",
+      "label": "A single cleaned, normalized detection.",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.46,
+      "y": -2.789,
+      "z": -1.656,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-154",
+      "kind": "symbol",
+      "label": "Stage1_cv._load_torch()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.332,
+      "y": -1.674,
+      "z": -0.977,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-155",
+      "kind": "symbol",
+      "label": "_open_capture()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.203,
+      "y": 2.752,
+      "z": 1.901,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-156",
+      "kind": "symbol",
+      "label": "Alert_service.broadcast()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 0.841,
+      "y": -3.339,
+      "z": 2.616,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-157",
+      "kind": "symbol",
+      "label": "Stage2_vlm._resolve_device()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -0.864,
+      "y": -2.505,
+      "z": -3.179,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-158",
+      "kind": "symbol",
+      "label": "Database.add_incident()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.235,
+      "y": 2.504,
+      "z": 0.794,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-159",
+      "kind": "symbol",
+      "label": "saveModalConfig()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.604,
+      "y": -1.542,
+      "z": -0.841,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-160",
+      "kind": "symbol",
+      "label": "App.__init__()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 1.707,
+      "z": 1.128,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-161",
+      "kind": "symbol",
+      "label": "DiscoveryRequest",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 3.696,
+      "z": -0.076,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-162",
+      "kind": "symbol",
+      "label": "_ip_range_from_cidr()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.544,
+      "y": 3.263,
+      "z": 0.227,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-163",
+      "kind": "symbol",
+      "label": "Rules_engine.set_assets()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.803,
+      "y": -2.202,
+      "z": 2.052,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-164",
+      "kind": "symbol",
+      "label": "BeyondShield-style post-processing pipeline. Clea...",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -2.01,
+      "y": -2.124,
+      "z": -2.17,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-165",
+      "kind": "symbol",
+      "label": "Stage1_cv.head_angle()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -1.446,
+      "y": -2.512,
+      "z": -0.874,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-166",
+      "kind": "symbol",
+      "label": "Stream_manager.__init__()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.855,
+      "y": 1.762,
+      "z": 1.809,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-167",
+      "kind": "symbol",
+      "label": "Alert_service.list_clips()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -4.523,
+      "z": 2.863,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-168",
+      "kind": "symbol",
+      "label": "Stage2_vlm.set_backend()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -1.833,
+      "z": -3.089,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-169",
+      "kind": "symbol",
+      "label": "Database.get_setting()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.094,
+      "y": 3.189,
+      "z": 0.3,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-170",
+      "kind": "symbol",
+      "label": "updateStats()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 9.349,
+      "y": -0.741,
+      "z": -0.614,
+      "weight": 0.163,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-171",
+      "kind": "symbol",
+      "label": "App._broadcast_telemetry()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.401,
+      "y": 2.35,
+      "z": 1.526,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-172",
+      "kind": "symbol",
+      "label": "get_clip_frame()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.62,
+      "y": 2.628,
+      "z": -0.502,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-173",
+      "kind": "symbol",
+      "label": "_probe_port()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.479,
+      "y": 2.034,
+      "z": 0.835,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-174",
+      "kind": "symbol",
+      "label": "Rules_engine.set_forbidden()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.852,
+      "y": -3.016,
+      "z": 1.491,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-175",
+      "kind": "symbol",
+      "label": "Compose the full BeyondShield cleaning chain: con...",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.46,
+      "y": -1.273,
+      "z": -1.656,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-176",
+      "kind": "symbol",
+      "label": "Stage1_cv.resources()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.253,
+      "y": -1.722,
+      "z": -0.585,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-177",
+      "kind": "symbol",
+      "label": "Stream_manager.active_camera_ids()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.67,
+      "y": 2.467,
+      "z": 1.351,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-178",
+      "kind": "symbol",
+      "label": "Alert_service.register_websocket()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 2.217,
+      "y": -3.564,
+      "z": 2.823,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-179",
+      "kind": "symbol",
+      "label": "Stage2_vlm.verify()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.932,
+      "y": -2.743,
+      "z": -2.726,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-180",
+      "kind": "symbol",
+      "label": "Database.list_incidents()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.603,
+      "y": 2.355,
+      "z": 0.122,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-181",
+      "kind": "symbol",
+      "label": "setVerificationBackend()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.67,
+      "y": -1.485,
+      "z": -0.391,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-182",
+      "kind": "symbol",
+      "label": "App._fire()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 3.378,
+      "z": 1.128,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-183",
+      "kind": "symbol",
+      "label": "get_stats()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 3.138,
+      "y": 3.201,
+      "z": -0.254,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-184",
+      "kind": "symbol",
+      "label": "Discovery.to_dict()",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.223,
+      "y": 2.919,
+      "z": 1.204,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-185",
+      "kind": "symbol",
+      "label": "Rules_engine.set_rooms()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.599,
+      "y": -2.467,
+      "z": 1.175,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-186",
+      "kind": "symbol",
+      "label": "Convert model-specific raw detections into:class:...",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -0.668,
+      "y": -2.416,
+      "z": -1.481,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-187",
+      "kind": "symbol",
+      "label": "Stage1_cv.__init__()",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.92,
+      "y": -2.78,
+      "z": -0.762,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-188",
+      "kind": "symbol",
+      "label": "Stream_manager.stats()",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 1.476,
+      "z": 1.551,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-189",
+      "kind": "symbol",
+      "label": "Alert_service.unregister_websocket()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.384,
+      "y": -2.849,
+      "z": 2.863,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-190",
+      "kind": "symbol",
+      "label": "Stage2_vlm.get_backend()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.82,
+      "y": -2.151,
+      "z": -3.221,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-191",
+      "kind": "symbol",
+      "label": "Database.list_rois()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 4.163,
+      "y": 2.928,
+      "z": 0.304,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-192",
+      "kind": "symbol",
+      "label": "testModalPing()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.19,
+      "y": -1.003,
+      "z": 0.196,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-193",
+      "kind": "symbol",
+      "label": "open_desktop_window()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.506,
+      "y": 2.111,
+      "z": 0.63,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-194",
+      "kind": "symbol",
+      "label": "list_dismissed()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 3.108,
+      "y": 2.51,
+      "z": 0.089,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-195",
+      "kind": "symbol",
+      "label": "Broadcast a WS-Discovery Probe and wait for Probe...",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.059,
+      "y": 1.646,
+      "z": 0.596,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-196",
+      "kind": "symbol",
+      "label": "Rules_engine.__init__()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.852,
+      "y": -1.432,
+      "z": 1.491,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-197",
+      "kind": "symbol",
+      "label": "Greedy Non-Maximum Suppression on the bbox list.",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.451,
+      "y": -1.642,
+      "z": -1.252,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-198",
+      "kind": "symbol",
+      "label": "A compact ByteTrack-like SORT tracker. Keeps a Ka...",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.918,
+      "y": -1.894,
+      "z": -1.441,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-199",
+      "kind": "symbol",
+      "label": "Begin a reader thread for *camera*; returns its c...",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -4.747,
+      "y": 2.317,
+      "z": 1.582,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-200",
+      "kind": "symbol",
+      "label": "Alert_service.__init__()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 0.964,
+      "y": -3.754,
+      "z": 3.113,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-201",
+      "kind": "symbol",
+      "label": "Stage2_vlm.resources()",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.408,
+      "y": -2.832,
+      "z": -3.36,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-202",
+      "kind": "symbol",
+      "label": "Database.save_roi()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.593,
+      "y": 1.902,
+      "z": 0.427,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-203",
+      "kind": "symbol",
+      "label": "cleanReason()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.67,
+      "y": -0.001,
+      "z": -0.391,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-204",
+      "kind": "symbol",
+      "label": "App.start()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 1.301,
+      "y": 3.027,
+      "z": 0.858,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-205",
+      "kind": "symbol",
+      "label": "LocalCameraCreate",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.673,
+      "y": 2.99,
+      "z": 0.225,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-206",
+      "kind": "symbol",
+      "label": "Camera Discovery Engine. Auto-discovers network I...",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.333,
+      "y": 2.626,
+      "z": 0.121,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-207",
+      "kind": "symbol",
+      "label": "Rules_engine.as_dict()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 2.473,
+      "y": -2.707,
+      "z": 1.699,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-208",
+      "kind": "symbol",
+      "label": "Keep only detections whose confidence clears *thr...",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -2.163,
+      "y": -2.787,
+      "z": -1.481,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-209",
+      "kind": "symbol",
+      "label": "Associate incoming detections with tracks; return...",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.332,
+      "y": -2.688,
+      "z": -0.977,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-210",
+      "kind": "symbol",
+      "label": "Multi-threaded downscaled frame reader. Each came...",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.339,
+      "y": 2.979,
+      "z": 1.551,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-211",
+      "kind": "symbol",
+      "label": "Alert_service.as_dict()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 0.954,
+      "y": -3.1,
+      "z": 2.645,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-212",
+      "kind": "symbol",
+      "label": "Extract the first valid JSON document from model ...",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -0.596,
+      "y": -2.194,
+      "z": -3.185,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-213",
+      "kind": "symbol",
+      "label": "Database.upsert_camera()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.234,
+      "y": 2.718,
+      "z": 0.757,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-214",
+      "kind": "symbol",
+      "label": "closeModalConfig()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.645,
+      "y": -1.156,
+      "z": -0.716,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-215",
+      "kind": "symbol",
+      "label": "App.stop()",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.916,
+      "y": 2,
+      "z": 1.333,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-216",
+      "kind": "symbol",
+      "label": "ROICreate",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 2.155,
+      "z": -0.076,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-217",
+      "kind": "symbol",
+      "label": "Multi-threaded RTSP scanner across a local IPv4 s...",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.059,
+      "y": 3.392,
+      "z": 0.596,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-218",
+      "kind": "symbol",
+      "label": "Rules_engine.occupancy_snapshot()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.805,
+      "y": -2.109,
+      "z": 1.789,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-219",
+      "kind": "symbol",
+      "label": "Map an arbitrary detection label into the canonic...",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.951,
+      "y": -1.827,
+      "z": -2.167,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-220",
+      "kind": "symbol",
+      "label": "Detection + tracking facade used by the pipeline....",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -1.35,
+      "y": -2.195,
+      "z": -0.824,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-221",
+      "kind": "symbol",
+      "label": "One decoded, downscaled frame tagged with timing ...",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -6.223,
+      "y": 1.953,
+      "z": 1.946,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-222",
+      "kind": "symbol",
+      "label": "Alert_service.list_dismissed()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.519,
+      "y": -3.983,
+      "z": 2.527,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-223",
+      "kind": "symbol",
+      "label": "Run a fast dummy forward pass at startup so live ...",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -3.399,
+      "z": -3.089,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-224",
+      "kind": "symbol",
+      "label": "_utcnow()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.593,
+      "y": 3.238,
+      "z": 0.427,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-225",
+      "kind": "symbol",
+      "label": "connectFramesWs()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 9.19,
+      "y": -0.505,
+      "z": -0.539,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-226",
+      "kind": "symbol",
+      "label": "Reload ROIs from DB into the rules engine for one...",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.265,
+      "y": 2.641,
+      "z": 1.679,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-227",
+      "kind": "symbol",
+      "label": "switch_vlm_backend()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.657,
+      "y": 2.84,
+      "z": -0.488,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-228",
+      "kind": "symbol",
+      "label": "Normalized description of a discovered camera.",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.535,
+      "y": 2.408,
+      "z": 0.839,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-229",
+      "kind": "symbol",
+      "label": "Rules_engine.reset()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.286,
+      "y": -2.982,
+      "z": 1.571,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-230",
+      "kind": "symbol",
+      "label": "Report track ids that disappeared for many consec...",
+      "dir": "models",
+      "parentIdx": 13,
+      "file": "models/postprocess.py",
+      "x": -1.46,
+      "y": -3.201,
+      "z": -1.656,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-231",
+      "kind": "symbol",
+      "label": "Estimate head yaw (radians) from shoulders+nose k...",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -2.332,
+      "y": -1.128,
+      "z": -0.977,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-232",
+      "kind": "symbol",
+      "label": "Owns a pool of:class:`StreamTask` workers and the...",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.918,
+      "y": 3.011,
+      "z": 1.163,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-233",
+      "kind": "symbol",
+      "label": "Alert_service.register_callback()",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 2.056,
+      "y": -3.326,
+      "z": 2.857,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-234",
+      "kind": "symbol",
+      "label": "Run SmolVLM locally on CPU with exact prompt and ...",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.882,
+      "y": -2.505,
+      "z": -2.797,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-235",
+      "kind": "symbol",
+      "label": "Database.__init__()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.647,
+      "y": 2.465,
+      "z": -0.109,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-236",
+      "kind": "symbol",
+      "label": "formatTime()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 8.941,
+      "y": -1.396,
+      "z": -0.132,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-237",
+      "kind": "symbol",
+      "label": "Background loop: frame -> stage1 -> rules -> (sta...",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.635,
+      "y": 1.362,
+      "z": 1.128,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-238",
+      "kind": "symbol",
+      "label": "VLMBackendSwitch",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.812,
+      "y": 3.914,
+      "z": -0.076,
+      "weight": 0.159,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-239",
+      "kind": "symbol",
+      "label": "Parse WS-Discovery ProbeMatch bodies to yield IP/...",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -3.234,
+      "y": 3.257,
+      "z": 1.108,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-240",
+      "kind": "symbol",
+      "label": "Rules_engine.set_asset_rois()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.398,
+      "y": -2.127,
+      "z": 0.854,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-241",
+      "kind": "symbol",
+      "label": "Run a trivial forward pass to force CUDA kernels ...",
+      "dir": "models",
+      "parentIdx": 14,
+      "file": "models/stage1_cv.py",
+      "x": -1.631,
+      "y": -2.195,
+      "z": -0.792,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-242",
+      "kind": "symbol",
+      "label": "Pop up to *max_frames* most-recent frames (FIFO) ...",
+      "dir": "camera_engine",
+      "parentIdx": 15,
+      "file": "camera_engine/stream_manager.py",
+      "x": -5.735,
+      "y": 2.165,
+      "z": 1.678,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-243",
+      "kind": "symbol",
+      "label": "A benign Stage-1 candidate reviewed and cleared b...",
+      "dir": "services",
+      "parentIdx": 16,
+      "file": "services/alert_service.py",
+      "x": 1.606,
+      "y": -4.045,
+      "z": 2.496,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-244",
+      "kind": "symbol",
+      "label": "Send keyframe to Modal cloud GPU endpoint via HTT...",
+      "dir": "models",
+      "parentIdx": 17,
+      "file": "models/stage2_vlm.py",
+      "x": -1.466,
+      "y": -3.459,
+      "z": -3.089,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-245",
+      "kind": "symbol",
+      "label": "Database.delete_camera()",
+      "dir": "backend",
+      "parentIdx": 18,
+      "file": "backend/database.py",
+      "x": 3.593,
+      "y": 3.525,
+      "z": 0.427,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-246",
+      "kind": "symbol",
+      "label": "onOccupancy()",
+      "dir": "frontend",
+      "parentIdx": 19,
+      "file": "frontend/app.js",
+      "x": 9.397,
+      "y": -0.336,
+      "z": -0.518,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-247",
+      "kind": "symbol",
+      "label": "ONVIF + RTSP network discovery (disabled by defau...",
+      "dir": "(root)",
+      "parentIdx": 9,
+      "file": "app.py",
+      "x": 0.315,
+      "y": 2.55,
+      "z": 1.479,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-248",
+      "kind": "symbol",
+      "label": "delete_camera()",
+      "dir": "backend",
+      "parentIdx": 10,
+      "file": "backend/routes.py",
+      "x": 2.682,
+      "y": 2.84,
+      "z": -0.761,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-249",
+      "kind": "symbol",
+      "label": "Run ONVIF discovery first, then RTSP scan as a fa...",
+      "dir": "camera_engine",
+      "parentIdx": 11,
+      "file": "camera_engine/discovery.py",
+      "x": -2.51,
+      "y": 2.375,
+      "z": 0.934,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "ptut-guard-ai-sym-250",
+      "kind": "symbol",
+      "label": "Rules_engine.set_forbidden_rois()",
+      "dir": "services",
+      "parentIdx": 12,
+      "file": "services/rules_engine.py",
+      "x": 1.139,
+      "y": -3.106,
+      "z": 1.52,
+      "weight": 0.148,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.6,
+      0
+    ],
+    [
+      0,
+      2,
+      0.6,
+      0
+    ],
+    [
+      0,
+      3,
+      0.57,
+      0
+    ],
+    [
+      0,
+      4,
+      0.57,
+      0
+    ],
+    [
+      0,
+      5,
+      0.54,
+      0
+    ],
+    [
+      0,
+      6,
+      0.54,
+      0
+    ],
+    [
+      0,
+      7,
+      0.51,
+      0
+    ],
+    [
+      0,
+      8,
+      0.51,
+      0
+    ],
+    [
+      5,
+      9,
+      0.78,
+      0
+    ],
+    [
+      2,
+      10,
+      0.78,
+      0
+    ],
+    [
+      3,
+      11,
+      0.76,
+      0
+    ],
+    [
+      4,
+      12,
+      0.78,
+      0
+    ],
+    [
+      1,
+      13,
+      0.7,
+      0
+    ],
+    [
+      1,
+      14,
+      0.78,
+      0
+    ],
+    [
+      3,
+      15,
+      0.76,
+      0
+    ],
+    [
+      4,
+      16,
+      0.78,
+      0
+    ],
+    [
+      1,
+      17,
+      0.78,
+      0
+    ],
+    [
+      2,
+      18,
+      0.78,
+      0
+    ],
+    [
+      7,
+      19,
+      0.78,
+      0
+    ],
+    [
+      1,
+      20,
+      0.38,
+      0
+    ],
+    [
+      2,
+      21,
+      0.5,
+      0
+    ],
+    [
+      3,
+      22,
+      0.38,
+      0
+    ],
+    [
+      4,
+      23,
+      0.38,
+      0
+    ],
+    [
+      5,
+      24,
+      0.38,
+      0
+    ],
+    [
+      2,
+      25,
+      0.38,
+      0
+    ],
+    [
+      8,
+      26,
+      0.52,
+      0
+    ],
+    [
+      6,
+      27,
+      0.48,
+      0
+    ],
+    [
+      6,
+      28,
+      0.44,
+      0
+    ],
+    [
+      9,
+      29,
+      0.28,
+      0
+    ],
+    [
+      10,
+      30,
+      0.28,
+      0
+    ],
+    [
+      11,
+      31,
+      0.28,
+      0
+    ],
+    [
+      12,
+      32,
+      0.28,
+      0
+    ],
+    [
+      13,
+      33,
+      0.28,
+      0
+    ],
+    [
+      14,
+      34,
+      0.28,
+      0
+    ],
+    [
+      15,
+      35,
+      0.28,
+      0
+    ],
+    [
+      16,
+      36,
+      0.28,
+      0
+    ],
+    [
+      17,
+      37,
+      0.28,
+      0
+    ],
+    [
+      18,
+      38,
+      0.28,
+      0
+    ],
+    [
+      19,
+      39,
+      0.28,
+      0
+    ],
+    [
+      20,
+      40,
+      0.28,
+      0
+    ],
+    [
+      21,
+      41,
+      0.28,
+      0
+    ],
+    [
+      22,
+      42,
+      0.28,
+      0
+    ],
+    [
+      23,
+      43,
+      0.28,
+      0
+    ],
+    [
+      24,
+      44,
+      0.28,
+      0
+    ],
+    [
+      25,
+      45,
+      0.28,
+      0
+    ],
+    [
+      26,
+      46,
+      0.28,
+      0
+    ],
+    [
+      27,
+      47,
+      0.28,
+      0
+    ],
+    [
+      28,
+      48,
+      0.28,
+      0
+    ],
+    [
+      9,
+      49,
+      0.28,
+      0
+    ],
+    [
+      10,
+      50,
+      0.28,
+      0
+    ],
+    [
+      11,
+      51,
+      0.28,
+      0
+    ],
+    [
+      12,
+      52,
+      0.28,
+      0
+    ],
+    [
+      13,
+      53,
+      0.28,
+      0
+    ],
+    [
+      14,
+      54,
+      0.28,
+      0
+    ],
+    [
+      15,
+      55,
+      0.28,
+      0
+    ],
+    [
+      16,
+      56,
+      0.28,
+      0
+    ],
+    [
+      17,
+      57,
+      0.28,
+      0
+    ],
+    [
+      18,
+      58,
+      0.28,
+      0
+    ],
+    [
+      19,
+      59,
+      0.28,
+      0
+    ],
+    [
+      20,
+      60,
+      0.28,
+      0
+    ],
+    [
+      21,
+      61,
+      0.28,
+      0
+    ],
+    [
+      22,
+      62,
+      0.28,
+      0
+    ],
+    [
+      23,
+      63,
+      0.28,
+      0
+    ],
+    [
+      24,
+      64,
+      0.28,
+      0
+    ],
+    [
+      25,
+      65,
+      0.28,
+      0
+    ],
+    [
+      26,
+      66,
+      0.28,
+      0
+    ],
+    [
+      27,
+      67,
+      0.28,
+      0
+    ],
+    [
+      28,
+      68,
+      0.28,
+      0
+    ],
+    [
+      9,
+      69,
+      0.28,
+      0
+    ],
+    [
+      10,
+      70,
+      0.28,
+      0
+    ],
+    [
+      11,
+      71,
+      0.28,
+      0
+    ],
+    [
+      12,
+      72,
+      0.28,
+      0
+    ],
+    [
+      13,
+      73,
+      0.28,
+      0
+    ],
+    [
+      14,
+      74,
+      0.28,
+      0
+    ],
+    [
+      15,
+      75,
+      0.28,
+      0
+    ],
+    [
+      16,
+      76,
+      0.28,
+      0
+    ],
+    [
+      17,
+      77,
+      0.28,
+      0
+    ],
+    [
+      18,
+      78,
+      0.28,
+      0
+    ],
+    [
+      19,
+      79,
+      0.28,
+      0
+    ],
+    [
+      21,
+      80,
+      0.28,
+      0
+    ],
+    [
+      26,
+      81,
+      0.28,
+      0
+    ],
+    [
+      27,
+      82,
+      0.28,
+      0
+    ],
+    [
+      28,
+      83,
+      0.28,
+      0
+    ],
+    [
+      9,
+      84,
+      0.28,
+      0
+    ],
+    [
+      10,
+      85,
+      0.28,
+      0
+    ],
+    [
+      11,
+      86,
+      0.28,
+      0
+    ],
+    [
+      12,
+      87,
+      0.28,
+      0
+    ],
+    [
+      13,
+      88,
+      0.28,
+      0
+    ],
+    [
+      14,
+      89,
+      0.28,
+      0
+    ],
+    [
+      15,
+      90,
+      0.28,
+      0
+    ],
+    [
+      16,
+      91,
+      0.28,
+      0
+    ],
+    [
+      17,
+      92,
+      0.28,
+      0
+    ],
+    [
+      18,
+      93,
+      0.28,
+      0
+    ],
+    [
+      19,
+      94,
+      0.28,
+      0
+    ],
+    [
+      21,
+      95,
+      0.28,
+      0
+    ],
+    [
+      26,
+      96,
+      0.28,
+      0
+    ],
+    [
+      27,
+      97,
+      0.28,
+      0
+    ],
+    [
+      28,
+      98,
+      0.28,
+      0
+    ],
+    [
+      9,
+      99,
+      0.28,
+      0
+    ],
+    [
+      10,
+      100,
+      0.28,
+      0
+    ],
+    [
+      11,
+      101,
+      0.28,
+      0
+    ],
+    [
+      12,
+      102,
+      0.28,
+      0
+    ],
+    [
+      13,
+      103,
+      0.28,
+      0
+    ],
+    [
+      14,
+      104,
+      0.28,
+      0
+    ],
+    [
+      15,
+      105,
+      0.28,
+      0
+    ],
+    [
+      16,
+      106,
+      0.28,
+      0
+    ],
+    [
+      17,
+      107,
+      0.28,
+      0
+    ],
+    [
+      18,
+      108,
+      0.28,
+      0
+    ],
+    [
+      19,
+      109,
+      0.28,
+      0
+    ],
+    [
+      21,
+      110,
+      0.28,
+      0
+    ],
+    [
+      26,
+      111,
+      0.28,
+      0
+    ],
+    [
+      27,
+      112,
+      0.28,
+      0
+    ],
+    [
+      28,
+      113,
+      0.28,
+      0
+    ],
+    [
+      9,
+      114,
+      0.28,
+      0
+    ],
+    [
+      10,
+      115,
+      0.28,
+      0
+    ],
+    [
+      11,
+      116,
+      0.28,
+      0
+    ],
+    [
+      12,
+      117,
+      0.28,
+      0
+    ],
+    [
+      13,
+      118,
+      0.28,
+      0
+    ],
+    [
+      14,
+      119,
+      0.28,
+      0
+    ],
+    [
+      15,
+      120,
+      0.28,
+      0
+    ],
+    [
+      16,
+      121,
+      0.28,
+      0
+    ],
+    [
+      17,
+      122,
+      0.28,
+      0
+    ],
+    [
+      18,
+      123,
+      0.28,
+      0
+    ],
+    [
+      19,
+      124,
+      0.28,
+      0
+    ],
+    [
+      21,
+      125,
+      0.28,
+      0
+    ],
+    [
+      26,
+      126,
+      0.28,
+      0
+    ],
+    [
+      27,
+      127,
+      0.28,
+      0
+    ],
+    [
+      9,
+      128,
+      0.28,
+      0
+    ],
+    [
+      10,
+      129,
+      0.28,
+      0
+    ],
+    [
+      11,
+      130,
+      0.28,
+      0
+    ],
+    [
+      12,
+      131,
+      0.28,
+      0
+    ],
+    [
+      13,
+      132,
+      0.28,
+      0
+    ],
+    [
+      14,
+      133,
+      0.28,
+      0
+    ],
+    [
+      15,
+      134,
+      0.28,
+      0
+    ],
+    [
+      16,
+      135,
+      0.28,
+      0
+    ],
+    [
+      17,
+      136,
+      0.28,
+      0
+    ],
+    [
+      18,
+      137,
+      0.28,
+      0
+    ],
+    [
+      19,
+      138,
+      0.28,
+      0
+    ],
+    [
+      21,
+      139,
+      0.28,
+      0
+    ],
+    [
+      26,
+      140,
+      0.28,
+      0
+    ],
+    [
+      27,
+      141,
+      0.28,
+      0
+    ],
+    [
+      9,
+      142,
+      0.28,
+      0
+    ],
+    [
+      10,
+      143,
+      0.28,
+      0
+    ],
+    [
+      11,
+      144,
+      0.28,
+      0
+    ],
+    [
+      12,
+      145,
+      0.28,
+      0
+    ],
+    [
+      13,
+      146,
+      0.28,
+      0
+    ],
+    [
+      14,
+      147,
+      0.28,
+      0
+    ],
+    [
+      15,
+      148,
+      0.28,
+      0
+    ],
+    [
+      16,
+      149,
+      0.28,
+      0
+    ],
+    [
+      17,
+      150,
+      0.28,
+      0
+    ],
+    [
+      18,
+      151,
+      0.28,
+      0
+    ],
+    [
+      19,
+      152,
+      0.28,
+      0
+    ],
+    [
+      21,
+      153,
+      0.28,
+      0
+    ],
+    [
+      26,
+      154,
+      0.28,
+      0
+    ],
+    [
+      9,
+      155,
+      0.28,
+      0
+    ],
+    [
+      10,
+      156,
+      0.28,
+      0
+    ],
+    [
+      11,
+      157,
+      0.28,
+      0
+    ],
+    [
+      12,
+      158,
+      0.28,
+      0
+    ],
+    [
+      13,
+      159,
+      0.28,
+      0
+    ],
+    [
+      14,
+      160,
+      0.28,
+      0
+    ],
+    [
+      15,
+      161,
+      0.28,
+      0
+    ],
+    [
+      16,
+      162,
+      0.28,
+      0
+    ],
+    [
+      17,
+      163,
+      0.28,
+      0
+    ],
+    [
+      18,
+      164,
+      0.28,
+      0
+    ],
+    [
+      19,
+      165,
+      0.28,
+      0
+    ],
+    [
+      26,
+      166,
+      0.28,
+      0
+    ],
+    [
+      9,
+      167,
+      0.28,
+      0
+    ],
+    [
+      10,
+      168,
+      0.28,
+      0
+    ],
+    [
+      11,
+      169,
+      0.28,
+      0
+    ],
+    [
+      12,
+      170,
+      0.28,
+      0
+    ],
+    [
+      13,
+      171,
+      0.28,
+      0
+    ],
+    [
+      14,
+      172,
+      0.28,
+      0
+    ],
+    [
+      15,
+      173,
+      0.28,
+      0
+    ],
+    [
+      16,
+      174,
+      0.28,
+      0
+    ],
+    [
+      17,
+      175,
+      0.28,
+      0
+    ],
+    [
+      18,
+      176,
+      0.28,
+      0
+    ],
+    [
+      19,
+      177,
+      0.28,
+      0
+    ],
+    [
+      9,
+      178,
+      0.28,
+      0
+    ],
+    [
+      10,
+      179,
+      0.28,
+      0
+    ],
+    [
+      11,
+      180,
+      0.28,
+      0
+    ],
+    [
+      12,
+      181,
+      0.28,
+      0
+    ],
+    [
+      13,
+      182,
+      0.28,
+      0
+    ],
+    [
+      14,
+      183,
+      0.28,
+      0
+    ],
+    [
+      15,
+      184,
+      0.28,
+      0
+    ],
+    [
+      16,
+      185,
+      0.28,
+      0
+    ],
+    [
+      17,
+      186,
+      0.28,
+      0
+    ],
+    [
+      18,
+      187,
+      0.28,
+      0
+    ],
+    [
+      19,
+      188,
+      0.28,
+      0
+    ],
+    [
+      9,
+      189,
+      0.28,
+      0
+    ],
+    [
+      10,
+      190,
+      0.28,
+      0
+    ],
+    [
+      11,
+      191,
+      0.28,
+      0
+    ],
+    [
+      12,
+      192,
+      0.28,
+      0
+    ],
+    [
+      13,
+      193,
+      0.28,
+      0
+    ],
+    [
+      14,
+      194,
+      0.28,
+      0
+    ],
+    [
+      15,
+      195,
+      0.28,
+      0
+    ],
+    [
+      16,
+      196,
+      0.28,
+      0
+    ],
+    [
+      17,
+      197,
+      0.28,
+      0
+    ],
+    [
+      18,
+      198,
+      0.28,
+      0
+    ],
+    [
+      19,
+      199,
+      0.28,
+      0
+    ],
+    [
+      9,
+      200,
+      0.28,
+      0
+    ],
+    [
+      10,
+      201,
+      0.28,
+      0
+    ],
+    [
+      11,
+      202,
+      0.28,
+      0
+    ],
+    [
+      12,
+      203,
+      0.28,
+      0
+    ],
+    [
+      13,
+      204,
+      0.28,
+      0
+    ],
+    [
+      14,
+      205,
+      0.28,
+      0
+    ],
+    [
+      15,
+      206,
+      0.28,
+      0
+    ],
+    [
+      16,
+      207,
+      0.28,
+      0
+    ],
+    [
+      17,
+      208,
+      0.28,
+      0
+    ],
+    [
+      18,
+      209,
+      0.28,
+      0
+    ],
+    [
+      19,
+      210,
+      0.28,
+      0
+    ],
+    [
+      9,
+      211,
+      0.28,
+      0
+    ],
+    [
+      10,
+      212,
+      0.28,
+      0
+    ],
+    [
+      11,
+      213,
+      0.28,
+      0
+    ],
+    [
+      12,
+      214,
+      0.28,
+      0
+    ],
+    [
+      13,
+      215,
+      0.28,
+      0
+    ],
+    [
+      14,
+      216,
+      0.28,
+      0
+    ],
+    [
+      15,
+      217,
+      0.28,
+      0
+    ],
+    [
+      16,
+      218,
+      0.28,
+      0
+    ],
+    [
+      17,
+      219,
+      0.28,
+      0
+    ],
+    [
+      18,
+      220,
+      0.28,
+      0
+    ],
+    [
+      19,
+      221,
+      0.28,
+      0
+    ],
+    [
+      9,
+      222,
+      0.28,
+      0
+    ],
+    [
+      10,
+      223,
+      0.28,
+      0
+    ],
+    [
+      11,
+      224,
+      0.28,
+      0
+    ],
+    [
+      12,
+      225,
+      0.28,
+      0
+    ],
+    [
+      13,
+      226,
+      0.28,
+      0
+    ],
+    [
+      14,
+      227,
+      0.28,
+      0
+    ],
+    [
+      15,
+      228,
+      0.28,
+      0
+    ],
+    [
+      16,
+      229,
+      0.28,
+      0
+    ],
+    [
+      17,
+      230,
+      0.28,
+      0
+    ],
+    [
+      18,
+      231,
+      0.28,
+      0
+    ],
+    [
+      19,
+      232,
+      0.28,
+      0
+    ],
+    [
+      9,
+      233,
+      0.28,
+      0
+    ],
+    [
+      10,
+      234,
+      0.28,
+      0
+    ],
+    [
+      11,
+      235,
+      0.28,
+      0
+    ],
+    [
+      12,
+      236,
+      0.28,
+      0
+    ],
+    [
+      13,
+      237,
+      0.28,
+      0
+    ],
+    [
+      14,
+      238,
+      0.28,
+      0
+    ],
+    [
+      15,
+      239,
+      0.28,
+      0
+    ],
+    [
+      16,
+      240,
+      0.28,
+      0
+    ],
+    [
+      17,
+      241,
+      0.28,
+      0
+    ],
+    [
+      18,
+      242,
+      0.28,
+      0
+    ],
+    [
+      19,
+      243,
+      0.28,
+      0
+    ],
+    [
+      9,
+      244,
+      0.28,
+      0
+    ],
+    [
+      10,
+      245,
+      0.28,
+      0
+    ],
+    [
+      11,
+      246,
+      0.28,
+      0
+    ],
+    [
+      12,
+      247,
+      0.28,
+      0
+    ],
+    [
+      13,
+      248,
+      0.28,
+      0
+    ],
+    [
+      14,
+      249,
+      0.28,
+      0
+    ],
+    [
+      15,
+      250,
+      0.28,
+      0
+    ],
+    [
+      16,
+      251,
+      0.28,
+      0
+    ],
+    [
+      17,
+      252,
+      0.28,
+      0
+    ],
+    [
+      18,
+      253,
+      0.28,
+      0
+    ],
+    [
+      19,
+      254,
+      0.28,
+      0
+    ],
+    [
+      9,
+      255,
+      0.28,
+      0
+    ],
+    [
+      10,
+      256,
+      0.28,
+      0
+    ],
+    [
+      11,
+      257,
+      0.28,
+      0
+    ],
+    [
+      12,
+      258,
+      0.28,
+      0
+    ],
+    [
+      13,
+      259,
+      0.28,
+      0
+    ],
+    [
+      14,
+      260,
+      0.28,
+      0
+    ],
+    [
+      15,
+      261,
+      0.28,
+      0
+    ],
+    [
+      16,
+      262,
+      0.28,
+      0
+    ],
+    [
+      17,
+      263,
+      0.28,
+      0
+    ],
+    [
+      18,
+      264,
+      0.28,
+      0
+    ],
+    [
+      19,
+      265,
+      0.28,
+      0
+    ],
+    [
+      9,
+      266,
+      0.28,
+      0
+    ],
+    [
+      10,
+      267,
+      0.28,
+      0
+    ],
+    [
+      11,
+      268,
+      0.28,
+      0
+    ],
+    [
+      12,
+      269,
+      0.28,
+      0
+    ],
+    [
+      14,
+      270,
+      0.28,
+      0
+    ],
+    [
+      15,
+      271,
+      0.28,
+      0
+    ],
+    [
+      16,
+      272,
+      0.28,
+      0
+    ],
+    [
+      17,
+      273,
+      0.28,
+      0
+    ],
+    [
+      18,
+      274,
+      0.28,
+      0
+    ],
+    [
+      19,
+      275,
+      0.28,
+      0
+    ],
+    [
+      9,
+      276,
+      0.28,
+      0
+    ],
+    [
+      10,
+      277,
+      0.28,
+      0
+    ],
+    [
+      11,
+      278,
+      0.28,
+      0
+    ],
+    [
+      12,
+      279,
+      0.28,
+      0
+    ],
+    [
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      3,
+      0.861,
+      1
+    ],
+    [
+      5,
+      1,
+      0.856,
+      1
+    ],
+    [
+      5,
+      4,
+      0.803,
+      1
+    ],
+    [
+      2,
+      3,
+      0.783,
+      1
+    ],
+    [
+      1,
+      4,
+      0.67,
+      1
+    ],
+    [
+      5,
+      6,
+      0.441,
+      1
+    ],
+    [
+      9,
+      10,
+      0.854,
+      1
+    ],
+    [
+      13,
+      14,
+      0.812,
+      1
+    ],
+    [
+      10,
+      11,
+      0.771,
+      1
+    ],
+    [
+      20,
+      13,
+      0.756,
+      1
+    ],
+    [
+      22,
+      11,
+      0.713,
+      1
+    ],
+    [
+      23,
+      12,
+      0.713,
+      1
+    ],
+    [
+      11,
+      15,
+      0.694,
+      1
+    ],
+    [
+      9,
+      18,
+      0.602,
+      1
+    ],
+    [
+      9,
+      17,
+      0.602,
+      1
+    ],
+    [
+      9,
+      16,
+      0.602,
+      1
+    ],
+    [
+      9,
+      21,
+      0.602,
+      1
+    ],
+    [
+      25,
+      18,
+      0.522,
+      1
+    ],
+    [
+      9,
+      24,
+      0.411,
+      1
+    ],
+    [
+      28,
+      24,
+      0.411,
+      1
+    ],
+    [
+      9,
+      11,
+      0.756,
+      1
+    ],
+    [
+      9,
+      14,
+      0.704,
+      1
+    ],
+    [
+      22,
+      15,
+      0.663,
+      1
+    ],
+    [
+      13,
+      12,
+      0.652,
+      1
+    ],
+    [
+      9,
+      15,
+      0.602,
+      1
+    ],
+    [
+      9,
+      12,
+      0.602,
+      1
+    ],
+    [
+      23,
+      16,
+      0.602,
+      1
+    ],
+    [
+      20,
+      14,
+      0.522,
+      1
+    ],
+    [
+      20,
+      17,
+      0.522,
+      1
+    ],
+    [
+      21,
+      10,
+      0.522,
+      1
+    ],
+    [
+      25,
+      10,
+      0.411,
+      1
+    ],
+    [
+      25,
+      21,
+      0.411,
+      1
+    ],
+    [
+      10,
+      24,
+      0.411,
+      1
+    ],
+    [
+      24,
+      17,
+      0.411,
+      1
+    ],
+    [
+      24,
+      12,
+      0.411,
+      1
+    ],
+    [
+      71,
+      99,
+      0.8,
+      1
+    ],
+    [
+      71,
+      178,
+      0.8,
+      1
+    ],
+    [
+      50,
+      69,
+      0.8,
+      1
+    ],
+    [
+      38,
+      69,
+      0.8,
+      1
+    ],
+    [
+      35,
+      69,
+      0.8,
+      1
+    ],
+    [
+      34,
+      69,
+      0.8,
+      1
+    ],
+    [
+      37,
+      69,
+      0.8,
+      1
+    ],
+    [
+      52,
+      69,
+      0.8,
+      1
+    ],
+    [
+      36,
+      69,
+      0.8,
+      1
+    ],
+    [
+      84,
+      147,
+      0.8,
+      1
+    ],
+    [
+      69,
+      84,
+      0.8,
+      1
+    ],
+    [
+      84,
+      114,
+      0.8,
+      1
+    ],
+    [
+      84,
+      99,
+      0.8,
+      1
+    ],
+    [
+      49,
+      84,
+      0.8,
+      1
+    ],
+    [
+      84,
+      222,
+      0.8,
+      1
+    ],
+    [
+      155,
+      211,
+      0.8,
+      1
+    ],
+    [
+      155,
+      167,
+      0.8,
+      1
+    ],
+    [
+      167,
+      200,
+      0.8,
+      1
+    ],
+    [
+      51,
+      114,
+      0.8,
+      1
+    ],
+    [
+      114,
+      128,
+      0.8,
+      1
+    ],
+    [
+      61,
+      142,
+      0.8,
+      1
+    ],
+    [
+      108,
+      187,
+      0.8,
+      1
+    ],
+    [
+      93,
+      151,
+      0.8,
+      1
+    ],
+    [
+      123,
+      231,
+      0.8,
+      1
+    ],
+    [
+      93,
+      164,
+      0.8,
+      1
+    ],
+    [
+      137,
+      176,
+      0.8,
+      1
+    ],
+    [
+      78,
+      242,
+      0.8,
+      1
+    ],
+    [
+      70,
+      100,
+      0.8,
+      1
+    ],
+    [
+      70,
+      85,
+      0.8,
+      1
+    ],
+    [
+      70,
+      129,
+      0.8,
+      1
+    ],
+    [
+      70,
+      143,
+      0.8,
+      1
+    ],
+    [
+      71,
+      156,
+      0.8,
+      1
+    ],
+    [
+      70,
+      115,
+      0.8,
+      1
+    ],
+    [
+      71,
+      180,
+      0.8,
+      1
+    ],
+    [
+      86,
+      169,
+      0.8,
+      1
+    ],
+    [
+      86,
+      116,
+      0.8,
+      1
+    ],
+    [
+      116,
+      144,
+      0.8,
+      1
+    ],
+    [
+      51,
+      116,
+      0.8,
+      1
+    ],
+    [
+      130,
+      191,
+      0.8,
+      1
+    ],
+    [
+      101,
+      130,
+      0.8,
+      1
+    ],
+    [
+      101,
+      157,
+      0.8,
+      1
+    ],
+    [
+      51,
+      101,
+      0.8,
+      1
+    ],
+    [
+      90,
+      105,
+      0.8,
+      1
+    ],
+    [
+      75,
+      120,
+      0.8,
+      1
+    ],
+    [
+      161,
+      173,
+      0.8,
+      1
+    ],
+    [
+      68,
+      83,
+      0.8,
+      1
+    ],
+    [
+      68,
+      98,
+      0.8,
+      1
+    ],
+    [
+      59,
+      210,
+      0.8,
+      1
+    ],
+    [
+      109,
+      138,
+      0.8,
+      1
+    ],
+    [
+      79,
+      94,
+      0.8,
+      1
+    ],
+    [
+      94,
+      124,
+      0.8,
+      1
+    ],
+    [
+      94,
+      177,
+      0.8,
+      1
+    ],
+    [
+      94,
+      275,
+      0.8,
+      1
+    ],
+    [
+      59,
+      165,
+      0.8,
+      1
+    ],
+    [
+      94,
+      165,
+      0.8,
+      1
+    ],
+    [
+      165,
+      254,
+      0.8,
+      1
+    ],
+    [
+      109,
+      165,
+      0.8,
+      1
+    ],
+    [
+      124,
+      199,
+      0.8,
+      1
+    ],
+    [
+      124,
+      232,
+      0.8,
+      1
+    ],
+    [
+      124,
+      265,
+      0.8,
+      1
+    ],
+    [
+      124,
+      152,
+      0.8,
+      1
+    ],
+    [
+      79,
+      199,
+      0.8,
+      1
+    ],
+    [
+      79,
+      232,
+      0.8,
+      1
+    ],
+    [
+      79,
+      265,
+      0.8,
+      1
+    ],
+    [
+      79,
+      152,
+      0.8,
+      1
+    ],
+    [
+      177,
+      199,
+      0.8,
+      1
+    ],
+    [
+      177,
+      275,
+      0.8,
+      1
+    ],
+    [
+      152,
+      177,
+      0.8,
+      1
+    ],
+    [
+      138,
+      188,
+      0.8,
+      1
+    ],
+    [
+      188,
+      243,
+      0.8,
+      1
+    ],
+    [
+      109,
+      188,
+      0.8,
+      1
+    ],
+    [
+      138,
+      210,
+      0.8,
+      1
+    ],
+    [
+      138,
+      221,
+      0.8,
+      1
+    ],
+    [
+      109,
+      221,
+      0.8,
+      1
+    ],
+    [
+      66,
+      111,
+      0.8,
+      1
+    ],
+    [
+      81,
+      111,
+      0.8,
+      1
+    ],
+    [
+      66,
+      81,
+      0.8,
+      1
+    ],
+    [
+      96,
+      126,
+      0.8,
+      1
+    ],
+    [
+      96,
+      140,
+      0.8,
+      1
+    ],
+    [
+      81,
+      96,
+      0.8,
+      1
+    ],
+    [
+      88,
+      132,
+      0.8,
+      1
+    ],
+    [
+      33,
+      88,
+      0.8,
+      1
+    ],
+    [
+      73,
+      88,
+      0.8,
+      1
+    ],
+    [
+      73,
+      118,
+      0.8,
+      1
+    ],
+    [
+      73,
+      103,
+      0.8,
+      1
+    ],
+    [
+      119,
+      133,
+      0.8,
+      1
+    ],
+    [
+      73,
+      89,
+      0.8,
+      1
+    ],
+    [
+      104,
+      172,
+      0.8,
+      1
+    ],
+    [
+      104,
+      183,
+      0.8,
+      1
+    ],
+    [
+      147,
+      205,
+      0.8,
+      1
+    ],
+    [
+      77,
+      163,
+      0.8,
+      1
+    ],
+    [
+      77,
+      136,
+      0.8,
+      1
+    ],
+    [
+      122,
+      175,
+      0.8,
+      1
+    ],
+    [
+      122,
+      186,
+      0.8,
+      1
+    ],
+    [
+      92,
+      208,
+      0.8,
+      1
+    ],
+    [
+      92,
+      107,
+      0.8,
+      1
+    ],
+    [
+      77,
+      92,
+      0.8,
+      1
+    ],
+    [
+      77,
+      150,
+      0.8,
+      1
+    ],
+    [
+      135,
+      185,
+      0.8,
+      1
+    ],
+    [
+      162,
+      174,
+      0.8,
+      1
+    ],
+    [
+      135,
+      174,
+      0.8,
+      1
+    ],
+    [
+      106,
+      121,
+      0.8,
+      1
+    ],
+    [
+      106,
+      162,
+      0.8,
+      1
+    ],
+    [
+      106,
+      135,
+      0.8,
+      1
+    ],
+    [
+      76,
+      91,
+      0.8,
+      1
+    ],
+    [
+      91,
+      149,
+      0.8,
+      1
+    ],
+    [
+      91,
+      162,
+      0.8,
+      1
+    ],
+    [
+      91,
+      135,
+      0.8,
+      1
+    ],
+    [
+      117,
+      131,
+      0.8,
+      1
+    ],
+    [
+      87,
+      131,
+      0.8,
+      1
+    ],
+    [
+      117,
+      145,
+      0.8,
+      1
+    ],
+    [
+      72,
+      102,
+      0.8,
+      1
+    ],
+    [
+      102,
+      181,
+      0.8,
+      1
+    ],
+    [
+      102,
+      192,
+      0.8,
+      1
+    ],
+    [
+      102,
+      203,
+      0.8,
+      1
+    ],
+    [
+      102,
+      214,
+      0.8,
+      1
+    ],
+    [
+      80,
+      95,
+      0.8,
+      1
+    ],
+    [
+      105,
+      184,
+      0.8,
+      1
+    ],
+    [
+      45,
+      58,
+      0.8,
+      1
+    ],
+    [
+      30,
+      45,
+      0.8,
+      1
+    ],
+    [
+      41,
+      45,
+      0.8,
+      1
+    ],
+    [
+      31,
+      42,
+      0.8,
+      1
+    ],
+    [
+      42,
+      55,
+      0.8,
+      1
+    ],
+    [
+      40,
+      54,
+      0.8,
+      1
+    ],
+    [
+      40,
+      57,
+      0.8,
+      1
+    ],
+    [
+      40,
+      53,
+      0.8,
+      1
+    ],
+    [
+      32,
+      43,
+      0.8,
+      1
+    ],
+    [
+      43,
+      56,
+      0.8,
+      1
+    ],
+    [
+      51,
+      71,
+      0.8,
+      1
+    ],
+    [
+      51,
+      86,
+      0.8,
+      1
+    ],
+    [
+      90,
+      134,
+      0.8,
+      1
+    ],
+    [
+      90,
+      148,
+      0.8,
+      1
+    ],
+    [
+      33,
+      103,
+      0.8,
+      1
+    ],
+    [
+      33,
+      118,
+      0.8,
+      1
+    ],
+    [
+      33,
+      73,
+      0.8,
+      1
+    ],
+    [
+      33,
+      119,
+      0.8,
+      1
+    ],
+    [
+      33,
+      89,
+      0.8,
+      1
+    ],
+    [
+      33,
+      131,
+      0.8,
+      1
+    ],
+    [
+      29,
+      44,
+      0.8,
+      1
+    ],
+    [
+      29,
+      38,
+      0.8,
+      1
+    ],
+    [
+      29,
+      61,
+      0.8,
+      1
+    ],
+    [
+      29,
+      50,
+      0.8,
+      1
+    ],
+    [
+      29,
+      51,
+      0.8,
+      1
+    ],
+    [
+      29,
+      71,
+      0.8,
+      1
+    ],
+    [
+      29,
+      35,
+      0.8,
+      1
+    ],
+    [
+      29,
+      34,
+      0.8,
+      1
+    ],
+    [
+      29,
+      37,
+      0.8,
+      1
+    ],
+    [
+      29,
+      36,
+      0.8,
+      1
+    ],
+    [
+      29,
+      52,
+      0.8,
+      1
+    ],
+    [
+      38,
+      45,
+      0.8,
+      1
+    ],
+    [
+      41,
+      50,
+      0.8,
+      1
+    ],
+    [
+      30,
+      44,
+      0.8,
+      1
+    ],
+    [
+      30,
+      51,
+      0.8,
+      1
+    ],
+    [
+      30,
+      71,
+      0.8,
+      1
+    ],
+    [
+      42,
+      51,
+      0.8,
+      1
+    ],
+    [
+      42,
+      71,
+      0.8,
+      1
+    ],
+    [
+      42,
+      86,
+      0.8,
+      1
+    ],
+    [
+      42,
+      101,
+      0.8,
+      1
+    ],
+    [
+      35,
+      42,
+      0.8,
+      1
+    ],
+    [
+      42,
+      75,
+      0.8,
+      1
+    ],
+    [
+      42,
+      90,
+      0.8,
+      1
+    ],
+    [
+      51,
+      55,
+      0.8,
+      1
+    ],
+    [
+      44,
+      48,
+      0.8,
+      1
+    ],
+    [
+      34,
+      40,
+      0.8,
+      1
+    ],
+    [
+      37,
+      40,
+      0.8,
+      1
+    ],
+    [
+      40,
+      103,
+      0.8,
+      1
+    ],
+    [
+      40,
+      118,
+      0.8,
+      1
+    ],
+    [
+      33,
+      40,
+      0.8,
+      1
+    ],
+    [
+      40,
+      88,
+      0.8,
+      1
+    ],
+    [
+      40,
+      73,
+      0.8,
+      1
+    ],
+    [
+      33,
+      54,
+      0.8,
+      1
+    ],
+    [
+      54,
+      73,
+      0.8,
+      1
+    ],
+    [
+      44,
+      57,
+      0.8,
+      1
+    ],
+    [
+      43,
+      87,
+      0.8,
+      1
+    ],
+    [
+      43,
+      72,
+      0.8,
+      1
+    ],
+    [
+      43,
+      117,
+      0.8,
+      1
+    ],
+    [
+      43,
+      52,
+      0.8,
+      1
+    ],
+    [
+      36,
+      43,
+      0.8,
+      1
+    ],
+    [
+      43,
+      76,
+      0.8,
+      1
+    ],
+    [
+      32,
+      44,
+      0.8,
+      1
+    ],
+    [
+      32,
+      33,
+      0.8,
+      1
+    ],
+    [
+      29,
+      58,
+      0.8,
+      1
+    ],
+    [
+      29,
+      41,
+      0.8,
+      1
+    ],
+    [
+      29,
+      30,
+      0.8,
+      1
+    ],
+    [
+      29,
+      31,
+      0.8,
+      1
+    ],
+    [
+      29,
+      55,
+      0.8,
+      1
+    ],
+    [
+      29,
+      54,
+      0.8,
+      1
+    ],
+    [
+      29,
+      57,
+      0.8,
+      1
+    ],
+    [
+      29,
+      56,
+      0.8,
+      1
+    ],
+    [
+      29,
+      32,
+      0.8,
+      1
+    ],
+    [
+      30,
+      41,
+      0.8,
+      1
+    ],
+    [
+      30,
+      31,
+      0.8,
+      1
+    ],
+    [
+      31,
+      55,
+      0.8,
+      1
+    ],
+    [
+      53,
+      54,
+      0.8,
+      1
+    ],
+    [
+      32,
+      53,
+      0.8,
+      1
+    ],
+    [
+      50,
+      189,
+      0.8,
+      1
+    ],
+    [
+      78,
+      93,
+      0.8,
+      1
+    ],
+    [
+      50,
+      70,
+      0.8,
+      1
+    ],
+    [
+      50,
+      100,
+      0.8,
+      1
+    ],
+    [
+      100,
+      168,
+      0.8,
+      1
+    ],
+    [
+      50,
+      85,
+      0.8,
+      1
+    ],
+    [
+      85,
+      234,
+      0.8,
+      1
+    ],
+    [
+      50,
+      129,
+      0.8,
+      1
+    ],
+    [
+      50,
+      143,
+      0.8,
+      1
+    ],
+    [
+      143,
+      245,
+      0.8,
+      1
+    ],
+    [
+      50,
+      277,
+      0.8,
+      1
+    ],
+    [
+      50,
+      201,
+      0.8,
+      1
+    ],
+    [
+      50,
+      212,
+      0.8,
+      1
+    ],
+    [
+      50,
+      223,
+      0.8,
+      1
+    ],
+    [
+      50,
+      156,
+      0.8,
+      1
+    ],
+    [
+      156,
+      190,
+      0.8,
+      1
+    ],
+    [
+      50,
+      115,
+      0.8,
+      1
+    ],
+    [
+      115,
+      179,
+      0.8,
+      1
+    ],
+    [
+      50,
+      256,
+      0.8,
+      1
+    ],
+    [
+      256,
+      267,
+      0.8,
+      1
+    ],
+    [
+      75,
+      105,
+      0.8,
+      1
+    ],
+    [
+      51,
+      120,
+      0.8,
+      1
+    ],
+    [
+      76,
+      149,
+      0.8,
+      1
+    ],
+    [
+      29,
+      69,
+      0.8,
+      1
+    ],
+    [
+      29,
+      114,
+      0.8,
+      1
+    ],
+    [
+      29,
+      128,
+      0.8,
+      1
+    ],
+    [
+      29,
+      99,
+      0.8,
+      1
+    ],
+    [
+      29,
+      142,
+      0.8,
+      1
+    ],
+    [
+      29,
+      222,
+      0.8,
+      1
+    ],
+    [
+      29,
+      84,
+      0.8,
+      1
+    ],
+    [
+      29,
+      49,
+      0.8,
+      1
+    ],
+    [
+      58,
+      253,
+      0.8,
+      1
+    ],
+    [
+      58,
+      78,
+      0.8,
+      1
+    ],
+    [
+      58,
+      123,
+      0.8,
+      1
+    ],
+    [
+      58,
+      108,
+      0.8,
+      1
+    ],
+    [
+      58,
+      137,
+      0.8,
+      1
+    ],
+    [
+      38,
+      58,
+      0.8,
+      1
+    ],
+    [
+      41,
+      61,
+      0.8,
+      1
+    ],
+    [
+      61,
+      110,
+      0.8,
+      1
+    ],
+    [
+      61,
+      125,
+      0.8,
+      1
+    ],
+    [
+      61,
+      80,
+      0.8,
+      1
+    ],
+    [
+      30,
+      85,
+      0.8,
+      1
+    ],
+    [
+      30,
+      115,
+      0.8,
+      1
+    ],
+    [
+      30,
+      277,
+      0.8,
+      1
+    ],
+    [
+      30,
+      156,
+      0.8,
+      1
+    ],
+    [
+      30,
+      143,
+      0.8,
+      1
+    ],
+    [
+      30,
+      129,
+      0.8,
+      1
+    ],
+    [
+      30,
+      223,
+      0.8,
+      1
+    ],
+    [
+      30,
+      212,
+      0.8,
+      1
+    ],
+    [
+      30,
+      50,
+      0.8,
+      1
+    ],
+    [
+      30,
+      256,
+      0.8,
+      1
+    ],
+    [
+      30,
+      201,
+      0.8,
+      1
+    ],
+    [
+      30,
+      70,
+      0.8,
+      1
+    ],
+    [
+      30,
+      168,
+      0.8,
+      1
+    ],
+    [
+      30,
+      234,
+      0.8,
+      1
+    ],
+    [
+      30,
+      179,
+      0.8,
+      1
+    ],
+    [
+      30,
+      245,
+      0.8,
+      1
+    ],
+    [
+      30,
+      190,
+      0.8,
+      1
+    ],
+    [
+      30,
+      267,
+      0.8,
+      1
+    ],
+    [
+      30,
+      100,
+      0.8,
+      1
+    ],
+    [
+      31,
+      116,
+      0.8,
+      1
+    ],
+    [
+      31,
+      86,
+      0.8,
+      1
+    ],
+    [
+      31,
+      191,
+      0.8,
+      1
+    ],
+    [
+      31,
+      202,
+      0.8,
+      1
+    ],
+    [
+      31,
+      130,
+      0.8,
+      1
+    ],
+    [
+      31,
+      157,
+      0.8,
+      1
+    ],
+    [
+      31,
+      101,
+      0.8,
+      1
+    ],
+    [
+      31,
+      71,
+      0.8,
+      1
+    ],
+    [
+      31,
+      180,
+      0.8,
+      1
+    ],
+    [
+      31,
+      51,
+      0.8,
+      1
+    ],
+    [
+      31,
+      169,
+      0.8,
+      1
+    ],
+    [
+      31,
+      144,
+      0.8,
+      1
+    ],
+    [
+      55,
+      90,
+      0.8,
+      1
+    ],
+    [
+      55,
+      75,
+      0.8,
+      1
+    ],
+    [
+      35,
+      55,
+      0.8,
+      1
+    ],
+    [
+      47,
+      67,
+      0.8,
+      1
+    ],
+    [
+      48,
+      83,
+      0.8,
+      1
+    ],
+    [
+      48,
+      98,
+      0.8,
+      1
+    ],
+    [
+      48,
+      68,
+      0.8,
+      1
+    ],
+    [
+      39,
+      177,
+      0.8,
+      1
+    ],
+    [
+      39,
+      275,
+      0.8,
+      1
+    ],
+    [
+      39,
+      199,
+      0.8,
+      1
+    ],
+    [
+      39,
+      265,
+      0.8,
+      1
+    ],
+    [
+      39,
+      232,
+      0.8,
+      1
+    ],
+    [
+      39,
+      79,
+      0.8,
+      1
+    ],
+    [
+      39,
+      124,
+      0.8,
+      1
+    ],
+    [
+      39,
+      152,
+      0.8,
+      1
+    ],
+    [
+      39,
+      210,
+      0.8,
+      1
+    ],
+    [
+      39,
+      109,
+      0.8,
+      1
+    ]
+  ]
+}

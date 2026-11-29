@@ -1,0 +1,8200 @@
+{
+  "slug": "sited-2027",
+  "name": "SITED 2027 Conference Portal",
+  "galaxy": "institutions",
+  "domain": "University & EdTech",
+  "status": "Live",
+  "graphSource": "SITED 2027.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 1440,
+    "links": 2705,
+    "communities": 109,
+    "files": 142
+  },
+  "counts": {
+    "dirs": 19,
+    "files": 142,
+    "symbols": 118,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 320
+  },
+  "stars": [
+    {
+      "id": "sited-2027-repo",
+      "kind": "repo",
+      "label": "SITED 2027 Conference Portal",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "test/e2e/helpers/fixtures.js",
+      "nodeCount": 1440,
+      "dirCount": 19,
+      "fileCount": 142,
+      "linkCount": 2705
+    },
+    {
+      "id": "sited-2027-dir-0",
+      "kind": "dir",
+      "label": "public",
+      "dir": "public",
+      "parentIdx": 0,
+      "orbitRadius": 4.502,
+      "orbitAngle": 3.56,
+      "orbitTilt": 0.295,
+      "orbitSpeed": 0.037,
+      "x": -4.113,
+      "y": -1.752,
+      "z": -0.533,
+      "weight": 0.836,
+      "file": "public/dashboard.js",
+      "fileCount": 29,
+      "nodeCount": 209
+    },
+    {
+      "id": "sited-2027-dir-1",
+      "kind": "dir",
+      "label": "lib",
+      "dir": "lib",
+      "parentIdx": 0,
+      "orbitRadius": 4.77,
+      "orbitAngle": 5.96,
+      "orbitTilt": -0.604,
+      "orbitSpeed": -0.058,
+      "x": 4.524,
+      "y": -1.245,
+      "z": 0.86,
+      "weight": 0.84,
+      "file": "lib/mailer.js",
+      "fileCount": 14,
+      "nodeCount": 255
+    },
+    {
+      "id": "sited-2027-dir-2",
+      "kind": "dir",
+      "label": "test/e2e/helpers",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 0,
+      "orbitRadius": 5.255,
+      "orbitAngle": 2.077,
+      "orbitTilt": 0.685,
+      "orbitSpeed": 0.061,
+      "x": -2.549,
+      "y": 3.56,
+      "z": 2.906,
+      "weight": 0.724,
+      "file": "test/e2e/helpers/fixtures.js",
+      "fileCount": 5,
+      "nodeCount": 44
+    },
+    {
+      "id": "sited-2027-dir-3",
+      "kind": "dir",
+      "label": "public/images/committee",
+      "dir": "public/images/committee",
+      "parentIdx": 0,
+      "orbitRadius": 5.544,
+      "orbitAngle": 4.477,
+      "orbitTilt": -0.247,
+      "orbitSpeed": -0.039,
+      "x": -1.292,
+      "y": -5.227,
+      "z": 1.319,
+      "weight": 0.769,
+      "file": "public/images/committee/vc-decor-right.png",
+      "fileCount": 19,
+      "nodeCount": 65
+    },
+    {
+      "id": "sited-2027-dir-4",
+      "kind": "dir",
+      "label": "test",
+      "dir": "test",
+      "parentIdx": 0,
+      "orbitRadius": 5.278,
+      "orbitAngle": 0.594,
+      "orbitTilt": 0.776,
+      "orbitSpeed": 0.051,
+      "x": 4.374,
+      "y": 2.107,
+      "z": 2.07,
+      "weight": 0.812,
+      "file": "test/m4_features.test.js",
+      "fileCount": 12,
+      "nodeCount": 166
+    },
+    {
+      "id": "sited-2027-dir-5",
+      "kind": "dir",
+      "label": "test/e2e/tier1-features",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 0,
+      "orbitRadius": 5.725,
+      "orbitAngle": 2.994,
+      "orbitTilt": -0.55,
+      "orbitSpeed": -0.049,
+      "x": -5.662,
+      "y": 0.718,
+      "z": -0.441,
+      "weight": 0.766,
+      "file": "test/e2e/tier1-features/camera-ready.test.js",
+      "fileCount": 8,
+      "nodeCount": 83
+    },
+    {
+      "id": "sited-2027-dir-6",
+      "kind": "dir",
+      "label": "public/images/themes",
+      "dir": "public/images/themes",
+      "parentIdx": 0,
+      "orbitRadius": 6.064,
+      "orbitAngle": 5.394,
+      "orbitTilt": 0.361,
+      "orbitSpeed": 0.041,
+      "x": 3.82,
+      "y": -4.406,
+      "z": -1.663,
+      "weight": 0.769,
+      "file": "public/images/themes/track-11_1795602440862.jpg",
+      "fileCount": 12,
+      "nodeCount": 79
+    },
+    {
+      "id": "sited-2027-dir-7",
+      "kind": "dir",
+      "label": "routes",
+      "dir": "routes",
+      "parentIdx": 0,
+      "orbitRadius": 6.475,
+      "orbitAngle": 1.511,
+      "orbitTilt": -0.409,
+      "orbitSpeed": -0.04,
+      "x": 0.389,
+      "y": 5.929,
+      "z": -2.571,
+      "weight": 0.777,
+      "file": "routes/staff.js",
+      "fileCount": 5,
+      "nodeCount": 105
+    },
+    {
+      "id": "sited-2027-dir-8",
+      "kind": "dir",
+      "label": "lib/ai",
+      "dir": "lib/ai",
+      "parentIdx": 0,
+      "orbitRadius": 6.956,
+      "orbitAngle": 3.911,
+      "orbitTilt": 0.339,
+      "orbitSpeed": 0.037,
+      "x": -4.998,
+      "y": -4.563,
+      "z": -1.607,
+      "weight": 0.787,
+      "file": "lib/ai/knowledgeBase.js",
+      "fileCount": 7,
+      "nodeCount": 120
+    },
+    {
+      "id": "sited-2027-dir-9",
+      "kind": "dir",
+      "label": "test/e2e/tier4-scenarios",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 0,
+      "orbitRadius": 7.351,
+      "orbitAngle": 0.027,
+      "orbitTilt": -0.365,
+      "orbitSpeed": -0.059,
+      "x": 7.349,
+      "y": 0.188,
+      "z": -0.072,
+      "weight": 0.737,
+      "file": "test/e2e/tier4-scenarios/security-containment.test.js",
+      "fileCount": 5,
+      "nodeCount": 55
+    },
+    {
+      "id": "sited-2027-dir-10",
+      "kind": "dir",
+      "label": "public/images",
+      "dir": "public/images",
+      "parentIdx": 0,
+      "orbitRadius": 7.417,
+      "orbitAngle": 2.427,
+      "orbitTilt": 0.631,
+      "orbitSpeed": 0.031,
+      "x": -5.604,
+      "y": 3.924,
+      "z": 2.865,
+      "weight": 0.75,
+      "file": "public/images/cited-logo-crop.png",
+      "fileCount": 8,
+      "nodeCount": 63
+    },
+    {
+      "id": "sited-2027-dir-11",
+      "kind": "dir",
+      "label": "test/e2e/tier2-boundaries",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 0,
+      "orbitRadius": 7.752,
+      "orbitAngle": 4.827,
+      "orbitTilt": -0.459,
+      "orbitSpeed": -0.044,
+      "x": 0.889,
+      "y": -6.905,
+      "z": 3.409,
+      "weight": 0.717,
+      "file": "test/e2e/tier2-boundaries/file-access-safety.test.js",
+      "fileCount": 4,
+      "nodeCount": 41
+    },
+    {
+      "id": "sited-2027-dir-12",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 7.974,
+      "orbitAngle": 0.944,
+      "orbitTilt": 0.725,
+      "orbitSpeed": 0.029,
+      "x": 4.676,
+      "y": 4.833,
+      "z": 4.284,
+      "weight": 0.726,
+      "file": "server.js",
+      "fileCount": 3,
+      "nodeCount": 50
+    },
+    {
+      "id": "sited-2027-dir-13",
+      "kind": "dir",
+      "label": "public/partials",
+      "dir": "public/partials",
+      "parentIdx": 0,
+      "orbitRadius": 8.423,
+      "orbitAngle": 3.344,
+      "orbitTilt": -0.479,
+      "orbitSpeed": -0.033,
+      "x": -8.251,
+      "y": -1.503,
+      "z": 0.78,
+      "weight": 0.668,
+      "file": "public/partials/committee-members.html",
+      "fileCount": 4,
+      "nodeCount": 16
+    },
+    {
+      "id": "sited-2027-dir-14",
+      "kind": "dir",
+      "label": "test/e2e/tier3-pairwise",
+      "dir": "test/e2e/tier3-pairwise",
+      "parentIdx": 0,
+      "orbitRadius": 8.662,
+      "orbitAngle": 5.744,
+      "orbitTilt": 0.494,
+      "orbitSpeed": 0.037,
+      "x": 7.433,
+      "y": -3.914,
+      "z": -2.11,
+      "weight": 0.673,
+      "file": "test/e2e/tier3-pairwise/role-matrix.test.js",
+      "fileCount": 2,
+      "nodeCount": 22
+    },
+    {
+      "id": "sited-2027-dir-15",
+      "kind": "dir",
+      "label": "test/e2e/tier5-adversarial",
+      "dir": "test/e2e/tier5-adversarial",
+      "parentIdx": 0,
+      "orbitRadius": 8.827,
+      "orbitAngle": 1.861,
+      "orbitTilt": -0.512,
+      "orbitSpeed": -0.039,
+      "x": -2.524,
+      "y": 7.372,
+      "z": -4.146,
+      "weight": 0.652,
+      "file": "test/e2e/tier5-adversarial/adversarial-coverage.test.js",
+      "fileCount": 1,
+      "nodeCount": 17
+    },
+    {
+      "id": "sited-2027-dir-16",
+      "kind": "dir",
+      "label": "public/images/avatars",
+      "dir": "public/images/avatars",
+      "parentIdx": 0,
+      "orbitRadius": 9.074,
+      "orbitAngle": 4.261,
+      "orbitTilt": 0.646,
+      "orbitSpeed": 0.038,
+      "x": -3.96,
+      "y": -6.521,
+      "z": -4.912,
+      "weight": 0.648,
+      "file": "public/images/avatars/23-st-026_1795075400311.png",
+      "fileCount": 2,
+      "nodeCount": 14
+    },
+    {
+      "id": "sited-2027-dir-17",
+      "kind": "dir",
+      "label": "scripts",
+      "dir": "scripts",
+      "parentIdx": 0,
+      "orbitRadius": 9.143,
+      "orbitAngle": 0.378,
+      "orbitTilt": -0.777,
+      "orbitSpeed": -0.032,
+      "x": 8.499,
+      "y": 2.404,
+      "z": -2.362,
+      "weight": 0.645,
+      "file": "scripts/seed.js",
+      "fileCount": 1,
+      "nodeCount": 15
+    },
+    {
+      "id": "sited-2027-dir-18",
+      "kind": "dir",
+      "label": "public/banners",
+      "dir": "public/banners",
+      "parentIdx": 0,
+      "orbitRadius": 9.833,
+      "orbitAngle": 2.778,
+      "orbitTilt": 0.245,
+      "orbitSpeed": 0.047,
+      "x": -9.189,
+      "y": 3.397,
+      "z": 0.85,
+      "weight": 0.587,
+      "file": "public/banners/hero-home.jpg",
+      "fileCount": 1,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-0",
+      "kind": "file",
+      "label": "Helpers / Fixtures",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 3,
+      "file": "test/e2e/helpers/fixtures.js",
+      "symbols": [
+        "generateTitle()",
+        "generateAbstract()"
+      ],
+      "orbitRadius": 3.495,
+      "orbitSpeed": 0.11,
+      "x": -0.009,
+      "y": 1.64,
+      "z": 1.467,
+      "weight": 0.52,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-1",
+      "kind": "file",
+      "label": "Helpers / Assertions",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 3,
+      "file": "test/e2e/helpers/assertions.js",
+      "symbols": [
+        "assertStatus()",
+        "assertSuccess()"
+      ],
+      "orbitRadius": 3.345,
+      "orbitSpeed": -0.096,
+      "x": -0.624,
+      "y": 1.045,
+      "z": 1.833,
+      "weight": 0.494,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-detail-s2",
+      "kind": "file",
+      "label": "Routes / Staff",
+      "dir": "routes",
+      "parentIdx": 8,
+      "file": "routes/staff.js",
+      "symbols": [
+        "handleRemarksModeration()",
+        "load()"
+      ],
+      "orbitRadius": 3.712,
+      "orbitSpeed": 0.14,
+      "x": 2.146,
+      "y": 3.012,
+      "z": -1.094,
+      "weight": 0.498,
+      "nodeCount": 44
+    },
+    {
+      "id": "sited-2027-detail-s3",
+      "kind": "file",
+      "label": "Lib / Mailer",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/mailer.js",
+      "symbols": [
+        "sendMail()",
+        "getSmtpConfig()"
+      ],
+      "orbitRadius": 1.92,
+      "orbitSpeed": -0.075,
+      "x": 3.81,
+      "y": 0.535,
+      "z": 0.946,
+      "weight": 0.504,
+      "nodeCount": 71
+    },
+    {
+      "id": "sited-2027-file-4",
+      "kind": "file",
+      "label": "Server",
+      "dir": "(root)",
+      "parentIdx": 13,
+      "file": "server.js",
+      "symbols": [
+        "esc()",
+        "renderPage()"
+      ],
+      "orbitRadius": 4.083,
+      "orbitSpeed": 0.071,
+      "x": 2.547,
+      "y": 2.048,
+      "z": 2.19,
+      "weight": 0.479,
+      "nodeCount": 20
+    },
+    {
+      "id": "sited-2027-file-5",
+      "kind": "file",
+      "label": "Helpers / ApiClient",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 3,
+      "file": "test/e2e/helpers/apiClient.js",
+      "symbols": [
+        "Apiclient.createForRole()",
+        "Apiclient.request()"
+      ],
+      "orbitRadius": 3.114,
+      "orbitSpeed": -0.083,
+      "x": -0.74,
+      "y": 1.501,
+      "z": 1.428,
+      "weight": 0.474,
+      "nodeCount": 15
+    },
+    {
+      "id": "sited-2027-file-6",
+      "kind": "file",
+      "label": "Helpers / TestServer",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 3,
+      "file": "test/e2e/helpers/testServer.js",
+      "symbols": [
+        "createTestServer()",
+        "close()"
+      ],
+      "orbitRadius": 3.52,
+      "orbitSpeed": 0.142,
+      "x": -0.275,
+      "y": 1.067,
+      "z": 1.904,
+      "weight": 0.461,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-7",
+      "kind": "file",
+      "label": "Helpers / DataIsolation",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 3,
+      "file": "test/e2e/helpers/dataIsolation.js",
+      "symbols": [
+        "setupIsolatedDataEnv()",
+        "fs"
+      ],
+      "orbitRadius": 3.29,
+      "orbitSpeed": -0.084,
+      "x": -1.055,
+      "y": 0.881,
+      "z": 1.718,
+      "weight": 0.458,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-8",
+      "kind": "file",
+      "label": "Lib / Validate",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/validate.js",
+      "symbols": [
+        "httpError()",
+        "isEmail()"
+      ],
+      "orbitRadius": 2.499,
+      "orbitSpeed": 0.143,
+      "x": 3.335,
+      "y": 0.916,
+      "z": 0.458,
+      "weight": 0.458,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-9",
+      "kind": "file",
+      "label": "Routes / Submissions",
+      "dir": "routes",
+      "parentIdx": 8,
+      "file": "routes/submissions.js",
+      "symbols": [
+        "findForAuthor()",
+        "authorView()"
+      ],
+      "orbitRadius": 3.338,
+      "orbitSpeed": -0.096,
+      "x": 1.79,
+      "y": 3.452,
+      "z": -0.826,
+      "weight": 0.464,
+      "nodeCount": 23
+    },
+    {
+      "id": "sited-2027-file-10",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/auth.js",
+      "symbols": [
+        "lib/auth.js",
+        "readSession()"
+      ],
+      "orbitRadius": 2.585,
+      "orbitSpeed": 0.065,
+      "x": 3.623,
+      "y": 0.988,
+      "z": -0.082,
+      "weight": 0.463,
+      "nodeCount": 28
+    },
+    {
+      "id": "sited-2027-file-11",
+      "kind": "file",
+      "label": "Routes / Auth",
+      "dir": "routes",
+      "parentIdx": 8,
+      "file": "routes/auth.js",
+      "symbols": [
+        "routes/auth.js",
+        "handleRegistration()"
+      ],
+      "orbitRadius": 2.892,
+      "orbitSpeed": -0.081,
+      "x": 1.987,
+      "y": 3.757,
+      "z": -1.527,
+      "weight": 0.453,
+      "nodeCount": 17
+    },
+    {
+      "id": "sited-2027-file-12",
+      "kind": "file",
+      "label": "Tier5 Adversarial / Adversarial Coverage.test",
+      "dir": "test/e2e/tier5-adversarial",
+      "parentIdx": 16,
+      "file": "test/e2e/tier5-adversarial/adversarial-coverage.test.js",
+      "symbols": [
+        "createSubmission()",
+        "buildAdversarialDocx()"
+      ],
+      "orbitRadius": 3.836,
+      "orbitSpeed": 0.072,
+      "x": -1.636,
+      "y": 4.491,
+      "z": -1.775,
+      "weight": 0.448,
+      "nodeCount": 17
+    },
+    {
+      "id": "sited-2027-file-13",
+      "kind": "file",
+      "label": "Lib / Tracks",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/tracks.js",
+      "symbols": [
+        "getTracks()",
+        "getActiveTracks()"
+      ],
+      "orbitRadius": 2.023,
+      "orbitSpeed": -0.08,
+      "x": 3.114,
+      "y": 0.168,
+      "z": 1.185,
+      "weight": 0.448,
+      "nodeCount": 18
+    },
+    {
+      "id": "sited-2027-file-14",
+      "kind": "file",
+      "label": "Ai / KnowledgeBase",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/knowledgeBase.js",
+      "symbols": [
+        "Knowledgebase.indexDocument()",
+        "Knowledgebase.save()"
+      ],
+      "orbitRadius": 2.882,
+      "orbitSpeed": 0.105,
+      "x": -3.38,
+      "y": -2.213,
+      "z": -1.199,
+      "weight": 0.453,
+      "nodeCount": 27
+    },
+    {
+      "id": "sited-2027-file-15",
+      "kind": "file",
+      "label": "Test / M4 Features.test",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/m4_features.test.js",
+      "symbols": [
+        "req()",
+        "buildValidDocxBuffer()"
+      ],
+      "orbitRadius": 1.569,
+      "orbitSpeed": -0.128,
+      "x": 3.827,
+      "y": 2.656,
+      "z": 0.705,
+      "weight": 0.444,
+      "nodeCount": 21
+    },
+    {
+      "id": "sited-2027-file-16",
+      "kind": "file",
+      "label": "Lib / ConferenceSettings",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/conferenceSettings.js",
+      "symbols": [
+        "renderDynamicDocxTemplate()",
+        "updateSettings()"
+      ],
+      "orbitRadius": 2.198,
+      "orbitSpeed": 0.071,
+      "x": 2.586,
+      "y": -0.298,
+      "z": 0.436,
+      "weight": 0.442,
+      "nodeCount": 21
+    },
+    {
+      "id": "sited-2027-file-17",
+      "kind": "file",
+      "label": "Public / Dashboard",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/dashboard.js",
+      "symbols": [
+        "showToast()",
+        "setupAdminTabsNav()"
+      ],
+      "orbitRadius": 1.889,
+      "orbitSpeed": -0.129,
+      "x": -4.294,
+      "y": 0.128,
+      "z": -0.541,
+      "weight": 0.467,
+      "nodeCount": 51
+    },
+    {
+      "id": "sited-2027-detail-s1",
+      "kind": "file",
+      "label": "Lib / PdfGenerator",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/pdfGenerator.js",
+      "symbols": [
+        "generateBlindPdf()",
+        "PdfDoc"
+      ],
+      "orbitRadius": 1.592,
+      "orbitSpeed": 0.107,
+      "x": 4.515,
+      "y": 0.007,
+      "z": -0.124,
+      "weight": 0.442,
+      "nodeCount": 23
+    },
+    {
+      "id": "sited-2027-file-19",
+      "kind": "file",
+      "label": "Tier4 Scenarios / Security Containment.test",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 10,
+      "file": "test/e2e/tier4-scenarios/security-containment.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 2.934,
+      "orbitSpeed": -0.086,
+      "x": 4.679,
+      "y": 1.27,
+      "z": 0.487,
+      "weight": 0.427,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-20",
+      "kind": "file",
+      "label": "Lib / FsSafe",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/fsSafe.js",
+      "symbols": [
+        "safeWriteJsonSync()",
+        "fs"
+      ],
+      "orbitRadius": 1.311,
+      "orbitSpeed": 0.104,
+      "x": 4.452,
+      "y": -0.712,
+      "z": 2.055,
+      "weight": 0.417,
+      "nodeCount": 4
+    },
+    {
+      "id": "sited-2027-file-21",
+      "kind": "file",
+      "label": "Lib / ActivityLogger",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/activityLogger.js",
+      "symbols": [
+        "logActivity()",
+        "saveAll()"
+      ],
+      "orbitRadius": 2.21,
+      "orbitSpeed": -0.115,
+      "x": 3.411,
+      "y": 0.364,
+      "z": -0.167,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-22",
+      "kind": "file",
+      "label": "Tier1 Features / Camera Ready.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/camera-ready.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 2.566,
+      "orbitSpeed": 0.065,
+      "x": -3.525,
+      "y": 1.838,
+      "z": 0.433,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-23",
+      "kind": "file",
+      "label": "Tier1 Features / Submission Contract.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/submission-contract.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertProb..."
+      ],
+      "orbitRadius": 2.414,
+      "orbitSpeed": -0.127,
+      "x": -3.902,
+      "y": 1.584,
+      "z": 0.966,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-24",
+      "kind": "file",
+      "label": "Tier2 Boundaries / File Access Safety.test",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 12,
+      "file": "test/e2e/tier2-boundaries/file-access-safety.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 3.564,
+      "orbitSpeed": 0.067,
+      "x": 0.586,
+      "y": -3.415,
+      "z": 2.752,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-25",
+      "kind": "file",
+      "label": "Tier4 Scenarios / Duplicate Coi Safeguards.test",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 10,
+      "file": "test/e2e/tier4-scenarios/duplicate-coi-safeguards.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 3.338,
+      "orbitSpeed": -0.096,
+      "x": 4.328,
+      "y": 1.034,
+      "z": 1.071,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-26",
+      "kind": "file",
+      "label": "Tier4 Scenarios / Happy Path Lifecycle.test",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 10,
+      "file": "test/e2e/tier4-scenarios/happy-path-lifecycle.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess }"
+      ],
+      "orbitRadius": 3.094,
+      "orbitSpeed": 0.103,
+      "x": 4.316,
+      "y": 0.73,
+      "z": 0.221,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-27",
+      "kind": "file",
+      "label": "Tier4 Scenarios / Revision Cycle Journey.test",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 10,
+      "file": "test/e2e/tier4-scenarios/revision-cycle-journey.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess }"
+      ],
+      "orbitRadius": 2.926,
+      "orbitSpeed": -0.107,
+      "x": 4.626,
+      "y": 0.628,
+      "z": 0.907,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-28",
+      "kind": "file",
+      "label": "Tier4 Scenarios / Terminal Proceedings.test",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 10,
+      "file": "test/e2e/tier4-scenarios/terminal-proceedings.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess }"
+      ],
+      "orbitRadius": 3.081,
+      "orbitSpeed": 0.112,
+      "x": 4.352,
+      "y": 0.123,
+      "z": 0.642,
+      "weight": 0.425,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-detail-s6",
+      "kind": "file",
+      "label": "Ai / FallbackManager",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/fallbackManager.js",
+      "symbols": [
+        "synthesizeFromRagContext()",
+        "Fallbackmanager.answerQuery()"
+      ],
+      "orbitRadius": 3.205,
+      "orbitSpeed": -0.109,
+      "x": -2.819,
+      "y": -2.375,
+      "z": -0.748,
+      "weight": 0.436,
+      "nodeCount": 22
+    },
+    {
+      "id": "sited-2027-file-30",
+      "kind": "file",
+      "label": "Lib / Upload",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/upload.js",
+      "symbols": [
+        "accept()",
+        "discard()"
+      ],
+      "orbitRadius": 1.874,
+      "orbitSpeed": 0.081,
+      "x": 5.201,
+      "y": 0.495,
+      "z": 0.701,
+      "weight": 0.427,
+      "nodeCount": 14
+    },
+    {
+      "id": "sited-2027-file-31",
+      "kind": "file",
+      "label": "Public / Dashboard",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/dashboard.html",
+      "symbols": [
+        "Role-Based Conference Dashboard Shell (pu...",
+        "Administrator Workspace & Submissions Mon..."
+      ],
+      "orbitRadius": 1.863,
+      "orbitSpeed": -0.14,
+      "x": -4.898,
+      "y": -0.161,
+      "z": 0.037,
+      "weight": 0.427,
+      "nodeCount": 14
+    },
+    {
+      "id": "sited-2027-file-32",
+      "kind": "file",
+      "label": "Lib / Users",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/users.js",
+      "symbols": [
+        "getUsers()",
+        "saveUsers()"
+      ],
+      "orbitRadius": 1.736,
+      "orbitSpeed": 0.13,
+      "x": 3.143,
+      "y": -0.2,
+      "z": 0.979,
+      "weight": 0.432,
+      "nodeCount": 19
+    },
+    {
+      "id": "sited-2027-file-33",
+      "kind": "file",
+      "label": "Tier1 Features / Editorial Review.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/editorial-review.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 2.391,
+      "orbitSpeed": -0.083,
+      "x": -3.406,
+      "y": 1.4,
+      "z": -0.04,
+      "weight": 0.422,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-34",
+      "kind": "file",
+      "label": "Tier1 Features / Reviewer Workflow.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/reviewer-workflow.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 2.786,
+      "orbitSpeed": 0.103,
+      "x": -3.219,
+      "y": 1.247,
+      "z": 0.789,
+      "weight": 0.422,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-35",
+      "kind": "file",
+      "label": "Tier2 Boundaries / Submission Limits.test",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 12,
+      "file": "test/e2e/tier2-boundaries/submission-limits.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertProb..."
+      ],
+      "orbitRadius": 3.344,
+      "orbitSpeed": -0.113,
+      "x": 0.103,
+      "y": -3.672,
+      "z": 3.078,
+      "weight": 0.422,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-36",
+      "kind": "file",
+      "label": "Test / Smtp Workflow.test",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/smtp_workflow.test.js",
+      "symbols": [
+        "createDashboardDomHarness()",
+        "waitForIdle()"
+      ],
+      "orbitRadius": 1.26,
+      "orbitSpeed": 0.07,
+      "x": 3.981,
+      "y": 3.173,
+      "z": 2.614,
+      "weight": 0.442,
+      "nodeCount": 29
+    },
+    {
+      "id": "sited-2027-file-37",
+      "kind": "file",
+      "label": "Test / VerifyAllRequirements",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/verifyAllRequirements.js",
+      "symbols": [
+        "getCookie()",
+        "request()"
+      ],
+      "orbitRadius": 1.78,
+      "orbitSpeed": -0.102,
+      "x": 3.572,
+      "y": 1.818,
+      "z": 0.507,
+      "weight": 0.429,
+      "nodeCount": 17
+    },
+    {
+      "id": "sited-2027-file-38",
+      "kind": "file",
+      "label": "Tier1 Features / Ai Assessment.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/ai-assessment.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertForbidden }"
+      ],
+      "orbitRadius": 2.31,
+      "orbitSpeed": 0.076,
+      "x": -3.631,
+      "y": 0.909,
+      "z": 0.642,
+      "weight": 0.419,
+      "nodeCount": 10
+    },
+    {
+      "id": "sited-2027-file-39",
+      "kind": "file",
+      "label": "Ai / Providers",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/providers.js",
+      "symbols": [
+        "ProviderManager",
+        "Providers.getSettings()"
+      ],
+      "orbitRadius": 3.322,
+      "orbitSpeed": -0.132,
+      "x": -2.776,
+      "y": -2.094,
+      "z": -1.648,
+      "weight": 0.432,
+      "nodeCount": 21
+    },
+    {
+      "id": "sited-2027-file-40",
+      "kind": "file",
+      "label": "Tier3 Pairwise / Role Matrix.test",
+      "dir": "test/e2e/tier3-pairwise",
+      "parentIdx": 15,
+      "file": "test/e2e/tier3-pairwise/role-matrix.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertForbidden }"
+      ],
+      "orbitRadius": 3.816,
+      "orbitSpeed": 0.119,
+      "x": 4.689,
+      "y": -1.636,
+      "z": -0.753,
+      "weight": 0.419,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-41",
+      "kind": "file",
+      "label": "Tier1 Features / Dual File Downloads.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/dual-file-downloads.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus }"
+      ],
+      "orbitRadius": 2.526,
+      "orbitSpeed": -0.145,
+      "x": -3.208,
+      "y": 0.74,
+      "z": 0.154,
+      "weight": 0.417,
+      "nodeCount": 10
+    },
+    {
+      "id": "sited-2027-file-42",
+      "kind": "file",
+      "label": "Lib / Notifications",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/notifications.js",
+      "symbols": [
+        "createNotification()",
+        "saveAll()"
+      ],
+      "orbitRadius": 2.049,
+      "orbitSpeed": 0.08,
+      "x": 4.063,
+      "y": 0.104,
+      "z": -0.613,
+      "weight": 0.419,
+      "nodeCount": 13
+    },
+    {
+      "id": "sited-2027-file-43",
+      "kind": "file",
+      "label": "Tier3 Pairwise / Submission Matrix.test",
+      "dir": "test/e2e/tier3-pairwise",
+      "parentIdx": 15,
+      "file": "test/e2e/tier3-pairwise/submission-matrix.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus }"
+      ],
+      "orbitRadius": 3.625,
+      "orbitSpeed": -0.133,
+      "x": 4.556,
+      "y": -2.265,
+      "z": -0.647,
+      "weight": 0.417,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-44",
+      "kind": "file",
+      "label": "Lib / Store",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/store.js",
+      "symbols": [
+        "saveAll()",
+        "update()"
+      ],
+      "orbitRadius": 2.006,
+      "orbitSpeed": 0.117,
+      "x": 2.523,
+      "y": -1.185,
+      "z": 0.718,
+      "weight": 0.414,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-45",
+      "kind": "file",
+      "label": "Public / Submit",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/submit.html",
+      "symbols": [
+        "Abstract Submission Page (public/submit.h...",
+        "10 Conference Tracks Taxonomy"
+      ],
+      "orbitRadius": 1.492,
+      "orbitSpeed": -0.115,
+      "x": -4.769,
+      "y": -0.424,
+      "z": -0.709,
+      "weight": 0.401,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-46",
+      "kind": "file",
+      "label": "Lib / Conference",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/conference.js",
+      "symbols": [
+        "THEMES()",
+        "FEES"
+      ],
+      "orbitRadius": 1.813,
+      "orbitSpeed": 0.095,
+      "x": 2.909,
+      "y": -1.032,
+      "z": 0.062,
+      "weight": 0.411,
+      "nodeCount": 11
+    },
+    {
+      "id": "sited-2027-file-47",
+      "kind": "file",
+      "label": "Routes / ChatbotAdmin",
+      "dir": "routes",
+      "parentIdx": 8,
+      "file": "routes/chatbotAdmin.js",
+      "symbols": [
+        "sanitizeErrorMessage()",
+        "{ logActivity }"
+      ],
+      "orbitRadius": 2.811,
+      "orbitSpeed": -0.068,
+      "x": 0.403,
+      "y": 3.277,
+      "z": -1.64,
+      "weight": 0.414,
+      "nodeCount": 13
+    },
+    {
+      "id": "sited-2027-file-48",
+      "kind": "file",
+      "label": "Test / TestEnv",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/testEnv.js",
+      "symbols": [
+        "setupTestServer()",
+        "close()"
+      ],
+      "orbitRadius": 1.338,
+      "orbitSpeed": 0.079,
+      "x": 5.296,
+      "y": 2.92,
+      "z": 2.598,
+      "weight": 0.404,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-49",
+      "kind": "file",
+      "label": "Partials / Committee Members",
+      "dir": "public/partials",
+      "parentIdx": 14,
+      "file": "public/partials/committee-members.html",
+      "symbols": [
+        "Organizing Committee Grid Partial (@commi...",
+        "Dr. Nijah Akram (Conference Secretary & A..."
+      ],
+      "orbitRadius": 1.705,
+      "orbitSpeed": -0.143,
+      "x": -7.486,
+      "y": -0.158,
+      "z": 0.065,
+      "weight": 0.411,
+      "nodeCount": 13
+    },
+    {
+      "id": "sited-2027-file-50",
+      "kind": "file",
+      "label": "Tier2 Boundaries / Date Settings.test",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 12,
+      "file": "test/e2e/tier2-boundaries/date-settings.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 3.038,
+      "orbitSpeed": 0.116,
+      "x": 0.684,
+      "y": -4.014,
+      "z": 2.498,
+      "weight": 0.404,
+      "nodeCount": 9
+    },
+    {
+      "id": "sited-2027-file-51",
+      "kind": "file",
+      "label": "Tier1 Features / Auth Security.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/auth-security.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 2.273,
+      "orbitSpeed": -0.122,
+      "x": -3.976,
+      "y": 0.546,
+      "z": 1.074,
+      "weight": 0.404,
+      "nodeCount": 10
+    },
+    {
+      "id": "sited-2027-detail-s4",
+      "kind": "file",
+      "label": "Tier2 Boundaries / Auth Boundaries.test",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 12,
+      "file": "test/e2e/tier2-boundaries/auth-boundaries.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus, assertSuccess, assertForb..."
+      ],
+      "orbitRadius": 2.693,
+      "orbitSpeed": 0.09,
+      "x": 0.155,
+      "y": -4.358,
+      "z": 2.93,
+      "weight": 0.404,
+      "nodeCount": 10
+    },
+    {
+      "id": "sited-2027-file-53",
+      "kind": "file",
+      "label": "Ai / DefaultDocuments",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/defaultDocuments.js",
+      "symbols": [
+        "getDefaultDocuments()",
+        "{ TRACKS }"
+      ],
+      "orbitRadius": 2.541,
+      "orbitSpeed": -0.085,
+      "x": -2.816,
+      "y": -3.739,
+      "z": -0.599,
+      "weight": 0.394,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-54",
+      "kind": "file",
+      "label": "Public / Index",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/index.html",
+      "symbols": [
+        "Conference Home Page (public/index.html)",
+        "8-Stage Conference Submission & Event Tim..."
+      ],
+      "orbitRadius": 1.365,
+      "orbitSpeed": 0.117,
+      "x": -4.333,
+      "y": -0.576,
+      "z": 0.125,
+      "weight": 0.39,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-55",
+      "kind": "file",
+      "label": "Test / Chatbot.test",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/chatbot.test.js",
+      "symbols": [
+        "{ setupTestServer }",
+        "{ test, before, after, describe }"
+      ],
+      "orbitRadius": 2.654,
+      "orbitSpeed": -0.129,
+      "x": 2.061,
+      "y": 1.09,
+      "z": 1.259,
+      "weight": 0.411,
+      "nodeCount": 15
+    },
+    {
+      "id": "sited-2027-file-56",
+      "kind": "file",
+      "label": "Ai / VectorStore",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/vectorStore.js",
+      "symbols": [
+        "Vectorstore.addChunks()",
+        "Vectorstore.load()"
+      ],
+      "orbitRadius": 1.344,
+      "orbitSpeed": 0.093,
+      "x": -5.244,
+      "y": -3.27,
+      "z": -1.33,
+      "weight": 0.414,
+      "nodeCount": 19
+    },
+    {
+      "id": "sited-2027-file-57",
+      "kind": "file",
+      "label": "Public / Contact",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/contact.html",
+      "symbols": [
+        "Contact Page (public/contact.html)",
+        "SITED Secretariat (PTUT Township Lahore)"
+      ],
+      "orbitRadius": 1.838,
+      "orbitSpeed": -0.095,
+      "x": -5.722,
+      "y": -0.868,
+      "z": -0.613,
+      "weight": 0.381,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-58",
+      "kind": "file",
+      "label": "Test / Multi Role.test",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/multi_role.test.js",
+      "symbols": [
+        "call()",
+        "{ assessContent }"
+      ],
+      "orbitRadius": 1.498,
+      "orbitSpeed": 0.085,
+      "x": 5.725,
+      "y": 1.624,
+      "z": 1.638,
+      "weight": 0.404,
+      "nodeCount": 14
+    },
+    {
+      "id": "sited-2027-file-59",
+      "kind": "file",
+      "label": "Partials / Head",
+      "dir": "public/partials",
+      "parentIdx": 14,
+      "file": "public/partials/head.html",
+      "symbols": [
+        "Shared Head Partial (@head)"
+      ],
+      "orbitRadius": 1.784,
+      "orbitSpeed": -0.117,
+      "x": -6.768,
+      "y": -0.566,
+      "z": 0.461,
+      "weight": 0.377,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-60",
+      "kind": "file",
+      "label": "Tier1 Features / Contextual Errors.test",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 6,
+      "file": "test/e2e/tier1-features/contextual-errors.test.js",
+      "symbols": [
+        "{ ApiClient }",
+        "{ assertStatus }"
+      ],
+      "orbitRadius": 2.049,
+      "orbitSpeed": 0.115,
+      "x": -4.047,
+      "y": 0.037,
+      "z": 0.621,
+      "weight": 0.394,
+      "nodeCount": 9
+    },
+    {
+      "id": "sited-2027-file-61",
+      "kind": "file",
+      "label": "Ai / TextExtractor",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/textExtractor.js",
+      "symbols": [
+        "extractTextFromFile()",
+        "extractPdfText()"
+      ],
+      "orbitRadius": 3.06,
+      "orbitSpeed": -0.069,
+      "x": -2.265,
+      "y": -3.312,
+      "z": -1.033,
+      "weight": 0.394,
+      "nodeCount": 10
+    },
+    {
+      "id": "sited-2027-file-62",
+      "kind": "file",
+      "label": "Test / FullWebsiteAudit",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/fullWebsiteAudit.js",
+      "symbols": [
+        "request()",
+        "getCookie()"
+      ],
+      "orbitRadius": 1.553,
+      "orbitSpeed": 0.079,
+      "x": 4.366,
+      "y": 1.076,
+      "z": 3.231,
+      "weight": 0.401,
+      "nodeCount": 14
+    },
+    {
+      "id": "sited-2027-file-63",
+      "kind": "file",
+      "label": "Partials / Footer",
+      "dir": "public/partials",
+      "parentIdx": 14,
+      "file": "public/partials/footer.html",
+      "symbols": [
+        "Shared Footer Partial (@footer)"
+      ],
+      "orbitRadius": 1.999,
+      "orbitSpeed": -0.139,
+      "x": -6.613,
+      "y": -1.51,
+      "z": -0.366,
+      "weight": 0.372,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-64",
+      "kind": "file",
+      "label": "Partials / Header",
+      "dir": "public/partials",
+      "parentIdx": 14,
+      "file": "public/partials/header.html",
+      "symbols": [
+        "Shared Header, SVG Icon Sprite & Nav Part..."
+      ],
+      "orbitRadius": 1.911,
+      "orbitSpeed": 0.112,
+      "x": -6.526,
+      "y": -2.061,
+      "z": 0.174,
+      "weight": 0.372,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-65",
+      "kind": "file",
+      "label": "Scripts / Seed",
+      "dir": "scripts",
+      "parentIdx": 18,
+      "file": "scripts/seed.js",
+      "symbols": [
+        "file()",
+        "list"
+      ],
+      "orbitRadius": 1.55,
+      "orbitSpeed": -0.14,
+      "x": 8.655,
+      "y": 1.678,
+      "z": -1.002,
+      "weight": 0.401,
+      "nodeCount": 15
+    },
+    {
+      "id": "sited-2027-file-66",
+      "kind": "file",
+      "label": "Test / Api.test",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/api.test.js",
+      "symbols": [
+        "call()",
+        "docx()"
+      ],
+      "orbitRadius": 1.651,
+      "orbitSpeed": 0.075,
+      "x": 4.017,
+      "y": 1.441,
+      "z": 0.602,
+      "weight": 0.404,
+      "nodeCount": 17
+    },
+    {
+      "id": "sited-2027-file-67",
+      "kind": "file",
+      "label": "Public / Guidelines",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/guidelines.html",
+      "symbols": [
+        "Call for Papers & Author Guidelines Page ...",
+        "Three-Stage Paper Submission Workflow & F..."
+      ],
+      "orbitRadius": 1.571,
+      "orbitSpeed": -0.077,
+      "x": -3.596,
+      "y": -0.274,
+      "z": -0.416,
+      "weight": 0.372,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-68",
+      "kind": "file",
+      "label": "Ai / ConversationStore",
+      "dir": "lib/ai",
+      "parentIdx": 9,
+      "file": "lib/ai/conversationStore.js",
+      "symbols": [
+        "Conversationstore.logMessage()",
+        "Conversationstore.save()"
+      ],
+      "orbitRadius": 1.648,
+      "orbitSpeed": 0.142,
+      "x": -3.365,
+      "y": -4.761,
+      "z": -1.512,
+      "weight": 0.398,
+      "nodeCount": 16
+    },
+    {
+      "id": "sited-2027-file-69",
+      "kind": "file",
+      "label": "Lib / AiDetection",
+      "dir": "lib",
+      "parentIdx": 2,
+      "file": "lib/aiDetection.js",
+      "symbols": [
+        "assessContent()",
+        "assessContentAsync()"
+      ],
+      "orbitRadius": 1.136,
+      "orbitSpeed": -0.12,
+      "x": 4.187,
+      "y": -2.132,
+      "z": 1.485,
+      "weight": 0.366,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-70",
+      "kind": "file",
+      "label": "Public / Tracker",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/tracker.html",
+      "symbols": [
+        "Paper Tracker Page (public/tracker.html)"
+      ],
+      "orbitRadius": 1.741,
+      "orbitSpeed": 0.089,
+      "x": -4.615,
+      "y": -0.834,
+      "z": 0.858,
+      "weight": 0.354,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-71",
+      "kind": "file",
+      "label": "Public / Dates Fees",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/dates-fees.html",
+      "symbols": [
+        "Dates & Fees Page (public/dates-fees.html)",
+        "Per-Paper Registration Fee Schedule"
+      ],
+      "orbitRadius": 1.659,
+      "orbitSpeed": -0.103,
+      "x": -5.376,
+      "y": -1.03,
+      "z": -1.329,
+      "weight": 0.354,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-72",
+      "kind": "file",
+      "label": "Public / Hero Home.jpg",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/hero-home.jpg",
+      "symbols": [
+        "SITED 2027",
+        "hero-home.jpg (SITED 2027 Homepage Hero V..."
+      ],
+      "orbitRadius": 1.556,
+      "orbitSpeed": 0.082,
+      "x": -3.133,
+      "y": -0.889,
+      "z": 0.315,
+      "weight": 0.366,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-73",
+      "kind": "file",
+      "label": "Public / Hero Home.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/hero-home.png",
+      "symbols": [
+        "Home Page Hero Banner (hero-home.png)",
+        "Glass Door PTUT Crest and SITED 2027 Signage"
+      ],
+      "orbitRadius": 1.644,
+      "orbitSpeed": -0.147,
+      "x": -5.531,
+      "y": -1.182,
+      "z": 0.073,
+      "weight": 0.366,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-74",
+      "kind": "file",
+      "label": "Public / Login",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/login.html",
+      "symbols": [
+        "Portal Sign In & Multi-Role Registration ...",
+        "Forgot Password & Reset Token Dialog (#fo..."
+      ],
+      "orbitRadius": 1.464,
+      "orbitSpeed": 0.072,
+      "x": -3.657,
+      "y": -0.647,
+      "z": -1.379,
+      "weight": 0.354,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-75",
+      "kind": "file",
+      "label": "Public / Chatbot",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/chatbot.js",
+      "symbols": [
+        "public/chatbot.js",
+        "sendMessage()"
+      ],
+      "orbitRadius": 1.663,
+      "orbitSpeed": -0.118,
+      "x": -4.115,
+      "y": -1.503,
+      "z": 1.112,
+      "weight": 0.39,
+      "nodeCount": 17
+    },
+    {
+      "id": "sited-2027-file-76",
+      "kind": "file",
+      "label": "Routes / Chatbot",
+      "dir": "routes",
+      "parentIdx": 8,
+      "file": "routes/chatbot.js",
+      "symbols": [
+        "routes/chatbot.js",
+        "checkRateLimit()"
+      ],
+      "orbitRadius": 2.394,
+      "orbitSpeed": 0.078,
+      "x": -0.199,
+      "y": 3.644,
+      "z": -2.17,
+      "weight": 0.366,
+      "nodeCount": 8
+    },
+    {
+      "id": "sited-2027-file-77",
+      "kind": "file",
+      "label": "Test / Verify Auth And Submit Flow",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/verify_auth_and_submit_flow.js",
+      "symbols": [
+        "runTests()",
+        "getCookie()"
+      ],
+      "orbitRadius": 1.6,
+      "orbitSpeed": -0.078,
+      "x": 5.826,
+      "y": 1.77,
+      "z": 2.65,
+      "weight": 0.372,
+      "nodeCount": 10
+    },
+    {
+      "id": "sited-2027-file-78",
+      "kind": "file",
+      "label": "Public / Android Chrome 512x512.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/android-chrome-512x512.png",
+      "symbols": [
+        "Android Chrome 512x512 Brand Emblem Icon",
+        "Blue Open Book Motif"
+      ],
+      "orbitRadius": 1.773,
+      "orbitSpeed": 0.111,
+      "x": -5.84,
+      "y": -1.663,
+      "z": -0.924,
+      "weight": 0.381,
+      "nodeCount": 15
+    },
+    {
+      "id": "sited-2027-file-79",
+      "kind": "file",
+      "label": "Public / Committee",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/committee.html",
+      "symbols": [
+        "Organizing Committee Page (public/committ..."
+      ],
+      "orbitRadius": 1.13,
+      "orbitSpeed": -0.075,
+      "x": -3.071,
+      "y": -1.326,
+      "z": -0.631,
+      "weight": 0.34,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-80",
+      "kind": "file",
+      "label": "Public / Track",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/track.html",
+      "symbols": [
+        "Dynamic Track Detail Template (public/tra..."
+      ],
+      "orbitRadius": 1.684,
+      "orbitSpeed": 0.097,
+      "x": -5.38,
+      "y": -1.765,
+      "z": 0.576,
+      "weight": 0.34,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-81",
+      "kind": "file",
+      "label": "Public / Venue",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/venue.html",
+      "symbols": [
+        "Venue & Travel Page (public/venue.html)",
+        "PTUT Lahore Host Venue, Accommodation & N..."
+      ],
+      "orbitRadius": 1.755,
+      "orbitSpeed": -0.098,
+      "x": -5.504,
+      "y": -1.825,
+      "z": -1.601,
+      "weight": 0.34,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-82",
+      "kind": "file",
+      "label": "Test / Verify Track Order And Admin Save",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/verify_track_order_and_admin_save.js",
+      "symbols": [
+        "assert",
+        "expected"
+      ],
+      "orbitRadius": 1.655,
+      "orbitSpeed": 0.112,
+      "x": 3.422,
+      "y": 0.942,
+      "z": 2.759,
+      "weight": 0.372,
+      "nodeCount": 12
+    },
+    {
+      "id": "sited-2027-file-83",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 13,
+      "file": "package.json",
+      "symbols": [
+        "express",
+        "multer"
+      ],
+      "orbitRadius": 3.179,
+      "orbitSpeed": -0.118,
+      "x": 2.987,
+      "y": 3.25,
+      "z": 2.105,
+      "weight": 0.46,
+      "nodeCount": 27
+    },
+    {
+      "id": "sited-2027-file-84",
+      "kind": "file",
+      "label": "Public / 404",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/404.html",
+      "symbols": [
+        "404 Error Recovery Page (public/404.html)"
+      ],
+      "orbitRadius": 1.399,
+      "orbitSpeed": 0.113,
+      "x": -3.442,
+      "y": -2.065,
+      "z": 0.654,
+      "weight": 0.331,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-file-85",
+      "kind": "file",
+      "label": "Images / Cited Logo Crop.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-logo-crop.png",
+      "symbols": [
+        "CITED Circular 3D Emblem",
+        "CITED Cropped 3D Brand Logo (emblem, word..."
+      ],
+      "orbitRadius": 1.689,
+      "orbitSpeed": -0.081,
+      "x": -5.973,
+      "y": 5.566,
+      "z": 3,
+      "weight": 0.372,
+      "nodeCount": 13
+    },
+    {
+      "id": "sited-2027-file-86",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 13,
+      "file": "README.md",
+      "symbols": [
+        "Portal User Entry Points & Demo Credentials",
+        "SITED 2027 Conference Portal"
+      ],
+      "orbitRadius": 3.011,
+      "orbitSpeed": 0.089,
+      "x": 2.488,
+      "y": 3.107,
+      "z": 3.146,
+      "weight": 0.34,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-87",
+      "kind": "file",
+      "label": "Themes / Track 11 1795602440862.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/track-11_1795602440862.jpg",
+      "symbols": [
+        "Hand-Drawn Data Charts and Percentage Bre...",
+        "Business (Central Circled Diagram Hub)"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.11,
+      "x": 4.294,
+      "y": -2.847,
+      "z": -1.805,
+      "weight": 0.366,
+      "nodeCount": 12
+    },
+    {
+      "id": "sited-2027-file-88",
+      "kind": "file",
+      "label": "Public / Submit",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/submit.js",
+      "symbols": [
+        "prefillAuthorFields()",
+        "clientProblems()"
+      ],
+      "orbitRadius": 1.785,
+      "orbitSpeed": 0.13,
+      "x": -5.841,
+      "y": -2.127,
+      "z": -0.289,
+      "weight": 0.366,
+      "nodeCount": 12
+    },
+    {
+      "id": "sited-2027-file-89",
+      "kind": "file",
+      "label": "Public / Favicon.svg",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/favicon.svg",
+      "symbols": [
+        "Embedded 512x512 3D Brand Emblem PNG",
+        "Engineering, Computing, and Growth Symbolism"
+      ],
+      "orbitRadius": 1.822,
+      "orbitSpeed": -0.101,
+      "x": -3.16,
+      "y": -2.851,
+      "z": -1.63,
+      "weight": 0.347,
+      "nodeCount": 9
+    },
+    {
+      "id": "sited-2027-file-90",
+      "kind": "file",
+      "label": "Images / Cited Logo Before Sited.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-logo-before-sited.png",
+      "symbols": [
+        "CITED Legacy Institutional Logo",
+        "Blue Crescent with Circuit Traces Motif"
+      ],
+      "orbitRadius": 1.703,
+      "orbitSpeed": 0.101,
+      "x": -6.512,
+      "y": 5.167,
+      "z": 3.594,
+      "weight": 0.347,
+      "nodeCount": 9
+    },
+    {
+      "id": "sited-2027-file-91",
+      "kind": "file",
+      "label": "Images / Sited Logo.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/sited-logo.png",
+      "symbols": [
+        "SITED Official Logo",
+        "Blue-Red-Green 3D Beveled Visual Identity"
+      ],
+      "orbitRadius": 1.632,
+      "orbitSpeed": -0.078,
+      "x": -5.96,
+      "y": 5.116,
+      "z": 1.808,
+      "weight": 0.347,
+      "nodeCount": 9
+    },
+    {
+      "id": "sited-2027-file-92",
+      "kind": "file",
+      "label": "Public / Tracker",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/tracker.js",
+      "symbols": [
+        "render()",
+        "actionHtml()"
+      ],
+      "orbitRadius": 1.707,
+      "orbitSpeed": 0.127,
+      "x": -4.485,
+      "y": -2.613,
+      "z": 0.893,
+      "weight": 0.347,
+      "nodeCount": 9
+    },
+    {
+      "id": "sited-2027-file-93",
+      "kind": "file",
+      "label": "Test / Extraction.test",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/extraction.test.js",
+      "symbols": [
+        "{ test, describe }",
+        "AdmZip"
+      ],
+      "orbitRadius": 1.657,
+      "orbitSpeed": -0.075,
+      "x": 4.544,
+      "y": 0.505,
+      "z": 1.683,
+      "weight": 0.331,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-94",
+      "kind": "file",
+      "label": "Images / Cited Logo 3d.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-logo-3d.png",
+      "symbols": [
+        "CITED 3D Brand Logo",
+        "Globe and Open Book Motif"
+      ],
+      "orbitRadius": 1.633,
+      "orbitSpeed": 0.121,
+      "x": -5.336,
+      "y": 4.596,
+      "z": 4.329,
+      "weight": 0.34,
+      "nodeCount": 8
+    },
+    {
+      "id": "sited-2027-file-95",
+      "kind": "file",
+      "label": "Images / Cited Logo Transparent.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-logo-transparent.png",
+      "symbols": [
+        "CITED Transparent 3D Logo",
+        "Blue-Red-Green 3D Brand Palette"
+      ],
+      "orbitRadius": 1.703,
+      "orbitSpeed": -0.136,
+      "x": -7.307,
+      "y": 3.959,
+      "z": 2.91,
+      "weight": 0.34,
+      "nodeCount": 8
+    },
+    {
+      "id": "sited-2027-file-96",
+      "kind": "file",
+      "label": "Themes / Theme 01 Ai Computing.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-01-ai-computing.jpg",
+      "symbols": [
+        "Neural Network Model",
+        "Theme 01 AI Computing Illustration"
+      ],
+      "orbitRadius": 1.627,
+      "orbitSpeed": 0.144,
+      "x": 3.229,
+      "y": -2.987,
+      "z": -1.131,
+      "weight": 0.34,
+      "nodeCount": 8
+    },
+    {
+      "id": "sited-2027-file-97",
+      "kind": "file",
+      "label": "Public / Script",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/script.js",
+      "symbols": [
+        "clearClientSessionState()",
+        "clearTrackingStorage()"
+      ],
+      "orbitRadius": 1.756,
+      "orbitSpeed": -0.148,
+      "x": -5.279,
+      "y": -2.612,
+      "z": -1.525,
+      "weight": 0.34,
+      "nodeCount": 8
+    },
+    {
+      "id": "sited-2027-file-98",
+      "kind": "file",
+      "label": "Public / Android Chrome 192x192.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/android-chrome-192x192.png",
+      "symbols": [
+        "Android Chrome 192x192 Web App Icon",
+        "Red Toothed Gear Arc Motif"
+      ],
+      "orbitRadius": 1.832,
+      "orbitSpeed": 0.119,
+      "x": -2.741,
+      "y": -2.964,
+      "z": -0.453,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-99",
+      "kind": "file",
+      "label": "Public / Favicon 32x32.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/favicon-32x32.png",
+      "symbols": [
+        "Favicon 32x32 Emblem",
+        "Blue Crescent and Lattice Motif"
+      ],
+      "orbitRadius": 1.76,
+      "orbitSpeed": -0.091,
+      "x": -5.45,
+      "y": -2.782,
+      "z": -0.035,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-100",
+      "kind": "file",
+      "label": "Public / Favicon 48x48.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/favicon-48x48.png",
+      "symbols": [
+        "Favicon 48x48 Tri-Color Circular Emblem Icon",
+        "48x48 Site Favicon Brand Identity"
+      ],
+      "orbitRadius": 1.74,
+      "orbitSpeed": 0.078,
+      "x": -4.37,
+      "y": -3.085,
+      "z": -1.622,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-101",
+      "kind": "file",
+      "label": "Avatars / 23 St 026 1795075400311.png",
+      "dir": "public/images/avatars",
+      "parentIdx": 17,
+      "file": "public/images/avatars/23-st-026_1795075400311.png",
+      "symbols": [
+        "SITED Emblem Avatar Image",
+        "Circuit Board Traces and Crescent Arc (Te..."
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": -0.072,
+      "x": -4.447,
+      "y": -5.049,
+      "z": -5.331,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-102",
+      "kind": "file",
+      "label": "Avatars / Admin 1795074879050.png",
+      "dir": "public/images/avatars",
+      "parentIdx": 17,
+      "file": "public/images/avatars/admin_1795074879050.png",
+      "symbols": [
+        "SITED Brand Logo (Admin Avatar)",
+        "Three Stylized Figures Motif (People and ..."
+      ],
+      "orbitRadius": 1.672,
+      "orbitSpeed": 0.071,
+      "x": -4.197,
+      "y": -8.164,
+      "z": -5.116,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-103",
+      "kind": "file",
+      "label": "Committee / Vc Decor Right.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/vc-decor-right.png",
+      "symbols": [
+        "VC Decorative Right Background Banner",
+        "Blue-Duotone Academic Campus Building Pho..."
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.101,
+      "x": -1.482,
+      "y": -3.609,
+      "z": 1.454,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-104",
+      "kind": "file",
+      "label": "Themes / Theme 02 Electronics Automation.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-02-electronics-automation.jpg",
+      "symbols": [
+        "Electronics and Automation",
+        "Printed Circuit Board and IC Assembly"
+      ],
+      "orbitRadius": 1.67,
+      "orbitSpeed": 0.077,
+      "x": 4.101,
+      "y": -3.476,
+      "z": -3.022,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-105",
+      "kind": "file",
+      "label": "Themes / Theme 06 Architecture Sustainable.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-06-architecture-sustainable.jpg",
+      "symbols": [
+        "Black Steel and Glass Skyscraper Towers",
+        "International Style Curtain-Wall Architec..."
+      ],
+      "orbitRadius": 1.656,
+      "orbitSpeed": -0.088,
+      "x": 5.277,
+      "y": -4.098,
+      "z": -0.939,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-106",
+      "kind": "file",
+      "label": "Themes / Track 12 1795602524915.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/track-12_1795602524915.jpg",
+      "symbols": [
+        "Track 12 Conference Stage Photo",
+        "Blue Illuminated Stage Backdrop"
+      ],
+      "orbitRadius": 1.653,
+      "orbitSpeed": 0.094,
+      "x": 2.223,
+      "y": -4.289,
+      "z": -2.076,
+      "weight": 0.331,
+      "nodeCount": 7
+    },
+    {
+      "id": "sited-2027-file-107",
+      "kind": "file",
+      "label": "Test / Verify Conferai",
+      "dir": "test",
+      "parentIdx": 5,
+      "file": "test/verify_conferai.js",
+      "symbols": [
+        "runVerification()",
+        "record()"
+      ],
+      "orbitRadius": 1.832,
+      "orbitSpeed": -0.128,
+      "x": 3.901,
+      "y": 0.338,
+      "z": 2.121,
+      "weight": 0.321,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-108",
+      "kind": "file",
+      "label": "Public / Apple Touch Icon Precomposed.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/apple-touch-icon-precomposed.png",
+      "symbols": [
+        "Apple Touch Icon Precomposed Emblem",
+        "Blue Crescent Arc with Circuit Traces"
+      ],
+      "orbitRadius": 1.7,
+      "orbitSpeed": 0.146,
+      "x": -4.014,
+      "y": -3.172,
+      "z": 0.396,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-109",
+      "kind": "file",
+      "label": "Public / Apple Touch Icon.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/apple-touch-icon.png",
+      "symbols": [
+        "Apple Touch Icon Circular Emblem",
+        "Global Knowledge Motif (Blue Globe and Op..."
+      ],
+      "orbitRadius": 1.717,
+      "orbitSpeed": -0.066,
+      "x": -5.213,
+      "y": -3.055,
+      "z": -0.734,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-110",
+      "kind": "file",
+      "label": "Images / Cited Logo Old.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-logo-old.png",
+      "symbols": [
+        "CITED Legacy Logo Image (cited-logo-old.png)",
+        "Fountain Pen Nib Visual Motif"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": 0.112,
+      "x": -4.228,
+      "y": 3.275,
+      "z": 2.26,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-111",
+      "kind": "file",
+      "label": "Images / Cited Logo.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-logo.png",
+      "symbols": [
+        "SITED Institutional Logo (cited-logo.png)",
+        "Global Education & Knowledge Motif (Open ..."
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": -0.108,
+      "x": -6.582,
+      "y": 3.088,
+      "z": 3.889,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-112",
+      "kind": "file",
+      "label": "Themes / Theme 03 Mechanical Manufacturing.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-03-mechanical-manufacturing.jpg",
+      "symbols": [
+        "5-Axis CNC Machining Center (Haas UM-750)",
+        "Theme 03: Mechanical Manufacturing"
+      ],
+      "orbitRadius": 1.685,
+      "orbitSpeed": 0.067,
+      "x": 5.378,
+      "y": -4.637,
+      "z": -2.261,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-113",
+      "kind": "file",
+      "label": "Themes / Theme 04 Automotive Mobility.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-04-automotive-mobility.jpg",
+      "symbols": [
+        "Theme 04 Automotive & Mobility Image",
+        "E-Mobility (Electromobility)"
+      ],
+      "orbitRadius": 1.656,
+      "orbitSpeed": -0.148,
+      "x": 3.321,
+      "y": -5.053,
+      "z": -0.222,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-114",
+      "kind": "file",
+      "label": "Themes / Theme 09 Business Innovation.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-09-business-innovation.jpg",
+      "symbols": [
+        "Sticky-Note Affinity Board",
+        "Collaborative Ideation Workshop"
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.082,
+      "x": 3.185,
+      "y": -5.364,
+      "z": -2.846,
+      "weight": 0.321,
+      "nodeCount": 6
+    },
+    {
+      "id": "sited-2027-file-115",
+      "kind": "file",
+      "label": "Banners / Hero Home.jpg",
+      "dir": "public/banners",
+      "parentIdx": 19,
+      "file": "public/banners/hero-home.jpg",
+      "symbols": [
+        "Hero Home Banner Image (hero-home.jpg)",
+        "Collaborative Technology Lab and Campus E..."
+      ],
+      "orbitRadius": 1.604,
+      "orbitSpeed": -0.086,
+      "x": -7.946,
+      "y": 4.398,
+      "z": 0.689,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-116",
+      "kind": "file",
+      "label": "Committee / Vc Campus Bg.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/vc-campus-bg.png",
+      "symbols": [
+        "VC Campus Background Graphic",
+        "Vice Chancellor Committee Card Backdrop"
+      ],
+      "orbitRadius": 1.639,
+      "orbitSpeed": 0.12,
+      "x": -2.139,
+      "y": -3.977,
+      "z": 1.956,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-117",
+      "kind": "file",
+      "label": "Committee / Vc Decor Left.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/vc-decor-left.png",
+      "symbols": [
+        "Committee VC Spotlight Profile",
+        "VC Decor Left Committee Portrait Image"
+      ],
+      "orbitRadius": 1.633,
+      "orbitSpeed": -0.087,
+      "x": -1.554,
+      "y": -4.034,
+      "z": 0.236,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-118",
+      "kind": "file",
+      "label": "Themes / Theme 05 Civil Engineering.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-05-civil-engineering.jpg",
+      "symbols": [
+        "Civil Engineering",
+        "Theme 05: Civil Engineering Photograph"
+      ],
+      "orbitRadius": 1.705,
+      "orbitSpeed": 0.125,
+      "x": 5.174,
+      "y": -5.36,
+      "z": -1.26,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-119",
+      "kind": "file",
+      "label": "Themes / Theme 07 Energy Sustainability.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-07-energy-sustainability.jpg",
+      "symbols": [
+        "Theme 07 Energy & Sustainability Hero Pho...",
+        "Theme 07: Energy and Sustainability"
+      ],
+      "orbitRadius": 1.666,
+      "orbitSpeed": -0.116,
+      "x": 2.969,
+      "y": -5.836,
+      "z": -1.582,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-120",
+      "kind": "file",
+      "label": "Themes / Theme 08 Fashion Textiles.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-08-fashion-textiles.jpg",
+      "symbols": [
+        "Theme 08 Fashion Textiles Photograph",
+        "Fashion and Textiles Theme"
+      ],
+      "orbitRadius": 1.698,
+      "orbitSpeed": 0.091,
+      "x": 4.43,
+      "y": -5.816,
+      "z": -2.386,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-121",
+      "kind": "file",
+      "label": "Themes / Theme 10 Education Learning.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 7,
+      "file": "public/images/themes/theme-10-education-learning.jpg",
+      "symbols": [
+        "Theme 10 Education and Learning Photograph",
+        "Classroom Workshop and Seminar"
+      ],
+      "orbitRadius": 1.735,
+      "orbitSpeed": -0.105,
+      "x": 4.031,
+      "y": -6.128,
+      "z": -1.671,
+      "weight": 0.31,
+      "nodeCount": 5
+    },
+    {
+      "id": "sited-2027-file-122",
+      "kind": "file",
+      "label": "Public / Favicon 16x16.png",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/favicon-16x16.png",
+      "symbols": [
+        "Circular Tri-Color Gear Emblem",
+        "Central Blue and Green Crest Motif"
+      ],
+      "orbitRadius": 1.712,
+      "orbitSpeed": 0.072,
+      "x": -3.581,
+      "y": -3.36,
+      "z": -0.785,
+      "weight": 0.297,
+      "nodeCount": 4
+    },
+    {
+      "id": "sited-2027-file-123",
+      "kind": "file",
+      "label": "Images / Cited Mark.png",
+      "dir": "public/images",
+      "parentIdx": 11,
+      "file": "public/images/cited-mark.png",
+      "symbols": [
+        "Central Fountain Pen Nib Motif",
+        "CITED Brand Mark"
+      ],
+      "orbitRadius": 1.642,
+      "orbitSpeed": -0.078,
+      "x": -6.134,
+      "y": 2.381,
+      "z": 3.052,
+      "weight": 0.297,
+      "nodeCount": 4
+    },
+    {
+      "id": "sited-2027-file-124",
+      "kind": "file",
+      "label": "Committee / Dr Nijah Akram.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-nijah-akram.png",
+      "symbols": [
+        "Committee Headshot Portrait of Smiling Wo...",
+        "Dr. Nijah Akram"
+      ],
+      "orbitRadius": 1.609,
+      "orbitSpeed": 0.067,
+      "x": -0.36,
+      "y": -4.325,
+      "z": 2.271,
+      "weight": 0.297,
+      "nodeCount": 4
+    },
+    {
+      "id": "sited-2027-file-125",
+      "kind": "file",
+      "label": "Committee / Dr Usman Rashid.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-usman-rashid.jpg",
+      "symbols": [
+        "Dr. Usman Rashid Portrait",
+        "Committee Member"
+      ],
+      "orbitRadius": 1.658,
+      "orbitSpeed": -0.072,
+      "x": -2.876,
+      "y": -4.792,
+      "z": 1.089,
+      "weight": 0.297,
+      "nodeCount": 4
+    },
+    {
+      "id": "sited-2027-file-126",
+      "kind": "file",
+      "label": "Committee / Engr Muhammad Noman.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/engr-muhammad-noman.png",
+      "symbols": [
+        "Engr. Muhammad Noman Portrait Image",
+        "Committee Member"
+      ],
+      "orbitRadius": 1.636,
+      "orbitSpeed": 0.137,
+      "x": 0.183,
+      "y": -4.973,
+      "z": 0.659,
+      "weight": 0.297,
+      "nodeCount": 4
+    },
+    {
+      "id": "sited-2027-file-127",
+      "kind": "file",
+      "label": "Committee / Ateeq Ur Rehman.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/ateeq-ur-rehman.jpg",
+      "symbols": [
+        "Ateeq-ur-Rehman Formal Headshot Portrait ...",
+        "Committee"
+      ],
+      "orbitRadius": 1.674,
+      "orbitSpeed": -0.105,
+      "x": -1.887,
+      "y": -5.046,
+      "z": 2.873,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-128",
+      "kind": "file",
+      "label": "Committee / Dr Adeel Akram.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-adeel-akram.jpg",
+      "symbols": [
+        "Committee Member Profile",
+        "Dr. Adeel Akram"
+      ],
+      "orbitRadius": 1.655,
+      "orbitSpeed": 0.133,
+      "x": -2.115,
+      "y": -5.339,
+      "z": -0.112,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-129",
+      "kind": "file",
+      "label": "Committee / Dr Ali Tabraiz.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-ali-tabraiz.jpg",
+      "symbols": [
+        "Committee Member",
+        "Dr. Ali Tabraiz"
+      ],
+      "orbitRadius": 1.652,
+      "orbitSpeed": -0.131,
+      "x": 0.244,
+      "y": -5.537,
+      "z": 1.844,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-130",
+      "kind": "file",
+      "label": "Committee / Dr Hafiz Abdul Mouqeet.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-hafiz-abdul-mouqeet.jpg",
+      "symbols": [
+        "Committee Member",
+        "Dr. Hafiz Abdul Mouqeet"
+      ],
+      "orbitRadius": 1.683,
+      "orbitSpeed": 0.129,
+      "x": -2.868,
+      "y": -5.701,
+      "z": 1.67,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-131",
+      "kind": "file",
+      "label": "Committee / Dr Hafiz Mouqeet.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-hafiz-mouqeet.jpg",
+      "symbols": [
+        "Committee Member Profile",
+        "Dr. Hafiz Mouqeet"
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": -0.084,
+      "x": -0.794,
+      "y": -5.963,
+      "z": -0.098,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-132",
+      "kind": "file",
+      "label": "Committee / Dr Hafiz Muhammad Obaid.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-hafiz-muhammad-obaid.png",
+      "symbols": [
+        "Committee Member",
+        "Dr. Hafiz Muhammad Obaid"
+      ],
+      "orbitRadius": 1.697,
+      "orbitSpeed": 0.113,
+      "x": -1.059,
+      "y": -6.069,
+      "z": 2.774,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-133",
+      "kind": "file",
+      "label": "Committee / Dr Zaigham Mushtaq.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-zaigham-mushtaq.jpg",
+      "symbols": [
+        "Committee Member Profile Headshot",
+        "Dr. Zaigham Mushtaq"
+      ],
+      "orbitRadius": 1.716,
+      "orbitSpeed": -0.119,
+      "x": -2.546,
+      "y": -6.156,
+      "z": 0.606,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-134",
+      "kind": "file",
+      "label": "Committee / Engr Muhammad Nouman.png",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/engr-muhammad-nouman.png",
+      "symbols": [
+        "Committee Member Portrait Asset",
+        "Engr. Muhammad Nouman"
+      ],
+      "orbitRadius": 1.703,
+      "orbitSpeed": 0.072,
+      "x": -0.028,
+      "y": -6.347,
+      "z": 1.092,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-135",
+      "kind": "file",
+      "label": "Committee / Hafiz Ateeq Ur Rehman.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/hafiz-ateeq-ur-rehman.jpg",
+      "symbols": [
+        "Committee Member",
+        "Formal portrait headshot of Hafiz Ateeq-u..."
+      ],
+      "orbitRadius": 1.703,
+      "orbitSpeed": -0.148,
+      "x": -1.922,
+      "y": -6.485,
+      "z": 2.28,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-136",
+      "kind": "file",
+      "label": "Committee / Junaid Saleem.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/junaid-saleem.jpg",
+      "symbols": [
+        "Committee Member Profile",
+        "Junaid Saleem"
+      ],
+      "orbitRadius": 1.684,
+      "orbitSpeed": 0.147,
+      "x": -1.683,
+      "y": -6.685,
+      "z": 0.574,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-137",
+      "kind": "file",
+      "label": "Public / Login",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/login.js",
+      "symbols": [
+        "loadSignupTracks()",
+        "switchTab()"
+      ],
+      "orbitRadius": 1.748,
+      "orbitSpeed": -0.088,
+      "x": -4.77,
+      "y": -3.284,
+      "z": -0.007,
+      "weight": 0.281,
+      "nodeCount": 3
+    },
+    {
+      "id": "sited-2027-file-138",
+      "kind": "file",
+      "label": "Committee / Dr Tipu Sultan.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-tipu-sultan.jpg",
+      "symbols": [
+        "Dr. Tipu Sultan",
+        "Formal Studio Headshot Portrait of Dr. Ti..."
+      ],
+      "orbitRadius": 1.698,
+      "orbitSpeed": 0.128,
+      "x": -0.688,
+      "y": -6.716,
+      "z": 1.867,
+      "weight": 0.26,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-139",
+      "kind": "file",
+      "label": "Committee / Dr Usman Ahmed.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/dr-usman-ahmed.jpg",
+      "symbols": [
+        "Dr. Usman Ahmed",
+        "Dr. Usman Ahmed Committee Portrait (Blue ..."
+      ],
+      "orbitRadius": 1.709,
+      "orbitSpeed": -0.139,
+      "x": -2.111,
+      "y": -6.722,
+      "z": 1.447,
+      "weight": 0.26,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-140",
+      "kind": "file",
+      "label": "Committee / Engr Junaid Saleem.jpg",
+      "dir": "public/images/committee",
+      "parentIdx": 4,
+      "file": "public/images/committee/engr-junaid-saleem.jpg",
+      "symbols": [
+        "Committee Portrait of Engr. Junaid Saleem",
+        "Engr. Junaid Saleem"
+      ],
+      "orbitRadius": 1.76,
+      "orbitSpeed": 0.133,
+      "x": -1.302,
+      "y": -6.987,
+      "z": 1.323,
+      "weight": 0.26,
+      "nodeCount": 2
+    },
+    {
+      "id": "sited-2027-file-141",
+      "kind": "file",
+      "label": "Public / Motion",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/motion.js",
+      "symbols": [],
+      "orbitRadius": 1.745,
+      "orbitSpeed": -0.112,
+      "x": -4.435,
+      "y": -3.448,
+      "z": -0.783,
+      "weight": 0.23,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-0",
+      "kind": "symbol",
+      "label": "fixtures.js",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 20,
+      "file": "test/e2e/helpers/fixtures.js",
+      "x": -0.009,
+      "y": 2.404,
+      "z": 1.467,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-1",
+      "kind": "symbol",
+      "label": "assertions.js",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 21,
+      "file": "test/e2e/helpers/assertions.js",
+      "x": -0.875,
+      "y": 1.349,
+      "z": 2.005,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-2",
+      "kind": "symbol",
+      "label": "staff.js",
+      "dir": "routes",
+      "parentIdx": 22,
+      "file": "routes/staff.js",
+      "x": 2.228,
+      "y": 3.342,
+      "z": -1.791,
+      "weight": 0.276,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-3",
+      "kind": "symbol",
+      "label": "mailer.js",
+      "dir": "lib",
+      "parentIdx": 23,
+      "file": "lib/mailer.js",
+      "x": 4.262,
+      "y": 0.535,
+      "z": 1.388,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-4",
+      "kind": "symbol",
+      "label": "server.js",
+      "dir": "(root)",
+      "parentIdx": 24,
+      "file": "server.js",
+      "x": 1.662,
+      "y": 1.73,
+      "z": 2.073,
+      "weight": 0.255,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-5",
+      "kind": "symbol",
+      "label": "ApiClient",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 25,
+      "file": "test/e2e/helpers/apiClient.js",
+      "x": -0.224,
+      "y": 0.954,
+      "z": 1.182,
+      "weight": 0.205,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-6",
+      "kind": "symbol",
+      "label": "createTestServer()",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 26,
+      "file": "test/e2e/helpers/testServer.js",
+      "x": -0.275,
+      "y": 0.202,
+      "z": 1.904,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-7",
+      "kind": "symbol",
+      "label": "dataIsolation.js",
+      "dir": "test/e2e/helpers",
+      "parentIdx": 27,
+      "file": "test/e2e/helpers/dataIsolation.js",
+      "x": -1.055,
+      "y": 1.705,
+      "z": 1.718,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-8",
+      "kind": "symbol",
+      "label": "httpError()",
+      "dir": "lib",
+      "parentIdx": 28,
+      "file": "lib/validate.js",
+      "x": 3.717,
+      "y": 1.28,
+      "z": 0.563,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-9",
+      "kind": "symbol",
+      "label": "submissions.js",
+      "dir": "routes",
+      "parentIdx": 29,
+      "file": "routes/submissions.js",
+      "x": 0.966,
+      "y": 3.767,
+      "z": -0.571,
+      "weight": 0.225,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-10",
+      "kind": "symbol",
+      "label": "lib/auth.js",
+      "dir": "lib",
+      "parentIdx": 30,
+      "file": "lib/auth.js",
+      "x": 4.052,
+      "y": 0.988,
+      "z": -0.77,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-11",
+      "kind": "symbol",
+      "label": "routes/auth.js",
+      "dir": "routes",
+      "parentIdx": 31,
+      "file": "routes/auth.js",
+      "x": 2.156,
+      "y": 3.557,
+      "z": -1.122,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-12",
+      "kind": "symbol",
+      "label": "adversarial-coverage.test.js",
+      "dir": "test/e2e/tier5-adversarial",
+      "parentIdx": 32,
+      "file": "test/e2e/tier5-adversarial/adversarial-coverage.test.js",
+      "x": -2.07,
+      "y": 4.042,
+      "z": -1.964,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-13",
+      "kind": "symbol",
+      "label": "tracks.js",
+      "dir": "lib",
+      "parentIdx": 33,
+      "file": "lib/tracks.js",
+      "x": 3.114,
+      "y": -0.76,
+      "z": 1.185,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-14",
+      "kind": "symbol",
+      "label": "knowledgeBase.js",
+      "dir": "lib/ai",
+      "parentIdx": 34,
+      "file": "lib/ai/knowledgeBase.js",
+      "x": -3.38,
+      "y": -1.135,
+      "z": -1.199,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-15",
+      "kind": "symbol",
+      "label": "m4_features.test.js",
+      "dir": "test",
+      "parentIdx": 35,
+      "file": "test/m4_features.test.js",
+      "x": 3.767,
+      "y": 3.073,
+      "z": 0.358,
+      "weight": 0.209,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-16",
+      "kind": "symbol",
+      "label": "conferenceSettings.js",
+      "dir": "lib",
+      "parentIdx": 36,
+      "file": "lib/conferenceSettings.js",
+      "x": 3.355,
+      "y": 0.058,
+      "z": 0.922,
+      "weight": 0.204,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-17",
+      "kind": "symbol",
+      "label": "dashboard.js",
+      "dir": "public",
+      "parentIdx": 37,
+      "file": "public/dashboard.js",
+      "x": -4.83,
+      "y": 0.128,
+      "z": -0.524,
+      "weight": 0.227,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-18",
+      "kind": "symbol",
+      "label": "pdfGenerator.js",
+      "dir": "lib",
+      "parentIdx": 38,
+      "file": "lib/pdfGenerator.js",
+      "x": 5.167,
+      "y": -0.318,
+      "z": -0.611,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-19",
+      "kind": "symbol",
+      "label": "security-containment.test.js",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 39,
+      "file": "test/e2e/tier4-scenarios/security-containment.test.js",
+      "x": 4.642,
+      "y": 0.559,
+      "z": 1.082,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-20",
+      "kind": "symbol",
+      "label": "safeWriteJsonSync()",
+      "dir": "lib",
+      "parentIdx": 40,
+      "file": "lib/fsSafe.js",
+      "x": 4.452,
+      "y": -1.188,
+      "z": 2.055,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-21",
+      "kind": "symbol",
+      "label": "activityLogger.js",
+      "dir": "lib",
+      "parentIdx": 41,
+      "file": "lib/activityLogger.js",
+      "x": 3.411,
+      "y": 1.406,
+      "z": -0.167,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-22",
+      "kind": "symbol",
+      "label": "camera-ready.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 42,
+      "file": "test/e2e/tier1-features/camera-ready.test.js",
+      "x": -4.036,
+      "y": 2.394,
+      "z": 0.699,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-23",
+      "kind": "symbol",
+      "label": "submission-contract.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 43,
+      "file": "test/e2e/tier1-features/submission-contract.test.js",
+      "x": -3.676,
+      "y": 1.948,
+      "z": 0.213,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-24",
+      "kind": "symbol",
+      "label": "file-access-safety.test.js",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 44,
+      "file": "test/e2e/tier2-boundaries/file-access-safety.test.js",
+      "x": 0.867,
+      "y": -3.415,
+      "z": 3.12,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-25",
+      "kind": "symbol",
+      "label": "duplicate-coi-safeguards.test.js",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 45,
+      "file": "test/e2e/tier4-scenarios/duplicate-coi-safeguards.test.js",
+      "x": 3.867,
+      "y": 0.863,
+      "z": 0.961,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-26",
+      "kind": "symbol",
+      "label": "happy-path-lifecycle.test.js",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 46,
+      "file": "test/e2e/tier4-scenarios/happy-path-lifecycle.test.js",
+      "x": 4.849,
+      "y": 0.205,
+      "z": 0.036,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-27",
+      "kind": "symbol",
+      "label": "revision-cycle-journey.test.js",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 47,
+      "file": "test/e2e/tier4-scenarios/revision-cycle-journey.test.js",
+      "x": 4.626,
+      "y": -0.234,
+      "z": 0.907,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-28",
+      "kind": "symbol",
+      "label": "terminal-proceedings.test.js",
+      "dir": "test/e2e/tier4-scenarios",
+      "parentIdx": 48,
+      "file": "test/e2e/tier4-scenarios/terminal-proceedings.test.js",
+      "x": 4.352,
+      "y": 0.946,
+      "z": 0.642,
+      "weight": 0.195,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-29",
+      "kind": "symbol",
+      "label": "fallbackManager.js",
+      "dir": "lib/ai",
+      "parentIdx": 49,
+      "file": "lib/ai/fallbackManager.js",
+      "x": -2.477,
+      "y": -2.03,
+      "z": -0.613,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-30",
+      "kind": "symbol",
+      "label": "upload.js",
+      "dir": "lib",
+      "parentIdx": 50,
+      "file": "lib/upload.js",
+      "x": 4.704,
+      "y": 0.677,
+      "z": 0.799,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-31",
+      "kind": "symbol",
+      "label": "Role-Based Conference Dashboard Shell (public/das...",
+      "dir": "public",
+      "parentIdx": 51,
+      "file": "public/dashboard.html",
+      "x": -4.622,
+      "y": -0.161,
+      "z": -0.285,
+      "weight": 0.158,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-32",
+      "kind": "symbol",
+      "label": "users.js",
+      "dir": "lib",
+      "parentIdx": 52,
+      "file": "lib/users.js",
+      "x": 3.215,
+      "y": -0.351,
+      "z": 1.295,
+      "weight": 0.198,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-33",
+      "kind": "symbol",
+      "label": "editorial-review.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 53,
+      "file": "test/e2e/tier1-features/editorial-review.test.js",
+      "x": -3.923,
+      "y": 0.815,
+      "z": -0.34,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-34",
+      "kind": "symbol",
+      "label": "reviewer-workflow.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 54,
+      "file": "test/e2e/tier1-features/reviewer-workflow.test.js",
+      "x": -3.219,
+      "y": 0.443,
+      "z": 0.789,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-35",
+      "kind": "symbol",
+      "label": "submission-limits.test.js",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 55,
+      "file": "test/e2e/tier2-boundaries/submission-limits.test.js",
+      "x": 0.103,
+      "y": -3.21,
+      "z": 3.078,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-36",
+      "kind": "symbol",
+      "label": "smtp_workflow.test.js",
+      "dir": "test",
+      "parentIdx": 56,
+      "file": "test/smtp_workflow.test.js",
+      "x": 3.983,
+      "y": 3.612,
+      "z": 2.246,
+      "weight": 0.213,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-37",
+      "kind": "symbol",
+      "label": "verifyAllRequirements.js",
+      "dir": "test",
+      "parentIdx": 57,
+      "file": "test/verifyAllRequirements.js",
+      "x": 3.899,
+      "y": 1.99,
+      "z": 0.777,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-38",
+      "kind": "symbol",
+      "label": "ai-assessment.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 58,
+      "file": "test/e2e/tier1-features/ai-assessment.test.js",
+      "x": -4.702,
+      "y": 0.909,
+      "z": 0.568,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-39",
+      "kind": "symbol",
+      "label": "providers.js",
+      "dir": "lib/ai",
+      "parentIdx": 59,
+      "file": "lib/ai/providers.js",
+      "x": -2.346,
+      "y": -2.285,
+      "z": -1.893,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-40",
+      "kind": "symbol",
+      "label": "role-matrix.test.js",
+      "dir": "test/e2e/tier3-pairwise",
+      "parentIdx": 60,
+      "file": "test/e2e/tier3-pairwise/role-matrix.test.js",
+      "x": 4.614,
+      "y": -2.01,
+      "z": -0.445,
+      "weight": 0.191,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-41",
+      "kind": "symbol",
+      "label": "dual-file-downloads.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 61,
+      "file": "test/e2e/tier1-features/dual-file-downloads.test.js",
+      "x": -3.208,
+      "y": 0.149,
+      "z": 0.154,
+      "weight": 0.187,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-42",
+      "kind": "symbol",
+      "label": "notifications.js",
+      "dir": "lib",
+      "parentIdx": 62,
+      "file": "lib/notifications.js",
+      "x": 4.063,
+      "y": 0.57,
+      "z": -0.613,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-43",
+      "kind": "symbol",
+      "label": "submission-matrix.test.js",
+      "dir": "test/e2e/tier3-pairwise",
+      "parentIdx": 63,
+      "file": "test/e2e/tier3-pairwise/submission-matrix.test.js",
+      "x": 4.108,
+      "y": -1.814,
+      "z": -0.474,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-44",
+      "kind": "symbol",
+      "label": "store.js",
+      "dir": "lib",
+      "parentIdx": 64,
+      "file": "lib/store.js",
+      "x": 2.812,
+      "y": -0.891,
+      "z": 0.133,
+      "weight": 0.184,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-45",
+      "kind": "symbol",
+      "label": "Abstract Submission Page (public/submit.html)",
+      "dir": "public",
+      "parentIdx": 65,
+      "file": "public/submit.html",
+      "x": -4.411,
+      "y": -0.424,
+      "z": -0.049,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-46",
+      "kind": "symbol",
+      "label": "conference.js",
+      "dir": "lib",
+      "parentIdx": 66,
+      "file": "lib/conference.js",
+      "x": 2.489,
+      "y": -1.196,
+      "z": -0.087,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-47",
+      "kind": "symbol",
+      "label": "chatbotAdmin.js",
+      "dir": "routes",
+      "parentIdx": 67,
+      "file": "routes/chatbotAdmin.js",
+      "x": 0.908,
+      "y": 2.804,
+      "z": -1.757,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-48",
+      "kind": "symbol",
+      "label": "setupTestServer()",
+      "dir": "test",
+      "parentIdx": 68,
+      "file": "test/testEnv.js",
+      "x": 5.296,
+      "y": 1.858,
+      "z": 2.598,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-49",
+      "kind": "symbol",
+      "label": "Organizing Committee Grid Partial (@committee-mem...",
+      "dir": "public/partials",
+      "parentIdx": 69,
+      "file": "public/partials/committee-members.html",
+      "x": -7.486,
+      "y": 0.68,
+      "z": 0.065,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-50",
+      "kind": "symbol",
+      "label": "date-settings.test.js",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 70,
+      "file": "test/e2e/tier2-boundaries/date-settings.test.js",
+      "x": 1.044,
+      "y": -3.619,
+      "z": 2.69,
+      "weight": 0.18,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-51",
+      "kind": "symbol",
+      "label": "auth-security.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 71,
+      "file": "test/e2e/tier1-features/auth-security.test.js",
+      "x": -4.619,
+      "y": 0.775,
+      "z": 1.134,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-52",
+      "kind": "symbol",
+      "label": "auth-boundaries.test.js",
+      "dir": "test/e2e/tier2-boundaries",
+      "parentIdx": 72,
+      "file": "test/e2e/tier2-boundaries/auth-boundaries.test.js",
+      "x": 0.768,
+      "y": -4.358,
+      "z": 2.39,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-53",
+      "kind": "symbol",
+      "label": "defaultDocuments.js",
+      "dir": "lib/ai",
+      "parentIdx": 73,
+      "file": "lib/ai/defaultDocuments.js",
+      "x": -2.794,
+      "y": -3.956,
+      "z": -0.139,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-54",
+      "kind": "symbol",
+      "label": "Conference Home Page (public/index.html)",
+      "dir": "public",
+      "parentIdx": 74,
+      "file": "public/index.html",
+      "x": -4.572,
+      "y": -0.88,
+      "z": -0.057,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-55",
+      "kind": "symbol",
+      "label": "chatbot.test.js",
+      "dir": "test",
+      "parentIdx": 75,
+      "file": "test/chatbot.test.js",
+      "x": 2.061,
+      "y": 0.562,
+      "z": 1.259,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-56",
+      "kind": "symbol",
+      "label": "vectorStore.js",
+      "dir": "lib/ai",
+      "parentIdx": 76,
+      "file": "lib/ai/vectorStore.js",
+      "x": -5.244,
+      "y": -2.579,
+      "z": -1.33,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-57",
+      "kind": "symbol",
+      "label": "Contact Page (public/contact.html)",
+      "dir": "public",
+      "parentIdx": 77,
+      "file": "public/contact.html",
+      "x": -5.662,
+      "y": -0.481,
+      "z": -0.934,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-58",
+      "kind": "symbol",
+      "label": "multi_role.test.js",
+      "dir": "test",
+      "parentIdx": 78,
+      "file": "test/multi_role.test.js",
+      "x": 6.108,
+      "y": 1.863,
+      "z": 2.055,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-59",
+      "kind": "symbol",
+      "label": "Shared Head Partial (@head)",
+      "dir": "public/partials",
+      "parentIdx": 79,
+      "file": "public/partials/head.html",
+      "x": -7.701,
+      "y": -0.566,
+      "z": 0.3,
+      "weight": 0.164,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-60",
+      "kind": "symbol",
+      "label": "contextual-errors.test.js",
+      "dir": "test/e2e/tier1-features",
+      "parentIdx": 80,
+      "file": "test/e2e/tier1-features/contextual-errors.test.js",
+      "x": -3.553,
+      "y": -0.164,
+      "z": 0.411,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-61",
+      "kind": "symbol",
+      "label": "textExtractor.js",
+      "dir": "lib/ai",
+      "parentIdx": 81,
+      "file": "lib/ai/textExtractor.js",
+      "x": -2.491,
+      "y": -3.968,
+      "z": -0.509,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-62",
+      "kind": "symbol",
+      "label": "fullWebsiteAudit.js",
+      "dir": "test",
+      "parentIdx": 82,
+      "file": "test/fullWebsiteAudit.js",
+      "x": 4.366,
+      "y": 0.037,
+      "z": 3.231,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-63",
+      "kind": "symbol",
+      "label": "Shared Footer Partial (@footer)",
+      "dir": "public/partials",
+      "parentIdx": 83,
+      "file": "public/partials/footer.html",
+      "x": -6.613,
+      "y": -0.833,
+      "z": -0.366,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-64",
+      "kind": "symbol",
+      "label": "Shared Header, SVG Icon Sprite & Nav Partial (@he...",
+      "dir": "public/partials",
+      "parentIdx": 84,
+      "file": "public/partials/header.html",
+      "x": -6.889,
+      "y": -1.717,
+      "z": 0.27,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-65",
+      "kind": "symbol",
+      "label": "seed.js",
+      "dir": "scripts",
+      "parentIdx": 85,
+      "file": "scripts/seed.js",
+      "x": 9.085,
+      "y": 2.002,
+      "z": -1.609,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-66",
+      "kind": "symbol",
+      "label": "api.test.js",
+      "dir": "test",
+      "parentIdx": 86,
+      "file": "test/api.test.js",
+      "x": 4.132,
+      "y": 1.441,
+      "z": 0.935,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-67",
+      "kind": "symbol",
+      "label": "Call for Papers & Author Guidelines Page (public/...",
+      "dir": "public",
+      "parentIdx": 87,
+      "file": "public/guidelines.html",
+      "x": -4.249,
+      "y": -0.549,
+      "z": -0.734,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-68",
+      "kind": "symbol",
+      "label": "ConversationStore",
+      "dir": "lib/ai",
+      "parentIdx": 88,
+      "file": "lib/ai/conversationStore.js",
+      "x": -2.931,
+      "y": -5.155,
+      "z": -1.566,
+      "weight": 0.162,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-69",
+      "kind": "symbol",
+      "label": "aiDetection.js",
+      "dir": "lib",
+      "parentIdx": 89,
+      "file": "lib/aiDetection.js",
+      "x": 4.187,
+      "y": -3.029,
+      "z": 1.485,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-70",
+      "kind": "symbol",
+      "label": "Paper Tracker Page (public/tracker.html)",
+      "dir": "public",
+      "parentIdx": 90,
+      "file": "public/tracker.html",
+      "x": -4.615,
+      "y": -0.331,
+      "z": 0.858,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-71",
+      "kind": "symbol",
+      "label": "Dates & Fees Page (public/dates-fees.html)",
+      "dir": "public",
+      "parentIdx": 91,
+      "file": "public/dates-fees.html",
+      "x": -4.797,
+      "y": -0.321,
+      "z": -0.923,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-72",
+      "kind": "symbol",
+      "label": "SITED 2027",
+      "dir": "public",
+      "parentIdx": 92,
+      "file": "public/hero-home.jpg",
+      "x": -4.055,
+      "y": -0.563,
+      "z": 0.308,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-73",
+      "kind": "symbol",
+      "label": "Home Page Hero Banner (hero-home.png)",
+      "dir": "public",
+      "parentIdx": 93,
+      "file": "public/hero-home.png",
+      "x": -4.744,
+      "y": -1.182,
+      "z": -0.458,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-74",
+      "kind": "symbol",
+      "label": "Portal Sign In & Multi-Role Registration Page (pu...",
+      "dir": "public",
+      "parentIdx": 94,
+      "file": "public/login.html",
+      "x": -3.708,
+      "y": -0.831,
+      "z": -0.99,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-75",
+      "kind": "symbol",
+      "label": "public/chatbot.js",
+      "dir": "public",
+      "parentIdx": 95,
+      "file": "public/chatbot.js",
+      "x": -4.45,
+      "y": -2.001,
+      "z": 0.778,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-76",
+      "kind": "symbol",
+      "label": "routes/chatbot.js",
+      "dir": "routes",
+      "parentIdx": 96,
+      "file": "routes/chatbot.js",
+      "x": -0.199,
+      "y": 2.893,
+      "z": -2.17,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-77",
+      "kind": "symbol",
+      "label": "verify_auth_and_submit_flow.js",
+      "dir": "test",
+      "parentIdx": 97,
+      "file": "test/verify_auth_and_submit_flow.js",
+      "x": 5.826,
+      "y": 2.528,
+      "z": 2.65,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-78",
+      "kind": "symbol",
+      "label": "Android Chrome 512x512 Brand Emblem Icon",
+      "dir": "public",
+      "parentIdx": 98,
+      "file": "public/android-chrome-512x512.png",
+      "x": -5.712,
+      "y": -1.237,
+      "z": -1.268,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-79",
+      "kind": "symbol",
+      "label": "Organizing Committee Page (public/committee.html)",
+      "dir": "public",
+      "parentIdx": 99,
+      "file": "public/committee.html",
+      "x": -2.677,
+      "y": -1.018,
+      "z": -0.048,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-80",
+      "kind": "symbol",
+      "label": "Dynamic Track Detail Template (public/track.html)",
+      "dir": "public",
+      "parentIdx": 100,
+      "file": "public/track.html",
+      "x": -6.034,
+      "y": -1.765,
+      "z": 0.392,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-81",
+      "kind": "symbol",
+      "label": "Venue & Travel Page (public/venue.html)",
+      "dir": "public",
+      "parentIdx": 101,
+      "file": "public/venue.html",
+      "x": -4.975,
+      "y": -2.027,
+      "z": -1.76,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-82",
+      "kind": "symbol",
+      "label": "verify_track_order_and_admin_save.js",
+      "dir": "test",
+      "parentIdx": 102,
+      "file": "test/verify_track_order_and_admin_save.js",
+      "x": 3.232,
+      "y": 0.55,
+      "z": 3.055,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-83",
+      "kind": "symbol",
+      "label": "package.json",
+      "dir": "(root)",
+      "parentIdx": 103,
+      "file": "package.json",
+      "x": 2.987,
+      "y": 2.243,
+      "z": 2.105,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-84",
+      "kind": "symbol",
+      "label": "404 Error Recovery Page (public/404.html)",
+      "dir": "public",
+      "parentIdx": 104,
+      "file": "public/404.html",
+      "x": -3.442,
+      "y": -1.07,
+      "z": 0.654,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-85",
+      "kind": "symbol",
+      "label": "CITED Circular 3D Emblem",
+      "dir": "public/images",
+      "parentIdx": 105,
+      "file": "public/images/cited-logo-crop.png",
+      "x": -6.397,
+      "y": 5.953,
+      "z": 3.067,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-86",
+      "kind": "symbol",
+      "label": "Portal User Entry Points & Demo Credentials",
+      "dir": "(root)",
+      "parentIdx": 106,
+      "file": "README.md",
+      "x": 3.034,
+      "y": 3.438,
+      "z": 2.576,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-87",
+      "kind": "symbol",
+      "label": "Hand-Drawn Data Charts and Percentage Breakdowns ...",
+      "dir": "public/images/themes",
+      "parentIdx": 107,
+      "file": "public/images/themes/track-11_1795602440862.jpg",
+      "x": 4.355,
+      "y": -2.847,
+      "z": -1.422,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-88",
+      "kind": "symbol",
+      "label": "submit.js",
+      "dir": "public",
+      "parentIdx": 108,
+      "file": "public/submit.js",
+      "x": -6.223,
+      "y": -2.305,
+      "z": -0.535,
+      "weight": 0.16,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-89",
+      "kind": "symbol",
+      "label": "Embedded 512x512 3D Brand Emblem PNG",
+      "dir": "public",
+      "parentIdx": 109,
+      "file": "public/favicon.svg",
+      "x": -2.545,
+      "y": -3.401,
+      "z": -1.645,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-90",
+      "kind": "symbol",
+      "label": "CITED Legacy Institutional Logo",
+      "dir": "public/images",
+      "parentIdx": 110,
+      "file": "public/images/cited-logo-before-sited.png",
+      "x": -6.512,
+      "y": 4.378,
+      "z": 3.594,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-91",
+      "kind": "symbol",
+      "label": "SITED Official Logo",
+      "dir": "public/images",
+      "parentIdx": 111,
+      "file": "public/images/sited-logo.png",
+      "x": -5.96,
+      "y": 6.005,
+      "z": 1.808,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-92",
+      "kind": "symbol",
+      "label": "tracker.js",
+      "dir": "public",
+      "parentIdx": 112,
+      "file": "public/tracker.js",
+      "x": -4.056,
+      "y": -2.007,
+      "z": 1.286,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-93",
+      "kind": "symbol",
+      "label": "extraction.test.js",
+      "dir": "test",
+      "parentIdx": 113,
+      "file": "test/extraction.test.js",
+      "x": 3.871,
+      "y": 0.745,
+      "z": 1.61,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-94",
+      "kind": "symbol",
+      "label": "CITED 3D Brand Logo",
+      "dir": "public/images",
+      "parentIdx": 114,
+      "file": "public/images/cited-logo-3d.png",
+      "x": -4.678,
+      "y": 4.596,
+      "z": 3.993,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-95",
+      "kind": "symbol",
+      "label": "CITED Transparent 3D Logo",
+      "dir": "public/images",
+      "parentIdx": 115,
+      "file": "public/images/cited-logo-transparent.png",
+      "x": -7.532,
+      "y": 3.612,
+      "z": 3.627,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-96",
+      "kind": "symbol",
+      "label": "Neural Network Model",
+      "dir": "public/images/themes",
+      "parentIdx": 116,
+      "file": "public/images/themes/theme-01-ai-computing.jpg",
+      "x": 2.891,
+      "y": -3.605,
+      "z": -1.583,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-97",
+      "kind": "symbol",
+      "label": "script.js",
+      "dir": "public",
+      "parentIdx": 117,
+      "file": "public/script.js",
+      "x": -5.279,
+      "y": -3.217,
+      "z": -1.525,
+      "weight": 0.153,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-98",
+      "kind": "symbol",
+      "label": "Android Chrome 192x192 Web App Icon",
+      "dir": "public",
+      "parentIdx": 118,
+      "file": "public/android-chrome-192x192.png",
+      "x": -2.741,
+      "y": -2.378,
+      "z": -0.453,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-99",
+      "kind": "symbol",
+      "label": "Favicon 32x32 Emblem",
+      "dir": "public",
+      "parentIdx": 119,
+      "file": "public/favicon-32x32.png",
+      "x": -5.175,
+      "y": -2.16,
+      "z": -0.514,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-100",
+      "kind": "symbol",
+      "label": "Favicon 48x48 Tri-Color Circular Emblem Icon",
+      "dir": "public",
+      "parentIdx": 120,
+      "file": "public/favicon-48x48.png",
+      "x": -4.041,
+      "y": -2.732,
+      "z": -0.915,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-101",
+      "kind": "symbol",
+      "label": "SITED Emblem Avatar Image",
+      "dir": "public/images/avatars",
+      "parentIdx": 121,
+      "file": "public/images/avatars/23-st-026_1795075400311.png",
+      "x": -5.294,
+      "y": -5.049,
+      "z": -5.673,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-102",
+      "kind": "symbol",
+      "label": "SITED Brand Logo (Admin Avatar)",
+      "dir": "public/images/avatars",
+      "parentIdx": 122,
+      "file": "public/images/avatars/admin_1795074879050.png",
+      "x": -3.203,
+      "y": -8.526,
+      "z": -5.305,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-103",
+      "kind": "symbol",
+      "label": "VC Decorative Right Background Banner",
+      "dir": "public/images/committee",
+      "parentIdx": 123,
+      "file": "public/images/committee/vc-decor-right.png",
+      "x": -1.719,
+      "y": -3.995,
+      "z": 1.724,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-104",
+      "kind": "symbol",
+      "label": "Electronics and Automation",
+      "dir": "public/images/themes",
+      "parentIdx": 124,
+      "file": "public/images/themes/theme-02-electronics-automation.jpg",
+      "x": 4.101,
+      "y": -4.369,
+      "z": -3.022,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-105",
+      "kind": "symbol",
+      "label": "theme-06-architecture-sustainable.jpg",
+      "dir": "public/images/themes",
+      "parentIdx": 125,
+      "file": "public/images/themes/theme-06-architecture-sustainable.jpg",
+      "x": 5.277,
+      "y": -3.09,
+      "z": -0.939,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-106",
+      "kind": "symbol",
+      "label": "Track 12 Conference Stage Photo",
+      "dir": "public/images/themes",
+      "parentIdx": 126,
+      "file": "public/images/themes/track-12_1795602524915.jpg",
+      "x": 1.57,
+      "y": -3.704,
+      "z": -2.04,
+      "weight": 0.151,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-107",
+      "kind": "symbol",
+      "label": "verify_conferai.js",
+      "dir": "test",
+      "parentIdx": 127,
+      "file": "test/verify_conferai.js",
+      "x": 4.426,
+      "y": 0.608,
+      "z": 1.704,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-108",
+      "kind": "symbol",
+      "label": "Apple Touch Icon Precomposed Emblem",
+      "dir": "public",
+      "parentIdx": 128,
+      "file": "public/apple-touch-icon-precomposed.png",
+      "x": -4.028,
+      "y": -3.172,
+      "z": 1.119,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-109",
+      "kind": "symbol",
+      "label": "Apple Touch Icon Circular Emblem",
+      "dir": "public",
+      "parentIdx": 129,
+      "file": "public/apple-touch-icon.png",
+      "x": -5.833,
+      "y": -3.385,
+      "z": -1.257,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-110",
+      "kind": "symbol",
+      "label": "CITED Legacy Logo Image (cited-logo-old.png)",
+      "dir": "public/images",
+      "parentIdx": 130,
+      "file": "public/images/cited-logo-old.png",
+      "x": -3.459,
+      "y": 2.583,
+      "z": 2.319,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-111",
+      "kind": "symbol",
+      "label": "SITED Institutional Logo (cited-logo.png)",
+      "dir": "public/images",
+      "parentIdx": 131,
+      "file": "public/images/cited-logo.png",
+      "x": -6.582,
+      "y": 2.619,
+      "z": 3.889,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-112",
+      "kind": "symbol",
+      "label": "5-Axis CNC Machining Center (Haas UM-750)",
+      "dir": "public/images/themes",
+      "parentIdx": 132,
+      "file": "public/images/themes/theme-03-mechanical-manufacturing.jpg",
+      "x": 5.378,
+      "y": -3.537,
+      "z": -2.261,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-113",
+      "kind": "symbol",
+      "label": "Theme 04 Automotive & Mobility Image",
+      "dir": "public/images/themes",
+      "parentIdx": 133,
+      "file": "public/images/themes/theme-04-automotive-mobility.jpg",
+      "x": 3.645,
+      "y": -4.501,
+      "z": 0.172,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-114",
+      "kind": "symbol",
+      "label": "Sticky-Note Affinity Board",
+      "dir": "public/images/themes",
+      "parentIdx": 134,
+      "file": "public/images/themes/theme-09-business-innovation.jpg",
+      "x": 2.427,
+      "y": -5.085,
+      "z": -3.008,
+      "weight": 0.149,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-115",
+      "kind": "symbol",
+      "label": "Hero Home Banner Image (hero-home.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 135,
+      "file": "public/banners/hero-home.jpg",
+      "x": -7.225,
+      "y": 4.398,
+      "z": 0.418,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-116",
+      "kind": "symbol",
+      "label": "VC Campus Background Graphic",
+      "dir": "public/images/committee",
+      "parentIdx": 136,
+      "file": "public/images/committee/vc-campus-bg.png",
+      "x": -2.478,
+      "y": -4.313,
+      "z": 2.623,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "sited-2027-sym-117",
+      "kind": "symbol",
+      "label": "Committee VC Spotlight Profile",
+      "dir": "public/images/committee",
+      "parentIdx": 137,
+      "file": "public/images/committee/vc-decor-left.png",
+      "x": -1.854,
+      "y": -4.764,
+      "z": -0.333,
+      "weight": 0.147,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.9,
+      0
+    ],
+    [
+      0,
+      3,
+      0.63,
+      0
+    ],
+    [
+      0,
+      4,
+      0.94,
+      0
+    ],
+    [
+      0,
+      5,
+      0.84,
+      0
+    ],
+    [
+      0,
+      6,
+      0.72,
+      0
+    ],
+    [
+      0,
+      7,
+      0.84,
+      0
+    ],
+    [
+      0,
+      8,
+      0.63,
+      0
+    ],
+    [
+      0,
+      9,
+      0.69,
+      0
+    ],
+    [
+      0,
+      10,
+      0.63,
+      0
+    ],
+    [
+      0,
+      11,
+      0.72,
+      0
+    ],
+    [
+      0,
+      12,
+      0.6,
+      0
+    ],
+    [
+      0,
+      13,
+      0.57,
+      0
+    ],
+    [
+      0,
+      14,
+      0.6,
+      0
+    ],
+    [
+      0,
+      15,
+      0.54,
+      0
+    ],
+    [
+      0,
+      16,
+      0.51,
+      0
+    ],
+    [
+      0,
+      17,
+      0.54,
+      0
+    ],
+    [
+      0,
+      18,
+      0.51,
+      0
+    ],
+    [
+      0,
+      19,
+      0.51,
+      0
+    ],
+    [
+      3,
+      20,
+      0.56,
+      0
+    ],
+    [
+      3,
+      21,
+      0.46,
+      0
+    ],
+    [
+      8,
+      22,
+      0.78,
+      0
+    ],
+    [
+      2,
+      23,
+      0.78,
+      0
+    ],
+    [
+      13,
+      24,
+      0.74,
+      0
+    ],
+    [
+      3,
+      25,
+      0.64,
+      0
+    ],
+    [
+      3,
+      26,
+      0.48,
+      0
+    ],
+    [
+      3,
+      27,
+      0.44,
+      0
+    ],
+    [
+      2,
+      28,
+      0.46,
+      0
+    ],
+    [
+      8,
+      29,
+      0.78,
+      0
+    ],
+    [
+      2,
+      30,
+      0.78,
+      0
+    ],
+    [
+      8,
+      31,
+      0.68,
+      0
+    ],
+    [
+      16,
+      32,
+      0.68,
+      0
+    ],
+    [
+      2,
+      33,
+      0.7,
+      0
+    ],
+    [
+      9,
+      34,
+      0.78,
+      0
+    ],
+    [
+      5,
+      35,
+      0.76,
+      0
+    ],
+    [
+      2,
+      36,
+      0.76,
+      0
+    ],
+    [
+      1,
+      37,
+      0.78,
+      0
+    ],
+    [
+      2,
+      38,
+      0.78,
+      0
+    ],
+    [
+      10,
+      39,
+      0.56,
+      0
+    ],
+    [
+      2,
+      40,
+      0.42,
+      0
+    ],
+    [
+      2,
+      41,
+      0.56,
+      0
+    ],
+    [
+      6,
+      42,
+      0.56,
+      0
+    ],
+    [
+      6,
+      43,
+      0.56,
+      0
+    ],
+    [
+      12,
+      44,
+      0.56,
+      0
+    ],
+    [
+      10,
+      45,
+      0.56,
+      0
+    ],
+    [
+      10,
+      46,
+      0.56,
+      0
+    ],
+    [
+      10,
+      47,
+      0.56,
+      0
+    ],
+    [
+      10,
+      48,
+      0.56,
+      0
+    ],
+    [
+      9,
+      49,
+      0.78,
+      0
+    ],
+    [
+      2,
+      50,
+      0.62,
+      0
+    ],
+    [
+      1,
+      51,
+      0.62,
+      0
+    ],
+    [
+      2,
+      52,
+      0.72,
+      0
+    ],
+    [
+      6,
+      53,
+      0.56,
+      0
+    ],
+    [
+      6,
+      54,
+      0.56,
+      0
+    ],
+    [
+      12,
+      55,
+      0.56,
+      0
+    ],
+    [
+      5,
+      56,
+      0.78,
+      0
+    ],
+    [
+      5,
+      57,
+      0.68,
+      0
+    ],
+    [
+      6,
+      58,
+      0.54,
+      0
+    ],
+    [
+      9,
+      59,
+      0.76,
+      0
+    ],
+    [
+      15,
+      60,
+      0.56,
+      0
+    ],
+    [
+      6,
+      61,
+      0.54,
+      0
+    ],
+    [
+      2,
+      62,
+      0.6,
+      0
+    ],
+    [
+      15,
+      63,
+      0.56,
+      0
+    ],
+    [
+      2,
+      64,
+      0.56,
+      0
+    ],
+    [
+      1,
+      65,
+      0.4,
+      0
+    ],
+    [
+      2,
+      66,
+      0.56,
+      0
+    ],
+    [
+      8,
+      67,
+      0.6,
+      0
+    ],
+    [
+      5,
+      68,
+      0.48,
+      0
+    ],
+    [
+      14,
+      69,
+      0.6,
+      0
+    ],
+    [
+      12,
+      70,
+      0.52,
+      0
+    ],
+    [
+      6,
+      71,
+      0.54,
+      0
+    ],
+    [
+      12,
+      72,
+      0.54,
+      0
+    ],
+    [
+      9,
+      73,
+      0.44,
+      0
+    ],
+    [
+      1,
+      74,
+      0.4,
+      0
+    ],
+    [
+      5,
+      75,
+      0.64,
+      0
+    ],
+    [
+      9,
+      76,
+      0.72,
+      0
+    ],
+    [
+      1,
+      77,
+      0.38,
+      0
+    ],
+    [
+      5,
+      78,
+      0.62,
+      0
+    ],
+    [
+      14,
+      79,
+      0.36,
+      0
+    ],
+    [
+      6,
+      80,
+      0.52,
+      0
+    ],
+    [
+      9,
+      81,
+      0.54,
+      0
+    ],
+    [
+      5,
+      82,
+      0.62,
+      0
+    ],
+    [
+      14,
+      83,
+      0.36,
+      0
+    ],
+    [
+      14,
+      84,
+      0.36,
+      0
+    ],
+    [
+      18,
+      85,
+      0.64,
+      0
+    ],
+    [
+      5,
+      86,
+      0.68,
+      0
+    ],
+    [
+      1,
+      87,
+      0.4,
+      0
+    ],
+    [
+      9,
+      88,
+      0.66,
+      0
+    ],
+    [
+      2,
+      89,
+      0.44,
+      0
+    ],
+    [
+      1,
+      90,
+      0.36,
+      0
+    ],
+    [
+      1,
+      91,
+      0.38,
+      0
+    ],
+    [
+      1,
+      92,
+      0.46,
+      0
+    ],
+    [
+      1,
+      93,
+      0.46,
+      0
+    ],
+    [
+      1,
+      94,
+      0.38,
+      0
+    ],
+    [
+      1,
+      95,
+      0.68,
+      0
+    ],
+    [
+      8,
+      96,
+      0.5,
+      0
+    ],
+    [
+      5,
+      97,
+      0.54,
+      0
+    ],
+    [
+      1,
+      98,
+      0.64,
+      0
+    ],
+    [
+      1,
+      99,
+      0.36,
+      0
+    ],
+    [
+      1,
+      100,
+      0.36,
+      0
+    ],
+    [
+      1,
+      101,
+      0.38,
+      0
+    ],
+    [
+      5,
+      102,
+      0.58,
+      0
+    ],
+    [
+      13,
+      103,
+      0.78,
+      0
+    ],
+    [
+      1,
+      104,
+      0.36,
+      0
+    ],
+    [
+      11,
+      105,
+      0.6,
+      0
+    ],
+    [
+      13,
+      106,
+      0.4,
+      0
+    ],
+    [
+      7,
+      107,
+      0.58,
+      0
+    ],
+    [
+      1,
+      108,
+      0.58,
+      0
+    ],
+    [
+      1,
+      109,
+      0.52,
+      0
+    ],
+    [
+      11,
+      110,
+      0.52,
+      0
+    ],
+    [
+      11,
+      111,
+      0.52,
+      0
+    ],
+    [
+      1,
+      112,
+      0.52,
+      0
+    ],
+    [
+      5,
+      113,
+      0.44,
+      0
+    ],
+    [
+      11,
+      114,
+      0.5,
+      0
+    ],
+    [
+      11,
+      115,
+      0.5,
+      0
+    ],
+    [
+      7,
+      116,
+      0.5,
+      0
+    ],
+    [
+      1,
+      117,
+      0.5,
+      0
+    ],
+    [
+      1,
+      118,
+      0.48,
+      0
+    ],
+    [
+      1,
+      119,
+      0.48,
+      0
+    ],
+    [
+      1,
+      120,
+      0.48,
+      0
+    ],
+    [
+      17,
+      121,
+      0.48,
+      0
+    ],
+    [
+      17,
+      122,
+      0.48,
+      0
+    ],
+    [
+      4,
+      123,
+      0.48,
+      0
+    ],
+    [
+      7,
+      124,
+      0.48,
+      0
+    ],
+    [
+      7,
+      125,
+      0.48,
+      0
+    ],
+    [
+      7,
+      126,
+      0.48,
+      0
+    ],
+    [
+      5,
+      127,
+      0.44,
+      0
+    ],
+    [
+      1,
+      128,
+      0.46,
+      0
+    ],
+    [
+      1,
+      129,
+      0.46,
+      0
+    ],
+    [
+      11,
+      130,
+      0.46,
+      0
+    ],
+    [
+      11,
+      131,
+      0.46,
+      0
+    ],
+    [
+      7,
+      132,
+      0.46,
+      0
+    ],
+    [
+      7,
+      133,
+      0.46,
+      0
+    ],
+    [
+      7,
+      134,
+      0.46,
+      0
+    ],
+    [
+      19,
+      135,
+      0.44,
+      0
+    ],
+    [
+      4,
+      136,
+      0.44,
+      0
+    ],
+    [
+      4,
+      137,
+      0.44,
+      0
+    ],
+    [
+      7,
+      138,
+      0.44,
+      0
+    ],
+    [
+      7,
+      139,
+      0.44,
+      0
+    ],
+    [
+      7,
+      140,
+      0.44,
+      0
+    ],
+    [
+      7,
+      141,
+      0.44,
+      0
+    ],
+    [
+      1,
+      142,
+      0.42,
+      0
+    ],
+    [
+      11,
+      143,
+      0.42,
+      0
+    ],
+    [
+      4,
+      144,
+      0.42,
+      0
+    ],
+    [
+      4,
+      145,
+      0.42,
+      0
+    ],
+    [
+      4,
+      146,
+      0.42,
+      0
+    ],
+    [
+      4,
+      147,
+      0.4,
+      0
+    ],
+    [
+      4,
+      148,
+      0.4,
+      0
+    ],
+    [
+      4,
+      149,
+      0.4,
+      0
+    ],
+    [
+      4,
+      150,
+      0.4,
+      0
+    ],
+    [
+      4,
+      151,
+      0.4,
+      0
+    ],
+    [
+      4,
+      152,
+      0.4,
+      0
+    ],
+    [
+      4,
+      153,
+      0.4,
+      0
+    ],
+    [
+      4,
+      154,
+      0.4,
+      0
+    ],
+    [
+      4,
+      155,
+      0.4,
+      0
+    ],
+    [
+      4,
+      156,
+      0.4,
+      0
+    ],
+    [
+      1,
+      157,
+      0.4,
+      0
+    ],
+    [
+      4,
+      158,
+      0.38,
+      0
+    ],
+    [
+      4,
+      159,
+      0.38,
+      0
+    ],
+    [
+      4,
+      160,
+      0.38,
+      0
+    ],
+    [
+      1,
+      161,
+      0.36,
+      0
+    ],
+    [
+      20,
+      162,
+      0.28,
+      0
+    ],
+    [
+      21,
+      163,
+      0.28,
+      0
+    ],
+    [
+      22,
+      164,
+      0.28,
+      0
+    ],
+    [
+      23,
+      165,
+      0.28,
+      0
+    ],
+    [
+      24,
+      166,
+      0.28,
+      0
+    ],
+    [
+      25,
+      167,
+      0.28,
+      0
+    ],
+    [
+      26,
+      168,
+      0.28,
+      0
+    ],
+    [
+      27,
+      169,
+      0.28,
+      0
+    ],
+    [
+      28,
+      170,
+      0.28,
+      0
+    ],
+    [
+      29,
+      171,
+      0.28,
+      0
+    ],
+    [
+      30,
+      172,
+      0.28,
+      0
+    ],
+    [
+      31,
+      173,
+      0.28,
+      0
+    ],
+    [
+      32,
+      174,
+      0.28,
+      0
+    ],
+    [
+      33,
+      175,
+      0.28,
+      0
+    ],
+    [
+      34,
+      176,
+      0.28,
+      0
+    ],
+    [
+      35,
+      177,
+      0.28,
+      0
+    ],
+    [
+      36,
+      178,
+      0.28,
+      0
+    ],
+    [
+      37,
+      179,
+      0.28,
+      0
+    ],
+    [
+      38,
+      180,
+      0.28,
+      0
+    ],
+    [
+      39,
+      181,
+      0.28,
+      0
+    ],
+    [
+      40,
+      182,
+      0.28,
+      0
+    ],
+    [
+      41,
+      183,
+      0.28,
+      0
+    ],
+    [
+      42,
+      184,
+      0.28,
+      0
+    ],
+    [
+      43,
+      185,
+      0.28,
+      0
+    ],
+    [
+      44,
+      186,
+      0.28,
+      0
+    ],
+    [
+      45,
+      187,
+      0.28,
+      0
+    ],
+    [
+      46,
+      188,
+      0.28,
+      0
+    ],
+    [
+      47,
+      189,
+      0.28,
+      0
+    ],
+    [
+      48,
+      190,
+      0.28,
+      0
+    ],
+    [
+      49,
+      191,
+      0.28,
+      0
+    ],
+    [
+      50,
+      192,
+      0.28,
+      0
+    ],
+    [
+      51,
+      193,
+      0.28,
+      0
+    ],
+    [
+      52,
+      194,
+      0.28,
+      0
+    ],
+    [
+      53,
+      195,
+      0.28,
+      0
+    ],
+    [
+      54,
+      196,
+      0.28,
+      0
+    ],
+    [
+      55,
+      197,
+      0.28,
+      0
+    ],
+    [
+      56,
+      198,
+      0.28,
+      0
+    ],
+    [
+      57,
+      199,
+      0.28,
+      0
+    ],
+    [
+      58,
+      200,
+      0.28,
+      0
+    ],
+    [
+      59,
+      201,
+      0.28,
+      0
+    ],
+    [
+      60,
+      202,
+      0.28,
+      0
+    ],
+    [
+      61,
+      203,
+      0.28,
+      0
+    ],
+    [
+      62,
+      204,
+      0.28,
+      0
+    ],
+    [
+      63,
+      205,
+      0.28,
+      0
+    ],
+    [
+      64,
+      206,
+      0.28,
+      0
+    ],
+    [
+      65,
+      207,
+      0.28,
+      0
+    ],
+    [
+      66,
+      208,
+      0.28,
+      0
+    ],
+    [
+      67,
+      209,
+      0.28,
+      0
+    ],
+    [
+      68,
+      210,
+      0.28,
+      0
+    ],
+    [
+      69,
+      211,
+      0.28,
+      0
+    ],
+    [
+      70,
+      212,
+      0.28,
+      0
+    ],
+    [
+      71,
+      213,
+      0.28,
+      0
+    ],
+    [
+      72,
+      214,
+      0.28,
+      0
+    ],
+    [
+      73,
+      215,
+      0.28,
+      0
+    ],
+    [
+      74,
+      216,
+      0.28,
+      0
+    ],
+    [
+      75,
+      217,
+      0.28,
+      0
+    ],
+    [
+      76,
+      218,
+      0.28,
+      0
+    ],
+    [
+      77,
+      219,
+      0.28,
+      0
+    ],
+    [
+      78,
+      220,
+      0.28,
+      0
+    ],
+    [
+      79,
+      221,
+      0.28,
+      0
+    ],
+    [
+      80,
+      222,
+      0.28,
+      0
+    ],
+    [
+      81,
+      223,
+      0.28,
+      0
+    ],
+    [
+      82,
+      224,
+      0.28,
+      0
+    ],
+    [
+      83,
+      225,
+      0.28,
+      0
+    ],
+    [
+      84,
+      226,
+      0.28,
+      0
+    ],
+    [
+      85,
+      227,
+      0.28,
+      0
+    ],
+    [
+      86,
+      228,
+      0.28,
+      0
+    ],
+    [
+      87,
+      229,
+      0.28,
+      0
+    ],
+    [
+      88,
+      230,
+      0.28,
+      0
+    ],
+    [
+      89,
+      231,
+      0.28,
+      0
+    ],
+    [
+      90,
+      232,
+      0.28,
+      0
+    ],
+    [
+      91,
+      233,
+      0.28,
+      0
+    ],
+    [
+      92,
+      234,
+      0.28,
+      0
+    ],
+    [
+      93,
+      235,
+      0.28,
+      0
+    ],
+    [
+      94,
+      236,
+      0.28,
+      0
+    ],
+    [
+      95,
+      237,
+      0.28,
+      0
+    ],
+    [
+      96,
+      238,
+      0.28,
+      0
+    ],
+    [
+      97,
+      239,
+      0.28,
+      0
+    ],
+    [
+      98,
+      240,
+      0.28,
+      0
+    ],
+    [
+      99,
+      241,
+      0.28,
+      0
+    ],
+    [
+      100,
+      242,
+      0.28,
+      0
+    ],
+    [
+      101,
+      243,
+      0.28,
+      0
+    ],
+    [
+      102,
+      244,
+      0.28,
+      0
+    ],
+    [
+      103,
+      245,
+      0.28,
+      0
+    ],
+    [
+      104,
+      246,
+      0.28,
+      0
+    ],
+    [
+      105,
+      247,
+      0.28,
+      0
+    ],
+    [
+      106,
+      248,
+      0.28,
+      0
+    ],
+    [
+      107,
+      249,
+      0.28,
+      0
+    ],
+    [
+      108,
+      250,
+      0.28,
+      0
+    ],
+    [
+      109,
+      251,
+      0.28,
+      0
+    ],
+    [
+      110,
+      252,
+      0.28,
+      0
+    ],
+    [
+      111,
+      253,
+      0.28,
+      0
+    ],
+    [
+      112,
+      254,
+      0.28,
+      0
+    ],
+    [
+      113,
+      255,
+      0.28,
+      0
+    ],
+    [
+      114,
+      256,
+      0.28,
+      0
+    ],
+    [
+      115,
+      257,
+      0.28,
+      0
+    ],
+    [
+      116,
+      258,
+      0.28,
+      0
+    ],
+    [
+      117,
+      259,
+      0.28,
+      0
+    ],
+    [
+      118,
+      260,
+      0.28,
+      0
+    ],
+    [
+      119,
+      261,
+      0.28,
+      0
+    ],
+    [
+      120,
+      262,
+      0.28,
+      0
+    ],
+    [
+      121,
+      263,
+      0.28,
+      0
+    ],
+    [
+      122,
+      264,
+      0.28,
+      0
+    ],
+    [
+      123,
+      265,
+      0.28,
+      0
+    ],
+    [
+      124,
+      266,
+      0.28,
+      0
+    ],
+    [
+      125,
+      267,
+      0.28,
+      0
+    ],
+    [
+      126,
+      268,
+      0.28,
+      0
+    ],
+    [
+      127,
+      269,
+      0.28,
+      0
+    ],
+    [
+      128,
+      270,
+      0.28,
+      0
+    ],
+    [
+      129,
+      271,
+      0.28,
+      0
+    ],
+    [
+      130,
+      272,
+      0.28,
+      0
+    ],
+    [
+      131,
+      273,
+      0.28,
+      0
+    ],
+    [
+      132,
+      274,
+      0.28,
+      0
+    ],
+    [
+      133,
+      275,
+      0.28,
+      0
+    ],
+    [
+      134,
+      276,
+      0.28,
+      0
+    ],
+    [
+      135,
+      277,
+      0.28,
+      0
+    ],
+    [
+      136,
+      278,
+      0.28,
+      0
+    ],
+    [
+      137,
+      279,
+      0.28,
+      0
+    ],
+    [
+      3,
+      6,
+      1,
+      1
+    ],
+    [
+      2,
+      8,
+      0.955,
+      1
+    ],
+    [
+      3,
+      10,
+      0.955,
+      1
+    ],
+    [
+      3,
+      12,
+      0.883,
+      1
+    ],
+    [
+      1,
+      14,
+      0.871,
+      1
+    ],
+    [
+      2,
+      5,
+      0.791,
+      1
+    ],
+    [
+      3,
+      15,
+      0.786,
+      1
+    ],
+    [
+      2,
+      9,
+      0.733,
+      1
+    ],
+    [
+      3,
+      16,
+      0.716,
+      1
+    ],
+    [
+      13,
+      2,
+      0.676,
+      1
+    ],
+    [
+      9,
+      5,
+      0.652,
+      1
+    ],
+    [
+      13,
+      5,
+      0.652,
+      1
+    ],
+    [
+      13,
+      8,
+      0.623,
+      1
+    ],
+    [
+      9,
+      8,
+      0.607,
+      1
+    ],
+    [
+      13,
+      6,
+      0.607,
+      1
+    ],
+    [
+      13,
+      12,
+      0.543,
+      1
+    ],
+    [
+      13,
+      10,
+      0.543,
+      1
+    ],
+    [
+      13,
+      1,
+      0.543,
+      1
+    ],
+    [
+      2,
+      18,
+      0.514,
+      1
+    ],
+    [
+      9,
+      16,
+      0.479,
+      1
+    ],
+    [
+      8,
+      5,
+      0.479,
+      1
+    ],
+    [
+      13,
+      9,
+      0.433,
+      1
+    ],
+    [
+      13,
+      15,
+      0.433,
+      1
+    ],
+    [
+      13,
+      16,
+      0.433,
+      1
+    ],
+    [
+      2,
+      3,
+      0.369,
+      1
+    ],
+    [
+      2,
+      6,
+      0.369,
+      1
+    ],
+    [
+      18,
+      5,
+      0.369,
+      1
+    ],
+    [
+      28,
+      31,
+      0.619,
+      1
+    ],
+    [
+      28,
+      22,
+      0.603,
+      1
+    ],
+    [
+      28,
+      29,
+      0.585,
+      1
+    ],
+    [
+      20,
+      32,
+      0.585,
+      1
+    ],
+    [
+      73,
+      34,
+      0.566,
+      1
+    ],
+    [
+      20,
+      46,
+      0.566,
+      1
+    ],
+    [
+      20,
+      47,
+      0.566,
+      1
+    ],
+    [
+      20,
+      39,
+      0.566,
+      1
+    ],
+    [
+      20,
+      48,
+      0.566,
+      1
+    ],
+    [
+      62,
+      31,
+      0.544,
+      1
+    ],
+    [
+      20,
+      42,
+      0.544,
+      1
+    ],
+    [
+      20,
+      61,
+      0.544,
+      1
+    ],
+    [
+      20,
+      43,
+      0.544,
+      1
+    ],
+    [
+      20,
+      44,
+      0.544,
+      1
+    ],
+    [
+      20,
+      45,
+      0.544,
+      1
+    ],
+    [
+      77,
+      69,
+      0.544,
+      1
+    ],
+    [
+      92,
+      93,
+      0.544,
+      1
+    ],
+    [
+      30,
+      22,
+      0.518,
+      1
+    ],
+    [
+      20,
+      58,
+      0.518,
+      1
+    ],
+    [
+      20,
+      53,
+      0.518,
+      1
+    ],
+    [
+      20,
+      54,
+      0.518,
+      1
+    ],
+    [
+      20,
+      55,
+      0.518,
+      1
+    ],
+    [
+      20,
+      60,
+      0.518,
+      1
+    ],
+    [
+      20,
+      63,
+      0.518,
+      1
+    ],
+    [
+      41,
+      31,
+      0.488,
+      1
+    ],
+    [
+      73,
+      33,
+      0.488,
+      1
+    ],
+    [
+      21,
+      71,
+      0.488,
+      1
+    ],
+    [
+      21,
+      72,
+      0.488,
+      1
+    ],
+    [
+      21,
+      70,
+      0.488,
+      1
+    ],
+    [
+      38,
+      35,
+      0.488,
+      1
+    ],
+    [
+      41,
+      40,
+      0.45,
+      1
+    ],
+    [
+      66,
+      33,
+      0.45,
+      1
+    ],
+    [
+      36,
+      40,
+      0.45,
+      1
+    ],
+    [
+      23,
+      28,
+      0.45,
+      1
+    ],
+    [
+      81,
+      38,
+      0.45,
+      1
+    ],
+    [
+      40,
+      64,
+      0.45,
+      1
+    ],
+    [
+      50,
+      28,
+      0.45,
+      1
+    ],
+    [
+      40,
+      52,
+      0.45,
+      1
+    ],
+    [
+      30,
+      67,
+      0.45,
+      1
+    ],
+    [
+      30,
+      24,
+      0.45,
+      1
+    ],
+    [
+      59,
+      57,
+      0.45,
+      1
+    ],
+    [
+      103,
+      22,
+      0.45,
+      1
+    ],
+    [
+      91,
+      74,
+      0.45,
+      1
+    ],
+    [
+      49,
+      66,
+      0.403,
+      1
+    ],
+    [
+      50,
+      85,
+      0.403,
+      1
+    ],
+    [
+      86,
+      68,
+      0.403,
+      1
+    ],
+    [
+      75,
+      68,
+      0.403,
+      1
+    ],
+    [
+      27,
+      58,
+      0.403,
+      1
+    ],
+    [
+      26,
+      58,
+      0.403,
+      1
+    ],
+    [
+      25,
+      58,
+      0.403,
+      1
+    ],
+    [
+      27,
+      80,
+      0.403,
+      1
+    ],
+    [
+      89,
+      82,
+      0.403,
+      1
+    ],
+    [
+      89,
+      78,
+      0.403,
+      1
+    ],
+    [
+      56,
+      68,
+      0.403,
+      1
+    ],
+    [
+      68,
+      97,
+      0.403,
+      1
+    ],
+    [
+      51,
+      65,
+      0.403,
+      1
+    ],
+    [
+      51,
+      79,
+      0.403,
+      1
+    ],
+    [
+      87,
+      65,
+      0.403,
+      1
+    ],
+    [
+      77,
+      101,
+      0.403,
+      1
+    ],
+    [
+      51,
+      94,
+      0.403,
+      1
+    ],
+    [
+      88,
+      64,
+      0.335,
+      1
+    ],
+    [
+      49,
+      76,
+      0.335,
+      1
+    ],
+    [
+      103,
+      96,
+      0.335,
+      1
+    ],
+    [
+      81,
+      113,
+      0.335,
+      1
+    ],
+    [
+      49,
+      127,
+      0.335,
+      1
+    ],
+    [
+      33,
+      102,
+      0.335,
+      1
+    ],
+    [
+      104,
+      74,
+      0.335,
+      1
+    ],
+    [
+      104,
+      90,
+      0.335,
+      1
+    ],
+    [
+      104,
+      83,
+      0.335,
+      1
+    ],
+    [
+      104,
+      84,
+      0.335,
+      1
+    ],
+    [
+      99,
+      84,
+      0.335,
+      1
+    ],
+    [
+      84,
+      100,
+      0.335,
+      1
+    ],
+    [
+      106,
+      87,
+      0.335,
+      1
+    ],
+    [
+      41,
+      22,
+      0.488,
+      1
+    ],
+    [
+      21,
+      42,
+      0.488,
+      1
+    ],
+    [
+      21,
+      53,
+      0.488,
+      1
+    ],
+    [
+      21,
+      54,
+      0.488,
+      1
+    ],
+    [
+      21,
+      43,
+      0.488,
+      1
+    ],
+    [
+      21,
+      44,
+      0.488,
+      1
+    ],
+    [
+      21,
+      55,
+      0.488,
+      1
+    ],
+    [
+      21,
+      45,
+      0.488,
+      1
+    ],
+    [
+      21,
+      39,
+      0.488,
+      1
+    ],
+    [
+      30,
+      28,
+      0.45,
+      1
+    ],
+    [
+      36,
+      28,
+      0.45,
+      1
+    ],
+    [
+      40,
+      23,
+      0.45,
+      1
+    ],
+    [
+      40,
+      62,
+      0.45,
+      1
+    ],
+    [
+      40,
+      33,
+      0.45,
+      1
+    ],
+    [
+      30,
+      29,
+      0.45,
+      1
+    ],
+    [
+      21,
+      32,
+      0.45,
+      1
+    ],
+    [
+      50,
+      29,
+      0.45,
+      1
+    ],
+    [
+      21,
+      58,
+      0.45,
+      1
+    ],
+    [
+      21,
+      60,
+      0.45,
+      1
+    ],
+    [
+      21,
+      46,
+      0.45,
+      1
+    ],
+    [
+      21,
+      47,
+      0.45,
+      1
+    ],
+    [
+      21,
+      48,
+      0.45,
+      1
+    ],
+    [
+      49,
+      33,
+      0.403,
+      1
+    ],
+    [
+      38,
+      50,
+      0.403,
+      1
+    ],
+    [
+      41,
+      67,
+      0.403,
+      1
+    ],
+    [
+      50,
+      22,
+      0.403,
+      1
+    ],
+    [
+      62,
+      22,
+      0.403,
+      1
+    ],
+    [
+      38,
+      22,
+      0.403,
+      1
+    ],
+    [
+      41,
+      29,
+      0.403,
+      1
+    ],
+    [
+      62,
+      29,
+      0.403,
+      1
+    ],
+    [
+      50,
+      24,
+      0.403,
+      1
+    ],
+    [
+      41,
+      24,
+      0.403,
+      1
+    ],
+    [
+      25,
+      71,
+      0.403,
+      1
+    ],
+    [
+      27,
+      71,
+      0.403,
+      1
+    ],
+    [
+      26,
+      71,
+      0.403,
+      1
+    ],
+    [
+      25,
+      42,
+      0.403,
+      1
+    ],
+    [
+      27,
+      42,
+      0.403,
+      1
+    ],
+    [
+      26,
+      42,
+      0.403,
+      1
+    ],
+    [
+      26,
+      80,
+      0.403,
+      1
+    ],
+    [
+      25,
+      80,
+      0.403,
+      1
+    ],
+    [
+      21,
+      80,
+      0.403,
+      1
+    ],
+    [
+      27,
+      61,
+      0.403,
+      1
+    ],
+    [
+      26,
+      61,
+      0.403,
+      1
+    ],
+    [
+      25,
+      61,
+      0.403,
+      1
+    ],
+    [
+      21,
+      61,
+      0.403,
+      1
+    ],
+    [
+      25,
+      53,
+      0.403,
+      1
+    ],
+    [
+      27,
+      53,
+      0.403,
+      1
+    ],
+    [
+      26,
+      53,
+      0.403,
+      1
+    ],
+    [
+      25,
+      54,
+      0.403,
+      1
+    ],
+    [
+      27,
+      54,
+      0.403,
+      1
+    ],
+    [
+      26,
+      54,
+      0.403,
+      1
+    ],
+    [
+      25,
+      43,
+      0.403,
+      1
+    ],
+    [
+      27,
+      43,
+      0.403,
+      1
+    ],
+    [
+      26,
+      43,
+      0.403,
+      1
+    ],
+    [
+      25,
+      72,
+      0.403,
+      1
+    ],
+    [
+      27,
+      72,
+      0.403,
+      1
+    ],
+    [
+      26,
+      72,
+      0.403,
+      1
+    ],
+    [
+      27,
+      70,
+      0.403,
+      1
+    ],
+    [
+      26,
+      70,
+      0.403,
+      1
+    ],
+    [
+      25,
+      70,
+      0.403,
+      1
+    ],
+    [
+      25,
+      44,
+      0.403,
+      1
+    ],
+    [
+      27,
+      44,
+      0.403,
+      1
+    ],
+    [
+      26,
+      44,
+      0.403,
+      1
+    ],
+    [
+      25,
+      55,
+      0.403,
+      1
+    ],
+    [
+      27,
+      55,
+      0.403,
+      1
+    ],
+    [
+      26,
+      55,
+      0.403,
+      1
+    ],
+    [
+      25,
+      60,
+      0.403,
+      1
+    ],
+    [
+      27,
+      60,
+      0.403,
+      1
+    ],
+    [
+      26,
+      60,
+      0.403,
+      1
+    ],
+    [
+      25,
+      63,
+      0.403,
+      1
+    ],
+    [
+      21,
+      63,
+      0.403,
+      1
+    ],
+    [
+      27,
+      63,
+      0.403,
+      1
+    ],
+    [
+      26,
+      63,
+      0.403,
+      1
+    ],
+    [
+      25,
+      45,
+      0.403,
+      1
+    ],
+    [
+      27,
+      45,
+      0.403,
+      1
+    ],
+    [
+      26,
+      45,
+      0.403,
+      1
+    ],
+    [
+      25,
+      46,
+      0.403,
+      1
+    ],
+    [
+      27,
+      46,
+      0.403,
+      1
+    ],
+    [
+      26,
+      46,
+      0.403,
+      1
+    ],
+    [
+      25,
+      47,
+      0.403,
+      1
+    ],
+    [
+      27,
+      47,
+      0.403,
+      1
+    ],
+    [
+      26,
+      47,
+      0.403,
+      1
+    ],
+    [
+      25,
+      39,
+      0.403,
+      1
+    ],
+    [
+      27,
+      39,
+      0.403,
+      1
+    ],
+    [
+      26,
+      39,
+      0.403,
+      1
+    ],
+    [
+      25,
+      48,
+      0.403,
+      1
+    ],
+    [
+      27,
+      48,
+      0.403,
+      1
+    ],
+    [
+      26,
+      48,
+      0.403,
+      1
+    ],
+    [
+      26,
+      32,
+      0.403,
+      1
+    ],
+    [
+      25,
+      32,
+      0.403,
+      1
+    ],
+    [
+      27,
+      32,
+      0.403,
+      1
+    ],
+    [
+      35,
+      68,
+      0.403,
+      1
+    ],
+    [
+      78,
+      68,
+      0.403,
+      1
+    ],
+    [
+      38,
+      57,
+      0.403,
+      1
+    ],
+    [
+      89,
+      57,
+      0.403,
+      1
+    ],
+    [
+      68,
+      57,
+      0.403,
+      1
+    ],
+    [
+      81,
+      103,
+      0.403,
+      1
+    ],
+    [
+      103,
+      31,
+      0.403,
+      1
+    ],
+    [
+      103,
+      67,
+      0.403,
+      1
+    ],
+    [
+      24,
+      35,
+      0.403,
+      1
+    ],
+    [
+      94,
+      65,
+      0.403,
+      1
+    ],
+    [
+      51,
+      74,
+      0.403,
+      1
+    ],
+    [
+      73,
+      66,
+      0.335,
+      1
+    ],
+    [
+      73,
+      36,
+      0.335,
+      1
+    ],
+    [
+      49,
+      59,
+      0.335,
+      1
+    ],
+    [
+      49,
+      36,
+      0.335,
+      1
+    ],
+    [
+      34,
+      64,
+      0.335,
+      1
+    ],
+    [
+      34,
+      76,
+      0.335,
+      1
+    ],
+    [
+      34,
+      81,
+      0.335,
+      1
+    ],
+    [
+      59,
+      64,
+      0.335,
+      1
+    ],
+    [
+      59,
+      36,
+      0.335,
+      1
+    ],
+    [
+      76,
+      64,
+      0.335,
+      1
+    ],
+    [
+      30,
+      25,
+      0.335,
+      1
+    ],
+    [
+      30,
+      52,
+      0.335,
+      1
+    ],
+    [
+      36,
+      103,
+      0.335,
+      1
+    ],
+    [
+      66,
+      23,
+      0.335,
+      1
+    ],
+    [
+      23,
+      52,
+      0.335,
+      1
+    ],
+    [
+      23,
+      33,
+      0.335,
+      1
+    ],
+    [
+      36,
+      23,
+      0.335,
+      1
+    ],
+    [
+      23,
+      103,
+      0.335,
+      1
+    ],
+    [
+      50,
+      103,
+      0.335,
+      1
+    ],
+    [
+      30,
+      31,
+      0.335,
+      1
+    ],
+    [
+      52,
+      31,
+      0.335,
+      1
+    ],
+    [
+      59,
+      96,
+      0.335,
+      1
+    ],
+    [
+      49,
+      96,
+      0.335,
+      1
+    ],
+    [
+      88,
+      96,
+      0.335,
+      1
+    ],
+    [
+      34,
+      67,
+      0.335,
+      1
+    ],
+    [
+      59,
+      67,
+      0.335,
+      1
+    ],
+    [
+      88,
+      67,
+      0.335,
+      1
+    ],
+    [
+      76,
+      67,
+      0.335,
+      1
+    ],
+    [
+      52,
+      22,
+      0.335,
+      1
+    ],
+    [
+      33,
+      22,
+      0.335,
+      1
+    ],
+    [
+      36,
+      22,
+      0.335,
+      1
+    ],
+    [
+      34,
+      22,
+      0.335,
+      1
+    ],
+    [
+      23,
+      22,
+      0.335,
+      1
+    ],
+    [
+      66,
+      22,
+      0.335,
+      1
+    ],
+    [
+      64,
+      22,
+      0.335,
+      1
+    ],
+    [
+      36,
+      29,
+      0.335,
+      1
+    ],
+    [
+      52,
+      29,
+      0.335,
+      1
+    ],
+    [
+      23,
+      29,
+      0.335,
+      1
+    ],
+    [
+      103,
+      29,
+      0.335,
+      1
+    ],
+    [
+      66,
+      29,
+      0.335,
+      1
+    ],
+    [
+      64,
+      29,
+      0.335,
+      1
+    ],
+    [
+      33,
+      29,
+      0.335,
+      1
+    ],
+    [
+      66,
+      85,
+      0.335,
+      1
+    ],
+    [
+      64,
+      85,
+      0.335,
+      1
+    ],
+    [
+      103,
+      24,
+      0.335,
+      1
+    ],
+    [
+      33,
+      24,
+      0.335,
+      1
+    ],
+    [
+      36,
+      24,
+      0.335,
+      1
+    ],
+    [
+      23,
+      24,
+      0.335,
+      1
+    ],
+    [
+      24,
+      86,
+      0.335,
+      1
+    ],
+    [
+      66,
+      86,
+      0.335,
+      1
+    ],
+    [
+      24,
+      75,
+      0.335,
+      1
+    ],
+    [
+      76,
+      75,
+      0.335,
+      1
+    ],
+    [
+      34,
+      75,
+      0.335,
+      1
+    ],
+    [
+      59,
+      75,
+      0.335,
+      1
+    ],
+    [
+      49,
+      75,
+      0.335,
+      1
+    ],
+    [
+      81,
+      75,
+      0.335,
+      1
+    ],
+    [
+      24,
+      58,
+      0.335,
+      1
+    ],
+    [
+      89,
+      58,
+      0.335,
+      1
+    ],
+    [
+      24,
+      71,
+      0.335,
+      1
+    ],
+    [
+      24,
+      42,
+      0.335,
+      1
+    ],
+    [
+      24,
+      80,
+      0.335,
+      1
+    ],
+    [
+      24,
+      61,
+      0.335,
+      1
+    ],
+    [
+      24,
+      53,
+      0.335,
+      1
+    ],
+    [
+      24,
+      54,
+      0.335,
+      1
+    ],
+    [
+      24,
+      43,
+      0.335,
+      1
+    ],
+    [
+      24,
+      72,
+      0.335,
+      1
+    ],
+    [
+      103,
+      70,
+      0.335,
+      1
+    ],
+    [
+      24,
+      70,
+      0.335,
+      1
+    ],
+    [
+      24,
+      44,
+      0.335,
+      1
+    ],
+    [
+      24,
+      55,
+      0.335,
+      1
+    ],
+    [
+      24,
+      60,
+      0.335,
+      1
+    ],
+    [
+      24,
+      63,
+      0.335,
+      1
+    ],
+    [
+      24,
+      45,
+      0.335,
+      1
+    ],
+    [
+      24,
+      46,
+      0.335,
+      1
+    ],
+    [
+      24,
+      47,
+      0.335,
+      1
+    ],
+    [
+      24,
+      39,
+      0.335,
+      1
+    ],
+    [
+      24,
+      48,
+      0.335,
+      1
+    ],
+    [
+      59,
+      32,
+      0.335,
+      1
+    ],
+    [
+      49,
+      32,
+      0.335,
+      1
+    ],
+    [
+      34,
+      32,
+      0.335,
+      1
+    ],
+    [
+      103,
+      32,
+      0.335,
+      1
+    ],
+    [
+      24,
+      32,
+      0.335,
+      1
+    ],
+    [
+      103,
+      113,
+      0.335,
+      1
+    ],
+    [
+      52,
+      82,
+      0.335,
+      1
+    ],
+    [
+      33,
+      82,
+      0.335,
+      1
+    ],
+    [
+      64,
+      82,
+      0.335,
+      1
+    ],
+    [
+      24,
+      82,
+      0.335,
+      1
+    ],
+    [
+      36,
+      35,
+      0.335,
+      1
+    ],
+    [
+      64,
+      35,
+      0.335,
+      1
+    ],
+    [
+      34,
+      35,
+      0.335,
+      1
+    ],
+    [
+      103,
+      35,
+      0.335,
+      1
+    ],
+    [
+      24,
+      78,
+      0.335,
+      1
+    ],
+    [
+      52,
+      78,
+      0.335,
+      1
+    ],
+    [
+      33,
+      78,
+      0.335,
+      1
+    ],
+    [
+      24,
+      56,
+      0.335,
+      1
+    ],
+    [
+      66,
+      56,
+      0.335,
+      1
+    ],
+    [
+      23,
+      56,
+      0.335,
+      1
+    ],
+    [
+      52,
+      56,
+      0.335,
+      1
+    ],
+    [
+      33,
+      56,
+      0.335,
+      1
+    ],
+    [
+      24,
+      97,
+      0.335,
+      1
+    ],
+    [
+      24,
+      57,
+      0.335,
+      1
+    ],
+    [
+      52,
+      57,
+      0.335,
+      1
+    ],
+    [
+      33,
+      57,
+      0.335,
+      1
+    ],
+    [
+      64,
+      57,
+      0.335,
+      1
+    ],
+    [
+      31,
+      35,
+      0.335,
+      1
+    ],
+    [
+      22,
+      35,
+      0.335,
+      1
+    ],
+    [
+      29,
+      35,
+      0.335,
+      1
+    ],
+    [
+      85,
+      35,
+      0.335,
+      1
+    ],
+    [
+      69,
+      65,
+      0.335,
+      1
+    ],
+    [
+      104,
+      65,
+      0.335,
+      1
+    ],
+    [
+      104,
+      79,
+      0.335,
+      1
+    ],
+    [
+      99,
+      69,
+      0.335,
+      1
+    ],
+    [
+      99,
+      65,
+      0.335,
+      1
+    ],
+    [
+      99,
+      77,
+      0.335,
+      1
+    ],
+    [
+      99,
+      79,
+      0.335,
+      1
+    ],
+    [
+      99,
+      83,
+      0.335,
+      1
+    ],
+    [
+      77,
+      84,
+      0.335,
+      1
+    ],
+    [
+      77,
+      83,
+      0.335,
+      1
+    ]
+  ]
+}

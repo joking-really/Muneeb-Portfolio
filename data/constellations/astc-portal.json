@@ -1,0 +1,7791 @@
+{
+  "slug": "astc-portal",
+  "name": "ASTC Institutional Portal",
+  "galaxy": "institutions",
+  "domain": "University & EdTech",
+  "status": "Live",
+  "graphSource": "ASTC Site.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 423,
+    "links": 691,
+    "communities": 15,
+    "files": 116
+  },
+  "counts": {
+    "dirs": 41,
+    "files": 116,
+    "symbols": 122,
+    "hierarchyEdges": 279,
+    "dependencyEdges": 267
+  },
+  "stars": [
+    {
+      "id": "astc-portal-repo",
+      "kind": "repo",
+      "label": "ASTC Institutional Portal",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "lib/api.js",
+      "nodeCount": 423,
+      "dirCount": 41,
+      "fileCount": 116,
+      "linkCount": 691
+    },
+    {
+      "id": "astc-portal-dir-0",
+      "kind": "dir",
+      "label": "lib",
+      "dir": "lib",
+      "parentIdx": 0,
+      "orbitRadius": 4.37,
+      "orbitAngle": 3.019,
+      "orbitTilt": 0.241,
+      "orbitSpeed": 0.034,
+      "x": -4.338,
+      "y": 0.517,
+      "z": 0.127,
+      "weight": 0.803,
+      "file": "lib/api.js",
+      "fileCount": 4,
+      "nodeCount": 53
+    },
+    {
+      "id": "astc-portal-dir-1",
+      "kind": "dir",
+      "label": "public/brand",
+      "dir": "public/brand",
+      "parentIdx": 0,
+      "orbitRadius": 4.385,
+      "orbitAngle": 5.419,
+      "orbitTilt": -0.568,
+      "orbitSpeed": -0.057,
+      "x": 2.849,
+      "y": -2.812,
+      "z": 1.792,
+      "weight": 0.764,
+      "file": "public/brand/apple-touch-icon.png",
+      "fileCount": 13,
+      "nodeCount": 13
+    },
+    {
+      "id": "astc-portal-dir-2",
+      "kind": "dir",
+      "label": "public/banners",
+      "dir": "public/banners",
+      "parentIdx": 0,
+      "orbitRadius": 4.69,
+      "orbitAngle": 1.536,
+      "orbitTilt": 0.66,
+      "orbitSpeed": 0.057,
+      "x": 0.162,
+      "y": 3.704,
+      "z": 2.872,
+      "weight": 0.757,
+      "file": "public/banners/banner-admissions.jpg",
+      "fileCount": 12,
+      "nodeCount": 12
+    },
+    {
+      "id": "astc-portal-dir-3",
+      "kind": "dir",
+      "label": "components",
+      "dir": "components",
+      "parentIdx": 0,
+      "orbitRadius": 4.384,
+      "orbitAngle": 3.936,
+      "orbitTilt": -0.578,
+      "orbitSpeed": -0.048,
+      "x": -3.071,
+      "y": -2.619,
+      "z": 1.71,
+      "weight": 0.712,
+      "file": "components/SiteFooter.jsx",
+      "fileCount": 5,
+      "nodeCount": 11
+    },
+    {
+      "id": "astc-portal-dir-4",
+      "kind": "dir",
+      "label": "design/pages",
+      "dir": "design/pages",
+      "parentIdx": 0,
+      "orbitRadius": 4.722,
+      "orbitAngle": 0.053,
+      "orbitTilt": 0.457,
+      "orbitSpeed": 0.065,
+      "x": 4.716,
+      "y": 0.224,
+      "z": 0.11,
+      "weight": 0.84,
+      "file": "design/pages/programs.html",
+      "fileCount": 9,
+      "nodeCount": 76
+    },
+    {
+      "id": "astc-portal-dir-5",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 5.057,
+      "orbitAngle": 2.453,
+      "orbitTilt": -0.302,
+      "orbitSpeed": -0.051,
+      "x": -3.904,
+      "y": 3.068,
+      "z": -0.956,
+      "weight": 0.804,
+      "file": "package.json",
+      "fileCount": 7,
+      "nodeCount": 48
+    },
+    {
+      "id": "astc-portal-dir-6",
+      "kind": "dir",
+      "label": "public/cards",
+      "dir": "public/cards",
+      "parentIdx": 0,
+      "orbitRadius": 5.384,
+      "orbitAngle": 4.853,
+      "orbitTilt": 0.338,
+      "orbitSpeed": 0.052,
+      "x": 0.754,
+      "y": -5.03,
+      "z": -1.768,
+      "weight": 0.712,
+      "file": "public/cards/card-agentic-ai.jpg",
+      "fileCount": 7,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-dir-7",
+      "kind": "dir",
+      "label": "app/api/submissions",
+      "dir": "app/api/submissions",
+      "parentIdx": 0,
+      "orbitRadius": 5.105,
+      "orbitAngle": 0.97,
+      "orbitTilt": -0.614,
+      "orbitSpeed": -0.035,
+      "x": 2.888,
+      "y": 3.44,
+      "z": -2.427,
+      "weight": 0.715,
+      "file": "app/api/submissions/route.js",
+      "fileCount": 3,
+      "nodeCount": 16
+    },
+    {
+      "id": "astc-portal-dir-8",
+      "kind": "dir",
+      "label": "app/api/auth",
+      "dir": "app/api/auth",
+      "parentIdx": 0,
+      "orbitRadius": 5.426,
+      "orbitAngle": 3.37,
+      "orbitTilt": 0.318,
+      "orbitSpeed": 0.049,
+      "x": -5.286,
+      "y": -1.165,
+      "z": -0.383,
+      "weight": 0.699,
+      "file": "app/api/auth/login/route.js",
+      "fileCount": 3,
+      "nodeCount": 12
+    },
+    {
+      "id": "astc-portal-dir-9",
+      "kind": "dir",
+      "label": "app/api/student",
+      "dir": "app/api/student",
+      "parentIdx": 0,
+      "orbitRadius": 5.799,
+      "orbitAngle": 5.77,
+      "orbitTilt": -0.345,
+      "orbitSpeed": -0.05,
+      "x": 5.051,
+      "y": -2.681,
+      "z": 0.965,
+      "weight": 0.678,
+      "file": "app/api/student/auth/route.js",
+      "fileCount": 2,
+      "nodeCount": 10
+    },
+    {
+      "id": "astc-portal-dir-10",
+      "kind": "dir",
+      "label": "app",
+      "dir": "app",
+      "parentIdx": 0,
+      "orbitRadius": 5.585,
+      "orbitAngle": 1.886,
+      "orbitTilt": 0.349,
+      "orbitSpeed": 0.06,
+      "x": -1.733,
+      "y": 4.989,
+      "z": 1.818,
+      "weight": 0.703,
+      "file": "app/page.js",
+      "fileCount": 3,
+      "nodeCount": 13
+    },
+    {
+      "id": "astc-portal-dir-11",
+      "kind": "dir",
+      "label": "app/admin",
+      "dir": "app/admin",
+      "parentIdx": 0,
+      "orbitRadius": 5.484,
+      "orbitAngle": 4.286,
+      "orbitTilt": -0.309,
+      "orbitSpeed": -0.038,
+      "x": -2.267,
+      "y": -4.758,
+      "z": 1.517,
+      "weight": 0.742,
+      "file": "app/admin/page.js",
+      "fileCount": 2,
+      "nodeCount": 26
+    },
+    {
+      "id": "astc-portal-dir-12",
+      "kind": "dir",
+      "label": "public/popups",
+      "dir": "public/popups",
+      "parentIdx": 0,
+      "orbitRadius": 6.222,
+      "orbitAngle": 0.403,
+      "orbitTilt": 0.535,
+      "orbitSpeed": 0.061,
+      "x": 5.723,
+      "y": 2.1,
+      "z": 1.243,
+      "weight": 0.665,
+      "file": "public/popups/2D drafting and 3D modeling using AutoCAD.png",
+      "fileCount": 4,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-13",
+      "kind": "dir",
+      "label": "app/api/courses",
+      "dir": "app/api/courses",
+      "parentIdx": 0,
+      "orbitRadius": 6.139,
+      "orbitAngle": 2.803,
+      "orbitTilt": -0.322,
+      "orbitSpeed": -0.039,
+      "x": -5.791,
+      "y": 1.934,
+      "z": -0.646,
+      "weight": 0.672,
+      "file": "app/api/courses/route.js",
+      "fileCount": 2,
+      "nodeCount": 9
+    },
+    {
+      "id": "astc-portal-dir-14",
+      "kind": "dir",
+      "label": "app/api/internships",
+      "dir": "app/api/internships",
+      "parentIdx": 0,
+      "orbitRadius": 5.883,
+      "orbitAngle": 5.203,
+      "orbitTilt": 0.485,
+      "orbitSpeed": 0.065,
+      "x": 2.772,
+      "y": -4.589,
+      "z": -2.421,
+      "weight": 0.672,
+      "file": "app/api/internships/route.js",
+      "fileCount": 2,
+      "nodeCount": 9
+    },
+    {
+      "id": "astc-portal-dir-15",
+      "kind": "dir",
+      "label": "app/apply/internship",
+      "dir": "app/apply/internship",
+      "parentIdx": 0,
+      "orbitRadius": 6.482,
+      "orbitAngle": 1.32,
+      "orbitTilt": -0.444,
+      "orbitSpeed": -0.058,
+      "x": 1.61,
+      "y": 5.671,
+      "z": -2.696,
+      "weight": 0.642,
+      "file": "app/apply/internship/page.js",
+      "fileCount": 2,
+      "nodeCount": 5
+    },
+    {
+      "id": "astc-portal-dir-16",
+      "kind": "dir",
+      "label": "app/internships",
+      "dir": "app/internships",
+      "parentIdx": 0,
+      "orbitRadius": 6.539,
+      "orbitAngle": 3.72,
+      "orbitTilt": 0.25,
+      "orbitSpeed": 0.039,
+      "x": -5.477,
+      "y": -3.463,
+      "z": -0.883,
+      "weight": 0.633,
+      "file": "app/internships/page.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-17",
+      "kind": "dir",
+      "label": "app/programs",
+      "dir": "app/programs",
+      "parentIdx": 0,
+      "orbitRadius": 6.827,
+      "orbitAngle": 6.12,
+      "orbitTilt": -0.436,
+      "orbitSpeed": -0.043,
+      "x": 6.736,
+      "y": -1.007,
+      "z": 0.469,
+      "weight": 0.633,
+      "file": "app/programs/page.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-18",
+      "kind": "dir",
+      "label": "admin_panel_redesign/admin_dashboard_overview",
+      "dir": "admin_panel_redesign/admin_dashboard_overview",
+      "parentIdx": 0,
+      "orbitRadius": 6.76,
+      "orbitAngle": 2.236,
+      "orbitTilt": 0.541,
+      "orbitSpeed": 0.057,
+      "x": -4.175,
+      "y": 4.559,
+      "z": 2.736,
+      "weight": 0.658,
+      "file": "admin_panel_redesign/admin_dashboard_overview/code.html",
+      "fileCount": 2,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-dir-19",
+      "kind": "dir",
+      "label": "app/about",
+      "dir": "app/about",
+      "parentIdx": 0,
+      "orbitRadius": 7.154,
+      "orbitAngle": 4.636,
+      "orbitTilt": -0.391,
+      "orbitSpeed": -0.043,
+      "x": -0.543,
+      "y": -6.596,
+      "z": 2.717,
+      "weight": 0.633,
+      "file": "app/about/page.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-20",
+      "kind": "dir",
+      "label": "app/apply",
+      "dir": "app/apply",
+      "parentIdx": 0,
+      "orbitRadius": 6.705,
+      "orbitAngle": 0.753,
+      "orbitTilt": 0.616,
+      "orbitSpeed": 0.058,
+      "x": 4.891,
+      "y": 3.744,
+      "z": 2.648,
+      "weight": 0.633,
+      "file": "app/apply/page.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-21",
+      "kind": "dir",
+      "label": "app/promotions",
+      "dir": "app/promotions",
+      "parentIdx": 0,
+      "orbitRadius": 7.381,
+      "orbitAngle": 3.153,
+      "orbitTilt": -0.388,
+      "orbitSpeed": -0.043,
+      "x": -7.38,
+      "y": -0.079,
+      "z": 0.032,
+      "weight": 0.633,
+      "file": "app/promotions/page.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-22",
+      "kind": "dir",
+      "label": "app/team",
+      "dir": "app/team",
+      "parentIdx": 0,
+      "orbitRadius": 7.596,
+      "orbitAngle": 5.553,
+      "orbitTilt": 0.54,
+      "orbitSpeed": 0.044,
+      "x": 5.66,
+      "y": -4.345,
+      "z": -2.604,
+      "weight": 0.633,
+      "file": "app/team/page.js",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-23",
+      "kind": "dir",
+      "label": "admin_panel_redesign/users_teams_directory",
+      "dir": "admin_panel_redesign/users_teams_directory",
+      "parentIdx": 0,
+      "orbitRadius": 7.528,
+      "orbitAngle": 1.67,
+      "orbitTilt": -0.503,
+      "orbitSpeed": -0.049,
+      "x": -0.745,
+      "y": 6.563,
+      "z": -3.611,
+      "weight": 0.633,
+      "file": "admin_panel_redesign/users_teams_directory/code.html",
+      "fileCount": 2,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-24",
+      "kind": "dir",
+      "label": "admin_panel_redesign/transactions_invoices_audit",
+      "dir": "admin_panel_redesign/transactions_invoices_audit",
+      "parentIdx": 0,
+      "orbitRadius": 7.818,
+      "orbitAngle": 4.07,
+      "orbitTilt": 0.516,
+      "orbitSpeed": 0.048,
+      "x": -4.685,
+      "y": -5.445,
+      "z": -3.087,
+      "weight": 0.623,
+      "file": "admin_panel_redesign/transactions_invoices_audit/code.html",
+      "fileCount": 2,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-dir-25",
+      "kind": "dir",
+      "label": "admin_panel_redesign/apex_slate_admin",
+      "dir": "admin_panel_redesign/apex_slate_admin",
+      "parentIdx": 0,
+      "orbitRadius": 7.545,
+      "orbitAngle": 0.187,
+      "orbitTilt": -0.248,
+      "orbitSpeed": -0.059,
+      "x": 7.414,
+      "y": 1.357,
+      "z": -0.343,
+      "weight": 0.684,
+      "file": "admin_panel_redesign/apex_slate_admin/DESIGN.md",
+      "fileCount": 1,
+      "nodeCount": 13
+    },
+    {
+      "id": "astc-portal-dir-26",
+      "kind": "dir",
+      "label": "public/team",
+      "dir": "public/team",
+      "parentIdx": 0,
+      "orbitRadius": 8.029,
+      "orbitAngle": 2.587,
+      "orbitTilt": 0.277,
+      "orbitSpeed": 0.032,
+      "x": -6.824,
+      "y": 4.069,
+      "z": 1.158,
+      "weight": 0.611,
+      "file": "public/team/dr-zaigham-mushtaq.jpg",
+      "fileCount": 2,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-27",
+      "kind": "dir",
+      "label": "public/uploads",
+      "dir": "public/uploads",
+      "parentIdx": 0,
+      "orbitRadius": 8.21,
+      "orbitAngle": 4.987,
+      "orbitTilt": -0.346,
+      "orbitSpeed": -0.058,
+      "x": 2.223,
+      "y": -7.435,
+      "z": 2.68,
+      "weight": 0.611,
+      "file": "public/uploads/program-1790239686596-ASTC-infographic.png",
+      "fileCount": 2,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-28",
+      "kind": "dir",
+      "label": "app/admissions",
+      "dir": "app/admissions",
+      "parentIdx": 0,
+      "orbitRadius": 8.207,
+      "orbitAngle": 1.103,
+      "orbitTilt": 0.608,
+      "orbitSpeed": 0.046,
+      "x": 3.698,
+      "y": 6.015,
+      "z": 4.184,
+      "weight": 0.611,
+      "file": "app/admissions/page.js",
+      "fileCount": 1,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-29",
+      "kind": "dir",
+      "label": "app/api/seed",
+      "dir": "app/api/seed",
+      "parentIdx": 0,
+      "orbitRadius": 8.531,
+      "orbitAngle": 3.503,
+      "orbitTilt": -0.613,
+      "orbitSpeed": -0.041,
+      "x": -7.979,
+      "y": -2.469,
+      "z": 1.738,
+      "weight": 0.611,
+      "file": "app/api/seed/route.js",
+      "fileCount": 1,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-30",
+      "kind": "dir",
+      "label": "public/assets",
+      "dir": "public/assets",
+      "parentIdx": 0,
+      "orbitRadius": 8.629,
+      "orbitAngle": 5.903,
+      "orbitTilt": 0.287,
+      "orbitSpeed": 0.049,
+      "x": 8.014,
+      "y": -3.069,
+      "z": -0.905,
+      "weight": 0.658,
+      "file": "public/assets/banners.md",
+      "fileCount": 1,
+      "nodeCount": 9
+    },
+    {
+      "id": "astc-portal-dir-31",
+      "kind": "dir",
+      "label": "app/leadership",
+      "dir": "app/leadership",
+      "parentIdx": 0,
+      "orbitRadius": 8.611,
+      "orbitAngle": 2.02,
+      "orbitTilt": -0.286,
+      "orbitSpeed": -0.052,
+      "x": -3.74,
+      "y": 7.441,
+      "z": -2.19,
+      "weight": 0.581,
+      "file": "app/leadership/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-32",
+      "kind": "dir",
+      "label": "app/studio-model",
+      "dir": "app/studio-model",
+      "parentIdx": 0,
+      "orbitRadius": 8.831,
+      "orbitAngle": 4.42,
+      "orbitTilt": 0.746,
+      "orbitSpeed": 0.058,
+      "x": -2.545,
+      "y": -6.209,
+      "z": -5.741,
+      "weight": 0.581,
+      "file": "app/studio-model/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-33",
+      "kind": "dir",
+      "label": "app/api/upload",
+      "dir": "app/api/upload",
+      "parentIdx": 0,
+      "orbitRadius": 8.719,
+      "orbitAngle": 0.537,
+      "orbitTilt": -0.673,
+      "orbitSpeed": -0.03,
+      "x": 7.493,
+      "y": 3.486,
+      "z": -2.78,
+      "weight": 0.611,
+      "file": "app/api/upload/route.js",
+      "fileCount": 1,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-dir-34",
+      "kind": "dir",
+      "label": "app/contact",
+      "dir": "app/contact",
+      "parentIdx": 0,
+      "orbitRadius": 8.949,
+      "orbitAngle": 2.937,
+      "orbitTilt": 0.594,
+      "orbitSpeed": 0.053,
+      "x": -8.762,
+      "y": 1.508,
+      "z": 1.02,
+      "weight": 0.581,
+      "file": "app/contact/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-35",
+      "kind": "dir",
+      "label": "app/student/dashboard",
+      "dir": "app/student/dashboard",
+      "parentIdx": 0,
+      "orbitRadius": 9.09,
+      "orbitAngle": 5.337,
+      "orbitTilt": -0.685,
+      "orbitSpeed": -0.045,
+      "x": 5.314,
+      "y": -5.713,
+      "z": 4.665,
+      "weight": 0.581,
+      "file": "app/student/dashboard/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-36",
+      "kind": "dir",
+      "label": "app/student/login",
+      "dir": "app/student/login",
+      "parentIdx": 0,
+      "orbitRadius": 9.443,
+      "orbitAngle": 1.454,
+      "orbitTilt": 0.784,
+      "orbitSpeed": 0.049,
+      "x": 1.105,
+      "y": 6.639,
+      "z": 6.624,
+      "weight": 0.581,
+      "file": "app/student/login/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-37",
+      "kind": "dir",
+      "label": "app/student/admission-form",
+      "dir": "app/student/admission-form",
+      "parentIdx": 0,
+      "orbitRadius": 9.093,
+      "orbitAngle": 3.853,
+      "orbitTilt": -0.601,
+      "orbitSpeed": -0.058,
+      "x": -6.885,
+      "y": -4.899,
+      "z": 3.359,
+      "weight": 0.597,
+      "file": "app/student/admission-form/[id]/page.js",
+      "fileCount": 1,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-dir-38",
+      "kind": "dir",
+      "label": "app/showcase",
+      "dir": "app/showcase",
+      "parentIdx": 0,
+      "orbitRadius": 9.151,
+      "orbitAngle": 6.253,
+      "orbitTilt": 0.272,
+      "orbitSpeed": 0.035,
+      "x": 9.147,
+      "y": -0.262,
+      "z": -0.073,
+      "weight": 0.581,
+      "file": "app/showcase/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-39",
+      "kind": "dir",
+      "label": "app/student/challan",
+      "dir": "app/student/challan",
+      "parentIdx": 0,
+      "orbitRadius": 9.38,
+      "orbitAngle": 2.37,
+      "orbitTilt": -0.792,
+      "orbitSpeed": -0.056,
+      "x": -6.725,
+      "y": 4.594,
+      "z": -4.654,
+      "weight": 0.581,
+      "file": "app/student/challan/[id]/page.js",
+      "fileCount": 1,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-dir-40",
+      "kind": "dir",
+      "label": "public",
+      "dir": "public",
+      "parentIdx": 0,
+      "orbitRadius": 9.513,
+      "orbitAngle": 4.77,
+      "orbitTilt": 0.755,
+      "orbitSpeed": 0.054,
+      "x": 0.549,
+      "y": -6.918,
+      "z": -6.507,
+      "weight": 0.562,
+      "file": "public/logo.png",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-detail-s1",
+      "kind": "file",
+      "label": "Lib / Api",
+      "dir": "lib",
+      "parentIdx": 1,
+      "file": "lib/api.js",
+      "symbols": [
+        "json()",
+        "guard()"
+      ],
+      "orbitRadius": 2.474,
+      "orbitSpeed": 0.087,
+      "x": -2.078,
+      "y": -0.022,
+      "z": -0.723,
+      "weight": 0.52,
+      "nodeCount": 6
+    },
+    {
+      "id": "astc-portal-detail-s0",
+      "kind": "file",
+      "label": "Lib / Db",
+      "dir": "lib",
+      "parentIdx": 1,
+      "file": "lib/db.js",
+      "symbols": [
+        "getDb()",
+        "getSubmissionById()"
+      ],
+      "orbitRadius": 2.312,
+      "orbitSpeed": -0.146,
+      "x": -2.086,
+      "y": 0.579,
+      "z": -0.393,
+      "weight": 0.506,
+      "nodeCount": 26
+    },
+    {
+      "id": "astc-portal-file-2",
+      "kind": "file",
+      "label": "Components / SiteFooter",
+      "dir": "components",
+      "parentIdx": 4,
+      "file": "components/SiteFooter.jsx",
+      "symbols": [
+        "SiteFooter()"
+      ],
+      "orbitRadius": 2.966,
+      "orbitSpeed": 0.078,
+      "x": -1.852,
+      "y": 0.033,
+      "z": 1.187,
+      "weight": 0.45,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-3",
+      "kind": "file",
+      "label": "Components / SiteNav",
+      "dir": "components",
+      "parentIdx": 4,
+      "file": "components/SiteNav.jsx",
+      "symbols": [
+        "SiteNav()"
+      ],
+      "orbitRadius": 2.789,
+      "orbitSpeed": -0.127,
+      "x": -1.536,
+      "y": -0.297,
+      "z": 1.547,
+      "weight": 0.45,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-detail-s2",
+      "kind": "file",
+      "label": "Lib / Auth",
+      "dir": "lib",
+      "parentIdx": 1,
+      "file": "lib/auth.js",
+      "symbols": [
+        "authConfigured()",
+        "verifySession()"
+      ],
+      "orbitRadius": 1.551,
+      "orbitSpeed": 0.125,
+      "x": -4.76,
+      "y": -0.199,
+      "z": -1.182,
+      "weight": 0.441,
+      "nodeCount": 12
+    },
+    {
+      "id": "astc-portal-file-5",
+      "kind": "file",
+      "label": "Auth / Route",
+      "dir": "app/api/student",
+      "parentIdx": 10,
+      "file": "app/api/student/auth/route.js",
+      "symbols": [
+        "auth/route.js",
+        "POST"
+      ],
+      "orbitRadius": 3.036,
+      "orbitSpeed": -0.14,
+      "x": 2.365,
+      "y": -1.326,
+      "z": 0.559,
+      "weight": 0.429,
+      "nodeCount": 6
+    },
+    {
+      "id": "astc-portal-detail-s3",
+      "kind": "file",
+      "label": "Lib / Student Auth",
+      "dir": "lib",
+      "parentIdx": 1,
+      "file": "lib/student-auth.js",
+      "symbols": [
+        "verifyStudentSession()",
+        "createStudentSession()"
+      ],
+      "orbitRadius": 2.225,
+      "orbitSpeed": 0.081,
+      "x": -2.198,
+      "y": -0.088,
+      "z": 0.055,
+      "weight": 0.431,
+      "nodeCount": 9
+    },
+    {
+      "id": "astc-portal-file-7",
+      "kind": "file",
+      "label": "Submissions / Route",
+      "dir": "app/api/submissions",
+      "parentIdx": 8,
+      "file": "app/api/submissions/route.js",
+      "symbols": [
+        "submissions/route.js",
+        "POST"
+      ],
+      "orbitRadius": 2.518,
+      "orbitSpeed": -0.138,
+      "x": 0.568,
+      "y": 2.781,
+      "z": -1.702,
+      "weight": 0.426,
+      "nodeCount": 6
+    },
+    {
+      "id": "astc-portal-file-8",
+      "kind": "file",
+      "label": "Components / PageHeaderBanner",
+      "dir": "components",
+      "parentIdx": 4,
+      "file": "components/PageHeaderBanner.jsx",
+      "symbols": [
+        "PageHeaderBanner()"
+      ],
+      "orbitRadius": 2.476,
+      "orbitSpeed": 0.143,
+      "x": -2.056,
+      "y": -0.716,
+      "z": 0.495,
+      "weight": 0.414,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-9",
+      "kind": "file",
+      "label": "Login / Route",
+      "dir": "app/api/auth",
+      "parentIdx": 9,
+      "file": "app/api/auth/login/route.js",
+      "symbols": [
+        "login/route.js",
+        "POST"
+      ],
+      "orbitRadius": 1.607,
+      "orbitSpeed": -0.085,
+      "x": -5.089,
+      "y": 0.426,
+      "z": -0.275,
+      "weight": 0.411,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-10",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "app/api/submissions",
+      "parentIdx": 8,
+      "file": "app/api/submissions/[id]/route.js",
+      "symbols": [
+        "submissions/[id]/route.js",
+        "PATCH"
+      ],
+      "orbitRadius": 2.272,
+      "orbitSpeed": 0.09,
+      "x": 1.123,
+      "y": 2.584,
+      "z": -1.282,
+      "weight": 0.414,
+      "nodeCount": 6
+    },
+    {
+      "id": "astc-portal-file-11",
+      "kind": "file",
+      "label": "Admin / Page",
+      "dir": "app/admin",
+      "parentIdx": 12,
+      "file": "app/admin/page.js",
+      "symbols": [
+        "admin/page.js",
+        "Page()"
+      ],
+      "orbitRadius": 1.853,
+      "orbitSpeed": -0.087,
+      "x": -2.462,
+      "y": -2.919,
+      "z": 1.388,
+      "weight": 0.404,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-12",
+      "kind": "file",
+      "label": "Upload Slip / Route",
+      "dir": "app/api/student",
+      "parentIdx": 10,
+      "file": "app/api/student/upload-slip/route.js",
+      "symbols": [
+        "upload-slip/route.js",
+        "POST"
+      ],
+      "orbitRadius": 2.766,
+      "orbitSpeed": 0.072,
+      "x": 2.383,
+      "y": -2.063,
+      "z": 0.574,
+      "weight": 0.4,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-13",
+      "kind": "file",
+      "label": "Courses / Route",
+      "dir": "app/api/courses",
+      "parentIdx": 14,
+      "file": "app/api/courses/route.js",
+      "symbols": [
+        "courses/route.js",
+        "GET"
+      ],
+      "orbitRadius": 1.408,
+      "orbitSpeed": -0.066,
+      "x": -4.933,
+      "y": 3.024,
+      "z": -0.401,
+      "weight": 0.4,
+      "nodeCount": 5
+    },
+    {
+      "id": "astc-portal-file-14",
+      "kind": "file",
+      "label": "Internships / Route",
+      "dir": "app/api/internships",
+      "parentIdx": 15,
+      "file": "app/api/internships/route.js",
+      "symbols": [
+        "internships/route.js",
+        "GET"
+      ],
+      "orbitRadius": 2.408,
+      "orbitSpeed": 0.121,
+      "x": 1.357,
+      "y": -2.715,
+      "z": -1.885,
+      "weight": 0.4,
+      "nodeCount": 5
+    },
+    {
+      "id": "astc-portal-detail-s4",
+      "kind": "file",
+      "label": "Admin / Behaviour",
+      "dir": "app/admin",
+      "parentIdx": 12,
+      "file": "app/admin/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "toast()"
+      ],
+      "orbitRadius": 1.526,
+      "orbitSpeed": -0.092,
+      "x": -2.524,
+      "y": -6.259,
+      "z": 1.618,
+      "weight": 0.423,
+      "nodeCount": 22
+    },
+    {
+      "id": "astc-portal-file-16",
+      "kind": "file",
+      "label": "Fee Status / Route",
+      "dir": "app/api/submissions",
+      "parentIdx": 8,
+      "file": "app/api/submissions/[id]/fee-status/route.js",
+      "symbols": [
+        "fee-status/route.js",
+        "PATCH"
+      ],
+      "orbitRadius": 2.136,
+      "orbitSpeed": 0.08,
+      "x": 1.476,
+      "y": 1.924,
+      "z": -1.908,
+      "weight": 0.382,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-17",
+      "kind": "file",
+      "label": "Internship / Page",
+      "dir": "app/apply/internship",
+      "parentIdx": 16,
+      "file": "app/apply/internship/page.js",
+      "symbols": [
+        "internship/page.js",
+        "InternshipApplicationPage()"
+      ],
+      "orbitRadius": 2.469,
+      "orbitSpeed": -0.069,
+      "x": 0.127,
+      "y": 4.285,
+      "z": -1.291,
+      "weight": 0.377,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-file-18",
+      "kind": "file",
+      "label": "Admissions / Page",
+      "dir": "app/admissions",
+      "parentIdx": 29,
+      "file": "app/admissions/page.js",
+      "symbols": [
+        "admissions/page.js",
+        "AdmissionsPage()"
+      ],
+      "orbitRadius": 2.676,
+      "orbitSpeed": 0.075,
+      "x": 2.381,
+      "y": 4.006,
+      "z": 3.004,
+      "weight": 0.377,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-19",
+      "kind": "file",
+      "label": "Internships / Page",
+      "dir": "app/internships",
+      "parentIdx": 17,
+      "file": "app/internships/page.js",
+      "symbols": [
+        "internships/page.js",
+        "InternshipsPage()"
+      ],
+      "orbitRadius": 2.054,
+      "orbitSpeed": -0.069,
+      "x": -4.657,
+      "y": -1.655,
+      "z": -0.353,
+      "weight": 0.372,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-20",
+      "kind": "file",
+      "label": "Leadership / Page",
+      "dir": "app/leadership",
+      "parentIdx": 32,
+      "file": "app/leadership/page.js",
+      "symbols": [
+        "leadership/page.js",
+        "LeadershipPage()"
+      ],
+      "orbitRadius": 2.739,
+      "orbitSpeed": 0.121,
+      "x": -2.829,
+      "y": 5.096,
+      "z": -1.109,
+      "weight": 0.372,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-21",
+      "kind": "file",
+      "label": "Programs / Page",
+      "dir": "app/programs",
+      "parentIdx": 18,
+      "file": "app/programs/page.js",
+      "symbols": [
+        "programs/page.js",
+        "ProgramsPage()"
+      ],
+      "orbitRadius": 2.833,
+      "orbitSpeed": -0.108,
+      "x": 3.994,
+      "y": -0.314,
+      "z": 0.634,
+      "weight": 0.372,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-22",
+      "kind": "file",
+      "label": "Studio Model / Page",
+      "dir": "app/studio-model",
+      "parentIdx": 33,
+      "file": "app/studio-model/page.js",
+      "symbols": [
+        "studio-model/page.js",
+        "StudioModelPage()"
+      ],
+      "orbitRadius": 2.931,
+      "orbitSpeed": 0.14,
+      "x": -2.071,
+      "y": -4.268,
+      "z": -3.597,
+      "weight": 0.372,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-23",
+      "kind": "file",
+      "label": "Session / Route",
+      "dir": "app/api/auth",
+      "parentIdx": 9,
+      "file": "app/api/auth/session/route.js",
+      "symbols": [
+        "session/route.js",
+        "GET"
+      ],
+      "orbitRadius": 1.309,
+      "orbitSpeed": -0.124,
+      "x": -6.357,
+      "y": -0.821,
+      "z": 0.285,
+      "weight": 0.372,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-24",
+      "kind": "file",
+      "label": "Contact / Page",
+      "dir": "app/contact",
+      "parentIdx": 35,
+      "file": "app/contact/page.js",
+      "symbols": [
+        "contact/page.js",
+        "ContactPage()"
+      ],
+      "orbitRadius": 2.401,
+      "orbitSpeed": 0.09,
+      "x": -6.4,
+      "y": 1.108,
+      "z": 1.188,
+      "weight": 0.366,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-25",
+      "kind": "file",
+      "label": "Logout / Route",
+      "dir": "app/api/auth",
+      "parentIdx": 9,
+      "file": "app/api/auth/logout/route.js",
+      "symbols": [
+        "logout/route.js",
+        "POST"
+      ],
+      "orbitRadius": 1.266,
+      "orbitSpeed": -0.15,
+      "x": -5.14,
+      "y": -2.405,
+      "z": -0.175,
+      "weight": 0.366,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-26",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "app/api/courses",
+      "parentIdx": 14,
+      "file": "app/api/courses/[id]/route.js",
+      "symbols": [
+        "courses/[id]/route.js",
+        "DELETE"
+      ],
+      "orbitRadius": 1.557,
+      "orbitSpeed": 0.073,
+      "x": -5.777,
+      "y": 0.379,
+      "z": -0.727,
+      "weight": 0.366,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-27",
+      "kind": "file",
+      "label": "Id / Route",
+      "dir": "app/api/internships",
+      "parentIdx": 15,
+      "file": "app/api/internships/[id]/route.js",
+      "symbols": [
+        "internships/[id]/route.js",
+        "DELETE"
+      ],
+      "orbitRadius": 1.906,
+      "orbitSpeed": -0.104,
+      "x": 1,
+      "y": -4.302,
+      "z": -1.779,
+      "weight": 0.366,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-28",
+      "kind": "file",
+      "label": "Seed / Route",
+      "dir": "app/api/seed",
+      "parentIdx": 30,
+      "file": "app/api/seed/route.js",
+      "symbols": [
+        "seed/route.js",
+        "POST"
+      ],
+      "orbitRadius": 2.176,
+      "orbitSpeed": 0.116,
+      "x": -6.041,
+      "y": -1.576,
+      "z": 1.312,
+      "weight": 0.366,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-29",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "README.md",
+      "symbols": [
+        "ASTC: Academic Support & Training Center",
+        "Backend"
+      ],
+      "orbitRadius": 1.683,
+      "orbitSpeed": -0.121,
+      "x": -4.29,
+      "y": 4.705,
+      "z": -1.022,
+      "weight": 0.4,
+      "nodeCount": 18
+    },
+    {
+      "id": "astc-portal-file-30",
+      "kind": "file",
+      "label": "Pages / Programs",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/programs.html",
+      "symbols": [
+        "Agentic AI Systems &amp; Autonomous Intel...",
+        "AI Foundations with Python: From Basics t..."
+      ],
+      "orbitRadius": 1.689,
+      "orbitSpeed": 0.142,
+      "x": 5.197,
+      "y": 1.843,
+      "z": 0.118,
+      "weight": 0.396,
+      "nodeCount": 17
+    },
+    {
+      "id": "astc-portal-file-31",
+      "kind": "file",
+      "label": "App / Page",
+      "dir": "app",
+      "parentIdx": 11,
+      "file": "app/page.js",
+      "symbols": [
+        "app/page.js",
+        "HomePage()"
+      ],
+      "orbitRadius": 1.017,
+      "orbitSpeed": -0.129,
+      "x": -2.686,
+      "y": 5.343,
+      "z": 1.785,
+      "weight": 0.352,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-32",
+      "kind": "file",
+      "label": "Dashboard / Page",
+      "dir": "app/student/dashboard",
+      "parentIdx": 36,
+      "file": "app/student/dashboard/page.js",
+      "symbols": [
+        "dashboard/page.js",
+        "StudentDashboardPage()"
+      ],
+      "orbitRadius": 2.568,
+      "orbitSpeed": 0.14,
+      "x": 3.956,
+      "y": -3.783,
+      "z": 3.652,
+      "weight": 0.352,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-33",
+      "kind": "file",
+      "label": "Login / Page",
+      "dir": "app/student/login",
+      "parentIdx": 37,
+      "file": "app/student/login/page.js",
+      "symbols": [
+        "login/page.js",
+        "StudentLoginPage()"
+      ],
+      "orbitRadius": 2.392,
+      "orbitSpeed": -0.078,
+      "x": 0.979,
+      "y": 4.958,
+      "z": 4.927,
+      "weight": 0.352,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-34",
+      "kind": "file",
+      "label": "Package",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "package.json",
+      "symbols": [
+        "next",
+        "build"
+      ],
+      "orbitRadius": 2.962,
+      "orbitSpeed": 0.099,
+      "x": -1.72,
+      "y": 1.368,
+      "z": 0.098,
+      "weight": 0.463,
+      "nodeCount": 17
+    },
+    {
+      "id": "astc-portal-file-35",
+      "kind": "file",
+      "label": "Apex Slate Admin / DESIGN",
+      "dir": "admin_panel_redesign/apex_slate_admin",
+      "parentIdx": 26,
+      "file": "admin_panel_redesign/apex_slate_admin/DESIGN.md",
+      "symbols": [
+        "Components",
+        "Badges & Status Indicators"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": -0.115,
+      "x": 9.017,
+      "y": 1.722,
+      "z": -0.426,
+      "weight": 0.377,
+      "nodeCount": 13
+    },
+    {
+      "id": "astc-portal-file-36",
+      "kind": "file",
+      "label": "Upload / Route",
+      "dir": "app/api/upload",
+      "parentIdx": 34,
+      "file": "app/api/upload/route.js",
+      "symbols": [
+        "upload/route.js",
+        "POST"
+      ],
+      "orbitRadius": 1.195,
+      "orbitSpeed": 0.138,
+      "x": 7.556,
+      "y": 3.759,
+      "z": -1.618,
+      "weight": 0.344,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-37",
+      "kind": "file",
+      "label": "Pages / Index",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/index.html",
+      "symbols": [
+        "Advanced n8n",
+        "AI agents"
+      ],
+      "orbitRadius": 1.67,
+      "orbitSpeed": -0.14,
+      "x": 4.481,
+      "y": 1.682,
+      "z": 0.892,
+      "weight": 0.372,
+      "nodeCount": 12
+    },
+    {
+      "id": "astc-portal-file-38",
+      "kind": "file",
+      "label": "Components / SitePopupCarousel",
+      "dir": "components",
+      "parentIdx": 4,
+      "file": "components/SitePopupCarousel.jsx",
+      "symbols": [
+        "SitePopupCarousel()",
+        "POPUP_SLIDES"
+      ],
+      "orbitRadius": 1.562,
+      "orbitSpeed": 0.107,
+      "x": -2.529,
+      "y": -2.039,
+      "z": 3.054,
+      "weight": 0.335,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-file-39",
+      "kind": "file",
+      "label": "App / Layout",
+      "dir": "app",
+      "parentIdx": 11,
+      "file": "app/layout.js",
+      "symbols": [
+        "RootLayout()",
+        "metadata"
+      ],
+      "orbitRadius": 1.753,
+      "orbitSpeed": -0.143,
+      "x": -2.918,
+      "y": 4.143,
+      "z": 2.793,
+      "weight": 0.335,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-file-40",
+      "kind": "file",
+      "label": "Components / AdminGate",
+      "dir": "components",
+      "parentIdx": 4,
+      "file": "components/AdminGate.jsx",
+      "symbols": [
+        "AdminGate()"
+      ],
+      "orbitRadius": 1.467,
+      "orbitSpeed": 0.108,
+      "x": -3.499,
+      "y": -4.022,
+      "z": 1.744,
+      "weight": 0.325,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-41",
+      "kind": "file",
+      "label": "Pages / About",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/about.html",
+      "symbols": [
+        "An academic support centrethat behaves li...",
+        "Connect"
+      ],
+      "orbitRadius": 1.642,
+      "orbitSpeed": -0.114,
+      "x": 5.584,
+      "y": 1.083,
+      "z": -0.987,
+      "weight": 0.352,
+      "nodeCount": 9
+    },
+    {
+      "id": "astc-portal-file-42",
+      "kind": "file",
+      "label": "Assets / Banners",
+      "dir": "public/assets",
+      "parentIdx": 31,
+      "file": "public/assets/banners.md",
+      "symbols": [
+        "ASTC Realistic Editorial Banner Prompts (...",
+        "1. Home Banner (`hero-home.jpg`)"
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.119,
+      "x": 9.654,
+      "y": -3.029,
+      "z": -1.088,
+      "weight": 0.352,
+      "nodeCount": 9
+    },
+    {
+      "id": "astc-portal-file-43",
+      "kind": "file",
+      "label": "App / Behaviour",
+      "dir": "app",
+      "parentIdx": 11,
+      "file": "app/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "app/behaviour.js"
+      ],
+      "orbitRadius": 1.596,
+      "orbitSpeed": -0.122,
+      "x": -2.145,
+      "y": 3.476,
+      "z": 2.117,
+      "weight": 0.335,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-file-44",
+      "kind": "file",
+      "label": "Pages / Admin",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/admin.html",
+      "symbols": [
+        "Admin panel",
+        "Control panel"
+      ],
+      "orbitRadius": 1.679,
+      "orbitSpeed": 0.123,
+      "x": 5.976,
+      "y": 0.383,
+      "z": 1.208,
+      "weight": 0.335,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-file-45",
+      "kind": "file",
+      "label": "Pages / Apply Internship",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/apply-internship.html",
+      "symbols": [
+        "Application received.",
+        "Apply for a placement."
+      ],
+      "orbitRadius": 1.633,
+      "orbitSpeed": -0.102,
+      "x": 3.106,
+      "y": 0.261,
+      "z": -0.157,
+      "weight": 0.335,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-file-46",
+      "kind": "file",
+      "label": "Pages / Internships",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/internships.html",
+      "symbols": [
+        "AI Engineering Intern",
+        "Digital Marketing Intern"
+      ],
+      "orbitRadius": 1.693,
+      "orbitSpeed": 0.119,
+      "x": 6.338,
+      "y": -0.078,
+      "z": -0.269,
+      "weight": 0.335,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-file-47",
+      "kind": "file",
+      "label": "Pages / Promotions",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/promotions.html",
+      "symbols": [
+        "Bring two friends",
+        "Early enrolment"
+      ],
+      "orbitRadius": 1.625,
+      "orbitSpeed": -0.076,
+      "x": 5.131,
+      "y": -0.699,
+      "z": 1.382,
+      "weight": 0.335,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-file-48",
+      "kind": "file",
+      "label": "Pages / Team",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/team.html",
+      "symbols": [
+        "Coordinator",
+        "Dr. Zaigham Mushtaq"
+      ],
+      "orbitRadius": 1.656,
+      "orbitSpeed": 0.108,
+      "x": 4.863,
+      "y": -1.163,
+      "z": -0.782,
+      "weight": 0.335,
+      "nodeCount": 7
+    },
+    {
+      "id": "astc-portal-file-49",
+      "kind": "file",
+      "label": "Admin Dashboard Overview / Code",
+      "dir": "admin_panel_redesign/admin_dashboard_overview",
+      "parentIdx": 19,
+      "file": "admin_panel_redesign/admin_dashboard_overview/code.html",
+      "symbols": [
+        "Acme Corp - Executive Dashboard Overview",
+        "Acme Enterprise"
+      ],
+      "orbitRadius": 1.663,
+      "orbitSpeed": -0.114,
+      "x": -4.535,
+      "y": 6.174,
+      "z": 2.899,
+      "weight": 0.325,
+      "nodeCount": 6
+    },
+    {
+      "id": "astc-portal-file-50",
+      "kind": "file",
+      "label": ".eslintrc",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": ".eslintrc.json",
+      "symbols": [
+        "rules",
+        "@next/next/no-img-element"
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": 0.097,
+      "x": -4.352,
+      "y": 4.016,
+      "z": -2.225,
+      "weight": 0.314,
+      "nodeCount": 5
+    },
+    {
+      "id": "astc-portal-file-51",
+      "kind": "file",
+      "label": "Id / Page",
+      "dir": "app/student/admission-form",
+      "parentIdx": 38,
+      "file": "app/student/admission-form/[id]/page.js",
+      "symbols": [
+        "admission-form/[id]/page.js",
+        "AdmissionFormPage()"
+      ],
+      "orbitRadius": 1.712,
+      "orbitSpeed": -0.127,
+      "x": -5.293,
+      "y": -4.329,
+      "z": 3.625,
+      "weight": 0.3,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-file-52",
+      "kind": "file",
+      "label": "About / Page",
+      "dir": "app/about",
+      "parentIdx": 20,
+      "file": "app/about/page.js",
+      "symbols": [
+        "about/page.js",
+        "AboutPage()"
+      ],
+      "orbitRadius": 1.807,
+      "orbitSpeed": 0.08,
+      "x": -0.798,
+      "y": -4.807,
+      "z": 2.722,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-53",
+      "kind": "file",
+      "label": "Apply / Page",
+      "dir": "app/apply",
+      "parentIdx": 21,
+      "file": "app/apply/page.js",
+      "symbols": [
+        "apply/page.js",
+        "ApplyPage()"
+      ],
+      "orbitRadius": 1.532,
+      "orbitSpeed": -0.111,
+      "x": 4.648,
+      "y": 5.256,
+      "z": 2.588,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-54",
+      "kind": "file",
+      "label": "Promotions / Page",
+      "dir": "app/promotions",
+      "parentIdx": 22,
+      "file": "app/promotions/page.js",
+      "symbols": [
+        "promotions/page.js",
+        "PromotionsPage()"
+      ],
+      "orbitRadius": 1.604,
+      "orbitSpeed": 0.092,
+      "x": -7.62,
+      "y": 1.506,
+      "z": 0.047,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-55",
+      "kind": "file",
+      "label": "Showcase / Page",
+      "dir": "app/showcase",
+      "parentIdx": 39,
+      "file": "app/showcase/page.js",
+      "symbols": [
+        "showcase/page.js",
+        "ShowcasePage()"
+      ],
+      "orbitRadius": 1.297,
+      "orbitSpeed": -0.07,
+      "x": 10.173,
+      "y": 0.498,
+      "z": -0.303,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-56",
+      "kind": "file",
+      "label": "Id / Page",
+      "dir": "app/student/challan",
+      "parentIdx": 40,
+      "file": "app/student/challan/[id]/page.js",
+      "symbols": [
+        "challan/[id]/page.js",
+        "ChallanPage()"
+      ],
+      "orbitRadius": 1.593,
+      "orbitSpeed": 0.149,
+      "x": -5.364,
+      "y": 5.411,
+      "z": -4.783,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-57",
+      "kind": "file",
+      "label": "Team / Page",
+      "dir": "app/team",
+      "parentIdx": 23,
+      "file": "app/team/page.js",
+      "symbols": [
+        "team/page.js",
+        "TeamPage()"
+      ],
+      "orbitRadius": 1.774,
+      "orbitSpeed": -0.068,
+      "x": 5.403,
+      "y": -2.593,
+      "z": -2.507,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-58",
+      "kind": "file",
+      "label": "Next.config.mjs",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "next.config.mjs",
+      "symbols": [
+        "nextConfig"
+      ],
+      "orbitRadius": 1.588,
+      "orbitSpeed": 0.093,
+      "x": -3.07,
+      "y": 3.542,
+      "z": 0.309,
+      "weight": 0.284,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-59",
+      "kind": "file",
+      "label": "Users Teams Directory / Code",
+      "dir": "admin_panel_redesign/users_teams_directory",
+      "parentIdx": 24,
+      "file": "admin_panel_redesign/users_teams_directory/code.html",
+      "symbols": [
+        "Acme Corp - Users & Team Management",
+        "Add New User"
+      ],
+      "orbitRadius": 1.664,
+      "orbitSpeed": -0.143,
+      "x": -0.802,
+      "y": 8.214,
+      "z": -3.803,
+      "weight": 0.284,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-file-60",
+      "kind": "file",
+      "label": "Pages / Apply",
+      "dir": "design/pages",
+      "parentIdx": 5,
+      "file": "design/pages/apply.html",
+      "symbols": [
+        "Enrol in a program.",
+        "Enrolment received."
+      ],
+      "orbitRadius": 1.656,
+      "orbitSpeed": 0.135,
+      "x": 5.33,
+      "y": -1.314,
+      "z": 0.12,
+      "weight": 0.284,
+      "nodeCount": 3
+    },
+    {
+      "id": "astc-portal-file-61",
+      "kind": "file",
+      "label": "Next",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "next",
+      "symbols": [],
+      "orbitRadius": 1.615,
+      "orbitSpeed": -0.122,
+      "x": -5.493,
+      "y": 2.894,
+      "z": -1.19,
+      "weight": 0.262,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-62",
+      "kind": "file",
+      "label": "Transactions Invoices Audit / Code",
+      "dir": "admin_panel_redesign/transactions_invoices_audit",
+      "parentIdx": 25,
+      "file": "admin_panel_redesign/transactions_invoices_audit/code.html",
+      "symbols": [
+        "Acme Corp - Transactions &amp; Invoices",
+        "Transactions &amp; Invoices"
+      ],
+      "orbitRadius": 1.593,
+      "orbitSpeed": 0.128,
+      "x": -5.532,
+      "y": -4.153,
+      "z": -3.474,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-63",
+      "kind": "file",
+      "label": "About / Behaviour",
+      "dir": "app/about",
+      "parentIdx": 20,
+      "file": "app/about/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "about/behaviour.js"
+      ],
+      "orbitRadius": 1.675,
+      "orbitSpeed": -0.107,
+      "x": -0.583,
+      "y": -8.265,
+      "z": 2.856,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-64",
+      "kind": "file",
+      "label": "Apply / Behaviour",
+      "dir": "app/apply",
+      "parentIdx": 21,
+      "file": "app/apply/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "apply/behaviour.js"
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": 0.079,
+      "x": 5.715,
+      "y": 2.427,
+      "z": 3.055,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-65",
+      "kind": "file",
+      "label": "Internship / Behaviour",
+      "dir": "app/apply/internship",
+      "parentIdx": 16,
+      "file": "app/apply/internship/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "internship/behaviour.js"
+      ],
+      "orbitRadius": 1.607,
+      "orbitSpeed": -0.128,
+      "x": 1.865,
+      "y": 4.122,
+      "z": -3.04,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-66",
+      "kind": "file",
+      "label": "Internships / Behaviour",
+      "dir": "app/internships",
+      "parentIdx": 17,
+      "file": "app/internships/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "internships/behaviour.js"
+      ],
+      "orbitRadius": 1.648,
+      "orbitSpeed": 0.106,
+      "x": -6.029,
+      "y": -5.015,
+      "z": -0.945,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-67",
+      "kind": "file",
+      "label": "Programs / Behaviour",
+      "dir": "app/programs",
+      "parentIdx": 18,
+      "file": "app/programs/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "programs/behaviour.js"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": -0.08,
+      "x": 7.4,
+      "y": -2.514,
+      "z": 0.501,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-68",
+      "kind": "file",
+      "label": "Promotions / Behaviour",
+      "dir": "app/promotions",
+      "parentIdx": 22,
+      "file": "app/promotions/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "promotions/behaviour.js"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": 0.091,
+      "x": -8.118,
+      "y": -1.541,
+      "z": 0.035,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-69",
+      "kind": "file",
+      "label": "Team / Behaviour",
+      "dir": "app/team",
+      "parentIdx": 23,
+      "file": "app/team/behaviour.js",
+      "symbols": [
+        "Behaviour()",
+        "team/behaviour.js"
+      ],
+      "orbitRadius": 1.662,
+      "orbitSpeed": -0.135,
+      "x": 6.096,
+      "y": -5.943,
+      "z": -2.743,
+      "weight": 0.262,
+      "nodeCount": 2
+    },
+    {
+      "id": "astc-portal-file-70",
+      "kind": "file",
+      "label": "Admin Dashboard Overview / Screen.png",
+      "dir": "admin_panel_redesign/admin_dashboard_overview",
+      "parentIdx": 19,
+      "file": "admin_panel_redesign/admin_dashboard_overview/screen.png",
+      "symbols": [
+        "Screen (screen.png)"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": 0.085,
+      "x": -4.738,
+      "y": 3.062,
+      "z": 2.992,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-71",
+      "kind": "file",
+      "label": "Transactions Invoices Audit / Screen.png",
+      "dir": "admin_panel_redesign/transactions_invoices_audit",
+      "parentIdx": 25,
+      "file": "admin_panel_redesign/transactions_invoices_audit/screen.png",
+      "symbols": [
+        "Screen (screen.png)"
+      ],
+      "orbitRadius": 1.665,
+      "orbitSpeed": -0.142,
+      "x": -5.026,
+      "y": -7.067,
+      "z": -3.243,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-72",
+      "kind": "file",
+      "label": "Users Teams Directory / Screen.png",
+      "dir": "admin_panel_redesign/users_teams_directory",
+      "parentIdx": 24,
+      "file": "admin_panel_redesign/users_teams_directory/screen.png",
+      "symbols": [
+        "Screen (screen.png)"
+      ],
+      "orbitRadius": 1.594,
+      "orbitSpeed": 0.071,
+      "x": -0.881,
+      "y": 5.042,
+      "z": -4.07,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-73",
+      "kind": "file",
+      "label": "Ecosystem.config",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "ecosystem.config.js",
+      "symbols": [],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.144,
+      "x": -3.129,
+      "y": 2,
+      "z": -1.895,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-74",
+      "kind": "file",
+      "label": "Banners / Banner Admissions.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-admissions.jpg",
+      "symbols": [
+        "Banner Admissions (banner-admissions.jpg)"
+      ],
+      "orbitRadius": 1.701,
+      "orbitSpeed": 0.139,
+      "x": 0.238,
+      "y": 5.396,
+      "z": 3.03,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-75",
+      "kind": "file",
+      "label": "Banners / Banner Contact.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-contact.jpg",
+      "symbols": [
+        "Banner Contact (banner-contact.jpg)"
+      ],
+      "orbitRadius": 1.7,
+      "orbitSpeed": -0.134,
+      "x": -0.469,
+      "y": 5.152,
+      "z": 3.5,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-76",
+      "kind": "file",
+      "label": "Banners / Banner Ev Lab.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-ev-lab.jpg",
+      "symbols": [
+        "Banner Ev Lab (banner-ev-lab.jpg)"
+      ],
+      "orbitRadius": 1.68,
+      "orbitSpeed": 0.149,
+      "x": 0.187,
+      "y": 5.182,
+      "z": 2.073,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-77",
+      "kind": "file",
+      "label": "Banners / Banner Leadership.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-leadership.jpg",
+      "symbols": [
+        "Banner Leadership (banner-leadership.jpg)"
+      ],
+      "orbitRadius": 1.691,
+      "orbitSpeed": -0.115,
+      "x": 0.971,
+      "y": 4.763,
+      "z": 3.914,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-78",
+      "kind": "file",
+      "label": "Banners / Banner Programs.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-programs.jpg",
+      "symbols": [
+        "Banner Programs (banner-programs.jpg)"
+      ],
+      "orbitRadius": 1.661,
+      "orbitSpeed": 0.141,
+      "x": -1.245,
+      "y": 4.581,
+      "z": 2.963,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-79",
+      "kind": "file",
+      "label": "Banners / Banner Showcase.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-showcase.jpg",
+      "symbols": [
+        "Banner Showcase (banner-showcase.jpg)"
+      ],
+      "orbitRadius": 1.675,
+      "orbitSpeed": -0.087,
+      "x": 1.712,
+      "y": 4.265,
+      "z": 2.571,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-80",
+      "kind": "file",
+      "label": "Banners / Banner Studio Build.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-studio-build.jpg",
+      "symbols": [
+        "Banner Studio Build (banner-studio-build...."
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.148,
+      "x": -0.059,
+      "y": 4.062,
+      "z": 4.468,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-81",
+      "kind": "file",
+      "label": "Banners / Banner Studio Model.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-studio-model.jpg",
+      "symbols": [
+        "Banner Studio Model (banner-studio-model...."
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.084,
+      "x": -1.096,
+      "y": 3.686,
+      "z": 1.829,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-82",
+      "kind": "file",
+      "label": "Banners / Banner Tech Facilities.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/banner-tech-facilities.jpg",
+      "symbols": [
+        "Banner Tech Facilities (banner-tech-facil..."
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": 0.129,
+      "x": 1.697,
+      "y": 3.426,
+      "z": 3.411,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-83",
+      "kind": "file",
+      "label": "Banners / Hero Astc Studio.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/hero-astc-studio.jpg",
+      "symbols": [
+        "Hero Astc Studio (hero-astc-studio.jpg)"
+      ],
+      "orbitRadius": 1.653,
+      "orbitSpeed": -0.123,
+      "x": -1.134,
+      "y": 3.005,
+      "z": 3.621,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-84",
+      "kind": "file",
+      "label": "Banners / Hero Home Modern.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/hero-home-modern.jpg",
+      "symbols": [
+        "Hero Home Modern (hero-home-modern.jpg)"
+      ],
+      "orbitRadius": 1.637,
+      "orbitSpeed": 0.072,
+      "x": 0.648,
+      "y": 2.311,
+      "z": 2.163,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-85",
+      "kind": "file",
+      "label": "Banners / Hero Home.jpg",
+      "dir": "public/banners",
+      "parentIdx": 3,
+      "file": "public/banners/hero-home.jpg",
+      "symbols": [
+        "Hero Home (hero-home.jpg)"
+      ],
+      "orbitRadius": 1.666,
+      "orbitSpeed": -0.118,
+      "x": 0.182,
+      "y": 2.055,
+      "z": 3.112,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-86",
+      "kind": "file",
+      "label": "Brand / Apple Touch Icon.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/apple-touch-icon.png",
+      "symbols": [
+        "Apple Touch Icon (apple-touch-icon.png)"
+      ],
+      "orbitRadius": 1.673,
+      "orbitSpeed": 0.122,
+      "x": 3.199,
+      "y": -1.183,
+      "z": 1.945,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-87",
+      "kind": "file",
+      "label": "Brand / Astc Logo 1200.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-logo-1200.png",
+      "symbols": [
+        "Astc Logo 1200 (astc-logo-1200.png)"
+      ],
+      "orbitRadius": 1.634,
+      "orbitSpeed": -0.095,
+      "x": 2.424,
+      "y": -1.471,
+      "z": 2.625,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-88",
+      "kind": "file",
+      "label": "Brand / Astc Logo 600.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-logo-600.png",
+      "symbols": [
+        "Astc Logo 600 (astc-logo-600.png)"
+      ],
+      "orbitRadius": 1.624,
+      "orbitSpeed": 0.114,
+      "x": 3.599,
+      "y": -1.866,
+      "z": 0.707,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-89",
+      "kind": "file",
+      "label": "Brand / Astc Logo.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-logo.png",
+      "symbols": [
+        "Astc Logo (astc-logo.png)"
+      ],
+      "orbitRadius": 1.706,
+      "orbitSpeed": -0.106,
+      "x": 4.166,
+      "y": -2.248,
+      "z": 2.718,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-90",
+      "kind": "file",
+      "label": "Brand / Astc Mark 180.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-mark-180.png",
+      "symbols": [
+        "Astc Mark 180 (astc-mark-180.png)"
+      ],
+      "orbitRadius": 1.626,
+      "orbitSpeed": 0.144,
+      "x": 1.247,
+      "y": -2.57,
+      "z": 1.648,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-91",
+      "kind": "file",
+      "label": "Brand / Astc Mark 256.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-mark-256.png",
+      "symbols": [
+        "Astc Mark 256 (astc-mark-256.png)"
+      ],
+      "orbitRadius": 1.708,
+      "orbitSpeed": -0.132,
+      "x": 4.461,
+      "y": -2.817,
+      "z": 1.229,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-92",
+      "kind": "file",
+      "label": "Brand / Astc Mark 32.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-mark-32.png",
+      "symbols": [
+        "Astc Mark 32 (astc-mark-32.png)"
+      ],
+      "orbitRadius": 1.671,
+      "orbitSpeed": 0.092,
+      "x": 2.912,
+      "y": -3.162,
+      "z": 3.425,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-93",
+      "kind": "file",
+      "label": "Brand / Astc Mark 512.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-mark-512.png",
+      "symbols": [
+        "Astc Mark 512 (astc-mark-512.png)"
+      ],
+      "orbitRadius": 1.643,
+      "orbitSpeed": -0.11,
+      "x": 2.636,
+      "y": -3.666,
+      "z": 0.406,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-94",
+      "kind": "file",
+      "label": "Brand / Astc Mark 64.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-mark-64.png",
+      "symbols": [
+        "Astc Mark 64 (astc-mark-64.png)"
+      ],
+      "orbitRadius": 1.695,
+      "orbitSpeed": 0.147,
+      "x": 4.33,
+      "y": -3.541,
+      "z": 2.178,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-95",
+      "kind": "file",
+      "label": "Brand / Astc Mark.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-mark.png",
+      "symbols": [
+        "Astc Mark (astc-mark.png)"
+      ],
+      "orbitRadius": 1.66,
+      "orbitSpeed": -0.137,
+      "x": 2.003,
+      "y": -4.025,
+      "z": 2.546,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-96",
+      "kind": "file",
+      "label": "Brand / Astc Wordmark.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/astc-wordmark.png",
+      "symbols": [
+        "Astc Wordmark (astc-wordmark.png)"
+      ],
+      "orbitRadius": 1.67,
+      "orbitSpeed": 0.091,
+      "x": 3.537,
+      "y": -4.182,
+      "z": 1.132,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-97",
+      "kind": "file",
+      "label": "Brand / Favicon 32.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/favicon-32.png",
+      "symbols": [
+        "Favicon 32 (favicon-32.png)"
+      ],
+      "orbitRadius": 1.73,
+      "orbitSpeed": -0.139,
+      "x": 3.219,
+      "y": -4.269,
+      "z": 2.648,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-98",
+      "kind": "file",
+      "label": "Brand / Logo.png",
+      "dir": "public/brand",
+      "parentIdx": 2,
+      "file": "public/brand/logo .png",
+      "symbols": [
+        "Logo (logo.png)"
+      ],
+      "orbitRadius": 1.718,
+      "orbitSpeed": 0.145,
+      "x": 3.107,
+      "y": -4.51,
+      "z": 1.82,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-99",
+      "kind": "file",
+      "label": "Cards / Card Agentic Ai.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-agentic-ai.jpg",
+      "symbols": [
+        "Card Agentic Ai (card-agentic-ai.jpg)"
+      ],
+      "orbitRadius": 1.602,
+      "orbitSpeed": -0.079,
+      "x": 0.922,
+      "y": -3.46,
+      "z": -2.037,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-100",
+      "kind": "file",
+      "label": "Cards / Card Autocad 3d.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-autocad-3d.jpg",
+      "symbols": [
+        "Card Autocad 3D (card-autocad-3d.jpg)"
+      ],
+      "orbitRadius": 1.604,
+      "orbitSpeed": 0.098,
+      "x": -0.517,
+      "y": -4.386,
+      "z": -1.03,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-101",
+      "kind": "file",
+      "label": "Cards / Card Devops.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-devops.jpg",
+      "symbols": [
+        "Card Devops (card-devops.jpg)"
+      ],
+      "orbitRadius": 1.649,
+      "orbitSpeed": -0.142,
+      "x": 1.365,
+      "y": -4.99,
+      "z": -3.299,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-102",
+      "kind": "file",
+      "label": "Cards / Card Ev Safety.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-ev-safety.jpg",
+      "symbols": [
+        "Card Ev Safety (card-ev-safety.jpg)"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": 0.083,
+      "x": 1.792,
+      "y": -5.732,
+      "z": -0.718,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-103",
+      "kind": "file",
+      "label": "Cards / Card Python Ai.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-python-ai.jpg",
+      "symbols": [
+        "Card Python Ai (card-python-ai.jpg)"
+      ],
+      "orbitRadius": 1.69,
+      "orbitSpeed": -0.081,
+      "x": -0.586,
+      "y": -5.988,
+      "z": -2.149,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-104",
+      "kind": "file",
+      "label": "Cards / Card Qa Engineering.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-qa-engineering.jpg",
+      "symbols": [
+        "Card Qa Engineering (card-qa-engineering...."
+      ],
+      "orbitRadius": 1.688,
+      "orbitSpeed": 0.065,
+      "x": 1.663,
+      "y": -6.36,
+      "z": -2.269,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-105",
+      "kind": "file",
+      "label": "Cards / Card Web Dev.jpg",
+      "dir": "public/cards",
+      "parentIdx": 7,
+      "file": "public/cards/card-web-dev.jpg",
+      "symbols": [
+        "Card Web Dev (card-web-dev.jpg)"
+      ],
+      "orbitRadius": 1.688,
+      "orbitSpeed": -0.073,
+      "x": 0.822,
+      "y": -6.713,
+      "z": -1.878,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-106",
+      "kind": "file",
+      "label": "Public / Logo.png",
+      "dir": "public",
+      "parentIdx": 41,
+      "file": "public/logo.png",
+      "symbols": [
+        "Logo (logo.png)"
+      ],
+      "orbitRadius": 1.622,
+      "orbitSpeed": 0.128,
+      "x": 2.022,
+      "y": -7.187,
+      "z": -7.132,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-107",
+      "kind": "file",
+      "label": "Popups / 2D Drafting And 3D Modeling Using AutoCAD.png",
+      "dir": "public/popups",
+      "parentIdx": 13,
+      "file": "public/popups/2D drafting and 3D modeling using AutoCAD.png",
+      "symbols": [
+        "2D Drafting And 3D Modeling Using Autocad..."
+      ],
+      "orbitRadius": 1.675,
+      "orbitSpeed": -0.067,
+      "x": 6.21,
+      "y": 3.701,
+      "z": 1.317,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-108",
+      "kind": "file",
+      "label": "Popups / Agentic AI Foundry.png",
+      "dir": "public/popups",
+      "parentIdx": 13,
+      "file": "public/popups/Agentic AI Foundry.png",
+      "symbols": [
+        "Agentic Ai Foundry (Agentic AI Foundry.png)"
+      ],
+      "orbitRadius": 1.62,
+      "orbitSpeed": 0.121,
+      "x": 5.128,
+      "y": 3.095,
+      "z": 2.375,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-109",
+      "kind": "file",
+      "label": "Popups / Averon Global.png",
+      "dir": "public/popups",
+      "parentIdx": 13,
+      "file": "public/popups/averon global.png",
+      "symbols": [
+        "Averon Global (averon global.png)"
+      ],
+      "orbitRadius": 1.648,
+      "orbitSpeed": -0.103,
+      "x": 6.784,
+      "y": 1.716,
+      "z": 0.042,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-110",
+      "kind": "file",
+      "label": "Popups / EV Safety And Regulation.png",
+      "dir": "public/popups",
+      "parentIdx": 13,
+      "file": "public/popups/EV safety and regulation.png",
+      "symbols": [
+        "Ev Safety And Regulation (EV safety and r..."
+      ],
+      "orbitRadius": 1.604,
+      "orbitSpeed": 0.109,
+      "x": 6.74,
+      "y": 0.865,
+      "z": 1.35,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-111",
+      "kind": "file",
+      "label": "Team / Dr Zaigham Mushtaq.jpg",
+      "dir": "public/team",
+      "parentIdx": 27,
+      "file": "public/team/dr-zaigham-mushtaq.jpg",
+      "symbols": [
+        "Dr Zaigham Mushtaq (dr-zaigham-mushtaq.jpg)"
+      ],
+      "orbitRadius": 1.659,
+      "orbitSpeed": -0.096,
+      "x": -7.336,
+      "y": 5.646,
+      "z": 1.218,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-112",
+      "kind": "file",
+      "label": "Team / Vc Dr Adeel Akram.jpg",
+      "dir": "public/team",
+      "parentIdx": 27,
+      "file": "public/team/vc-dr-adeel-akram.jpg",
+      "symbols": [
+        "Vc Dr Adeel Akram (vc-dr-adeel-akram.jpg)"
+      ],
+      "orbitRadius": 1.609,
+      "orbitSpeed": 0.121,
+      "x": -7.721,
+      "y": 2.737,
+      "z": 1.264,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-113",
+      "kind": "file",
+      "label": "Uploads / Program 1790239686596 ASTC Infographic.png",
+      "dir": "public/uploads",
+      "parentIdx": 28,
+      "file": "public/uploads/program-1790239686596-ASTC-infographic.png",
+      "symbols": [
+        "Program 1790239686596 Astc Infographic (p..."
+      ],
+      "orbitRadius": 1.609,
+      "orbitSpeed": -0.118,
+      "x": 2.512,
+      "y": -5.871,
+      "z": 2.921,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-114",
+      "kind": "file",
+      "label": "Uploads / Program 1790240102093 WhatsApp Image 2026 09 12 At 6.jpeg",
+      "dir": "public/uploads",
+      "parentIdx": 28,
+      "file": "public/uploads/program-1790240102093-WhatsApp-Image-2026-09-12-at-6.jpeg",
+      "symbols": [
+        "Program 1790240102093 Whatsapp Image 2026..."
+      ],
+      "orbitRadius": 1.654,
+      "orbitSpeed": 0.14,
+      "x": 2.392,
+      "y": -9.074,
+      "z": 2.822,
+      "weight": 0.232,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-file-115",
+      "kind": "file",
+      "label": "Jsconfig",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "jsconfig.json",
+      "symbols": [
+        "baseUrl",
+        "paths"
+      ],
+      "orbitRadius": 1.655,
+      "orbitSpeed": -0.136,
+      "x": -4.382,
+      "y": 1.485,
+      "z": -1.038,
+      "weight": 0.3,
+      "nodeCount": 4
+    },
+    {
+      "id": "astc-portal-sym-0",
+      "kind": "symbol",
+      "label": "json()",
+      "dir": "lib",
+      "parentIdx": 42,
+      "file": "lib/api.js",
+      "x": -2.078,
+      "y": 0.683,
+      "z": -0.723,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-1",
+      "kind": "symbol",
+      "label": "db.js",
+      "dir": "lib",
+      "parentIdx": 43,
+      "file": "lib/db.js",
+      "x": -2.634,
+      "y": 1.244,
+      "z": -0.016,
+      "weight": 0.296,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-2",
+      "kind": "symbol",
+      "label": "SiteFooter()",
+      "dir": "components",
+      "parentIdx": 44,
+      "file": "components/SiteFooter.jsx",
+      "x": -1.788,
+      "y": 0.291,
+      "z": 0.643,
+      "weight": 0.238,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-3",
+      "kind": "symbol",
+      "label": "SiteNav()",
+      "dir": "components",
+      "parentIdx": 45,
+      "file": "components/SiteNav.jsx",
+      "x": -1.16,
+      "y": -0.297,
+      "z": 1.915,
+      "weight": 0.238,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-4",
+      "kind": "symbol",
+      "label": "auth.js",
+      "dir": "lib",
+      "parentIdx": 46,
+      "file": "lib/auth.js",
+      "x": -5.363,
+      "y": -0.415,
+      "z": -1.262,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-5",
+      "kind": "symbol",
+      "label": "auth/route.js",
+      "dir": "app/api/student",
+      "parentIdx": 47,
+      "file": "app/api/student/auth/route.js",
+      "x": 2.803,
+      "y": -1.79,
+      "z": 0.35,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-6",
+      "kind": "symbol",
+      "label": "student-auth.js",
+      "dir": "lib",
+      "parentIdx": 48,
+      "file": "lib/student-auth.js",
+      "x": -2.198,
+      "y": -0.796,
+      "z": 0.055,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-7",
+      "kind": "symbol",
+      "label": "submissions/route.js",
+      "dir": "app/api/submissions",
+      "parentIdx": 49,
+      "file": "app/api/submissions/route.js",
+      "x": 0.568,
+      "y": 3.59,
+      "z": -1.702,
+      "weight": 0.214,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-8",
+      "kind": "symbol",
+      "label": "PageHeaderBanner()",
+      "dir": "components",
+      "parentIdx": 50,
+      "file": "components/PageHeaderBanner.jsx",
+      "x": -1.388,
+      "y": -0.08,
+      "z": 0.678,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-9",
+      "kind": "symbol",
+      "label": "login/route.js",
+      "dir": "app/api/auth",
+      "parentIdx": 51,
+      "file": "app/api/auth/login/route.js",
+      "x": -5.58,
+      "y": 0.614,
+      "z": -0.123,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-10",
+      "kind": "symbol",
+      "label": "submissions/[id]/route.js",
+      "dir": "app/api/submissions",
+      "parentIdx": 52,
+      "file": "app/api/submissions/[id]/route.js",
+      "x": 1.426,
+      "y": 2.584,
+      "z": -1.768,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-11",
+      "kind": "symbol",
+      "label": "admin/page.js",
+      "dir": "app/admin",
+      "parentIdx": 53,
+      "file": "app/admin/page.js",
+      "x": -2.177,
+      "y": -3.256,
+      "z": 2.069,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-12",
+      "kind": "symbol",
+      "label": "upload-slip/route.js",
+      "dir": "app/api/student",
+      "parentIdx": 54,
+      "file": "app/api/student/upload-slip/route.js",
+      "x": 1.907,
+      "y": -2.555,
+      "z": 0.367,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-13",
+      "kind": "symbol",
+      "label": "courses/route.js",
+      "dir": "app/api/courses",
+      "parentIdx": 55,
+      "file": "app/api/courses/route.js",
+      "x": -4.933,
+      "y": 2.078,
+      "z": -0.401,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-14",
+      "kind": "symbol",
+      "label": "internships/route.js",
+      "dir": "app/api/internships",
+      "parentIdx": 56,
+      "file": "app/api/internships/route.js",
+      "x": 1.357,
+      "y": -2.138,
+      "z": -1.885,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-15",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/admin",
+      "parentIdx": 57,
+      "file": "app/admin/behaviour.js",
+      "x": -2.603,
+      "y": -5.712,
+      "z": 1.163,
+      "weight": 0.234,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-16",
+      "kind": "symbol",
+      "label": "fee-status/route.js",
+      "dir": "app/api/submissions",
+      "parentIdx": 58,
+      "file": "app/api/submissions/[id]/fee-status/route.js",
+      "x": 1.906,
+      "y": 2.123,
+      "z": -1.636,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-17",
+      "kind": "symbol",
+      "label": "internship/page.js",
+      "dir": "app/apply/internship",
+      "parentIdx": 59,
+      "file": "app/apply/internship/page.js",
+      "x": -0.501,
+      "y": 4.285,
+      "z": -1.272,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-18",
+      "kind": "symbol",
+      "label": "admissions/page.js",
+      "dir": "app/admissions",
+      "parentIdx": 60,
+      "file": "app/admissions/page.js",
+      "x": 3.046,
+      "y": 3.674,
+      "z": 2.508,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-19",
+      "kind": "symbol",
+      "label": "internships/page.js",
+      "dir": "app/internships",
+      "parentIdx": 61,
+      "file": "app/internships/page.js",
+      "x": -4.69,
+      "y": -2.298,
+      "z": 0.185,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-20",
+      "kind": "symbol",
+      "label": "leadership/page.js",
+      "dir": "app/leadership",
+      "parentIdx": 62,
+      "file": "app/leadership/page.js",
+      "x": -2.829,
+      "y": 4.378,
+      "z": -1.109,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-21",
+      "kind": "symbol",
+      "label": "programs/page.js",
+      "dir": "app/programs",
+      "parentIdx": 63,
+      "file": "app/programs/page.js",
+      "x": 3.994,
+      "y": 0.339,
+      "z": 0.634,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-22",
+      "kind": "symbol",
+      "label": "studio-model/page.js",
+      "dir": "app/studio-model",
+      "parentIdx": 64,
+      "file": "app/studio-model/page.js",
+      "x": -2.611,
+      "y": -3.68,
+      "z": -3.315,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-23",
+      "kind": "symbol",
+      "label": "session/route.js",
+      "dir": "app/api/auth",
+      "parentIdx": 65,
+      "file": "app/api/auth/session/route.js",
+      "x": -6.183,
+      "y": -0.541,
+      "z": -0.295,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-24",
+      "kind": "symbol",
+      "label": "contact/page.js",
+      "dir": "app/contact",
+      "parentIdx": 66,
+      "file": "app/contact/page.js",
+      "x": -5.857,
+      "y": 1.108,
+      "z": 1.899,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-25",
+      "kind": "symbol",
+      "label": "logout/route.js",
+      "dir": "app/api/auth",
+      "parentIdx": 67,
+      "file": "app/api/auth/logout/route.js",
+      "x": -5.647,
+      "y": -2.593,
+      "z": -0.296,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-26",
+      "kind": "symbol",
+      "label": "courses/[id]/route.js",
+      "dir": "app/api/courses",
+      "parentIdx": 68,
+      "file": "app/api/courses/[id]/route.js",
+      "x": -5.458,
+      "y": 0.065,
+      "z": -0.837,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-27",
+      "kind": "symbol",
+      "label": "internships/[id]/route.js",
+      "dir": "app/api/internships",
+      "parentIdx": 69,
+      "file": "app/api/internships/[id]/route.js",
+      "x": 1,
+      "y": -5.16,
+      "z": -1.779,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-28",
+      "kind": "symbol",
+      "label": "seed/route.js",
+      "dir": "app/api/seed",
+      "parentIdx": 70,
+      "file": "app/api/seed/route.js",
+      "x": -6.041,
+      "y": -1.005,
+      "z": 1.312,
+      "weight": 0.177,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-29",
+      "kind": "symbol",
+      "label": "ASTC: Academic Support & Training Center",
+      "dir": "(root)",
+      "parentIdx": 71,
+      "file": "README.md",
+      "x": -3.614,
+      "y": 5.388,
+      "z": -0.756,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-30",
+      "kind": "symbol",
+      "label": "programs.html",
+      "dir": "design/pages",
+      "parentIdx": 72,
+      "file": "design/pages/programs.html",
+      "x": 4.243,
+      "y": 2.192,
+      "z": 0.307,
+      "weight": 0.206,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-31",
+      "kind": "symbol",
+      "label": "app/page.js",
+      "dir": "app",
+      "parentIdx": 73,
+      "file": "app/page.js",
+      "x": -2.2,
+      "y": 5.343,
+      "z": 1.218,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-32",
+      "kind": "symbol",
+      "label": "dashboard/page.js",
+      "dir": "app/student/dashboard",
+      "parentIdx": 74,
+      "file": "app/student/dashboard/page.js",
+      "x": 4.089,
+      "y": -4.06,
+      "z": 4.231,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-33",
+      "kind": "symbol",
+      "label": "login/page.js",
+      "dir": "app/student/login",
+      "parentIdx": 75,
+      "file": "app/student/login/page.js",
+      "x": 0.695,
+      "y": 4.637,
+      "z": 4.762,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-34",
+      "kind": "symbol",
+      "label": "next",
+      "dir": "(root)",
+      "parentIdx": 76,
+      "file": "package.json",
+      "x": -1.72,
+      "y": 0.483,
+      "z": 0.098,
+      "weight": 0.251,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-35",
+      "kind": "symbol",
+      "label": "DESIGN.md",
+      "dir": "admin_panel_redesign/apex_slate_admin",
+      "parentIdx": 77,
+      "file": "admin_panel_redesign/apex_slate_admin/DESIGN.md",
+      "x": 9.017,
+      "y": 2.485,
+      "z": -0.426,
+      "weight": 0.169,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-36",
+      "kind": "symbol",
+      "label": "upload/route.js",
+      "dir": "app/api/upload",
+      "parentIdx": 78,
+      "file": "app/api/upload/route.js",
+      "x": 7.558,
+      "y": 4.196,
+      "z": -1.984,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-37",
+      "kind": "symbol",
+      "label": "index.html",
+      "dir": "design/pages",
+      "parentIdx": 79,
+      "file": "design/pages/index.html",
+      "x": 5.084,
+      "y": 1.999,
+      "z": 1.39,
+      "weight": 0.185,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-38",
+      "kind": "symbol",
+      "label": "SitePopupCarousel.jsx",
+      "dir": "components",
+      "parentIdx": 80,
+      "file": "components/SitePopupCarousel.jsx",
+      "x": -3.588,
+      "y": -2.039,
+      "z": 2.98,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-39",
+      "kind": "symbol",
+      "label": "layout.js",
+      "dir": "app",
+      "parentIdx": 81,
+      "file": "app/layout.js",
+      "x": -2.504,
+      "y": 3.959,
+      "z": 2.557,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-40",
+      "kind": "symbol",
+      "label": "AdminGate.jsx",
+      "dir": "components",
+      "parentIdx": 82,
+      "file": "components/AdminGate.jsx",
+      "x": -3.593,
+      "y": -4.492,
+      "z": 2.131,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-41",
+      "kind": "symbol",
+      "label": "about.html",
+      "dir": "design/pages",
+      "parentIdx": 83,
+      "file": "design/pages/about.html",
+      "x": 5.584,
+      "y": 0.504,
+      "z": -0.987,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-42",
+      "kind": "symbol",
+      "label": "ASTC Realistic Editorial Banner Prompts (astc.ptu...",
+      "dir": "public/assets",
+      "parentIdx": 84,
+      "file": "public/assets/banners.md",
+      "x": 9.654,
+      "y": -2.175,
+      "z": -1.088,
+      "weight": 0.173,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-43",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app",
+      "parentIdx": 85,
+      "file": "app/behaviour.js",
+      "x": -2.594,
+      "y": 3.927,
+      "z": 2.29,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-44",
+      "kind": "symbol",
+      "label": "admin.html",
+      "dir": "design/pages",
+      "parentIdx": 86,
+      "file": "design/pages/admin.html",
+      "x": 6.125,
+      "y": 0.535,
+      "z": 0.906,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-45",
+      "kind": "symbol",
+      "label": "apply-internship.html",
+      "dir": "design/pages",
+      "parentIdx": 87,
+      "file": "design/pages/apply-internship.html",
+      "x": 3.478,
+      "y": 0.261,
+      "z": 0.529,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-46",
+      "kind": "symbol",
+      "label": "internships.html",
+      "dir": "design/pages",
+      "parentIdx": 88,
+      "file": "design/pages/internships.html",
+      "x": 5.772,
+      "y": -0.299,
+      "z": -0.47,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-47",
+      "kind": "symbol",
+      "label": "promotions.html",
+      "dir": "design/pages",
+      "parentIdx": 89,
+      "file": "design/pages/promotions.html",
+      "x": 5.543,
+      "y": -1.085,
+      "z": 1.287,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-48",
+      "kind": "symbol",
+      "label": "team.html",
+      "dir": "design/pages",
+      "parentIdx": 90,
+      "file": "design/pages/team.html",
+      "x": 4.863,
+      "y": -2.121,
+      "z": -0.782,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-49",
+      "kind": "symbol",
+      "label": "Acme Corp - Executive Dashboard Overview",
+      "dir": "admin_panel_redesign/admin_dashboard_overview",
+      "parentIdx": 91,
+      "file": "admin_panel_redesign/admin_dashboard_overview/code.html",
+      "x": -4.535,
+      "y": 7.207,
+      "z": 2.899,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-50",
+      "kind": "symbol",
+      "label": ".eslintrc.eslintrc.json",
+      "dir": "(root)",
+      "parentIdx": 92,
+      "file": ".eslintrc.json",
+      "x": -3.818,
+      "y": 4.602,
+      "z": -1.94,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-51",
+      "kind": "symbol",
+      "label": "admission-form/[id]/page.js",
+      "dir": "app/student/admission-form",
+      "parentIdx": 93,
+      "file": "app/student/admission-form/[id]/page.js",
+      "x": -5.844,
+      "y": -4.133,
+      "z": 3.677,
+      "weight": 0.156,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-52",
+      "kind": "symbol",
+      "label": "about/page.js",
+      "dir": "app/about",
+      "parentIdx": 94,
+      "file": "app/about/page.js",
+      "x": -0.114,
+      "y": -4.807,
+      "z": 2.119,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-53",
+      "kind": "symbol",
+      "label": "apply/page.js",
+      "dir": "app/apply",
+      "parentIdx": 95,
+      "file": "app/apply/page.js",
+      "x": 4.677,
+      "y": 4.971,
+      "z": 3.191,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-54",
+      "kind": "symbol",
+      "label": "promotions/page.js",
+      "dir": "app/promotions",
+      "parentIdx": 96,
+      "file": "app/promotions/page.js",
+      "x": -8.092,
+      "y": 0.904,
+      "z": -0.313,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-55",
+      "kind": "symbol",
+      "label": "showcase/page.js",
+      "dir": "app/showcase",
+      "parentIdx": 97,
+      "file": "app/showcase/page.js",
+      "x": 10.173,
+      "y": -0.027,
+      "z": -0.303,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-56",
+      "kind": "symbol",
+      "label": "challan/[id]/page.js",
+      "dir": "app/student/challan",
+      "parentIdx": 98,
+      "file": "app/student/challan/[id]/page.js",
+      "x": -5.364,
+      "y": 5.971,
+      "z": -4.783,
+      "weight": 0.152,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-57",
+      "kind": "symbol",
+      "label": "team/page.js",
+      "dir": "app/team",
+      "parentIdx": 99,
+      "file": "app/team/page.js",
+      "x": 5.471,
+      "y": -2.156,
+      "z": -2.87,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-58",
+      "kind": "symbol",
+      "label": "next.config.mjs",
+      "dir": "(root)",
+      "parentIdx": 100,
+      "file": "next.config.mjs",
+      "x": -2.573,
+      "y": 3.852,
+      "z": 0.85,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-59",
+      "kind": "symbol",
+      "label": "Acme Corp - Users & Team Management",
+      "dir": "admin_panel_redesign/users_teams_directory",
+      "parentIdx": 101,
+      "file": "admin_panel_redesign/users_teams_directory/code.html",
+      "x": -1.246,
+      "y": 8.214,
+      "z": -3.88,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-60",
+      "kind": "symbol",
+      "label": "apply.html",
+      "dir": "design/pages",
+      "parentIdx": 102,
+      "file": "design/pages/apply.html",
+      "x": 6.139,
+      "y": -1.643,
+      "z": -0.224,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-61",
+      "kind": "symbol",
+      "label": "next",
+      "dir": "(root)",
+      "parentIdx": 103,
+      "file": "next",
+      "x": -5.676,
+      "y": 2.364,
+      "z": -0.767,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-62",
+      "kind": "symbol",
+      "label": "Acme Corp - Transactions &amp; Invoices",
+      "dir": "admin_panel_redesign/transactions_invoices_audit",
+      "parentIdx": 104,
+      "file": "admin_panel_redesign/transactions_invoices_audit/code.html",
+      "x": -5.532,
+      "y": -4.667,
+      "z": -3.474,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-63",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/about",
+      "parentIdx": 105,
+      "file": "app/about/behaviour.js",
+      "x": -0.583,
+      "y": -7.479,
+      "z": 2.856,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-64",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/apply",
+      "parentIdx": 106,
+      "file": "app/apply/behaviour.js",
+      "x": 5.2,
+      "y": 2.916,
+      "z": 3.192,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-65",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/apply/internship",
+      "parentIdx": 107,
+      "file": "app/apply/internship/behaviour.js",
+      "x": 2.089,
+      "y": 4.291,
+      "z": -3.356,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-66",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/internships",
+      "parentIdx": 108,
+      "file": "app/internships/behaviour.js",
+      "x": -5.874,
+      "y": -5.015,
+      "z": -0.495,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-67",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/programs",
+      "parentIdx": 109,
+      "file": "app/programs/behaviour.js",
+      "x": 6.759,
+      "y": -2.784,
+      "z": 0.188,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-68",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/promotions",
+      "parentIdx": 110,
+      "file": "app/promotions/behaviour.js",
+      "x": -7.324,
+      "y": -2.261,
+      "z": -0.064,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-69",
+      "kind": "symbol",
+      "label": "Behaviour()",
+      "dir": "app/team",
+      "parentIdx": 111,
+      "file": "app/team/behaviour.js",
+      "x": 6.096,
+      "y": -6.998,
+      "z": -2.743,
+      "weight": 0.148,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-70",
+      "kind": "symbol",
+      "label": "Screen (screen.png)",
+      "dir": "admin_panel_redesign/admin_dashboard_overview",
+      "parentIdx": 112,
+      "file": "admin_panel_redesign/admin_dashboard_overview/screen.png",
+      "x": -4.738,
+      "y": 3.741,
+      "z": 2.992,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-71",
+      "kind": "symbol",
+      "label": "Screen (screen.png)",
+      "dir": "admin_panel_redesign/transactions_invoices_audit",
+      "parentIdx": 113,
+      "file": "admin_panel_redesign/transactions_invoices_audit/screen.png",
+      "x": -4.758,
+      "y": -6.739,
+      "z": -3.055,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-72",
+      "kind": "symbol",
+      "label": "Screen (screen.png)",
+      "dir": "admin_panel_redesign/users_teams_directory",
+      "parentIdx": 114,
+      "file": "admin_panel_redesign/users_teams_directory/screen.png",
+      "x": -1.697,
+      "y": 5.33,
+      "z": -4.076,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-73",
+      "kind": "symbol",
+      "label": "ecosystem.config.js",
+      "dir": "(root)",
+      "parentIdx": 115,
+      "file": "ecosystem.config.js",
+      "x": -2.705,
+      "y": 2,
+      "z": -2.181,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-74",
+      "kind": "symbol",
+      "label": "Banner Admissions (banner-admissions.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 116,
+      "file": "public/banners/banner-admissions.jpg",
+      "x": 0.151,
+      "y": 5.08,
+      "z": 3.697,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-75",
+      "kind": "symbol",
+      "label": "Banner Contact (banner-contact.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 117,
+      "file": "public/banners/banner-contact.jpg",
+      "x": -0.868,
+      "y": 4.558,
+      "z": 3.102,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-76",
+      "kind": "symbol",
+      "label": "Banner Ev Lab (banner-ev-lab.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 118,
+      "file": "public/banners/banner-ev-lab.jpg",
+      "x": 0.187,
+      "y": 4.486,
+      "z": 2.073,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-77",
+      "kind": "symbol",
+      "label": "Banner Leadership (banner-leadership.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 119,
+      "file": "public/banners/banner-leadership.jpg",
+      "x": 0.971,
+      "y": 5.384,
+      "z": 3.914,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-78",
+      "kind": "symbol",
+      "label": "Banner Programs (banner-programs.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 120,
+      "file": "public/banners/banner-programs.jpg",
+      "x": -1.136,
+      "y": 4.943,
+      "z": 2.671,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-79",
+      "kind": "symbol",
+      "label": "Banner Showcase (banner-showcase.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 121,
+      "file": "public/banners/banner-showcase.jpg",
+      "x": 2.136,
+      "y": 4.596,
+      "z": 3.198,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-80",
+      "kind": "symbol",
+      "label": "Banner Studio Build (banner-studio-build.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 122,
+      "file": "public/banners/banner-studio-build.jpg",
+      "x": -0.897,
+      "y": 4.062,
+      "z": 4.232,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-81",
+      "kind": "symbol",
+      "label": "Banner Studio Model (banner-studio-model.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 123,
+      "file": "public/banners/banner-studio-model.jpg",
+      "x": -0.188,
+      "y": 3.34,
+      "z": 1.556,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-82",
+      "kind": "symbol",
+      "label": "Banner Tech Facilities (banner-tech-facilities.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 124,
+      "file": "public/banners/banner-tech-facilities.jpg",
+      "x": 1.484,
+      "y": 2.986,
+      "z": 3.744,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-83",
+      "kind": "symbol",
+      "label": "Hero Astc Studio (hero-astc-studio.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 125,
+      "file": "public/banners/hero-astc-studio.jpg",
+      "x": -1.134,
+      "y": 2.22,
+      "z": 3.621,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-84",
+      "kind": "symbol",
+      "label": "Hero Home Modern (hero-home-modern.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 126,
+      "file": "public/banners/hero-home-modern.jpg",
+      "x": 0.648,
+      "y": 2.881,
+      "z": 2.163,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-85",
+      "kind": "symbol",
+      "label": "Hero Home (hero-home.jpg)",
+      "dir": "public/banners",
+      "parentIdx": 127,
+      "file": "public/banners/hero-home.jpg",
+      "x": -0.538,
+      "y": 2.713,
+      "z": 3.225,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-86",
+      "kind": "symbol",
+      "label": "Apple Touch Icon (apple-touch-icon.png)",
+      "dir": "public/brand",
+      "parentIdx": 128,
+      "file": "public/brand/apple-touch-icon.png",
+      "x": 3.751,
+      "y": -0.848,
+      "z": 1.368,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-87",
+      "kind": "symbol",
+      "label": "Astc Logo 1200 (astc-logo-1200.png)",
+      "dir": "public/brand",
+      "parentIdx": 129,
+      "file": "public/brand/astc-logo-1200.png",
+      "x": 2.521,
+      "y": -1.471,
+      "z": 3.233,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-88",
+      "kind": "symbol",
+      "label": "Astc Logo 600 (astc-logo-600.png)",
+      "dir": "public/brand",
+      "parentIdx": 130,
+      "file": "public/brand/astc-logo-600.png",
+      "x": 3.27,
+      "y": -2.019,
+      "z": 0.495,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-89",
+      "kind": "symbol",
+      "label": "Astc Logo (astc-logo.png)",
+      "dir": "public/brand",
+      "parentIdx": 131,
+      "file": "public/brand/astc-logo.png",
+      "x": 4.747,
+      "y": -2.768,
+      "z": 2.704,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-90",
+      "kind": "symbol",
+      "label": "Astc Mark 180 (astc-mark-180.png)",
+      "dir": "public/brand",
+      "parentIdx": 132,
+      "file": "public/brand/astc-mark-180.png",
+      "x": 1.247,
+      "y": -3.562,
+      "z": 1.648,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-91",
+      "kind": "symbol",
+      "label": "Astc Mark 256 (astc-mark-256.png)",
+      "dir": "public/brand",
+      "parentIdx": 133,
+      "file": "public/brand/astc-mark-256.png",
+      "x": 4.461,
+      "y": -1.987,
+      "z": 1.229,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-92",
+      "kind": "symbol",
+      "label": "Astc Mark 32 (astc-mark-32.png)",
+      "dir": "public/brand",
+      "parentIdx": 134,
+      "file": "public/brand/astc-mark-32.png",
+      "x": 3.131,
+      "y": -2.852,
+      "z": 3.626,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-93",
+      "kind": "symbol",
+      "label": "Astc Mark 512 (astc-mark-512.png)",
+      "dir": "public/brand",
+      "parentIdx": 135,
+      "file": "public/brand/astc-mark-512.png",
+      "x": 2.178,
+      "y": -3.502,
+      "z": 0.356,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-94",
+      "kind": "symbol",
+      "label": "Astc Mark 64 (astc-mark-64.png)",
+      "dir": "public/brand",
+      "parentIdx": 136,
+      "file": "public/brand/astc-mark-64.png",
+      "x": 4.772,
+      "y": -3.541,
+      "z": 1.952,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-95",
+      "kind": "symbol",
+      "label": "Astc Mark (astc-mark.png)",
+      "dir": "public/brand",
+      "parentIdx": 137,
+      "file": "public/brand/astc-mark.png",
+      "x": 1.831,
+      "y": -4.29,
+      "z": 3.093,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-96",
+      "kind": "symbol",
+      "label": "Astc Wordmark (astc-wordmark.png)",
+      "dir": "public/brand",
+      "parentIdx": 138,
+      "file": "public/brand/astc-wordmark.png",
+      "x": 3.371,
+      "y": -4.486,
+      "z": 0.909,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-97",
+      "kind": "symbol",
+      "label": "Favicon 32 (favicon-32.png)",
+      "dir": "public/brand",
+      "parentIdx": 139,
+      "file": "public/brand/favicon-32.png",
+      "x": 3.219,
+      "y": -4.88,
+      "z": 2.648,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-98",
+      "kind": "symbol",
+      "label": "Logo (logo.png)",
+      "dir": "public/brand",
+      "parentIdx": 140,
+      "file": "public/brand/logo .png",
+      "x": 3.107,
+      "y": -3.792,
+      "z": 1.82,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-99",
+      "kind": "symbol",
+      "label": "Card Agentic Ai (card-agentic-ai.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 141,
+      "file": "public/cards/card-agentic-ai.jpg",
+      "x": 1.184,
+      "y": -2.866,
+      "z": -2.495,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-100",
+      "kind": "symbol",
+      "label": "Card Autocad 3D (card-autocad-3d.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 142,
+      "file": "public/cards/card-autocad-3d.jpg",
+      "x": -0.238,
+      "y": -4.087,
+      "z": -0.43,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-101",
+      "kind": "symbol",
+      "label": "Card Devops (card-devops.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 143,
+      "file": "public/cards/card-devops.jpg",
+      "x": 0.516,
+      "y": -4.99,
+      "z": -3.642,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-102",
+      "kind": "symbol",
+      "label": "Card Ev Safety (card-ev-safety.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 144,
+      "file": "public/cards/card-ev-safety.jpg",
+      "x": 2.513,
+      "y": -5.995,
+      "z": -0.855,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-103",
+      "kind": "symbol",
+      "label": "Card Python Ai (card-python-ai.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 145,
+      "file": "public/cards/card-python-ai.jpg",
+      "x": -0.807,
+      "y": -6.348,
+      "z": -1.897,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-104",
+      "kind": "symbol",
+      "label": "Card Qa Engineering (card-qa-engineering.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 146,
+      "file": "public/cards/card-qa-engineering.jpg",
+      "x": 1.663,
+      "y": -7.239,
+      "z": -2.269,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-105",
+      "kind": "symbol",
+      "label": "Card Web Dev (card-web-dev.jpg)",
+      "dir": "public/cards",
+      "parentIdx": 147,
+      "file": "public/cards/card-web-dev.jpg",
+      "x": 0.822,
+      "y": -6.155,
+      "z": -1.878,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-106",
+      "kind": "symbol",
+      "label": "Logo (logo.png)",
+      "dir": "public",
+      "parentIdx": 148,
+      "file": "public/logo.png",
+      "x": 1.68,
+      "y": -6.88,
+      "z": -7.113,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-107",
+      "kind": "symbol",
+      "label": "2D Drafting And 3D Modeling Using Autocad (2D dra...",
+      "dir": "public/popups",
+      "parentIdx": 149,
+      "file": "public/popups/2D drafting and 3D modeling using AutoCAD.png",
+      "x": 6.543,
+      "y": 3.873,
+      "z": 1.052,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-108",
+      "kind": "symbol",
+      "label": "Agentic Ai Foundry (Agentic AI Foundry.png)",
+      "dir": "public/popups",
+      "parentIdx": 150,
+      "file": "public/popups/Agentic AI Foundry.png",
+      "x": 5.121,
+      "y": 3.095,
+      "z": 2.722,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-109",
+      "kind": "symbol",
+      "label": "Averon Global (averon global.png)",
+      "dir": "public/popups",
+      "parentIdx": 151,
+      "file": "public/popups/averon global.png",
+      "x": 6.306,
+      "y": 1.462,
+      "z": -0.361,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-110",
+      "kind": "symbol",
+      "label": "Ev Safety And Regulation (EV safety and regulatio...",
+      "dir": "public/popups",
+      "parentIdx": 152,
+      "file": "public/popups/EV safety and regulation.png",
+      "x": 7.29,
+      "y": 0.37,
+      "z": 1.392,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-111",
+      "kind": "symbol",
+      "label": "Dr Zaigham Mushtaq (dr-zaigham-mushtaq.jpg)",
+      "dir": "public/team",
+      "parentIdx": 153,
+      "file": "public/team/dr-zaigham-mushtaq.jpg",
+      "x": -7.336,
+      "y": 4.578,
+      "z": 1.218,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-112",
+      "kind": "symbol",
+      "label": "Vc Dr Adeel Akram (vc-dr-adeel-akram.jpg)",
+      "dir": "public/team",
+      "parentIdx": 154,
+      "file": "public/team/vc-dr-adeel-akram.jpg",
+      "x": -7.721,
+      "y": 3.265,
+      "z": 1.264,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-113",
+      "kind": "symbol",
+      "label": "Program 1790239686596 Astc Infographic (program-1...",
+      "dir": "public/uploads",
+      "parentIdx": 155,
+      "file": "public/uploads/program-1790239686596-ASTC-infographic.png",
+      "x": 2.815,
+      "y": -5.354,
+      "z": 3.29,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-114",
+      "kind": "symbol",
+      "label": "Program 1790240102093 Whatsapp Image 2026 09 12 A...",
+      "dir": "public/uploads",
+      "parentIdx": 156,
+      "file": "public/uploads/program-1790240102093-WhatsApp-Image-2026-09-12-at-6.jpeg",
+      "x": 1.442,
+      "y": -8.725,
+      "z": 2.619,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-115",
+      "kind": "symbol",
+      "label": "baseUrl",
+      "dir": "(root)",
+      "parentIdx": 157,
+      "file": "jsconfig.json",
+      "x": -3.642,
+      "y": 1.485,
+      "z": -1.316,
+      "weight": 0.144,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-116",
+      "kind": "symbol",
+      "label": "api.js",
+      "dir": "lib",
+      "parentIdx": 42,
+      "file": "lib/api.js",
+      "x": -2.376,
+      "y": -0.317,
+      "z": -0.138,
+      "weight": 0.251,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-117",
+      "kind": "symbol",
+      "label": "getDb()",
+      "dir": "lib",
+      "parentIdx": 43,
+      "file": "lib/db.js",
+      "x": -2.331,
+      "y": -0.016,
+      "z": -0.857,
+      "weight": 0.222,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-118",
+      "kind": "symbol",
+      "label": "SiteFooter.jsx",
+      "dir": "components",
+      "parentIdx": 44,
+      "file": "components/SiteFooter.jsx",
+      "x": -1.852,
+      "y": -0.741,
+      "z": 1.187,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-119",
+      "kind": "symbol",
+      "label": "SiteNav.jsx",
+      "dir": "components",
+      "parentIdx": 45,
+      "file": "components/SiteNav.jsx",
+      "x": -1.536,
+      "y": 0.313,
+      "z": 1.547,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-120",
+      "kind": "symbol",
+      "label": "authConfigured()",
+      "dir": "lib",
+      "parentIdx": 46,
+      "file": "lib/auth.js",
+      "x": -4.41,
+      "y": 0.41,
+      "z": -1.62,
+      "weight": 0.165,
+      "nodeCount": 1
+    },
+    {
+      "id": "astc-portal-sym-121",
+      "kind": "symbol",
+      "label": "POST",
+      "dir": "app/api/student",
+      "parentIdx": 47,
+      "file": "app/api/student/auth/route.js",
+      "x": 2.534,
+      "y": -1.028,
+      "z": 1.178,
+      "weight": 0.161,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.6,
+      0
+    ],
+    [
+      0,
+      2,
+      0.87,
+      0
+    ],
+    [
+      0,
+      3,
+      0.84,
+      0
+    ],
+    [
+      0,
+      4,
+      0.63,
+      0
+    ],
+    [
+      0,
+      5,
+      0.75,
+      0
+    ],
+    [
+      0,
+      6,
+      0.69,
+      0
+    ],
+    [
+      0,
+      7,
+      0.69,
+      0
+    ],
+    [
+      0,
+      8,
+      0.57,
+      0
+    ],
+    [
+      0,
+      9,
+      0.57,
+      0
+    ],
+    [
+      0,
+      10,
+      0.54,
+      0
+    ],
+    [
+      0,
+      11,
+      0.57,
+      0
+    ],
+    [
+      0,
+      12,
+      0.54,
+      0
+    ],
+    [
+      0,
+      13,
+      0.6,
+      0
+    ],
+    [
+      0,
+      14,
+      0.54,
+      0
+    ],
+    [
+      0,
+      15,
+      0.54,
+      0
+    ],
+    [
+      0,
+      16,
+      0.54,
+      0
+    ],
+    [
+      0,
+      17,
+      0.54,
+      0
+    ],
+    [
+      0,
+      18,
+      0.54,
+      0
+    ],
+    [
+      0,
+      19,
+      0.54,
+      0
+    ],
+    [
+      0,
+      20,
+      0.54,
+      0
+    ],
+    [
+      0,
+      21,
+      0.54,
+      0
+    ],
+    [
+      0,
+      22,
+      0.54,
+      0
+    ],
+    [
+      0,
+      23,
+      0.54,
+      0
+    ],
+    [
+      0,
+      24,
+      0.54,
+      0
+    ],
+    [
+      0,
+      25,
+      0.54,
+      0
+    ],
+    [
+      0,
+      26,
+      0.51,
+      0
+    ],
+    [
+      0,
+      27,
+      0.54,
+      0
+    ],
+    [
+      0,
+      28,
+      0.54,
+      0
+    ],
+    [
+      0,
+      29,
+      0.51,
+      0
+    ],
+    [
+      0,
+      30,
+      0.51,
+      0
+    ],
+    [
+      0,
+      31,
+      0.51,
+      0
+    ],
+    [
+      0,
+      32,
+      0.51,
+      0
+    ],
+    [
+      0,
+      33,
+      0.51,
+      0
+    ],
+    [
+      0,
+      34,
+      0.51,
+      0
+    ],
+    [
+      0,
+      35,
+      0.51,
+      0
+    ],
+    [
+      0,
+      36,
+      0.51,
+      0
+    ],
+    [
+      0,
+      37,
+      0.51,
+      0
+    ],
+    [
+      0,
+      38,
+      0.51,
+      0
+    ],
+    [
+      0,
+      39,
+      0.51,
+      0
+    ],
+    [
+      0,
+      40,
+      0.51,
+      0
+    ],
+    [
+      0,
+      41,
+      0.51,
+      0
+    ],
+    [
+      1,
+      42,
+      0.46,
+      0
+    ],
+    [
+      1,
+      43,
+      0.78,
+      0
+    ],
+    [
+      4,
+      44,
+      0.38,
+      0
+    ],
+    [
+      4,
+      45,
+      0.38,
+      0
+    ],
+    [
+      1,
+      46,
+      0.58,
+      0
+    ],
+    [
+      10,
+      47,
+      0.46,
+      0
+    ],
+    [
+      1,
+      48,
+      0.52,
+      0
+    ],
+    [
+      8,
+      49,
+      0.46,
+      0
+    ],
+    [
+      4,
+      50,
+      0.38,
+      0
+    ],
+    [
+      9,
+      51,
+      0.42,
+      0
+    ],
+    [
+      8,
+      52,
+      0.46,
+      0
+    ],
+    [
+      12,
+      53,
+      0.42,
+      0
+    ],
+    [
+      10,
+      54,
+      0.42,
+      0
+    ],
+    [
+      14,
+      55,
+      0.44,
+      0
+    ],
+    [
+      15,
+      56,
+      0.44,
+      0
+    ],
+    [
+      12,
+      57,
+      0.78,
+      0
+    ],
+    [
+      8,
+      58,
+      0.42,
+      0
+    ],
+    [
+      16,
+      59,
+      0.4,
+      0
+    ],
+    [
+      29,
+      60,
+      0.42,
+      0
+    ],
+    [
+      17,
+      61,
+      0.38,
+      0
+    ],
+    [
+      32,
+      62,
+      0.38,
+      0
+    ],
+    [
+      18,
+      63,
+      0.38,
+      0
+    ],
+    [
+      33,
+      64,
+      0.38,
+      0
+    ],
+    [
+      9,
+      65,
+      0.42,
+      0
+    ],
+    [
+      35,
+      66,
+      0.38,
+      0
+    ],
+    [
+      9,
+      67,
+      0.42,
+      0
+    ],
+    [
+      14,
+      68,
+      0.42,
+      0
+    ],
+    [
+      15,
+      69,
+      0.42,
+      0
+    ],
+    [
+      30,
+      70,
+      0.42,
+      0
+    ],
+    [
+      6,
+      71,
+      0.7,
+      0
+    ],
+    [
+      5,
+      72,
+      0.68,
+      0
+    ],
+    [
+      11,
+      73,
+      0.38,
+      0
+    ],
+    [
+      36,
+      74,
+      0.38,
+      0
+    ],
+    [
+      37,
+      75,
+      0.38,
+      0
+    ],
+    [
+      6,
+      76,
+      0.68,
+      0
+    ],
+    [
+      26,
+      77,
+      0.6,
+      0
+    ],
+    [
+      34,
+      78,
+      0.42,
+      0
+    ],
+    [
+      5,
+      79,
+      0.58,
+      0
+    ],
+    [
+      4,
+      80,
+      0.4,
+      0
+    ],
+    [
+      11,
+      81,
+      0.42,
+      0
+    ],
+    [
+      4,
+      82,
+      0.38,
+      0
+    ],
+    [
+      5,
+      83,
+      0.52,
+      0
+    ],
+    [
+      31,
+      84,
+      0.52,
+      0
+    ],
+    [
+      11,
+      85,
+      0.48,
+      0
+    ],
+    [
+      5,
+      86,
+      0.48,
+      0
+    ],
+    [
+      5,
+      87,
+      0.48,
+      0
+    ],
+    [
+      5,
+      88,
+      0.48,
+      0
+    ],
+    [
+      5,
+      89,
+      0.48,
+      0
+    ],
+    [
+      5,
+      90,
+      0.48,
+      0
+    ],
+    [
+      19,
+      91,
+      0.46,
+      0
+    ],
+    [
+      6,
+      92,
+      0.44,
+      0
+    ],
+    [
+      38,
+      93,
+      0.4,
+      0
+    ],
+    [
+      20,
+      94,
+      0.38,
+      0
+    ],
+    [
+      21,
+      95,
+      0.38,
+      0
+    ],
+    [
+      22,
+      96,
+      0.38,
+      0
+    ],
+    [
+      39,
+      97,
+      0.38,
+      0
+    ],
+    [
+      40,
+      98,
+      0.38,
+      0
+    ],
+    [
+      23,
+      99,
+      0.38,
+      0
+    ],
+    [
+      6,
+      100,
+      0.38,
+      0
+    ],
+    [
+      24,
+      101,
+      0.4,
+      0
+    ],
+    [
+      5,
+      102,
+      0.4,
+      0
+    ],
+    [
+      6,
+      103,
+      0.36,
+      0
+    ],
+    [
+      25,
+      104,
+      0.38,
+      0
+    ],
+    [
+      20,
+      105,
+      0.38,
+      0
+    ],
+    [
+      21,
+      106,
+      0.38,
+      0
+    ],
+    [
+      16,
+      107,
+      0.38,
+      0
+    ],
+    [
+      17,
+      108,
+      0.38,
+      0
+    ],
+    [
+      18,
+      109,
+      0.38,
+      0
+    ],
+    [
+      22,
+      110,
+      0.38,
+      0
+    ],
+    [
+      23,
+      111,
+      0.38,
+      0
+    ],
+    [
+      19,
+      112,
+      0.36,
+      0
+    ],
+    [
+      25,
+      113,
+      0.36,
+      0
+    ],
+    [
+      24,
+      114,
+      0.36,
+      0
+    ],
+    [
+      6,
+      115,
+      0.36,
+      0
+    ],
+    [
+      3,
+      116,
+      0.36,
+      0
+    ],
+    [
+      3,
+      117,
+      0.36,
+      0
+    ],
+    [
+      3,
+      118,
+      0.36,
+      0
+    ],
+    [
+      3,
+      119,
+      0.36,
+      0
+    ],
+    [
+      3,
+      120,
+      0.36,
+      0
+    ],
+    [
+      3,
+      121,
+      0.36,
+      0
+    ],
+    [
+      3,
+      122,
+      0.36,
+      0
+    ],
+    [
+      3,
+      123,
+      0.36,
+      0
+    ],
+    [
+      3,
+      124,
+      0.36,
+      0
+    ],
+    [
+      3,
+      125,
+      0.36,
+      0
+    ],
+    [
+      3,
+      126,
+      0.36,
+      0
+    ],
+    [
+      3,
+      127,
+      0.36,
+      0
+    ],
+    [
+      2,
+      128,
+      0.36,
+      0
+    ],
+    [
+      2,
+      129,
+      0.36,
+      0
+    ],
+    [
+      2,
+      130,
+      0.36,
+      0
+    ],
+    [
+      2,
+      131,
+      0.36,
+      0
+    ],
+    [
+      2,
+      132,
+      0.36,
+      0
+    ],
+    [
+      2,
+      133,
+      0.36,
+      0
+    ],
+    [
+      2,
+      134,
+      0.36,
+      0
+    ],
+    [
+      2,
+      135,
+      0.36,
+      0
+    ],
+    [
+      2,
+      136,
+      0.36,
+      0
+    ],
+    [
+      2,
+      137,
+      0.36,
+      0
+    ],
+    [
+      2,
+      138,
+      0.36,
+      0
+    ],
+    [
+      2,
+      139,
+      0.36,
+      0
+    ],
+    [
+      2,
+      140,
+      0.36,
+      0
+    ],
+    [
+      7,
+      141,
+      0.36,
+      0
+    ],
+    [
+      7,
+      142,
+      0.36,
+      0
+    ],
+    [
+      7,
+      143,
+      0.36,
+      0
+    ],
+    [
+      7,
+      144,
+      0.36,
+      0
+    ],
+    [
+      7,
+      145,
+      0.36,
+      0
+    ],
+    [
+      7,
+      146,
+      0.36,
+      0
+    ],
+    [
+      7,
+      147,
+      0.36,
+      0
+    ],
+    [
+      41,
+      148,
+      0.36,
+      0
+    ],
+    [
+      13,
+      149,
+      0.36,
+      0
+    ],
+    [
+      13,
+      150,
+      0.36,
+      0
+    ],
+    [
+      13,
+      151,
+      0.36,
+      0
+    ],
+    [
+      13,
+      152,
+      0.36,
+      0
+    ],
+    [
+      27,
+      153,
+      0.36,
+      0
+    ],
+    [
+      27,
+      154,
+      0.36,
+      0
+    ],
+    [
+      28,
+      155,
+      0.36,
+      0
+    ],
+    [
+      28,
+      156,
+      0.36,
+      0
+    ],
+    [
+      6,
+      157,
+      0.42,
+      0
+    ],
+    [
+      42,
+      158,
+      0.28,
+      0
+    ],
+    [
+      43,
+      159,
+      0.28,
+      0
+    ],
+    [
+      44,
+      160,
+      0.28,
+      0
+    ],
+    [
+      45,
+      161,
+      0.28,
+      0
+    ],
+    [
+      46,
+      162,
+      0.28,
+      0
+    ],
+    [
+      47,
+      163,
+      0.28,
+      0
+    ],
+    [
+      48,
+      164,
+      0.28,
+      0
+    ],
+    [
+      49,
+      165,
+      0.28,
+      0
+    ],
+    [
+      50,
+      166,
+      0.28,
+      0
+    ],
+    [
+      51,
+      167,
+      0.28,
+      0
+    ],
+    [
+      52,
+      168,
+      0.28,
+      0
+    ],
+    [
+      53,
+      169,
+      0.28,
+      0
+    ],
+    [
+      54,
+      170,
+      0.28,
+      0
+    ],
+    [
+      55,
+      171,
+      0.28,
+      0
+    ],
+    [
+      56,
+      172,
+      0.28,
+      0
+    ],
+    [
+      57,
+      173,
+      0.28,
+      0
+    ],
+    [
+      58,
+      174,
+      0.28,
+      0
+    ],
+    [
+      59,
+      175,
+      0.28,
+      0
+    ],
+    [
+      60,
+      176,
+      0.28,
+      0
+    ],
+    [
+      61,
+      177,
+      0.28,
+      0
+    ],
+    [
+      62,
+      178,
+      0.28,
+      0
+    ],
+    [
+      63,
+      179,
+      0.28,
+      0
+    ],
+    [
+      64,
+      180,
+      0.28,
+      0
+    ],
+    [
+      65,
+      181,
+      0.28,
+      0
+    ],
+    [
+      66,
+      182,
+      0.28,
+      0
+    ],
+    [
+      67,
+      183,
+      0.28,
+      0
+    ],
+    [
+      68,
+      184,
+      0.28,
+      0
+    ],
+    [
+      69,
+      185,
+      0.28,
+      0
+    ],
+    [
+      70,
+      186,
+      0.28,
+      0
+    ],
+    [
+      71,
+      187,
+      0.28,
+      0
+    ],
+    [
+      72,
+      188,
+      0.28,
+      0
+    ],
+    [
+      73,
+      189,
+      0.28,
+      0
+    ],
+    [
+      74,
+      190,
+      0.28,
+      0
+    ],
+    [
+      75,
+      191,
+      0.28,
+      0
+    ],
+    [
+      76,
+      192,
+      0.28,
+      0
+    ],
+    [
+      77,
+      193,
+      0.28,
+      0
+    ],
+    [
+      78,
+      194,
+      0.28,
+      0
+    ],
+    [
+      79,
+      195,
+      0.28,
+      0
+    ],
+    [
+      80,
+      196,
+      0.28,
+      0
+    ],
+    [
+      81,
+      197,
+      0.28,
+      0
+    ],
+    [
+      82,
+      198,
+      0.28,
+      0
+    ],
+    [
+      83,
+      199,
+      0.28,
+      0
+    ],
+    [
+      84,
+      200,
+      0.28,
+      0
+    ],
+    [
+      85,
+      201,
+      0.28,
+      0
+    ],
+    [
+      86,
+      202,
+      0.28,
+      0
+    ],
+    [
+      87,
+      203,
+      0.28,
+      0
+    ],
+    [
+      88,
+      204,
+      0.28,
+      0
+    ],
+    [
+      89,
+      205,
+      0.28,
+      0
+    ],
+    [
+      90,
+      206,
+      0.28,
+      0
+    ],
+    [
+      91,
+      207,
+      0.28,
+      0
+    ],
+    [
+      92,
+      208,
+      0.28,
+      0
+    ],
+    [
+      93,
+      209,
+      0.28,
+      0
+    ],
+    [
+      94,
+      210,
+      0.28,
+      0
+    ],
+    [
+      95,
+      211,
+      0.28,
+      0
+    ],
+    [
+      96,
+      212,
+      0.28,
+      0
+    ],
+    [
+      97,
+      213,
+      0.28,
+      0
+    ],
+    [
+      98,
+      214,
+      0.28,
+      0
+    ],
+    [
+      99,
+      215,
+      0.28,
+      0
+    ],
+    [
+      100,
+      216,
+      0.28,
+      0
+    ],
+    [
+      101,
+      217,
+      0.28,
+      0
+    ],
+    [
+      102,
+      218,
+      0.28,
+      0
+    ],
+    [
+      103,
+      219,
+      0.28,
+      0
+    ],
+    [
+      104,
+      220,
+      0.28,
+      0
+    ],
+    [
+      105,
+      221,
+      0.28,
+      0
+    ],
+    [
+      106,
+      222,
+      0.28,
+      0
+    ],
+    [
+      107,
+      223,
+      0.28,
+      0
+    ],
+    [
+      108,
+      224,
+      0.28,
+      0
+    ],
+    [
+      109,
+      225,
+      0.28,
+      0
+    ],
+    [
+      110,
+      226,
+      0.28,
+      0
+    ],
+    [
+      111,
+      227,
+      0.28,
+      0
+    ],
+    [
+      112,
+      228,
+      0.28,
+      0
+    ],
+    [
+      113,
+      229,
+      0.28,
+      0
+    ],
+    [
+      114,
+      230,
+      0.28,
+      0
+    ],
+    [
+      115,
+      231,
+      0.28,
+      0
+    ],
+    [
+      116,
+      232,
+      0.28,
+      0
+    ],
+    [
+      117,
+      233,
+      0.28,
+      0
+    ],
+    [
+      118,
+      234,
+      0.28,
+      0
+    ],
+    [
+      119,
+      235,
+      0.28,
+      0
+    ],
+    [
+      120,
+      236,
+      0.28,
+      0
+    ],
+    [
+      121,
+      237,
+      0.28,
+      0
+    ],
+    [
+      122,
+      238,
+      0.28,
+      0
+    ],
+    [
+      123,
+      239,
+      0.28,
+      0
+    ],
+    [
+      124,
+      240,
+      0.28,
+      0
+    ],
+    [
+      125,
+      241,
+      0.28,
+      0
+    ],
+    [
+      126,
+      242,
+      0.28,
+      0
+    ],
+    [
+      127,
+      243,
+      0.28,
+      0
+    ],
+    [
+      128,
+      244,
+      0.28,
+      0
+    ],
+    [
+      129,
+      245,
+      0.28,
+      0
+    ],
+    [
+      130,
+      246,
+      0.28,
+      0
+    ],
+    [
+      131,
+      247,
+      0.28,
+      0
+    ],
+    [
+      132,
+      248,
+      0.28,
+      0
+    ],
+    [
+      133,
+      249,
+      0.28,
+      0
+    ],
+    [
+      134,
+      250,
+      0.28,
+      0
+    ],
+    [
+      135,
+      251,
+      0.28,
+      0
+    ],
+    [
+      136,
+      252,
+      0.28,
+      0
+    ],
+    [
+      137,
+      253,
+      0.28,
+      0
+    ],
+    [
+      138,
+      254,
+      0.28,
+      0
+    ],
+    [
+      139,
+      255,
+      0.28,
+      0
+    ],
+    [
+      140,
+      256,
+      0.28,
+      0
+    ],
+    [
+      141,
+      257,
+      0.28,
+      0
+    ],
+    [
+      142,
+      258,
+      0.28,
+      0
+    ],
+    [
+      143,
+      259,
+      0.28,
+      0
+    ],
+    [
+      144,
+      260,
+      0.28,
+      0
+    ],
+    [
+      145,
+      261,
+      0.28,
+      0
+    ],
+    [
+      146,
+      262,
+      0.28,
+      0
+    ],
+    [
+      147,
+      263,
+      0.28,
+      0
+    ],
+    [
+      148,
+      264,
+      0.28,
+      0
+    ],
+    [
+      149,
+      265,
+      0.28,
+      0
+    ],
+    [
+      150,
+      266,
+      0.28,
+      0
+    ],
+    [
+      151,
+      267,
+      0.28,
+      0
+    ],
+    [
+      152,
+      268,
+      0.28,
+      0
+    ],
+    [
+      153,
+      269,
+      0.28,
+      0
+    ],
+    [
+      154,
+      270,
+      0.28,
+      0
+    ],
+    [
+      155,
+      271,
+      0.28,
+      0
+    ],
+    [
+      156,
+      272,
+      0.28,
+      0
+    ],
+    [
+      157,
+      273,
+      0.28,
+      0
+    ],
+    [
+      42,
+      274,
+      0.28,
+      0
+    ],
+    [
+      43,
+      275,
+      0.28,
+      0
+    ],
+    [
+      44,
+      276,
+      0.28,
+      0
+    ],
+    [
+      45,
+      277,
+      0.28,
+      0
+    ],
+    [
+      46,
+      278,
+      0.28,
+      0
+    ],
+    [
+      47,
+      279,
+      0.28,
+      0
+    ],
+    [
+      8,
+      1,
+      1,
+      1
+    ],
+    [
+      10,
+      1,
+      0.942,
+      1
+    ],
+    [
+      9,
+      1,
+      0.924,
+      1
+    ],
+    [
+      14,
+      1,
+      0.848,
+      1
+    ],
+    [
+      15,
+      1,
+      0.848,
+      1
+    ],
+    [
+      12,
+      4,
+      0.705,
+      1
+    ],
+    [
+      16,
+      4,
+      0.705,
+      1
+    ],
+    [
+      35,
+      4,
+      0.705,
+      1
+    ],
+    [
+      17,
+      4,
+      0.705,
+      1
+    ],
+    [
+      11,
+      4,
+      0.705,
+      1
+    ],
+    [
+      32,
+      4,
+      0.705,
+      1
+    ],
+    [
+      18,
+      4,
+      0.705,
+      1
+    ],
+    [
+      33,
+      4,
+      0.705,
+      1
+    ],
+    [
+      29,
+      4,
+      0.685,
+      1
+    ],
+    [
+      30,
+      1,
+      0.662,
+      1
+    ],
+    [
+      36,
+      4,
+      0.636,
+      1
+    ],
+    [
+      37,
+      4,
+      0.636,
+      1
+    ],
+    [
+      34,
+      1,
+      0.571,
+      1
+    ],
+    [
+      6,
+      4,
+      0.571,
+      1
+    ],
+    [
+      12,
+      1,
+      0.528,
+      1
+    ],
+    [
+      6,
+      9,
+      0.472,
+      1
+    ],
+    [
+      6,
+      10,
+      0.472,
+      1
+    ],
+    [
+      6,
+      20,
+      0.394,
+      1
+    ],
+    [
+      6,
+      29,
+      0.394,
+      1
+    ],
+    [
+      6,
+      8,
+      0.394,
+      1
+    ],
+    [
+      6,
+      16,
+      0.394,
+      1
+    ],
+    [
+      6,
+      21,
+      0.394,
+      1
+    ],
+    [
+      6,
+      17,
+      0.394,
+      1
+    ],
+    [
+      6,
+      32,
+      0.394,
+      1
+    ],
+    [
+      6,
+      11,
+      0.394,
+      1
+    ],
+    [
+      6,
+      18,
+      0.394,
+      1
+    ],
+    [
+      6,
+      22,
+      0.394,
+      1
+    ],
+    [
+      6,
+      39,
+      0.394,
+      1
+    ],
+    [
+      6,
+      38,
+      0.394,
+      1
+    ],
+    [
+      6,
+      40,
+      0.394,
+      1
+    ],
+    [
+      6,
+      36,
+      0.394,
+      1
+    ],
+    [
+      6,
+      37,
+      0.394,
+      1
+    ],
+    [
+      6,
+      33,
+      0.394,
+      1
+    ],
+    [
+      6,
+      23,
+      0.394,
+      1
+    ],
+    [
+      6,
+      1,
+      0.394,
+      1
+    ],
+    [
+      51,
+      46,
+      0.743,
+      1
+    ],
+    [
+      47,
+      48,
+      0.689,
+      1
+    ],
+    [
+      52,
+      43,
+      0.689,
+      1
+    ],
+    [
+      65,
+      42,
+      0.668,
+      1
+    ],
+    [
+      55,
+      42,
+      0.668,
+      1
+    ],
+    [
+      56,
+      42,
+      0.668,
+      1
+    ],
+    [
+      49,
+      43,
+      0.644,
+      1
+    ],
+    [
+      54,
+      43,
+      0.585,
+      1
+    ],
+    [
+      58,
+      42,
+      0.585,
+      1
+    ],
+    [
+      67,
+      42,
+      0.548,
+      1
+    ],
+    [
+      68,
+      42,
+      0.548,
+      1
+    ],
+    [
+      69,
+      42,
+      0.548,
+      1
+    ],
+    [
+      70,
+      42,
+      0.548,
+      1
+    ],
+    [
+      78,
+      42,
+      0.548,
+      1
+    ],
+    [
+      53,
+      42,
+      0.502,
+      1
+    ],
+    [
+      53,
+      45,
+      0.502,
+      1
+    ],
+    [
+      53,
+      82,
+      0.502,
+      1
+    ],
+    [
+      53,
+      44,
+      0.502,
+      1
+    ],
+    [
+      57,
+      53,
+      0.502,
+      1
+    ],
+    [
+      60,
+      45,
+      0.502,
+      1
+    ],
+    [
+      59,
+      45,
+      0.502,
+      1
+    ],
+    [
+      59,
+      50,
+      0.502,
+      1
+    ],
+    [
+      66,
+      45,
+      0.502,
+      1
+    ],
+    [
+      61,
+      44,
+      0.502,
+      1
+    ],
+    [
+      81,
+      80,
+      0.502,
+      1
+    ],
+    [
+      62,
+      44,
+      0.502,
+      1
+    ],
+    [
+      73,
+      45,
+      0.502,
+      1
+    ],
+    [
+      63,
+      45,
+      0.502,
+      1
+    ],
+    [
+      74,
+      45,
+      0.502,
+      1
+    ],
+    [
+      75,
+      44,
+      0.502,
+      1
+    ],
+    [
+      64,
+      44,
+      0.502,
+      1
+    ],
+    [
+      94,
+      76,
+      0.361,
+      1
+    ],
+    [
+      95,
+      76,
+      0.361,
+      1
+    ],
+    [
+      96,
+      76,
+      0.361,
+      1
+    ],
+    [
+      97,
+      76,
+      0.361,
+      1
+    ],
+    [
+      93,
+      76,
+      0.361,
+      1
+    ],
+    [
+      98,
+      76,
+      0.361,
+      1
+    ],
+    [
+      99,
+      76,
+      0.361,
+      1
+    ],
+    [
+      103,
+      100,
+      0.361,
+      1
+    ],
+    [
+      52,
+      42,
+      0.644,
+      1
+    ],
+    [
+      47,
+      42,
+      0.616,
+      1
+    ],
+    [
+      49,
+      42,
+      0.616,
+      1
+    ],
+    [
+      49,
+      48,
+      0.616,
+      1
+    ],
+    [
+      42,
+      46,
+      0.616,
+      1
+    ],
+    [
+      55,
+      43,
+      0.585,
+      1
+    ],
+    [
+      56,
+      43,
+      0.585,
+      1
+    ],
+    [
+      47,
+      43,
+      0.585,
+      1
+    ],
+    [
+      58,
+      43,
+      0.585,
+      1
+    ],
+    [
+      51,
+      42,
+      0.548,
+      1
+    ],
+    [
+      54,
+      48,
+      0.548,
+      1
+    ],
+    [
+      54,
+      42,
+      0.548,
+      1
+    ],
+    [
+      60,
+      44,
+      0.502,
+      1
+    ],
+    [
+      68,
+      43,
+      0.502,
+      1
+    ],
+    [
+      69,
+      43,
+      0.502,
+      1
+    ],
+    [
+      70,
+      43,
+      0.502,
+      1
+    ],
+    [
+      59,
+      44,
+      0.502,
+      1
+    ],
+    [
+      66,
+      44,
+      0.502,
+      1
+    ],
+    [
+      66,
+      50,
+      0.502,
+      1
+    ],
+    [
+      61,
+      45,
+      0.502,
+      1
+    ],
+    [
+      61,
+      50,
+      0.502,
+      1
+    ],
+    [
+      62,
+      45,
+      0.502,
+      1
+    ],
+    [
+      62,
+      50,
+      0.502,
+      1
+    ],
+    [
+      73,
+      44,
+      0.502,
+      1
+    ],
+    [
+      63,
+      50,
+      0.502,
+      1
+    ],
+    [
+      63,
+      44,
+      0.502,
+      1
+    ],
+    [
+      74,
+      44,
+      0.502,
+      1
+    ],
+    [
+      75,
+      45,
+      0.502,
+      1
+    ],
+    [
+      64,
+      45,
+      0.502,
+      1
+    ],
+    [
+      64,
+      50,
+      0.502,
+      1
+    ],
+    [
+      60,
+      50,
+      0.444,
+      1
+    ],
+    [
+      67,
+      46,
+      0.444,
+      1
+    ],
+    [
+      42,
+      43,
+      0.444,
+      1
+    ],
+    [
+      60,
+      76,
+      0.361,
+      1
+    ],
+    [
+      51,
+      76,
+      0.361,
+      1
+    ],
+    [
+      67,
+      76,
+      0.361,
+      1
+    ],
+    [
+      47,
+      76,
+      0.361,
+      1
+    ],
+    [
+      54,
+      76,
+      0.361,
+      1
+    ],
+    [
+      49,
+      76,
+      0.361,
+      1
+    ],
+    [
+      59,
+      76,
+      0.361,
+      1
+    ],
+    [
+      61,
+      76,
+      0.361,
+      1
+    ],
+    [
+      62,
+      76,
+      0.361,
+      1
+    ],
+    [
+      73,
+      76,
+      0.361,
+      1
+    ],
+    [
+      63,
+      76,
+      0.361,
+      1
+    ],
+    [
+      74,
+      76,
+      0.361,
+      1
+    ],
+    [
+      75,
+      76,
+      0.361,
+      1
+    ],
+    [
+      64,
+      76,
+      0.361,
+      1
+    ],
+    [
+      82,
+      76,
+      0.361,
+      1
+    ],
+    [
+      44,
+      76,
+      0.361,
+      1
+    ],
+    [
+      45,
+      76,
+      0.361,
+      1
+    ],
+    [
+      80,
+      76,
+      0.361,
+      1
+    ],
+    [
+      42,
+      76,
+      0.361,
+      1
+    ],
+    [
+      158,
+      279,
+      0.8,
+      1
+    ],
+    [
+      169,
+      173,
+      0.8,
+      1
+    ],
+    [
+      161,
+      169,
+      0.8,
+      1
+    ],
+    [
+      160,
+      169,
+      0.8,
+      1
+    ],
+    [
+      161,
+      176,
+      0.8,
+      1
+    ],
+    [
+      160,
+      176,
+      0.8,
+      1
+    ],
+    [
+      166,
+      176,
+      0.8,
+      1
+    ],
+    [
+      167,
+      278,
+      0.8,
+      1
+    ],
+    [
+      158,
+      167,
+      0.8,
+      1
+    ],
+    [
+      158,
+      183,
+      0.8,
+      1
+    ],
+    [
+      158,
+      181,
+      0.8,
+      1
+    ],
+    [
+      158,
+      184,
+      0.8,
+      1
+    ],
+    [
+      158,
+      171,
+      0.8,
+      1
+    ],
+    [
+      158,
+      185,
+      0.8,
+      1
+    ],
+    [
+      158,
+      172,
+      0.8,
+      1
+    ],
+    [
+      158,
+      186,
+      0.8,
+      1
+    ],
+    [
+      158,
+      163,
+      0.8,
+      1
+    ],
+    [
+      158,
+      170,
+      0.8,
+      1
+    ],
+    [
+      158,
+      174,
+      0.8,
+      1
+    ],
+    [
+      158,
+      168,
+      0.8,
+      1
+    ],
+    [
+      158,
+      165,
+      0.8,
+      1
+    ],
+    [
+      158,
+      194,
+      0.8,
+      1
+    ],
+    [
+      161,
+      175,
+      0.8,
+      1
+    ],
+    [
+      160,
+      175,
+      0.8,
+      1
+    ],
+    [
+      166,
+      175,
+      0.8,
+      1
+    ],
+    [
+      161,
+      182,
+      0.8,
+      1
+    ],
+    [
+      160,
+      182,
+      0.8,
+      1
+    ],
+    [
+      166,
+      182,
+      0.8,
+      1
+    ],
+    [
+      161,
+      177,
+      0.8,
+      1
+    ],
+    [
+      160,
+      177,
+      0.8,
+      1
+    ],
+    [
+      166,
+      177,
+      0.8,
+      1
+    ],
+    [
+      161,
+      178,
+      0.8,
+      1
+    ],
+    [
+      160,
+      178,
+      0.8,
+      1
+    ],
+    [
+      166,
+      178,
+      0.8,
+      1
+    ],
+    [
+      161,
+      189,
+      0.8,
+      1
+    ],
+    [
+      160,
+      189,
+      0.8,
+      1
+    ],
+    [
+      161,
+      179,
+      0.8,
+      1
+    ],
+    [
+      160,
+      179,
+      0.8,
+      1
+    ],
+    [
+      166,
+      179,
+      0.8,
+      1
+    ],
+    [
+      161,
+      190,
+      0.8,
+      1
+    ],
+    [
+      160,
+      190,
+      0.8,
+      1
+    ],
+    [
+      161,
+      191,
+      0.8,
+      1
+    ],
+    [
+      160,
+      191,
+      0.8,
+      1
+    ],
+    [
+      161,
+      180,
+      0.8,
+      1
+    ],
+    [
+      160,
+      180,
+      0.8,
+      1
+    ],
+    [
+      166,
+      180,
+      0.8,
+      1
+    ],
+    [
+      274,
+      278,
+      0.8,
+      1
+    ],
+    [
+      192,
+      210,
+      0.8,
+      1
+    ],
+    [
+      169,
+      277,
+      0.8,
+      1
+    ],
+    [
+      169,
+      276,
+      0.8,
+      1
+    ],
+    [
+      169,
+      198,
+      0.8,
+      1
+    ],
+    [
+      169,
+      274,
+      0.8,
+      1
+    ],
+    [
+      176,
+      192,
+      0.8,
+      1
+    ],
+    [
+      176,
+      277,
+      0.8,
+      1
+    ],
+    [
+      176,
+      276,
+      0.8,
+      1
+    ],
+    [
+      167,
+      192,
+      0.8,
+      1
+    ],
+    [
+      162,
+      167,
+      0.8,
+      1
+    ],
+    [
+      167,
+      274,
+      0.8,
+      1
+    ],
+    [
+      183,
+      192,
+      0.8,
+      1
+    ],
+    [
+      162,
+      183,
+      0.8,
+      1
+    ],
+    [
+      183,
+      274,
+      0.8,
+      1
+    ],
+    [
+      181,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      184,
+      0.8,
+      1
+    ],
+    [
+      184,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      171,
+      0.8,
+      1
+    ],
+    [
+      171,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      185,
+      0.8,
+      1
+    ],
+    [
+      185,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      172,
+      0.8,
+      1
+    ],
+    [
+      172,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      186,
+      0.8,
+      1
+    ],
+    [
+      186,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      163,
+      0.8,
+      1
+    ],
+    [
+      163,
+      274,
+      0.8,
+      1
+    ],
+    [
+      163,
+      192,
+      0.8,
+      1
+    ],
+    [
+      163,
+      164,
+      0.8,
+      1
+    ],
+    [
+      159,
+      170,
+      0.8,
+      1
+    ],
+    [
+      170,
+      274,
+      0.8,
+      1
+    ],
+    [
+      170,
+      192,
+      0.8,
+      1
+    ],
+    [
+      164,
+      170,
+      0.8,
+      1
+    ],
+    [
+      159,
+      174,
+      0.8,
+      1
+    ],
+    [
+      174,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      168,
+      0.8,
+      1
+    ],
+    [
+      168,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      165,
+      0.8,
+      1
+    ],
+    [
+      165,
+      274,
+      0.8,
+      1
+    ],
+    [
+      165,
+      192,
+      0.8,
+      1
+    ],
+    [
+      164,
+      165,
+      0.8,
+      1
+    ],
+    [
+      194,
+      274,
+      0.8,
+      1
+    ],
+    [
+      175,
+      192,
+      0.8,
+      1
+    ],
+    [
+      175,
+      277,
+      0.8,
+      1
+    ],
+    [
+      175,
+      276,
+      0.8,
+      1
+    ],
+    [
+      192,
+      211,
+      0.8,
+      1
+    ],
+    [
+      182,
+      277,
+      0.8,
+      1
+    ],
+    [
+      182,
+      276,
+      0.8,
+      1
+    ],
+    [
+      177,
+      192,
+      0.8,
+      1
+    ],
+    [
+      177,
+      277,
+      0.8,
+      1
+    ],
+    [
+      177,
+      276,
+      0.8,
+      1
+    ],
+    [
+      196,
+      197,
+      0.8,
+      1
+    ],
+    [
+      178,
+      192,
+      0.8,
+      1
+    ],
+    [
+      178,
+      277,
+      0.8,
+      1
+    ],
+    [
+      178,
+      276,
+      0.8,
+      1
+    ],
+    [
+      189,
+      192,
+      0.8,
+      1
+    ],
+    [
+      189,
+      277,
+      0.8,
+      1
+    ],
+    [
+      189,
+      276,
+      0.8,
+      1
+    ],
+    [
+      179,
+      192,
+      0.8,
+      1
+    ],
+    [
+      179,
+      277,
+      0.8,
+      1
+    ],
+    [
+      179,
+      276,
+      0.8,
+      1
+    ],
+    [
+      192,
+      212,
+      0.8,
+      1
+    ],
+    [
+      192,
+      213,
+      0.8,
+      1
+    ],
+    [
+      192,
+      209,
+      0.8,
+      1
+    ],
+    [
+      192,
+      214,
+      0.8,
+      1
+    ],
+    [
+      190,
+      192,
+      0.8,
+      1
+    ],
+    [
+      190,
+      277,
+      0.8,
+      1
+    ],
+    [
+      190,
+      276,
+      0.8,
+      1
+    ],
+    [
+      191,
+      192,
+      0.8,
+      1
+    ],
+    [
+      191,
+      277,
+      0.8,
+      1
+    ],
+    [
+      191,
+      276,
+      0.8,
+      1
+    ],
+    [
+      180,
+      192,
+      0.8,
+      1
+    ],
+    [
+      180,
+      277,
+      0.8,
+      1
+    ],
+    [
+      180,
+      276,
+      0.8,
+      1
+    ],
+    [
+      192,
+      215,
+      0.8,
+      1
+    ],
+    [
+      192,
+      198,
+      0.8,
+      1
+    ],
+    [
+      192,
+      276,
+      0.8,
+      1
+    ],
+    [
+      192,
+      277,
+      0.8,
+      1
+    ],
+    [
+      192,
+      196,
+      0.8,
+      1
+    ],
+    [
+      192,
+      274,
+      0.8,
+      1
+    ],
+    [
+      162,
+      274,
+      0.8,
+      1
+    ],
+    [
+      159,
+      274,
+      0.8,
+      1
+    ],
+    [
+      163,
+      279,
+      0.8,
+      1
+    ],
+    [
+      160,
+      276,
+      0.8,
+      1
+    ],
+    [
+      161,
+      277,
+      0.8,
+      1
+    ],
+    [
+      158,
+      274,
+      0.8,
+      1
+    ],
+    [
+      162,
+      278,
+      0.8,
+      1
+    ],
+    [
+      159,
+      275,
+      0.8,
+      1
+    ],
+    [
+      216,
+      219,
+      0.8,
+      1
+    ]
+  ]
+}

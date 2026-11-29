@@ -1,0 +1,5451 @@
+{
+  "slug": "aquadrop",
+  "name": "AquaDrop",
+  "galaxy": "systems",
+  "domain": "Web & Logistics",
+  "status": "Live",
+  "graphSource": "aquadrop-app.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 157,
+    "links": 187,
+    "communities": 46,
+    "files": 46
+  },
+  "counts": {
+    "dirs": 10,
+    "files": 46,
+    "symbols": 157,
+    "hierarchyEdges": 213,
+    "dependencyEdges": 187
+  },
+  "stars": [
+    {
+      "id": "aquadrop-repo",
+      "kind": "repo",
+      "label": "AquaDrop",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "README.md",
+      "nodeCount": 157,
+      "dirCount": 10,
+      "fileCount": 46,
+      "linkCount": 187
+    },
+    {
+      "id": "aquadrop-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.716,
+      "orbitAngle": 5.794,
+      "orbitTilt": 0.404,
+      "orbitSpeed": 0.066,
+      "x": 4.164,
+      "y": -2.036,
+      "z": -0.87,
+      "weight": 0.84,
+      "file": "deploy.sh",
+      "fileCount": 9,
+      "nodeCount": 32
+    },
+    {
+      "id": "aquadrop-dir-1",
+      "kind": "dir",
+      "label": "api",
+      "dir": "api",
+      "parentIdx": 0,
+      "orbitRadius": 4.503,
+      "orbitAngle": 1.911,
+      "orbitTilt": -0.69,
+      "orbitSpeed": -0.062,
+      "x": -1.504,
+      "y": 3.274,
+      "z": -2.702,
+      "weight": 0.779,
+      "file": "api/accept_order.php",
+      "fileCount": 9,
+      "nodeCount": 9
+    },
+    {
+      "id": "aquadrop-dir-2",
+      "kind": "dir",
+      "label": "admin",
+      "dir": "admin",
+      "parentIdx": 0,
+      "orbitRadius": 4.949,
+      "orbitAngle": 4.311,
+      "orbitTilt": 0.525,
+      "orbitSpeed": 0.054,
+      "x": -1.932,
+      "y": -3.942,
+      "z": -2.284,
+      "weight": 0.779,
+      "file": "admin/manage_plants.php",
+      "fileCount": 8,
+      "nodeCount": 11
+    },
+    {
+      "id": "aquadrop-dir-3",
+      "kind": "dir",
+      "label": "plant_manager",
+      "dir": "plant_manager",
+      "parentIdx": 0,
+      "orbitRadius": 5.599,
+      "orbitAngle": 0.428,
+      "orbitTilt": -0.512,
+      "orbitSpeed": -0.047,
+      "x": 5.094,
+      "y": 2.026,
+      "z": -1.139,
+      "weight": 0.763,
+      "file": "plant_manager/orders.php",
+      "fileCount": 5,
+      "nodeCount": 13
+    },
+    {
+      "id": "aquadrop-dir-4",
+      "kind": "dir",
+      "label": "includes",
+      "dir": "includes",
+      "parentIdx": 0,
+      "orbitRadius": 6.075,
+      "orbitAngle": 2.828,
+      "orbitTilt": 0.432,
+      "orbitSpeed": 0.059,
+      "x": -5.779,
+      "y": 1.702,
+      "z": 0.785,
+      "weight": 0.84,
+      "file": "includes/database.php",
+      "fileCount": 4,
+      "nodeCount": 42
+    },
+    {
+      "id": "aquadrop-dir-5",
+      "kind": "dir",
+      "label": "assets/js",
+      "dir": "assets/js",
+      "parentIdx": 0,
+      "orbitRadius": 6.561,
+      "orbitAngle": 5.228,
+      "orbitTilt": -0.344,
+      "orbitSpeed": -0.04,
+      "x": 3.235,
+      "y": -5.373,
+      "z": 1.928,
+      "weight": 0.832,
+      "file": "assets/js/customer.js",
+      "fileCount": 3,
+      "nodeCount": 40
+    },
+    {
+      "id": "aquadrop-dir-6",
+      "kind": "dir",
+      "label": "auth",
+      "dir": "auth",
+      "parentIdx": 0,
+      "orbitRadius": 6.675,
+      "orbitAngle": 1.345,
+      "orbitTilt": 0.787,
+      "orbitSpeed": 0.058,
+      "x": 1.496,
+      "y": 4.593,
+      "z": 4.606,
+      "weight": 0.716,
+      "file": "auth/complete_profile.php",
+      "fileCount": 4,
+      "nodeCount": 6
+    },
+    {
+      "id": "aquadrop-dir-7",
+      "kind": "dir",
+      "label": "customer",
+      "dir": "customer",
+      "parentIdx": 0,
+      "orbitRadius": 7.012,
+      "orbitAngle": 3.745,
+      "orbitTilt": -0.487,
+      "orbitSpeed": -0.035,
+      "x": -5.775,
+      "y": -3.516,
+      "z": 1.86,
+      "weight": 0.638,
+      "file": "customer/dashboard.php",
+      "fileCount": 2,
+      "nodeCount": 2
+    },
+    {
+      "id": "aquadrop-dir-8",
+      "kind": "dir",
+      "label": "delivery",
+      "dir": "delivery",
+      "parentIdx": 0,
+      "orbitRadius": 7.931,
+      "orbitAngle": 6.145,
+      "orbitTilt": 0.391,
+      "orbitSpeed": 0.038,
+      "x": 7.855,
+      "y": -1.012,
+      "z": -0.418,
+      "weight": 0.581,
+      "file": "delivery/dashboard.php",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-dir-9",
+      "kind": "dir",
+      "label": "Update delivery",
+      "dir": "Update delivery",
+      "parentIdx": 0,
+      "orbitRadius": 7.934,
+      "orbitAngle": 2.261,
+      "orbitTilt": -0.347,
+      "orbitSpeed": -0.04,
+      "x": -5.054,
+      "y": 5.752,
+      "z": -2.079,
+      "weight": 0.581,
+      "file": "Update delivery/reports.php",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-0",
+      "kind": "file",
+      "label": "Includes / Database",
+      "dir": "includes",
+      "parentIdx": 5,
+      "file": "includes/database.php",
+      "symbols": [
+        "Database.__construct()",
+        "Database.acceptOrder()"
+      ],
+      "orbitRadius": 1.663,
+      "orbitSpeed": 0.084,
+      "x": -6.33,
+      "y": 3.27,
+      "z": 0.837,
+      "weight": 0.52,
+      "nodeCount": 30
+    },
+    {
+      "id": "aquadrop-file-1",
+      "kind": "file",
+      "label": "Deploy",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "deploy.sh",
+      "symbols": [
+        "main()",
+        "log_info()"
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": -0.083,
+      "x": 4.763,
+      "y": -0.506,
+      "z": -0.957,
+      "weight": 0.466,
+      "nodeCount": 17
+    },
+    {
+      "id": "aquadrop-file-2",
+      "kind": "file",
+      "label": "Js / Customer",
+      "dir": "assets/js",
+      "parentIdx": 6,
+      "file": "assets/js/customer.js",
+      "symbols": [
+        "CustomerApp",
+        "Customer.constructor()"
+      ],
+      "orbitRadius": 1.612,
+      "orbitSpeed": 0.068,
+      "x": 3.735,
+      "y": -3.855,
+      "z": 2.134,
+      "weight": 0.455,
+      "nodeCount": 15
+    },
+    {
+      "id": "aquadrop-file-3",
+      "kind": "file",
+      "label": "Js / Delivery",
+      "dir": "assets/js",
+      "parentIdx": 6,
+      "file": "assets/js/delivery.js",
+      "symbols": [
+        "DeliveryApp",
+        "Delivery.constructor()"
+      ],
+      "orbitRadius": 1.621,
+      "orbitSpeed": -0.134,
+      "x": 2.46,
+      "y": -6.103,
+      "z": 3.15,
+      "weight": 0.455,
+      "nodeCount": 15
+    },
+    {
+      "id": "aquadrop-file-4",
+      "kind": "file",
+      "label": "Js / Admin",
+      "dir": "assets/js",
+      "parentIdx": 6,
+      "file": "assets/js/admin.js",
+      "symbols": [
+        "AdminApp",
+        "Admin.initEventListeners()"
+      ],
+      "orbitRadius": 1.686,
+      "orbitSpeed": 0.075,
+      "x": 3.476,
+      "y": -7.038,
+      "z": 2.027,
+      "weight": 0.417,
+      "nodeCount": 10
+    },
+    {
+      "id": "aquadrop-file-5",
+      "kind": "file",
+      "label": "Includes / Functions",
+      "dir": "includes",
+      "parentIdx": 5,
+      "file": "includes/functions.php",
+      "symbols": [
+        "formatPhone()",
+        "generateOTP()"
+      ],
+      "orbitRadius": 1.662,
+      "orbitSpeed": -0.092,
+      "x": -7.227,
+      "y": 2.264,
+      "z": 1.375,
+      "weight": 0.417,
+      "nodeCount": 10
+    },
+    {
+      "id": "aquadrop-file-6",
+      "kind": "file",
+      "label": "README",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "README.md",
+      "symbols": [
+        "AquaDrop Water Delivery Management System",
+        "Role-based Access"
+      ],
+      "orbitRadius": 1.613,
+      "orbitSpeed": 0.084,
+      "x": 4.054,
+      "y": -0.665,
+      "z": -0.028,
+      "weight": 0.398,
+      "nodeCount": 8
+    },
+    {
+      "id": "aquadrop-file-7",
+      "kind": "file",
+      "label": "Plant Manager / Orders",
+      "dir": "plant_manager",
+      "parentIdx": 4,
+      "file": "plant_manager/orders.php",
+      "symbols": [
+        "{closure#1}()",
+        "{closure#2}()"
+      ],
+      "orbitRadius": 1.65,
+      "orbitSpeed": -0.093,
+      "x": 5.687,
+      "y": 3.562,
+      "z": -1.231,
+      "weight": 0.357,
+      "nodeCount": 5
+    },
+    {
+      "id": "aquadrop-file-8",
+      "kind": "file",
+      "label": "Plant Manager / Manage Colonies",
+      "dir": "plant_manager",
+      "parentIdx": 4,
+      "file": "plant_manager/manage_colonies.php",
+      "symbols": [
+        "plant_manager/manage_colonies.php",
+        "{closure#1}()"
+      ],
+      "orbitRadius": 1.614,
+      "orbitSpeed": 0.113,
+      "x": 4.94,
+      "y": 3.357,
+      "z": -0.239,
+      "weight": 0.339,
+      "nodeCount": 4
+    },
+    {
+      "id": "aquadrop-file-9",
+      "kind": "file",
+      "label": "Admin / Manage Plants",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/manage_plants.php",
+      "symbols": [
+        "{closure#1}()",
+        "resetForm()"
+      ],
+      "orbitRadius": 1.645,
+      "orbitSpeed": -0.079,
+      "x": -2.198,
+      "y": -2.333,
+      "z": -2.502,
+      "weight": 0.317,
+      "nodeCount": 3
+    },
+    {
+      "id": "aquadrop-file-10",
+      "kind": "file",
+      "label": "Admin / Create User",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/create_user.php",
+      "symbols": [
+        "toggleUserTypeSections()"
+      ],
+      "orbitRadius": 1.643,
+      "orbitSpeed": 0.091,
+      "x": -3.084,
+      "y": -2.999,
+      "z": -1.59,
+      "weight": 0.289,
+      "nodeCount": 2
+    },
+    {
+      "id": "aquadrop-file-11",
+      "kind": "file",
+      "label": "Auth / Complete Profile",
+      "dir": "auth",
+      "parentIdx": 7,
+      "file": "auth/complete_profile.php",
+      "symbols": [
+        "updateColoniesCount()"
+      ],
+      "orbitRadius": 1.681,
+      "orbitSpeed": -0.113,
+      "x": 1.61,
+      "y": 6.253,
+      "z": 4.848,
+      "weight": 0.289,
+      "nodeCount": 2
+    },
+    {
+      "id": "aquadrop-file-12",
+      "kind": "file",
+      "label": "Auth / Register",
+      "dir": "auth",
+      "parentIdx": 7,
+      "file": "auth/register.php",
+      "symbols": [
+        "sanitizeInput()"
+      ],
+      "orbitRadius": 1.659,
+      "orbitSpeed": 0.112,
+      "x": 0.424,
+      "y": 5.51,
+      "z": 5.478,
+      "weight": 0.289,
+      "nodeCount": 2
+    },
+    {
+      "id": "aquadrop-file-13",
+      "kind": "file",
+      "label": "Plant Manager / Payments",
+      "dir": "plant_manager",
+      "parentIdx": 4,
+      "file": "plant_manager/payments.php",
+      "symbols": [
+        "submitBulkPayment()"
+      ],
+      "orbitRadius": 1.635,
+      "orbitSpeed": -0.118,
+      "x": 6.028,
+      "y": 2.3,
+      "z": -2.451,
+      "weight": 0.289,
+      "nodeCount": 2
+    },
+    {
+      "id": "aquadrop-file-14",
+      "kind": "file",
+      "label": "Admin / Create Plant Manager",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/create_plant_manager.php",
+      "symbols": [],
+      "orbitRadius": 1.648,
+      "orbitSpeed": 0.109,
+      "x": -2.338,
+      "y": -3.644,
+      "z": -3.853,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-15",
+      "kind": "file",
+      "label": "Admin / Dashboard",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/dashboard.php",
+      "symbols": [
+        "admin/dashboard.php"
+      ],
+      "orbitRadius": 1.612,
+      "orbitSpeed": -0.131,
+      "x": -0.69,
+      "y": -4.422,
+      "z": -1.377,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-16",
+      "kind": "file",
+      "label": "Admin / Manage Colonies",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/manage_colonies.php",
+      "symbols": [
+        "admin/manage_colonies.php"
+      ],
+      "orbitRadius": 1.684,
+      "orbitSpeed": 0.089,
+      "x": -3.459,
+      "y": -4.536,
+      "z": -2.675,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-17",
+      "kind": "file",
+      "label": "Admin / Manage Orders",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/manage_orders.php",
+      "symbols": [],
+      "orbitRadius": 1.681,
+      "orbitSpeed": -0.104,
+      "x": -1.036,
+      "y": -5.036,
+      "z": -3.193,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-18",
+      "kind": "file",
+      "label": "Admin / Manage Users",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/manage_users.php",
+      "symbols": [],
+      "orbitRadius": 1.684,
+      "orbitSpeed": 0.137,
+      "x": -2.454,
+      "y": -5.414,
+      "z": -1.655,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-19",
+      "kind": "file",
+      "label": "Admin / Reports",
+      "dir": "admin",
+      "parentIdx": 3,
+      "file": "admin/reports.php",
+      "symbols": [
+        "admin/reports.php"
+      ],
+      "orbitRadius": 1.71,
+      "orbitSpeed": -0.128,
+      "x": -2.096,
+      "y": -5.638,
+      "z": -2.433,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-20",
+      "kind": "file",
+      "label": "Api / Accept Order",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/accept_order.php",
+      "symbols": [],
+      "orbitRadius": 1.71,
+      "orbitSpeed": 0.094,
+      "x": -1.637,
+      "y": 4.968,
+      "z": -2.889,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-21",
+      "kind": "file",
+      "label": "Api / Complete Order",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/complete_order.php",
+      "symbols": [],
+      "orbitRadius": 1.672,
+      "orbitSpeed": -0.07,
+      "x": -2.338,
+      "y": 4.696,
+      "z": -2.422,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-22",
+      "kind": "file",
+      "label": "Api / Create Payment",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/create_payment.php",
+      "symbols": [],
+      "orbitRadius": 1.662,
+      "orbitSpeed": 0.086,
+      "x": -1.62,
+      "y": 4.413,
+      "z": -3.906,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-23",
+      "kind": "file",
+      "label": "Api / Get Current Order",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/get_current_order.php",
+      "symbols": [],
+      "orbitRadius": 1.624,
+      "orbitSpeed": -0.105,
+      "x": -0.79,
+      "y": 4.395,
+      "z": -1.769,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-24",
+      "kind": "file",
+      "label": "Api / Get Notifications",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/get_notifications.php",
+      "symbols": [],
+      "orbitRadius": 1.67,
+      "orbitSpeed": 0.111,
+      "x": -3.015,
+      "y": 3.674,
+      "z": -3.288,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-25",
+      "kind": "file",
+      "label": "Api / Get Performance Stats",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/get_performance_stats.php",
+      "symbols": [],
+      "orbitRadius": 1.662,
+      "orbitSpeed": -0.107,
+      "x": -0.215,
+      "y": 3.232,
+      "z": -3.751,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-26",
+      "kind": "file",
+      "label": "Api / Get Recent Orders",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/get_recent_orders.php",
+      "symbols": [],
+      "orbitRadius": 1.626,
+      "orbitSpeed": 0.07,
+      "x": -2.324,
+      "y": 2.651,
+      "z": -1.443,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-27",
+      "kind": "file",
+      "label": "Api / Place Order",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/place_order.php",
+      "symbols": [],
+      "orbitRadius": 1.666,
+      "orbitSpeed": -0.087,
+      "x": -2.131,
+      "y": 2.254,
+      "z": -3.861,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-28",
+      "kind": "file",
+      "label": "Api / Update Availability",
+      "dir": "api",
+      "parentIdx": 2,
+      "file": "api/update_availability.php",
+      "symbols": [],
+      "orbitRadius": 1.637,
+      "orbitSpeed": 0.09,
+      "x": -1.75,
+      "y": 1.684,
+      "z": -3.008,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-29",
+      "kind": "file",
+      "label": "Auth / Login",
+      "dir": "auth",
+      "parentIdx": 7,
+      "file": "auth/login.php",
+      "symbols": [],
+      "orbitRadius": 1.611,
+      "orbitSpeed": -0.116,
+      "x": 1.824,
+      "y": 4.366,
+      "z": 3.044,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-30",
+      "kind": "file",
+      "label": "Auth / Logout",
+      "dir": "auth",
+      "parentIdx": 7,
+      "file": "auth/logout.php",
+      "symbols": [],
+      "orbitRadius": 1.6,
+      "orbitSpeed": 0.14,
+      "x": 1.772,
+      "y": 3.131,
+      "z": 5.194,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-31",
+      "kind": "file",
+      "label": "Customer / Dashboard",
+      "dir": "customer",
+      "parentIdx": 8,
+      "file": "customer/dashboard.php",
+      "symbols": [
+        "customer/dashboard.php"
+      ],
+      "orbitRadius": 1.605,
+      "orbitSpeed": -0.109,
+      "x": -6.707,
+      "y": -2.225,
+      "z": 2.067,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-32",
+      "kind": "file",
+      "label": "Customer / Order History",
+      "dir": "customer",
+      "parentIdx": 8,
+      "file": "customer/order_history.php",
+      "symbols": [],
+      "orbitRadius": 1.645,
+      "orbitSpeed": 0.123,
+      "x": -6.337,
+      "y": -5.056,
+      "z": 1.985,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-33",
+      "kind": "file",
+      "label": "Delivery / Dashboard",
+      "dir": "delivery",
+      "parentIdx": 9,
+      "file": "delivery/dashboard.php",
+      "symbols": [
+        "delivery/dashboard.php"
+      ],
+      "orbitRadius": 1.658,
+      "orbitSpeed": -0.09,
+      "x": 9.501,
+      "y": -0.819,
+      "z": -0.382,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-34",
+      "kind": "file",
+      "label": "Fix Demo Accounts",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "fix_demo_accounts.php",
+      "symbols": [],
+      "orbitRadius": 1.665,
+      "orbitSpeed": 0.143,
+      "x": 5.029,
+      "y": -1.379,
+      "z": -2.132,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-35",
+      "kind": "file",
+      "label": "Includes / Auth Check",
+      "dir": "includes",
+      "parentIdx": 5,
+      "file": "includes/auth_check.php",
+      "symbols": [],
+      "orbitRadius": 1.62,
+      "orbitSpeed": -0.139,
+      "x": -6.077,
+      "y": 1.206,
+      "z": -0.728,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-36",
+      "kind": "file",
+      "label": "Includes / Config",
+      "dir": "includes",
+      "parentIdx": 5,
+      "file": "includes/config.php",
+      "symbols": [],
+      "orbitRadius": 1.637,
+      "orbitSpeed": 0.149,
+      "x": -6.479,
+      "y": 0.223,
+      "z": 0.851,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-37",
+      "kind": "file",
+      "label": "Index",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "index.php",
+      "symbols": [],
+      "orbitRadius": 1.687,
+      "orbitSpeed": -0.093,
+      "x": 5.639,
+      "y": -1.855,
+      "z": -0.072,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-38",
+      "kind": "file",
+      "label": "Plant Manager / Dashboard",
+      "dir": "plant_manager",
+      "parentIdx": 4,
+      "file": "plant_manager/dashboard.php",
+      "symbols": [
+        "plant_manager/dashboard.php"
+      ],
+      "orbitRadius": 1.647,
+      "orbitSpeed": 0.149,
+      "x": 6.539,
+      "y": 1.546,
+      "z": -0.51,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-39",
+      "kind": "file",
+      "label": "Plant Manager / Manage Delivery Boys",
+      "dir": "plant_manager",
+      "parentIdx": 4,
+      "file": "plant_manager/manage_delivery_boys.php",
+      "symbols": [],
+      "orbitRadius": 1.637,
+      "orbitSpeed": -0.099,
+      "x": 5.766,
+      "y": 0.537,
+      "z": -1.243,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-40",
+      "kind": "file",
+      "label": "Reset Database Complete",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "reset_database_complete.php",
+      "symbols": [],
+      "orbitRadius": 1.619,
+      "orbitSpeed": 0.099,
+      "x": 2.608,
+      "y": -2.433,
+      "z": -1.069,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-41",
+      "kind": "file",
+      "label": "Reset Passwords",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "reset_passwords.php",
+      "symbols": [],
+      "orbitRadius": 1.707,
+      "orbitSpeed": -0.097,
+      "x": 5.567,
+      "y": -2.584,
+      "z": -1.672,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-42",
+      "kind": "file",
+      "label": "Setup Database",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "setup_database.php",
+      "symbols": [],
+      "orbitRadius": 1.663,
+      "orbitSpeed": 0.096,
+      "x": 4.086,
+      "y": -3.246,
+      "z": 0.269,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-43",
+      "kind": "file",
+      "label": "Update Delivery / Reports",
+      "dir": "Update delivery",
+      "parentIdx": 10,
+      "file": "Update delivery/reports.php",
+      "symbols": [
+        "Update delivery/reports.php"
+      ],
+      "orbitRadius": 1.619,
+      "orbitSpeed": -0.118,
+      "x": -3.884,
+      "y": 6.87,
+      "z": -2.106,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-44",
+      "kind": "file",
+      "label": "Verify Setup",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "verify_setup.php",
+      "symbols": [],
+      "orbitRadius": 1.681,
+      "orbitSpeed": 0.074,
+      "x": 4.003,
+      "y": -3.513,
+      "z": -1.656,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-file-45",
+      "kind": "file",
+      "label": "Web Reset",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "web_reset.php",
+      "symbols": [],
+      "orbitRadius": 1.679,
+      "orbitSpeed": -0.104,
+      "x": 4.618,
+      "y": -3.651,
+      "z": -0.936,
+      "weight": 0.249,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-0",
+      "kind": "symbol",
+      "label": "Database",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 3.813,
+      "z": 0.837,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-1",
+      "kind": "symbol",
+      "label": "deploy.sh",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.239,
+      "y": 0.13,
+      "z": -0.597,
+      "weight": 0.223,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-2",
+      "kind": "symbol",
+      "label": "CustomerApp",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.781,
+      "y": -3.668,
+      "z": 1.739,
+      "weight": 0.223,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-3",
+      "kind": "symbol",
+      "label": "DeliveryApp",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.747,
+      "y": -6.103,
+      "z": 3.431,
+      "weight": 0.223,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-4",
+      "kind": "symbol",
+      "label": "AdminApp",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 2.535,
+      "y": -7.376,
+      "z": 1.902,
+      "weight": 0.197,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-5",
+      "kind": "symbol",
+      "label": "functions.php",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -6.734,
+      "y": 1.741,
+      "z": 1.14,
+      "weight": 0.186,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-6",
+      "kind": "symbol",
+      "label": "AquaDrop Water Delivery Management System",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 4.054,
+      "y": -1.74,
+      "z": -0.028,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-7",
+      "kind": "symbol",
+      "label": "orders.php",
+      "dir": "plant_manager",
+      "parentIdx": 18,
+      "file": "plant_manager/orders.php",
+      "x": 5.687,
+      "y": 4.266,
+      "z": -1.231,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-8",
+      "kind": "symbol",
+      "label": "plant_manager/manage_colonies.php",
+      "dir": "plant_manager",
+      "parentIdx": 19,
+      "file": "plant_manager/manage_colonies.php",
+      "x": 5.486,
+      "y": 3.877,
+      "z": -0.089,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-9",
+      "kind": "symbol",
+      "label": "{closure#1}()",
+      "dir": "admin",
+      "parentIdx": 20,
+      "file": "admin/manage_plants.php",
+      "x": -2.775,
+      "y": -2.112,
+      "z": -2.323,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-10",
+      "kind": "symbol",
+      "label": "toggleUserTypeSections()",
+      "dir": "admin",
+      "parentIdx": 21,
+      "file": "admin/create_user.php",
+      "x": -2.716,
+      "y": -2.999,
+      "z": -2.179,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-11",
+      "kind": "symbol",
+      "label": "updateColoniesCount()",
+      "dir": "auth",
+      "parentIdx": 22,
+      "file": "auth/complete_profile.php",
+      "x": 1.818,
+      "y": 6.007,
+      "z": 5.345,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-12",
+      "kind": "symbol",
+      "label": "sanitizeInput()",
+      "dir": "auth",
+      "parentIdx": 23,
+      "file": "auth/register.php",
+      "x": -0.221,
+      "y": 4.843,
+      "z": 5.198,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-13",
+      "kind": "symbol",
+      "label": "submitBulkPayment()",
+      "dir": "plant_manager",
+      "parentIdx": 24,
+      "file": "plant_manager/payments.php",
+      "x": 6.028,
+      "y": 1.378,
+      "z": -2.451,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-14",
+      "kind": "symbol",
+      "label": "create_plant_manager.php",
+      "dir": "admin",
+      "parentIdx": 25,
+      "file": "admin/create_plant_manager.php",
+      "x": -2.338,
+      "y": -3.065,
+      "z": -3.853,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-15",
+      "kind": "symbol",
+      "label": "admin/dashboard.php",
+      "dir": "admin",
+      "parentIdx": 26,
+      "file": "admin/dashboard.php",
+      "x": -0.76,
+      "y": -3.933,
+      "z": -1.784,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-16",
+      "kind": "symbol",
+      "label": "admin/manage_colonies.php",
+      "dir": "admin",
+      "parentIdx": 27,
+      "file": "admin/manage_colonies.php",
+      "x": -2.944,
+      "y": -4.298,
+      "z": -2.35,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-17",
+      "kind": "symbol",
+      "label": "manage_orders.php",
+      "dir": "admin",
+      "parentIdx": 28,
+      "file": "admin/manage_orders.php",
+      "x": -1.71,
+      "y": -5.036,
+      "z": -3.172,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-18",
+      "kind": "symbol",
+      "label": "manage_users.php",
+      "dir": "admin",
+      "parentIdx": 29,
+      "file": "admin/manage_users.php",
+      "x": -1.775,
+      "y": -5.753,
+      "z": -2.162,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-19",
+      "kind": "symbol",
+      "label": "admin/reports.php",
+      "dir": "admin",
+      "parentIdx": 30,
+      "file": "admin/reports.php",
+      "x": -2.132,
+      "y": -6.332,
+      "z": -1.852,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-20",
+      "kind": "symbol",
+      "label": "accept_order.php",
+      "dir": "api",
+      "parentIdx": 31,
+      "file": "api/accept_order.php",
+      "x": -1.637,
+      "y": 4.077,
+      "z": -2.889,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-21",
+      "kind": "symbol",
+      "label": "complete_order.php",
+      "dir": "api",
+      "parentIdx": 32,
+      "file": "api/complete_order.php",
+      "x": -2.338,
+      "y": 5.206,
+      "z": -2.422,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-22",
+      "kind": "symbol",
+      "label": "create_payment.php",
+      "dir": "api",
+      "parentIdx": 33,
+      "file": "api/create_payment.php",
+      "x": -1.993,
+      "y": 4.819,
+      "z": -3.712,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-23",
+      "kind": "symbol",
+      "label": "get_current_order.php",
+      "dir": "api",
+      "parentIdx": 34,
+      "file": "api/get_current_order.php",
+      "x": -0.685,
+      "y": 4.565,
+      "z": -2.12,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-24",
+      "kind": "symbol",
+      "label": "get_notifications.php",
+      "dir": "api",
+      "parentIdx": 35,
+      "file": "api/get_notifications.php",
+      "x": -2.7,
+      "y": 3.674,
+      "z": -2.875,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-25",
+      "kind": "symbol",
+      "label": "get_performance_stats.php",
+      "dir": "api",
+      "parentIdx": 36,
+      "file": "api/get_performance_stats.php",
+      "x": -0.914,
+      "y": 2.972,
+      "z": -3.918,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-26",
+      "kind": "symbol",
+      "label": "get_recent_orders.php",
+      "dir": "api",
+      "parentIdx": 37,
+      "file": "api/get_recent_orders.php",
+      "x": -1.693,
+      "y": 2.029,
+      "z": -1.662,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-27",
+      "kind": "symbol",
+      "label": "place_order.php",
+      "dir": "api",
+      "parentIdx": 38,
+      "file": "api/place_order.php",
+      "x": -2.131,
+      "y": 1.771,
+      "z": -3.861,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-28",
+      "kind": "symbol",
+      "label": "update_availability.php",
+      "dir": "api",
+      "parentIdx": 39,
+      "file": "api/update_availability.php",
+      "x": -1.75,
+      "y": 2.331,
+      "z": -3.008,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-29",
+      "kind": "symbol",
+      "label": "login.php",
+      "dir": "auth",
+      "parentIdx": 40,
+      "file": "auth/login.php",
+      "x": 2.391,
+      "y": 4.939,
+      "z": 3.268,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-30",
+      "kind": "symbol",
+      "label": "logout.php",
+      "dir": "auth",
+      "parentIdx": 41,
+      "file": "auth/logout.php",
+      "x": 1.055,
+      "y": 3.393,
+      "z": 5.336,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-31",
+      "kind": "symbol",
+      "label": "customer/dashboard.php",
+      "dir": "customer",
+      "parentIdx": 42,
+      "file": "customer/dashboard.php",
+      "x": -6.364,
+      "y": -2.225,
+      "z": 1.667,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-32",
+      "kind": "symbol",
+      "label": "order_history.php",
+      "dir": "customer",
+      "parentIdx": 43,
+      "file": "customer/order_history.php",
+      "x": -6.232,
+      "y": -5.275,
+      "z": 2.444,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-33",
+      "kind": "symbol",
+      "label": "delivery/dashboard.php",
+      "dir": "delivery",
+      "parentIdx": 44,
+      "file": "delivery/dashboard.php",
+      "x": 9.123,
+      "y": -1.246,
+      "z": -0.601,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-34",
+      "kind": "symbol",
+      "label": "fix_demo_accounts.php",
+      "dir": "(root)",
+      "parentIdx": 45,
+      "file": "fix_demo_accounts.php",
+      "x": 5.029,
+      "y": -2.025,
+      "z": -2.132,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-35",
+      "kind": "symbol",
+      "label": "auth_check.php",
+      "dir": "includes",
+      "parentIdx": 46,
+      "file": "includes/auth_check.php",
+      "x": -6.077,
+      "y": 1.848,
+      "z": -0.728,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-36",
+      "kind": "symbol",
+      "label": "config.php",
+      "dir": "includes",
+      "parentIdx": 47,
+      "file": "includes/config.php",
+      "x": -6.477,
+      "y": 0.54,
+      "z": 0.585,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-37",
+      "kind": "symbol",
+      "label": "index.php",
+      "dir": "(root)",
+      "parentIdx": 48,
+      "file": "index.php",
+      "x": 6.034,
+      "y": -1.647,
+      "z": 0.255,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-38",
+      "kind": "symbol",
+      "label": "plant_manager/dashboard.php",
+      "dir": "plant_manager",
+      "parentIdx": 49,
+      "file": "plant_manager/dashboard.php",
+      "x": 5.586,
+      "y": 1.546,
+      "z": -0.576,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-39",
+      "kind": "symbol",
+      "label": "manage_delivery_boys.php",
+      "dir": "plant_manager",
+      "parentIdx": 50,
+      "file": "plant_manager/manage_delivery_boys.php",
+      "x": 6.421,
+      "y": 0.246,
+      "z": -1.616,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-40",
+      "kind": "symbol",
+      "label": "reset_database_complete.php",
+      "dir": "(root)",
+      "parentIdx": 51,
+      "file": "reset_database_complete.php",
+      "x": 2.521,
+      "y": -2.868,
+      "z": -0.71,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-41",
+      "kind": "symbol",
+      "label": "reset_passwords.php",
+      "dir": "(root)",
+      "parentIdx": 52,
+      "file": "reset_passwords.php",
+      "x": 5.567,
+      "y": -3.234,
+      "z": -1.672,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-42",
+      "kind": "symbol",
+      "label": "setup_database.php",
+      "dir": "(root)",
+      "parentIdx": 53,
+      "file": "setup_database.php",
+      "x": 4.086,
+      "y": -2.315,
+      "z": 0.269,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-43",
+      "kind": "symbol",
+      "label": "Update delivery/reports.php",
+      "dir": "Update delivery",
+      "parentIdx": 54,
+      "file": "Update delivery/reports.php",
+      "x": -4.463,
+      "y": 7.452,
+      "z": -1.883,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-44",
+      "kind": "symbol",
+      "label": "verify_setup.php",
+      "dir": "(root)",
+      "parentIdx": 55,
+      "file": "verify_setup.php",
+      "x": 4.306,
+      "y": -3.205,
+      "z": -2.268,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-45",
+      "kind": "symbol",
+      "label": "web_reset.php",
+      "dir": "(root)",
+      "parentIdx": 56,
+      "file": "web_reset.php",
+      "x": 4.805,
+      "y": -3.651,
+      "z": -0.591,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-46",
+      "kind": "symbol",
+      "label": "Database.__construct()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -7.001,
+      "y": 3.007,
+      "z": 0.598,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-47",
+      "kind": "symbol",
+      "label": "main()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 5.477,
+      "y": -1.174,
+      "z": -1.122,
+      "weight": 0.202,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-48",
+      "kind": "symbol",
+      "label": "Customer.constructor()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.735,
+      "y": -4.954,
+      "z": 2.134,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-49",
+      "kind": "symbol",
+      "label": "Delivery.constructor()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -5.355,
+      "z": 3.15,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-50",
+      "kind": "symbol",
+      "label": "Admin.initEventListeners()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.828,
+      "y": -6.651,
+      "z": 2.215,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-51",
+      "kind": "symbol",
+      "label": "formatPhone()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -7.658,
+      "y": 2.417,
+      "z": 1.415,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-52",
+      "kind": "symbol",
+      "label": "Role-based Access",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 4.395,
+      "y": -0.665,
+      "z": -0.328,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-53",
+      "kind": "symbol",
+      "label": "{closure#1}()",
+      "dir": "plant_manager",
+      "parentIdx": 18,
+      "file": "plant_manager/orders.php",
+      "x": 5.715,
+      "y": 3.292,
+      "z": -0.659,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-54",
+      "kind": "symbol",
+      "label": "{closure#1}()",
+      "dir": "plant_manager",
+      "parentIdx": 19,
+      "file": "plant_manager/manage_colonies.php",
+      "x": 4.474,
+      "y": 2.764,
+      "z": -0.593,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-55",
+      "kind": "symbol",
+      "label": "manage_plants.php",
+      "dir": "admin",
+      "parentIdx": 20,
+      "file": "admin/manage_plants.php",
+      "x": -2.198,
+      "y": -3.071,
+      "z": -2.502,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-56",
+      "kind": "symbol",
+      "label": "create_user.php",
+      "dir": "admin",
+      "parentIdx": 21,
+      "file": "admin/create_user.php",
+      "x": -3.084,
+      "y": -1.996,
+      "z": -1.59,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-57",
+      "kind": "symbol",
+      "label": "complete_profile.php",
+      "dir": "auth",
+      "parentIdx": 22,
+      "file": "auth/complete_profile.php",
+      "x": 1.696,
+      "y": 6.807,
+      "z": 4.388,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-58",
+      "kind": "symbol",
+      "label": "register.php",
+      "dir": "auth",
+      "parentIdx": 23,
+      "file": "auth/register.php",
+      "x": 0.968,
+      "y": 5.849,
+      "z": 6.07,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-59",
+      "kind": "symbol",
+      "label": "payments.php",
+      "dir": "plant_manager",
+      "parentIdx": 24,
+      "file": "plant_manager/payments.php",
+      "x": 5.337,
+      "y": 2.3,
+      "z": -2.57,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-60",
+      "kind": "symbol",
+      "label": "Database.acceptOrder()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.932,
+      "y": 3.108,
+      "z": 0.668,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-61",
+      "kind": "symbol",
+      "label": "log_info()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.648,
+      "y": -0.84,
+      "z": -0.691,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-62",
+      "kind": "symbol",
+      "label": "Customer.loadCurrentOrder()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.735,
+      "y": -4.37,
+      "z": 2.134,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-63",
+      "kind": "symbol",
+      "label": "Delivery.showToast()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -5.336,
+      "z": 3.15,
+      "weight": 0.176,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-64",
+      "kind": "symbol",
+      "label": "Admin.cancelOrder()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.098,
+      "y": -6.68,
+      "z": 2.127,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-65",
+      "kind": "symbol",
+      "label": "generateOTP()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -6.966,
+      "y": 2.461,
+      "z": 1.006,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-66",
+      "kind": "symbol",
+      "label": "Customer Interface",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 4.324,
+      "y": -0.665,
+      "z": 0.754,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-67",
+      "kind": "symbol",
+      "label": "{closure#2}()",
+      "dir": "plant_manager",
+      "parentIdx": 18,
+      "file": "plant_manager/orders.php",
+      "x": 5.054,
+      "y": 3.295,
+      "z": -1.54,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-68",
+      "kind": "symbol",
+      "label": "{closure#2}()",
+      "dir": "plant_manager",
+      "parentIdx": 19,
+      "file": "plant_manager/manage_colonies.php",
+      "x": 5.564,
+      "y": 2.791,
+      "z": -0.317,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-69",
+      "kind": "symbol",
+      "label": "resetForm()",
+      "dir": "admin",
+      "parentIdx": 20,
+      "file": "admin/manage_plants.php",
+      "x": -2.198,
+      "y": -3.117,
+      "z": -2.502,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-70",
+      "kind": "symbol",
+      "label": "Database.addColony()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 4.094,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-71",
+      "kind": "symbol",
+      "label": "log_success()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 5.336,
+      "y": 0.196,
+      "z": -0.555,
+      "weight": 0.181,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-72",
+      "kind": "symbol",
+      "label": "Customer.placeOrder()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 2.954,
+      "y": -3.579,
+      "z": 2.128,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-73",
+      "kind": "symbol",
+      "label": "Delivery.initEventListeners()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 3.008,
+      "y": -6.103,
+      "z": 2.781,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-74",
+      "kind": "symbol",
+      "label": "Admin.renderOrderDetails()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.375,
+      "y": -7.404,
+      "z": 2.8,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-75",
+      "kind": "symbol",
+      "label": "getStatusBadge()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -7.71,
+      "y": 1.545,
+      "z": 0.893,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-76",
+      "kind": "symbol",
+      "label": "Delivery Boy Interface",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 4.054,
+      "y": -1.262,
+      "z": -0.028,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-77",
+      "kind": "symbol",
+      "label": "{closure#3}()",
+      "dir": "plant_manager",
+      "parentIdx": 18,
+      "file": "plant_manager/orders.php",
+      "x": 5.687,
+      "y": 4.447,
+      "z": -1.231,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-78",
+      "kind": "symbol",
+      "label": "{closure#3}()",
+      "dir": "plant_manager",
+      "parentIdx": 19,
+      "file": "plant_manager/manage_colonies.php",
+      "x": 5.051,
+      "y": 3.727,
+      "z": -0.538,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-79",
+      "kind": "symbol",
+      "label": "Database.addFilterPlant()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.991,
+      "y": 3.535,
+      "z": 1.338,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-80",
+      "kind": "symbol",
+      "label": "check_requirements()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.313,
+      "y": -0.506,
+      "z": -1.084,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-81",
+      "kind": "symbol",
+      "label": "Customer.loadRecentOrders()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 4.391,
+      "y": -4.105,
+      "z": 1.937,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-82",
+      "kind": "symbol",
+      "label": "Delivery.acceptOrder()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.2,
+      "y": -6.641,
+      "z": 3.557,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-83",
+      "kind": "symbol",
+      "label": "Admin.viewOrderDetails()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.476,
+      "y": -7.708,
+      "z": 2.027,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-84",
+      "kind": "symbol",
+      "label": "getUserType()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -7.227,
+      "y": 2.765,
+      "z": 1.375,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-85",
+      "kind": "symbol",
+      "label": "Real-time Updates (AJAX Polling)",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 3.375,
+      "y": -0.044,
+      "z": 0.079,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-86",
+      "kind": "symbol",
+      "label": "{closure#4}()",
+      "dir": "plant_manager",
+      "parentIdx": 18,
+      "file": "plant_manager/orders.php",
+      "x": 6.036,
+      "y": 3.774,
+      "z": -1.596,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-87",
+      "kind": "symbol",
+      "label": "Database.completeOrder()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.275,
+      "y": 3.27,
+      "z": 1.183,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-88",
+      "kind": "symbol",
+      "label": "setup_database()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.138,
+      "y": -0.797,
+      "z": -1.36,
+      "weight": 0.171,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-89",
+      "kind": "symbol",
+      "label": "Customer.renderRecentOrders()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 4.205,
+      "y": -4.276,
+      "z": 2.123,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-90",
+      "kind": "symbol",
+      "label": "Delivery.checkForNewOrders()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -7.031,
+      "z": 3.15,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-91",
+      "kind": "symbol",
+      "label": "Admin.constructor()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.476,
+      "y": -6.246,
+      "z": 2.027,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-92",
+      "kind": "symbol",
+      "label": "isLoggedIn()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -6.729,
+      "y": 2.968,
+      "z": 1.832,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-93",
+      "kind": "symbol",
+      "label": "Secure Authentication (Phone Login & bcrypt)",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 3.453,
+      "y": -0.45,
+      "z": -0.093,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-94",
+      "kind": "symbol",
+      "label": "Database.createCustomerProfile()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.424,
+      "y": 3.27,
+      "z": 0.374,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-95",
+      "kind": "symbol",
+      "label": "create_config()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.626,
+      "y": -0.718,
+      "z": -0.519,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-96",
+      "kind": "symbol",
+      "label": "Customer.capitalizeFirst()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.417,
+      "y": -4.436,
+      "z": 1.709,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-97",
+      "kind": "symbol",
+      "label": "Delivery.checkNotifications()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -7.132,
+      "z": 3.15,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-98",
+      "kind": "symbol",
+      "label": "Admin.getStatusBadgeClass()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.476,
+      "y": -6.156,
+      "z": 2.027,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-99",
+      "kind": "symbol",
+      "label": "isValidPhone()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -7.041,
+      "y": 2.685,
+      "z": 1.05,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-100",
+      "kind": "symbol",
+      "label": "Mobile Responsive Design (Bootstrap 5)",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 4.21,
+      "y": -0.498,
+      "z": 0.307,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-101",
+      "kind": "symbol",
+      "label": "Database.createNotification()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -7.082,
+      "y": 3.27,
+      "z": 0.534,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-102",
+      "kind": "symbol",
+      "label": "log_error()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 5.56,
+      "y": -0.797,
+      "z": -1.108,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-103",
+      "kind": "symbol",
+      "label": "Customer.checkNotifications()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.366,
+      "y": -4.455,
+      "z": 2.555,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-104",
+      "kind": "symbol",
+      "label": "Delivery.completeOrder()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -6.657,
+      "z": 3.15,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-105",
+      "kind": "symbol",
+      "label": "Admin.showToast()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.476,
+      "y": -6.006,
+      "z": 2.027,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-106",
+      "kind": "symbol",
+      "label": "redirect()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -7.854,
+      "y": 2.827,
+      "z": 1.409,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-107",
+      "kind": "symbol",
+      "label": "Runtime Requirements (PHP 8 / MySQL 8 / Apache or...",
+      "dir": "(root)",
+      "parentIdx": 17,
+      "file": "README.md",
+      "x": 4.556,
+      "y": -0.407,
+      "z": -0.427,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-108",
+      "kind": "symbol",
+      "label": "Database.createUser()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.337,
+      "y": 3.27,
+      "z": 1.185,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-109",
+      "kind": "symbol",
+      "label": "test_installation()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.34,
+      "y": -0.731,
+      "z": -1.314,
+      "weight": 0.166,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-110",
+      "kind": "symbol",
+      "label": "Customer.initEventListeners()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 4.368,
+      "y": -4.425,
+      "z": 2.183,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-111",
+      "kind": "symbol",
+      "label": "Delivery.startNotificationPolling()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -6.72,
+      "z": 3.15,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-112",
+      "kind": "symbol",
+      "label": "Admin.capitalizeFirst()",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.476,
+      "y": -6.281,
+      "z": 2.027,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-113",
+      "kind": "symbol",
+      "label": "sanitizeInput()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -6.884,
+      "y": 2.85,
+      "z": 1.793,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-114",
+      "kind": "symbol",
+      "label": "Database.deleteColony()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -7.154,
+      "y": 3.573,
+      "z": 0.661,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-115",
+      "kind": "symbol",
+      "label": "create_htaccess()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 5.576,
+      "y": -0.506,
+      "z": -1.262,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-116",
+      "kind": "symbol",
+      "label": "Customer.renderOrderStatus()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.392,
+      "y": -4.195,
+      "z": 2.808,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-117",
+      "kind": "symbol",
+      "label": "Delivery.startOrderPolling()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.291,
+      "y": -6.515,
+      "z": 2.829,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-118",
+      "kind": "symbol",
+      "label": "admin.js",
+      "dir": "assets/js",
+      "parentIdx": 15,
+      "file": "assets/js/admin.js",
+      "x": 3.476,
+      "y": -7.55,
+      "z": 2.027,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-119",
+      "kind": "symbol",
+      "label": "sendJsonResponse()",
+      "dir": "includes",
+      "parentIdx": 16,
+      "file": "includes/functions.php",
+      "x": -7.227,
+      "y": 3.352,
+      "z": 1.375,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-120",
+      "kind": "symbol",
+      "label": "Database.deleteFilterPlant()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.944,
+      "y": 3.942,
+      "z": 0.354,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-121",
+      "kind": "symbol",
+      "label": "deploy.sh script",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.861,
+      "y": -0.333,
+      "z": -0.597,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-122",
+      "kind": "symbol",
+      "label": "Customer.showToast()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.117,
+      "y": -3.855,
+      "z": 1.798,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-123",
+      "kind": "symbol",
+      "label": "Delivery.updateAvailability()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 3.22,
+      "y": -6.374,
+      "z": 3.085,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-124",
+      "kind": "symbol",
+      "label": "Database.deleteUser()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.555,
+      "y": 2.962,
+      "z": 1.032,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-125",
+      "kind": "symbol",
+      "label": "log_warning()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.763,
+      "y": -1.143,
+      "z": -0.957,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-126",
+      "kind": "symbol",
+      "label": "Customer.startNotificationPolling()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.735,
+      "y": -2.957,
+      "z": 2.134,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-127",
+      "kind": "symbol",
+      "label": "Delivery.updateAvailableOrdersList()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.115,
+      "y": -5.794,
+      "z": 3.134,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-128",
+      "kind": "symbol",
+      "label": "Database.getAllUsers()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.792,
+      "y": 3.515,
+      "z": 0.51,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-129",
+      "kind": "symbol",
+      "label": "set_permissions()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.604,
+      "y": -0.506,
+      "z": -0.158,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-130",
+      "kind": "symbol",
+      "label": "Customer.startOrderPolling()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.35,
+      "y": -4.098,
+      "z": 1.706,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-131",
+      "kind": "symbol",
+      "label": "Delivery.loadPerformanceStats()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 3.184,
+      "y": -6.769,
+      "z": 3.281,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-132",
+      "kind": "symbol",
+      "label": "Database.getAvailableOrders()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 2.448,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-133",
+      "kind": "symbol",
+      "label": "create_database_schema()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.763,
+      "y": 0.133,
+      "z": -0.957,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-134",
+      "kind": "symbol",
+      "label": "Customer.getStatusBadgeClass()",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 4.046,
+      "y": -3.169,
+      "z": 2.659,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-135",
+      "kind": "symbol",
+      "label": "Delivery.showColonyInfo()",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.061,
+      "y": -5.949,
+      "z": 3.02,
+      "weight": 0.155,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-136",
+      "kind": "symbol",
+      "label": "Database.getColonies()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.81,
+      "y": 3.27,
+      "z": 0.703,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-137",
+      "kind": "symbol",
+      "label": "print_banner()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.42,
+      "y": -0.76,
+      "z": -0.484,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-138",
+      "kind": "symbol",
+      "label": "customer.js",
+      "dir": "assets/js",
+      "parentIdx": 13,
+      "file": "assets/js/customer.js",
+      "x": 3.574,
+      "y": -4.453,
+      "z": 1.648,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-139",
+      "kind": "symbol",
+      "label": "delivery.js",
+      "dir": "assets/js",
+      "parentIdx": 14,
+      "file": "assets/js/delivery.js",
+      "x": 2.46,
+      "y": -6.724,
+      "z": 3.15,
+      "weight": 0.145,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-140",
+      "kind": "symbol",
+      "label": "Database.getConnection()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 3.795,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-141",
+      "kind": "symbol",
+      "label": "show_completion()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 5.082,
+      "y": -0.048,
+      "z": -1.257,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-142",
+      "kind": "symbol",
+      "label": "Database.getCurrentOrder()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.295,
+      "y": 3.45,
+      "z": 1.218,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-143",
+      "kind": "symbol",
+      "label": "show_help()",
+      "dir": "(root)",
+      "parentIdx": 12,
+      "file": "deploy.sh",
+      "x": 4.399,
+      "y": -0.506,
+      "z": -1.217,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-144",
+      "kind": "symbol",
+      "label": "Database.getCustomerProfile()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.676,
+      "y": 3.039,
+      "z": 0.847,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-145",
+      "kind": "symbol",
+      "label": "Database.getDeliveryBoyProfile()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.826,
+      "y": 2.679,
+      "z": 1.165,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-146",
+      "kind": "symbol",
+      "label": "Database.getFilterPlants()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 2.596,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-147",
+      "kind": "symbol",
+      "label": "Database.getInstance()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 3.799,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-148",
+      "kind": "symbol",
+      "label": "Database.getNotifications()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -7.119,
+      "y": 3.989,
+      "z": 0.72,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-149",
+      "kind": "symbol",
+      "label": "Database.getUserById()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.582,
+      "y": 3.58,
+      "z": 0.495,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-150",
+      "kind": "symbol",
+      "label": "Database.getUserByPhone()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.618,
+      "y": 3.27,
+      "z": 1.583,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-151",
+      "kind": "symbol",
+      "label": "Database.isPlantUsed()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.757,
+      "y": 2.93,
+      "z": 0.19,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-152",
+      "kind": "symbol",
+      "label": "Database.placeOrder()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -5.954,
+      "y": 2.909,
+      "z": 0.946,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-153",
+      "kind": "symbol",
+      "label": "Database.toggleFilterPlantStatus()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 2.555,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-154",
+      "kind": "symbol",
+      "label": "Database.toggleUserStatus()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.33,
+      "y": 4.21,
+      "z": 0.837,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-155",
+      "kind": "symbol",
+      "label": "Database.updateFilterPlant()",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -6.106,
+      "y": 3.983,
+      "z": 1.411,
+      "weight": 0.15,
+      "nodeCount": 1
+    },
+    {
+      "id": "aquadrop-sym-156",
+      "kind": "symbol",
+      "label": "database.php",
+      "dir": "includes",
+      "parentIdx": 11,
+      "file": "includes/database.php",
+      "x": -7.094,
+      "y": 3.586,
+      "z": 0.49,
+      "weight": 0.145,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.75,
+      0
+    ],
+    [
+      0,
+      2,
+      0.75,
+      0
+    ],
+    [
+      0,
+      3,
+      0.72,
+      0
+    ],
+    [
+      0,
+      4,
+      0.63,
+      0
+    ],
+    [
+      0,
+      5,
+      0.6,
+      0
+    ],
+    [
+      0,
+      6,
+      0.57,
+      0
+    ],
+    [
+      0,
+      7,
+      0.6,
+      0
+    ],
+    [
+      0,
+      8,
+      0.54,
+      0
+    ],
+    [
+      0,
+      9,
+      0.51,
+      0
+    ],
+    [
+      0,
+      10,
+      0.51,
+      0
+    ],
+    [
+      5,
+      11,
+      0.78,
+      0
+    ],
+    [
+      1,
+      12,
+      0.68,
+      0
+    ],
+    [
+      6,
+      13,
+      0.64,
+      0
+    ],
+    [
+      6,
+      14,
+      0.64,
+      0
+    ],
+    [
+      6,
+      15,
+      0.54,
+      0
+    ],
+    [
+      5,
+      16,
+      0.54,
+      0
+    ],
+    [
+      1,
+      17,
+      0.5,
+      0
+    ],
+    [
+      4,
+      18,
+      0.44,
+      0
+    ],
+    [
+      4,
+      19,
+      0.42,
+      0
+    ],
+    [
+      3,
+      20,
+      0.4,
+      0
+    ],
+    [
+      3,
+      21,
+      0.38,
+      0
+    ],
+    [
+      7,
+      22,
+      0.38,
+      0
+    ],
+    [
+      7,
+      23,
+      0.38,
+      0
+    ],
+    [
+      4,
+      24,
+      0.38,
+      0
+    ],
+    [
+      3,
+      25,
+      0.36,
+      0
+    ],
+    [
+      3,
+      26,
+      0.36,
+      0
+    ],
+    [
+      3,
+      27,
+      0.36,
+      0
+    ],
+    [
+      3,
+      28,
+      0.36,
+      0
+    ],
+    [
+      3,
+      29,
+      0.36,
+      0
+    ],
+    [
+      3,
+      30,
+      0.36,
+      0
+    ],
+    [
+      2,
+      31,
+      0.36,
+      0
+    ],
+    [
+      2,
+      32,
+      0.36,
+      0
+    ],
+    [
+      2,
+      33,
+      0.36,
+      0
+    ],
+    [
+      2,
+      34,
+      0.36,
+      0
+    ],
+    [
+      2,
+      35,
+      0.36,
+      0
+    ],
+    [
+      2,
+      36,
+      0.36,
+      0
+    ],
+    [
+      2,
+      37,
+      0.36,
+      0
+    ],
+    [
+      2,
+      38,
+      0.36,
+      0
+    ],
+    [
+      2,
+      39,
+      0.36,
+      0
+    ],
+    [
+      7,
+      40,
+      0.36,
+      0
+    ],
+    [
+      7,
+      41,
+      0.36,
+      0
+    ],
+    [
+      8,
+      42,
+      0.36,
+      0
+    ],
+    [
+      8,
+      43,
+      0.36,
+      0
+    ],
+    [
+      9,
+      44,
+      0.36,
+      0
+    ],
+    [
+      1,
+      45,
+      0.36,
+      0
+    ],
+    [
+      5,
+      46,
+      0.36,
+      0
+    ],
+    [
+      5,
+      47,
+      0.36,
+      0
+    ],
+    [
+      1,
+      48,
+      0.36,
+      0
+    ],
+    [
+      4,
+      49,
+      0.36,
+      0
+    ],
+    [
+      4,
+      50,
+      0.36,
+      0
+    ],
+    [
+      1,
+      51,
+      0.36,
+      0
+    ],
+    [
+      1,
+      52,
+      0.36,
+      0
+    ],
+    [
+      1,
+      53,
+      0.36,
+      0
+    ],
+    [
+      10,
+      54,
+      0.36,
+      0
+    ],
+    [
+      1,
+      55,
+      0.36,
+      0
+    ],
+    [
+      1,
+      56,
+      0.36,
+      0
+    ],
+    [
+      11,
+      57,
+      0.28,
+      0
+    ],
+    [
+      12,
+      58,
+      0.28,
+      0
+    ],
+    [
+      13,
+      59,
+      0.28,
+      0
+    ],
+    [
+      14,
+      60,
+      0.28,
+      0
+    ],
+    [
+      15,
+      61,
+      0.28,
+      0
+    ],
+    [
+      16,
+      62,
+      0.28,
+      0
+    ],
+    [
+      17,
+      63,
+      0.28,
+      0
+    ],
+    [
+      18,
+      64,
+      0.28,
+      0
+    ],
+    [
+      19,
+      65,
+      0.28,
+      0
+    ],
+    [
+      20,
+      66,
+      0.28,
+      0
+    ],
+    [
+      21,
+      67,
+      0.28,
+      0
+    ],
+    [
+      22,
+      68,
+      0.28,
+      0
+    ],
+    [
+      23,
+      69,
+      0.28,
+      0
+    ],
+    [
+      24,
+      70,
+      0.28,
+      0
+    ],
+    [
+      25,
+      71,
+      0.28,
+      0
+    ],
+    [
+      26,
+      72,
+      0.28,
+      0
+    ],
+    [
+      27,
+      73,
+      0.28,
+      0
+    ],
+    [
+      28,
+      74,
+      0.28,
+      0
+    ],
+    [
+      29,
+      75,
+      0.28,
+      0
+    ],
+    [
+      30,
+      76,
+      0.28,
+      0
+    ],
+    [
+      31,
+      77,
+      0.28,
+      0
+    ],
+    [
+      32,
+      78,
+      0.28,
+      0
+    ],
+    [
+      33,
+      79,
+      0.28,
+      0
+    ],
+    [
+      34,
+      80,
+      0.28,
+      0
+    ],
+    [
+      35,
+      81,
+      0.28,
+      0
+    ],
+    [
+      36,
+      82,
+      0.28,
+      0
+    ],
+    [
+      37,
+      83,
+      0.28,
+      0
+    ],
+    [
+      38,
+      84,
+      0.28,
+      0
+    ],
+    [
+      39,
+      85,
+      0.28,
+      0
+    ],
+    [
+      40,
+      86,
+      0.28,
+      0
+    ],
+    [
+      41,
+      87,
+      0.28,
+      0
+    ],
+    [
+      42,
+      88,
+      0.28,
+      0
+    ],
+    [
+      43,
+      89,
+      0.28,
+      0
+    ],
+    [
+      44,
+      90,
+      0.28,
+      0
+    ],
+    [
+      45,
+      91,
+      0.28,
+      0
+    ],
+    [
+      46,
+      92,
+      0.28,
+      0
+    ],
+    [
+      47,
+      93,
+      0.28,
+      0
+    ],
+    [
+      48,
+      94,
+      0.28,
+      0
+    ],
+    [
+      49,
+      95,
+      0.28,
+      0
+    ],
+    [
+      50,
+      96,
+      0.28,
+      0
+    ],
+    [
+      51,
+      97,
+      0.28,
+      0
+    ],
+    [
+      52,
+      98,
+      0.28,
+      0
+    ],
+    [
+      53,
+      99,
+      0.28,
+      0
+    ],
+    [
+      54,
+      100,
+      0.28,
+      0
+    ],
+    [
+      55,
+      101,
+      0.28,
+      0
+    ],
+    [
+      56,
+      102,
+      0.28,
+      0
+    ],
+    [
+      11,
+      103,
+      0.28,
+      0
+    ],
+    [
+      12,
+      104,
+      0.28,
+      0
+    ],
+    [
+      13,
+      105,
+      0.28,
+      0
+    ],
+    [
+      14,
+      106,
+      0.28,
+      0
+    ],
+    [
+      15,
+      107,
+      0.28,
+      0
+    ],
+    [
+      16,
+      108,
+      0.28,
+      0
+    ],
+    [
+      17,
+      109,
+      0.28,
+      0
+    ],
+    [
+      18,
+      110,
+      0.28,
+      0
+    ],
+    [
+      19,
+      111,
+      0.28,
+      0
+    ],
+    [
+      20,
+      112,
+      0.28,
+      0
+    ],
+    [
+      21,
+      113,
+      0.28,
+      0
+    ],
+    [
+      22,
+      114,
+      0.28,
+      0
+    ],
+    [
+      23,
+      115,
+      0.28,
+      0
+    ],
+    [
+      24,
+      116,
+      0.28,
+      0
+    ],
+    [
+      11,
+      117,
+      0.28,
+      0
+    ],
+    [
+      12,
+      118,
+      0.28,
+      0
+    ],
+    [
+      13,
+      119,
+      0.28,
+      0
+    ],
+    [
+      14,
+      120,
+      0.28,
+      0
+    ],
+    [
+      15,
+      121,
+      0.28,
+      0
+    ],
+    [
+      16,
+      122,
+      0.28,
+      0
+    ],
+    [
+      17,
+      123,
+      0.28,
+      0
+    ],
+    [
+      18,
+      124,
+      0.28,
+      0
+    ],
+    [
+      19,
+      125,
+      0.28,
+      0
+    ],
+    [
+      20,
+      126,
+      0.28,
+      0
+    ],
+    [
+      11,
+      127,
+      0.28,
+      0
+    ],
+    [
+      12,
+      128,
+      0.28,
+      0
+    ],
+    [
+      13,
+      129,
+      0.28,
+      0
+    ],
+    [
+      14,
+      130,
+      0.28,
+      0
+    ],
+    [
+      15,
+      131,
+      0.28,
+      0
+    ],
+    [
+      16,
+      132,
+      0.28,
+      0
+    ],
+    [
+      17,
+      133,
+      0.28,
+      0
+    ],
+    [
+      18,
+      134,
+      0.28,
+      0
+    ],
+    [
+      19,
+      135,
+      0.28,
+      0
+    ],
+    [
+      11,
+      136,
+      0.28,
+      0
+    ],
+    [
+      12,
+      137,
+      0.28,
+      0
+    ],
+    [
+      13,
+      138,
+      0.28,
+      0
+    ],
+    [
+      14,
+      139,
+      0.28,
+      0
+    ],
+    [
+      15,
+      140,
+      0.28,
+      0
+    ],
+    [
+      16,
+      141,
+      0.28,
+      0
+    ],
+    [
+      17,
+      142,
+      0.28,
+      0
+    ],
+    [
+      18,
+      143,
+      0.28,
+      0
+    ],
+    [
+      11,
+      144,
+      0.28,
+      0
+    ],
+    [
+      12,
+      145,
+      0.28,
+      0
+    ],
+    [
+      13,
+      146,
+      0.28,
+      0
+    ],
+    [
+      14,
+      147,
+      0.28,
+      0
+    ],
+    [
+      15,
+      148,
+      0.28,
+      0
+    ],
+    [
+      16,
+      149,
+      0.28,
+      0
+    ],
+    [
+      17,
+      150,
+      0.28,
+      0
+    ],
+    [
+      11,
+      151,
+      0.28,
+      0
+    ],
+    [
+      12,
+      152,
+      0.28,
+      0
+    ],
+    [
+      13,
+      153,
+      0.28,
+      0
+    ],
+    [
+      14,
+      154,
+      0.28,
+      0
+    ],
+    [
+      15,
+      155,
+      0.28,
+      0
+    ],
+    [
+      16,
+      156,
+      0.28,
+      0
+    ],
+    [
+      17,
+      157,
+      0.28,
+      0
+    ],
+    [
+      11,
+      158,
+      0.28,
+      0
+    ],
+    [
+      12,
+      159,
+      0.28,
+      0
+    ],
+    [
+      13,
+      160,
+      0.28,
+      0
+    ],
+    [
+      14,
+      161,
+      0.28,
+      0
+    ],
+    [
+      15,
+      162,
+      0.28,
+      0
+    ],
+    [
+      16,
+      163,
+      0.28,
+      0
+    ],
+    [
+      17,
+      164,
+      0.28,
+      0
+    ],
+    [
+      11,
+      165,
+      0.28,
+      0
+    ],
+    [
+      12,
+      166,
+      0.28,
+      0
+    ],
+    [
+      13,
+      167,
+      0.28,
+      0
+    ],
+    [
+      14,
+      168,
+      0.28,
+      0
+    ],
+    [
+      15,
+      169,
+      0.28,
+      0
+    ],
+    [
+      16,
+      170,
+      0.28,
+      0
+    ],
+    [
+      11,
+      171,
+      0.28,
+      0
+    ],
+    [
+      12,
+      172,
+      0.28,
+      0
+    ],
+    [
+      13,
+      173,
+      0.28,
+      0
+    ],
+    [
+      14,
+      174,
+      0.28,
+      0
+    ],
+    [
+      15,
+      175,
+      0.28,
+      0
+    ],
+    [
+      16,
+      176,
+      0.28,
+      0
+    ],
+    [
+      11,
+      177,
+      0.28,
+      0
+    ],
+    [
+      12,
+      178,
+      0.28,
+      0
+    ],
+    [
+      13,
+      179,
+      0.28,
+      0
+    ],
+    [
+      14,
+      180,
+      0.28,
+      0
+    ],
+    [
+      11,
+      181,
+      0.28,
+      0
+    ],
+    [
+      12,
+      182,
+      0.28,
+      0
+    ],
+    [
+      13,
+      183,
+      0.28,
+      0
+    ],
+    [
+      14,
+      184,
+      0.28,
+      0
+    ],
+    [
+      11,
+      185,
+      0.28,
+      0
+    ],
+    [
+      12,
+      186,
+      0.28,
+      0
+    ],
+    [
+      13,
+      187,
+      0.28,
+      0
+    ],
+    [
+      14,
+      188,
+      0.28,
+      0
+    ],
+    [
+      11,
+      189,
+      0.28,
+      0
+    ],
+    [
+      12,
+      190,
+      0.28,
+      0
+    ],
+    [
+      13,
+      191,
+      0.28,
+      0
+    ],
+    [
+      14,
+      192,
+      0.28,
+      0
+    ],
+    [
+      11,
+      193,
+      0.28,
+      0
+    ],
+    [
+      12,
+      194,
+      0.28,
+      0
+    ],
+    [
+      13,
+      195,
+      0.28,
+      0
+    ],
+    [
+      14,
+      196,
+      0.28,
+      0
+    ],
+    [
+      11,
+      197,
+      0.28,
+      0
+    ],
+    [
+      12,
+      198,
+      0.28,
+      0
+    ],
+    [
+      11,
+      199,
+      0.28,
+      0
+    ],
+    [
+      12,
+      200,
+      0.28,
+      0
+    ],
+    [
+      11,
+      201,
+      0.28,
+      0
+    ],
+    [
+      11,
+      202,
+      0.28,
+      0
+    ],
+    [
+      11,
+      203,
+      0.28,
+      0
+    ],
+    [
+      11,
+      204,
+      0.28,
+      0
+    ],
+    [
+      11,
+      205,
+      0.28,
+      0
+    ],
+    [
+      11,
+      206,
+      0.28,
+      0
+    ],
+    [
+      11,
+      207,
+      0.28,
+      0
+    ],
+    [
+      11,
+      208,
+      0.28,
+      0
+    ],
+    [
+      11,
+      209,
+      0.28,
+      0
+    ],
+    [
+      11,
+      210,
+      0.28,
+      0
+    ],
+    [
+      11,
+      211,
+      0.28,
+      0
+    ],
+    [
+      11,
+      212,
+      0.28,
+      0
+    ],
+    [
+      11,
+      213,
+      0.28,
+      0
+    ],
+    [
+      121,
+      162,
+      0.8,
+      1
+    ],
+    [
+      107,
+      148,
+      0.8,
+      1
+    ],
+    [
+      107,
+      140,
+      0.8,
+      1
+    ],
+    [
+      107,
+      121,
+      0.8,
+      1
+    ],
+    [
+      131,
+      155,
+      0.8,
+      1
+    ],
+    [
+      131,
+      140,
+      0.8,
+      1
+    ],
+    [
+      160,
+      179,
+      0.8,
+      1
+    ],
+    [
+      105,
+      167,
+      0.8,
+      1
+    ],
+    [
+      105,
+      119,
+      0.8,
+      1
+    ],
+    [
+      105,
+      138,
+      0.8,
+      1
+    ],
+    [
+      105,
+      187,
+      0.8,
+      1
+    ],
+    [
+      105,
+      183,
+      0.8,
+      1
+    ],
+    [
+      129,
+      167,
+      0.8,
+      1
+    ],
+    [
+      119,
+      173,
+      0.8,
+      1
+    ],
+    [
+      138,
+      146,
+      0.8,
+      1
+    ],
+    [
+      129,
+      179,
+      0.8,
+      1
+    ],
+    [
+      119,
+      129,
+      0.8,
+      1
+    ],
+    [
+      129,
+      138,
+      0.8,
+      1
+    ],
+    [
+      153,
+      173,
+      0.8,
+      1
+    ],
+    [
+      146,
+      191,
+      0.8,
+      1
+    ],
+    [
+      146,
+      153,
+      0.8,
+      1
+    ],
+    [
+      160,
+      183,
+      0.8,
+      1
+    ],
+    [
+      119,
+      187,
+      0.8,
+      1
+    ],
+    [
+      120,
+      139,
+      0.8,
+      1
+    ],
+    [
+      147,
+      184,
+      0.8,
+      1
+    ],
+    [
+      120,
+      154,
+      0.8,
+      1
+    ],
+    [
+      120,
+      161,
+      0.8,
+      1
+    ],
+    [
+      106,
+      130,
+      0.8,
+      1
+    ],
+    [
+      106,
+      188,
+      0.8,
+      1
+    ],
+    [
+      106,
+      174,
+      0.8,
+      1
+    ],
+    [
+      106,
+      168,
+      0.8,
+      1
+    ],
+    [
+      106,
+      192,
+      0.8,
+      1
+    ],
+    [
+      130,
+      180,
+      0.8,
+      1
+    ],
+    [
+      130,
+      139,
+      0.8,
+      1
+    ],
+    [
+      130,
+      161,
+      0.8,
+      1
+    ],
+    [
+      154,
+      168,
+      0.8,
+      1
+    ],
+    [
+      147,
+      174,
+      0.8,
+      1
+    ],
+    [
+      120,
+      180,
+      0.8,
+      1
+    ],
+    [
+      120,
+      184,
+      0.8,
+      1
+    ],
+    [
+      118,
+      137,
+      0.8,
+      1
+    ],
+    [
+      137,
+      159,
+      0.8,
+      1
+    ],
+    [
+      128,
+      137,
+      0.8,
+      1
+    ],
+    [
+      137,
+      182,
+      0.8,
+      1
+    ],
+    [
+      118,
+      152,
+      0.8,
+      1
+    ],
+    [
+      152,
+      182,
+      0.8,
+      1
+    ],
+    [
+      128,
+      152,
+      0.8,
+      1
+    ],
+    [
+      128,
+      190,
+      0.8,
+      1
+    ],
+    [
+      118,
+      172,
+      0.8,
+      1
+    ],
+    [
+      128,
+      172,
+      0.8,
+      1
+    ],
+    [
+      104,
+      194,
+      0.8,
+      1
+    ],
+    [
+      104,
+      118,
+      0.8,
+      1
+    ],
+    [
+      104,
+      182,
+      0.8,
+      1
+    ],
+    [
+      104,
+      137,
+      0.8,
+      1
+    ],
+    [
+      104,
+      145,
+      0.8,
+      1
+    ],
+    [
+      104,
+      152,
+      0.8,
+      1
+    ],
+    [
+      104,
+      186,
+      0.8,
+      1
+    ],
+    [
+      104,
+      172,
+      0.8,
+      1
+    ],
+    [
+      104,
+      166,
+      0.8,
+      1
+    ],
+    [
+      104,
+      198,
+      0.8,
+      1
+    ],
+    [
+      118,
+      186,
+      0.8,
+      1
+    ],
+    [
+      128,
+      186,
+      0.8,
+      1
+    ],
+    [
+      118,
+      145,
+      0.8,
+      1
+    ],
+    [
+      128,
+      145,
+      0.8,
+      1
+    ],
+    [
+      145,
+      159,
+      0.8,
+      1
+    ],
+    [
+      145,
+      190,
+      0.8,
+      1
+    ],
+    [
+      178,
+      200,
+      0.8,
+      1
+    ],
+    [
+      159,
+      178,
+      0.8,
+      1
+    ],
+    [
+      104,
+      178,
+      0.8,
+      1
+    ],
+    [
+      118,
+      166,
+      0.8,
+      1
+    ],
+    [
+      159,
+      166,
+      0.8,
+      1
+    ],
+    [
+      128,
+      166,
+      0.8,
+      1
+    ],
+    [
+      112,
+      126,
+      0.8,
+      1
+    ],
+    [
+      61,
+      175,
+      0.8,
+      1
+    ],
+    [
+      59,
+      195,
+      0.8,
+      1
+    ],
+    [
+      60,
+      196,
+      0.8,
+      1
+    ],
+    [
+      66,
+      112,
+      0.8,
+      1
+    ],
+    [
+      69,
+      115,
+      0.8,
+      1
+    ],
+    [
+      58,
+      178,
+      0.8,
+      1
+    ],
+    [
+      57,
+      213,
+      0.8,
+      1
+    ],
+    [
+      62,
+      141,
+      0.8,
+      1
+    ],
+    [
+      62,
+      163,
+      0.8,
+      1
+    ],
+    [
+      62,
+      170,
+      0.8,
+      1
+    ],
+    [
+      62,
+      108,
+      0.8,
+      1
+    ],
+    [
+      62,
+      132,
+      0.8,
+      1
+    ],
+    [
+      62,
+      176,
+      0.8,
+      1
+    ],
+    [
+      62,
+      149,
+      0.8,
+      1
+    ],
+    [
+      62,
+      156,
+      0.8,
+      1
+    ],
+    [
+      62,
+      122,
+      0.8,
+      1
+    ],
+    [
+      65,
+      135,
+      0.8,
+      1
+    ],
+    [
+      65,
+      111,
+      0.8,
+      1
+    ],
+    [
+      65,
+      125,
+      0.8,
+      1
+    ],
+    [
+      64,
+      110,
+      0.8,
+      1
+    ],
+    [
+      64,
+      124,
+      0.8,
+      1
+    ],
+    [
+      64,
+      134,
+      0.8,
+      1
+    ],
+    [
+      64,
+      143,
+      0.8,
+      1
+    ],
+    [
+      70,
+      116,
+      0.8,
+      1
+    ],
+    [
+      58,
+      145,
+      0.8,
+      1
+    ],
+    [
+      58,
+      190,
+      0.8,
+      1
+    ],
+    [
+      58,
+      118,
+      0.8,
+      1
+    ],
+    [
+      58,
+      152,
+      0.8,
+      1
+    ],
+    [
+      58,
+      128,
+      0.8,
+      1
+    ],
+    [
+      58,
+      186,
+      0.8,
+      1
+    ],
+    [
+      58,
+      182,
+      0.8,
+      1
+    ],
+    [
+      58,
+      172,
+      0.8,
+      1
+    ],
+    [
+      58,
+      159,
+      0.8,
+      1
+    ],
+    [
+      58,
+      166,
+      0.8,
+      1
+    ],
+    [
+      58,
+      194,
+      0.8,
+      1
+    ],
+    [
+      58,
+      198,
+      0.8,
+      1
+    ],
+    [
+      58,
+      104,
+      0.8,
+      1
+    ],
+    [
+      58,
+      200,
+      0.8,
+      1
+    ],
+    [
+      58,
+      137,
+      0.8,
+      1
+    ],
+    [
+      61,
+      162,
+      0.8,
+      1
+    ],
+    [
+      61,
+      169,
+      0.8,
+      1
+    ],
+    [
+      61,
+      148,
+      0.8,
+      1
+    ],
+    [
+      61,
+      140,
+      0.8,
+      1
+    ],
+    [
+      61,
+      131,
+      0.8,
+      1
+    ],
+    [
+      61,
+      107,
+      0.8,
+      1
+    ],
+    [
+      61,
+      155,
+      0.8,
+      1
+    ],
+    [
+      61,
+      121,
+      0.8,
+      1
+    ],
+    [
+      59,
+      167,
+      0.8,
+      1
+    ],
+    [
+      59,
+      146,
+      0.8,
+      1
+    ],
+    [
+      59,
+      191,
+      0.8,
+      1
+    ],
+    [
+      59,
+      153,
+      0.8,
+      1
+    ],
+    [
+      59,
+      187,
+      0.8,
+      1
+    ],
+    [
+      59,
+      183,
+      0.8,
+      1
+    ],
+    [
+      59,
+      160,
+      0.8,
+      1
+    ],
+    [
+      59,
+      179,
+      0.8,
+      1
+    ],
+    [
+      59,
+      129,
+      0.8,
+      1
+    ],
+    [
+      59,
+      105,
+      0.8,
+      1
+    ],
+    [
+      59,
+      119,
+      0.8,
+      1
+    ],
+    [
+      59,
+      138,
+      0.8,
+      1
+    ],
+    [
+      59,
+      173,
+      0.8,
+      1
+    ],
+    [
+      60,
+      130,
+      0.8,
+      1
+    ],
+    [
+      60,
+      188,
+      0.8,
+      1
+    ],
+    [
+      60,
+      174,
+      0.8,
+      1
+    ],
+    [
+      60,
+      147,
+      0.8,
+      1
+    ],
+    [
+      60,
+      184,
+      0.8,
+      1
+    ],
+    [
+      60,
+      168,
+      0.8,
+      1
+    ],
+    [
+      60,
+      154,
+      0.8,
+      1
+    ],
+    [
+      60,
+      120,
+      0.8,
+      1
+    ],
+    [
+      60,
+      106,
+      0.8,
+      1
+    ],
+    [
+      60,
+      192,
+      0.8,
+      1
+    ],
+    [
+      60,
+      180,
+      0.8,
+      1
+    ],
+    [
+      60,
+      139,
+      0.8,
+      1
+    ],
+    [
+      60,
+      161,
+      0.8,
+      1
+    ],
+    [
+      57,
+      117,
+      0.8,
+      1
+    ],
+    [
+      57,
+      144,
+      0.8,
+      1
+    ],
+    [
+      57,
+      151,
+      0.8,
+      1
+    ],
+    [
+      57,
+      201,
+      0.8,
+      1
+    ],
+    [
+      57,
+      202,
+      0.8,
+      1
+    ],
+    [
+      57,
+      203,
+      0.8,
+      1
+    ],
+    [
+      57,
+      136,
+      0.8,
+      1
+    ],
+    [
+      57,
+      212,
+      0.8,
+      1
+    ],
+    [
+      57,
+      210,
+      0.8,
+      1
+    ],
+    [
+      57,
+      177,
+      0.8,
+      1
+    ],
+    [
+      57,
+      208,
+      0.8,
+      1
+    ],
+    [
+      57,
+      158,
+      0.8,
+      1
+    ],
+    [
+      57,
+      205,
+      0.8,
+      1
+    ],
+    [
+      57,
+      193,
+      0.8,
+      1
+    ],
+    [
+      57,
+      127,
+      0.8,
+      1
+    ],
+    [
+      57,
+      171,
+      0.8,
+      1
+    ],
+    [
+      57,
+      185,
+      0.8,
+      1
+    ],
+    [
+      57,
+      204,
+      0.8,
+      1
+    ],
+    [
+      57,
+      211,
+      0.8,
+      1
+    ],
+    [
+      57,
+      181,
+      0.8,
+      1
+    ],
+    [
+      57,
+      197,
+      0.8,
+      1
+    ],
+    [
+      57,
+      165,
+      0.8,
+      1
+    ],
+    [
+      57,
+      207,
+      0.8,
+      1
+    ],
+    [
+      57,
+      206,
+      0.8,
+      1
+    ],
+    [
+      57,
+      209,
+      0.8,
+      1
+    ],
+    [
+      57,
+      199,
+      0.8,
+      1
+    ],
+    [
+      57,
+      103,
+      0.8,
+      1
+    ],
+    [
+      57,
+      189,
+      0.8,
+      1
+    ],
+    [
+      67,
+      113,
+      0.8,
+      1
+    ],
+    [
+      68,
+      114,
+      0.8,
+      1
+    ],
+    [
+      109,
+      123,
+      0.8,
+      1
+    ],
+    [
+      109,
+      133,
+      0.8,
+      1
+    ],
+    [
+      63,
+      109,
+      0.8,
+      1
+    ],
+    [
+      63,
+      157,
+      0.8,
+      1
+    ],
+    [
+      63,
+      150,
+      0.8,
+      1
+    ],
+    [
+      63,
+      164,
+      0.8,
+      1
+    ],
+    [
+      63,
+      123,
+      0.8,
+      1
+    ],
+    [
+      63,
+      133,
+      0.8,
+      1
+    ],
+    [
+      63,
+      142,
+      0.8,
+      1
+    ],
+    [
+      123,
+      142,
+      0.8,
+      1
+    ],
+    [
+      133,
+      142,
+      0.8,
+      1
+    ],
+    [
+      109,
+      150,
+      0.8,
+      1
+    ]
+  ]
+}

@@ -1,0 +1,5305 @@
+{
+  "slug": "school-management-system",
+  "name": "School Management System",
+  "galaxy": "institutions",
+  "domain": "University & EdTech",
+  "status": "Live",
+  "graphSource": "school.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 159,
+    "links": 157,
+    "communities": 48,
+    "files": 47
+  },
+  "counts": {
+    "dirs": 8,
+    "files": 47,
+    "symbols": 159,
+    "hierarchyEdges": 214,
+    "dependencyEdges": 161
+  },
+  "stars": [
+    {
+      "id": "school-management-system-repo",
+      "kind": "repo",
+      "label": "School Management System",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "public/index.php",
+      "nodeCount": 159,
+      "dirCount": 8,
+      "fileCount": 47,
+      "linkCount": 157
+    },
+    {
+      "id": "school-management-system-dir-0",
+      "kind": "dir",
+      "label": "public",
+      "dir": "public",
+      "parentIdx": 0,
+      "orbitRadius": 4.758,
+      "orbitAngle": 6.126,
+      "orbitTilt": 0.555,
+      "orbitSpeed": 0.051,
+      "x": 4.699,
+      "y": -0.632,
+      "z": -0.393,
+      "weight": 0.84,
+      "file": "public/index.php",
+      "fileCount": 25,
+      "nodeCount": 42
+    },
+    {
+      "id": "school-management-system-dir-1",
+      "kind": "dir",
+      "label": "src/Controllers",
+      "dir": "src/Controllers",
+      "parentIdx": 0,
+      "orbitRadius": 4.844,
+      "orbitAngle": 2.243,
+      "orbitTilt": -0.595,
+      "orbitSpeed": -0.038,
+      "x": -3.016,
+      "y": 3.138,
+      "z": -2.126,
+      "weight": 0.828,
+      "file": "src/Controllers/AdminController.php",
+      "fileCount": 7,
+      "nodeCount": 66
+    },
+    {
+      "id": "school-management-system-dir-2",
+      "kind": "dir",
+      "label": "public/api",
+      "dir": "public/api",
+      "parentIdx": 0,
+      "orbitRadius": 5.282,
+      "orbitAngle": 4.643,
+      "orbitTilt": 0.379,
+      "orbitSpeed": 0.044,
+      "x": -0.367,
+      "y": -4.896,
+      "z": -1.949,
+      "weight": 0.7,
+      "file": "public/api/csv_export.php",
+      "fileCount": 6,
+      "nodeCount": 6
+    },
+    {
+      "id": "school-management-system-dir-3",
+      "kind": "dir",
+      "label": "src/Helpers",
+      "dir": "src/Helpers",
+      "parentIdx": 0,
+      "orbitRadius": 5.787,
+      "orbitAngle": 0.76,
+      "orbitTilt": -0.648,
+      "orbitSpeed": -0.05,
+      "x": 4.196,
+      "y": 3.178,
+      "z": -2.405,
+      "weight": 0.749,
+      "file": "src/Helpers/functions.php",
+      "fileCount": 2,
+      "nodeCount": 28
+    },
+    {
+      "id": "school-management-system-dir-4",
+      "kind": "dir",
+      "label": "src/Views",
+      "dir": "src/Views",
+      "parentIdx": 0,
+      "orbitRadius": 6.288,
+      "orbitAngle": 3.16,
+      "orbitTilt": 0.776,
+      "orbitSpeed": 0.04,
+      "x": -6.287,
+      "y": -0.081,
+      "z": -0.079,
+      "weight": 0.643,
+      "file": "src/Views/footer.php",
+      "fileCount": 3,
+      "nodeCount": 3
+    },
+    {
+      "id": "school-management-system-dir-5",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 6.958,
+      "orbitAngle": 5.56,
+      "orbitTilt": -0.78,
+      "orbitSpeed": -0.053,
+      "x": 5.214,
+      "y": -3.275,
+      "z": 3.241,
+      "weight": 0.659,
+      "file": "composer.json",
+      "fileCount": 2,
+      "nodeCount": 7
+    },
+    {
+      "id": "school-management-system-dir-6",
+      "kind": "dir",
+      "label": "src/Auth",
+      "dir": "src/Auth",
+      "parentIdx": 0,
+      "orbitRadius": 7.831,
+      "orbitAngle": 1.676,
+      "orbitTilt": 0.408,
+      "orbitSpeed": 0.053,
+      "x": -0.825,
+      "y": 7.15,
+      "z": 3.087,
+      "weight": 0.634,
+      "file": "src/Auth/Auth.php",
+      "fileCount": 1,
+      "nodeCount": 6
+    },
+    {
+      "id": "school-management-system-dir-7",
+      "kind": "dir",
+      "label": "config",
+      "dir": "config",
+      "parentIdx": 0,
+      "orbitRadius": 8.346,
+      "orbitAngle": 4.076,
+      "orbitTilt": -0.595,
+      "orbitSpeed": -0.042,
+      "x": -4.958,
+      "y": -5.56,
+      "z": 3.764,
+      "weight": 0.562,
+      "file": "config/db.php",
+      "fileCount": 1,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-0",
+      "kind": "file",
+      "label": "Helpers / Functions",
+      "dir": "src/Helpers",
+      "parentIdx": 4,
+      "file": "src/Helpers/functions.php",
+      "symbols": [
+        "Helpers/functions.php",
+        "isLoggedIn()"
+      ],
+      "orbitRadius": 1.651,
+      "orbitSpeed": 0.127,
+      "x": 4.662,
+      "y": 4.751,
+      "z": -2.59,
+      "weight": 0.52,
+      "nodeCount": 24
+    },
+    {
+      "id": "school-management-system-file-1",
+      "kind": "file",
+      "label": "Controllers / AdminController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/AdminController.php",
+      "symbols": [
+        "Admincontroller.createUser()",
+        "Admincontroller.assignDesignations()"
+      ],
+      "orbitRadius": 1.689,
+      "orbitSpeed": -0.13,
+      "x": -3.355,
+      "y": 4.769,
+      "z": -2.405,
+      "weight": 0.502,
+      "nodeCount": 17
+    },
+    {
+      "id": "school-management-system-file-2",
+      "kind": "file",
+      "label": "Controllers / AcademicController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/AcademicController.php",
+      "symbols": [
+        "Academiccontroller.uploadToExternalStorage()",
+        "Academiccontroller.uploadResource()"
+      ],
+      "orbitRadius": 1.431,
+      "orbitSpeed": 0.091,
+      "x": -3.352,
+      "y": 4.43,
+      "z": -1.609,
+      "weight": 0.451,
+      "nodeCount": 10
+    },
+    {
+      "id": "school-management-system-file-3",
+      "kind": "file",
+      "label": "Controllers / FacultyController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/FacultyController.php",
+      "symbols": [
+        "Facultycontroller.createFacultyMember()",
+        "Facultycontroller.canManageUsers()"
+      ],
+      "orbitRadius": 1.665,
+      "orbitSpeed": -0.124,
+      "x": -3.201,
+      "y": 4.066,
+      "z": -3.496,
+      "weight": 0.451,
+      "nodeCount": 10
+    },
+    {
+      "id": "school-management-system-file-4",
+      "kind": "file",
+      "label": "Controllers / ChatController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/ChatController.php",
+      "symbols": [
+        "Chatcontroller.uploadToExternalStorage()",
+        "Chatcontroller.formatActivityTime()"
+      ],
+      "orbitRadius": 1.741,
+      "orbitSpeed": 0.136,
+      "x": -1.674,
+      "y": 3.381,
+      "z": -1.045,
+      "weight": 0.442,
+      "nodeCount": 9
+    },
+    {
+      "id": "school-management-system-file-5",
+      "kind": "file",
+      "label": "Helpers / Storage",
+      "dir": "src/Helpers",
+      "parentIdx": 4,
+      "file": "src/Helpers/Storage.php",
+      "symbols": [
+        "Storage.upload()",
+        "Storage.__construct()"
+      ],
+      "orbitRadius": 1.77,
+      "orbitSpeed": -0.068,
+      "x": 2.763,
+      "y": 2.14,
+      "z": -2.38,
+      "weight": 0.412,
+      "nodeCount": 4
+    },
+    {
+      "id": "school-management-system-file-6",
+      "kind": "file",
+      "label": "Public / Index",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/index.php",
+      "symbols": [
+        "loadChat()",
+        "loadConversations()"
+      ],
+      "orbitRadius": 1.71,
+      "orbitSpeed": 0.105,
+      "x": 5.209,
+      "y": 1,
+      "z": -0.392,
+      "weight": 0.442,
+      "nodeCount": 11
+    },
+    {
+      "id": "school-management-system-file-7",
+      "kind": "file",
+      "label": "Controllers / CsvController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/CsvController.php",
+      "symbols": [
+        "Csvcontroller.bulkCreateUsers()",
+        "Csvcontroller.handleCsvUpload()"
+      ],
+      "orbitRadius": 1.654,
+      "orbitSpeed": -0.077,
+      "x": -4.643,
+      "y": 3.093,
+      "z": -2.42,
+      "weight": 0.433,
+      "nodeCount": 9
+    },
+    {
+      "id": "school-management-system-file-8",
+      "kind": "file",
+      "label": "Auth / Auth",
+      "dir": "src/Auth",
+      "parentIdx": 7,
+      "file": "src/Auth/Auth.php",
+      "symbols": [
+        "Auth.__construct()",
+        "Auth.login()"
+      ],
+      "orbitRadius": 1.628,
+      "orbitSpeed": 0.134,
+      "x": 0.389,
+      "y": 8.229,
+      "z": 3.197,
+      "weight": 0.386,
+      "nodeCount": 6
+    },
+    {
+      "id": "school-management-system-file-9",
+      "kind": "file",
+      "label": "Controllers / AttendanceController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/AttendanceController.php",
+      "symbols": [
+        "Attendancecontroller.__construct()",
+        "Attendancecontroller.getAttendance()"
+      ],
+      "orbitRadius": 1.606,
+      "orbitSpeed": -0.068,
+      "x": -2.022,
+      "y": 2.229,
+      "z": -3,
+      "weight": 0.386,
+      "nodeCount": 6
+    },
+    {
+      "id": "school-management-system-file-10",
+      "kind": "file",
+      "label": "Controllers / UserController",
+      "dir": "src/Controllers",
+      "parentIdx": 2,
+      "file": "src/Controllers/UserController.php",
+      "symbols": [
+        "Usercontroller.__construct()",
+        "Usercontroller.changePassword()"
+      ],
+      "orbitRadius": 1.646,
+      "orbitSpeed": 0.107,
+      "x": -3.436,
+      "y": 1.56,
+      "z": -2.331,
+      "weight": 0.369,
+      "nodeCount": 5
+    },
+    {
+      "id": "school-management-system-file-11",
+      "kind": "file",
+      "label": "Public / Dashboard",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/dashboard.php",
+      "symbols": [
+        "attendanceChart",
+        "ctx"
+      ],
+      "orbitRadius": 1.734,
+      "orbitSpeed": -0.136,
+      "x": 4.42,
+      "y": 1.041,
+      "z": -0.035,
+      "weight": 0.326,
+      "nodeCount": 3
+    },
+    {
+      "id": "school-management-system-file-12",
+      "kind": "file",
+      "label": "Public / Profile",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/profile.php",
+      "symbols": [
+        "toggleEditMode()",
+        "togglePasswordSection()"
+      ],
+      "orbitRadius": 1.714,
+      "orbitSpeed": 0.075,
+      "x": 5.35,
+      "y": 0.73,
+      "z": -1.205,
+      "weight": 0.326,
+      "nodeCount": 3
+    },
+    {
+      "id": "school-management-system-file-13",
+      "kind": "file",
+      "label": "Generate Demo Data",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "generate_demo_data.php",
+      "symbols": [
+        "append()"
+      ],
+      "orbitRadius": 1.611,
+      "orbitSpeed": -0.085,
+      "x": 5.978,
+      "y": -1.894,
+      "z": 3.569,
+      "weight": 0.296,
+      "nodeCount": 2
+    },
+    {
+      "id": "school-management-system-file-14",
+      "kind": "file",
+      "label": "Public / Attendance",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/attendance.php",
+      "symbols": [
+        "mark()"
+      ],
+      "orbitRadius": 1.716,
+      "orbitSpeed": 0.134,
+      "x": 5.61,
+      "y": 0.602,
+      "z": 0.378,
+      "weight": 0.296,
+      "nodeCount": 2
+    },
+    {
+      "id": "school-management-system-file-15",
+      "kind": "file",
+      "label": "Public / Manage Parents",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/manage_parents.php",
+      "symbols": [
+        "loadStudents()"
+      ],
+      "orbitRadius": 1.67,
+      "orbitSpeed": -0.066,
+      "x": 3.712,
+      "y": 0.689,
+      "z": -0.651,
+      "weight": 0.296,
+      "nodeCount": 2
+    },
+    {
+      "id": "school-management-system-file-16",
+      "kind": "file",
+      "label": "Public / Manage Students",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/manage_students.php",
+      "symbols": [
+        "loadClasses()"
+      ],
+      "orbitRadius": 1.746,
+      "orbitSpeed": 0.126,
+      "x": 6.182,
+      "y": 0.202,
+      "z": -0.784,
+      "weight": 0.296,
+      "nodeCount": 2
+    },
+    {
+      "id": "school-management-system-file-17",
+      "kind": "file",
+      "label": "Composer",
+      "dir": "(root)",
+      "parentIdx": 6,
+      "file": "composer.json",
+      "symbols": [
+        "require",
+        "aws/aws-sdk-php"
+      ],
+      "orbitRadius": 1.666,
+      "orbitSpeed": -0.119,
+      "x": 5.639,
+      "y": -4.875,
+      "z": 3.423,
+      "weight": 0.369,
+      "nodeCount": 5
+    },
+    {
+      "id": "school-management-system-file-18",
+      "kind": "file",
+      "label": "Config / Db",
+      "dir": "config",
+      "parentIdx": 8,
+      "file": "config/db.php",
+      "symbols": [],
+      "orbitRadius": 1.588,
+      "orbitSpeed": 0.131,
+      "x": -3.433,
+      "y": -5.974,
+      "z": 3.915,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-19",
+      "kind": "file",
+      "label": "Api / Csv Export",
+      "dir": "public/api",
+      "parentIdx": 3,
+      "file": "public/api/csv_export.php",
+      "symbols": [],
+      "orbitRadius": 1.598,
+      "orbitSpeed": -0.095,
+      "x": -0.457,
+      "y": -3.335,
+      "z": -2.278,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-20",
+      "kind": "file",
+      "label": "Api / Csv Template",
+      "dir": "public/api",
+      "parentIdx": 3,
+      "file": "public/api/csv_template.php",
+      "symbols": [],
+      "orbitRadius": 1.613,
+      "orbitSpeed": 0.122,
+      "x": -1.847,
+      "y": -4.524,
+      "z": -1.426,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-21",
+      "kind": "file",
+      "label": "Api / Csv Upload",
+      "dir": "public/api",
+      "parentIdx": 3,
+      "file": "public/api/csv_upload.php",
+      "symbols": [],
+      "orbitRadius": 1.629,
+      "orbitSpeed": -0.067,
+      "x": -0.577,
+      "y": -5.292,
+      "z": -3.514,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-22",
+      "kind": "file",
+      "label": "Api / Get Classes",
+      "dir": "public/api",
+      "parentIdx": 3,
+      "file": "public/api/get_classes.php",
+      "symbols": [],
+      "orbitRadius": 1.632,
+      "orbitSpeed": 0.095,
+      "x": 0.557,
+      "y": -5.957,
+      "z": -1.124,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-23",
+      "kind": "file",
+      "label": "Api / Get Messages",
+      "dir": "public/api",
+      "parentIdx": 3,
+      "file": "public/api/get_messages.php",
+      "symbols": [],
+      "orbitRadius": 1.692,
+      "orbitSpeed": -0.148,
+      "x": -1.468,
+      "y": -6.149,
+      "z": -2.233,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-24",
+      "kind": "file",
+      "label": "Api / Get Students",
+      "dir": "public/api",
+      "parentIdx": 3,
+      "file": "public/api/get_students.php",
+      "symbols": [],
+      "orbitRadius": 1.71,
+      "orbitSpeed": 0.135,
+      "x": -0.397,
+      "y": -6.602,
+      "z": -2.057,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-25",
+      "kind": "file",
+      "label": "Public / Children",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/children.php",
+      "symbols": [],
+      "orbitRadius": 1.688,
+      "orbitSpeed": -0.109,
+      "x": 4.371,
+      "y": 0.392,
+      "z": 0.909,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-26",
+      "kind": "file",
+      "label": "Public / Classes",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/classes.php",
+      "symbols": [],
+      "orbitRadius": 1.654,
+      "orbitSpeed": 0.131,
+      "x": 4.076,
+      "y": 0.211,
+      "z": -1.672,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-27",
+      "kind": "file",
+      "label": "Public / Faculty",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/faculty.php",
+      "symbols": [],
+      "orbitRadius": 1.724,
+      "orbitSpeed": -0.116,
+      "x": 6.276,
+      "y": -0.201,
+      "z": 0.155,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-28",
+      "kind": "file",
+      "label": "Public / Friends",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/friends.php",
+      "symbols": [],
+      "orbitRadius": 1.695,
+      "orbitSpeed": 0.126,
+      "x": 3.103,
+      "y": -0.152,
+      "z": -0.084,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-29",
+      "kind": "file",
+      "label": "Public / Lms",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/lms.php",
+      "symbols": [],
+      "orbitRadius": 1.723,
+      "orbitSpeed": -0.13,
+      "x": 5.61,
+      "y": -0.366,
+      "z": -1.831,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-30",
+      "kind": "file",
+      "label": "Public / Login",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/login.php",
+      "symbols": [],
+      "orbitRadius": 1.706,
+      "orbitSpeed": 0.109,
+      "x": 5.618,
+      "y": -0.529,
+      "z": 1.041,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-31",
+      "kind": "file",
+      "label": "Public / Logout",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/logout.php",
+      "symbols": [],
+      "orbitRadius": 1.652,
+      "orbitSpeed": -0.147,
+      "x": 3.393,
+      "y": -0.717,
+      "z": -1.401,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-32",
+      "kind": "file",
+      "label": "Public / Manage Classes",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/manage_classes.php",
+      "symbols": [],
+      "orbitRadius": 1.768,
+      "orbitSpeed": 0.103,
+      "x": 6.45,
+      "y": -0.757,
+      "z": -0.599,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-33",
+      "kind": "file",
+      "label": "Public / Manage Faculty",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/manage_faculty.php",
+      "symbols": [],
+      "orbitRadius": 1.682,
+      "orbitSpeed": -0.074,
+      "x": 3.892,
+      "y": -1.081,
+      "z": 1.013,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-34",
+      "kind": "file",
+      "label": "Public / Manage Schools",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/manage_schools.php",
+      "symbols": [],
+      "orbitRadius": 1.69,
+      "orbitSpeed": 0.084,
+      "x": 5.07,
+      "y": -1.2,
+      "z": -1.941,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-35",
+      "kind": "file",
+      "label": "Public / Manage Teachers",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/manage_teachers.php",
+      "symbols": [],
+      "orbitRadius": 1.727,
+      "orbitSpeed": -0.109,
+      "x": 6.263,
+      "y": -1.097,
+      "z": 0.177,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-36",
+      "kind": "file",
+      "label": "Public / My Attendance",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/my_attendance.php",
+      "symbols": [],
+      "orbitRadius": 1.682,
+      "orbitSpeed": 0.115,
+      "x": 3.303,
+      "y": -1.568,
+      "z": -0.439,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-37",
+      "kind": "file",
+      "label": "Public / My Results",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/my_results.php",
+      "symbols": [],
+      "orbitRadius": 1.768,
+      "orbitSpeed": -0.088,
+      "x": 6.136,
+      "y": -1.453,
+      "z": -1.016,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-38",
+      "kind": "file",
+      "label": "Public / Register",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/register.php",
+      "symbols": [],
+      "orbitRadius": 1.7,
+      "orbitSpeed": 0.104,
+      "x": 5.068,
+      "y": -1.801,
+      "z": 0.785,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-39",
+      "kind": "file",
+      "label": "Public / Results",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/results.php",
+      "symbols": [],
+      "orbitRadius": 1.712,
+      "orbitSpeed": -0.114,
+      "x": 4.036,
+      "y": -1.996,
+      "z": -1.187,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-40",
+      "kind": "file",
+      "label": "Public / Schools",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/schools.php",
+      "symbols": [],
+      "orbitRadius": 1.726,
+      "orbitSpeed": 0.103,
+      "x": 5.953,
+      "y": -1.809,
+      "z": -0.239,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-41",
+      "kind": "file",
+      "label": "Public / User Detail",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/user_detail.php",
+      "symbols": [],
+      "orbitRadius": 1.673,
+      "orbitSpeed": -0.136,
+      "x": 4.306,
+      "y": -2.215,
+      "z": -0.022,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-42",
+      "kind": "file",
+      "label": "Public / Users",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/users.php",
+      "symbols": [],
+      "orbitRadius": 1.776,
+      "orbitSpeed": 0.139,
+      "x": 5.247,
+      "y": -2.173,
+      "z": -1.085,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-43",
+      "kind": "file",
+      "label": "Public / Verify",
+      "dir": "public",
+      "parentIdx": 1,
+      "file": "public/verify.php",
+      "symbols": [],
+      "orbitRadius": 1.721,
+      "orbitSpeed": -0.098,
+      "x": 5.149,
+      "y": -2.286,
+      "z": -0.24,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-44",
+      "kind": "file",
+      "label": "Views / Footer",
+      "dir": "src/Views",
+      "parentIdx": 5,
+      "file": "src/Views/footer.php",
+      "symbols": [],
+      "orbitRadius": 1.654,
+      "orbitSpeed": 0.15,
+      "x": -6.915,
+      "y": 1.449,
+      "z": -0.085,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-45",
+      "kind": "file",
+      "label": "Views / Header",
+      "dir": "src/Views",
+      "parentIdx": 5,
+      "file": "src/Views/header.php",
+      "symbols": [],
+      "orbitRadius": 1.668,
+      "orbitSpeed": -0.091,
+      "x": -7.727,
+      "y": -0.088,
+      "z": 0.763,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-file-46",
+      "kind": "file",
+      "label": "Views / Sidebar",
+      "dir": "src/Views",
+      "parentIdx": 5,
+      "file": "src/Views/sidebar.php",
+      "symbols": [],
+      "orbitRadius": 1.649,
+      "orbitSpeed": 0.131,
+      "x": -6.945,
+      "y": -1.592,
+      "z": -0.085,
+      "weight": 0.253,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-0",
+      "kind": "symbol",
+      "label": "Helpers/functions.php",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 5.61,
+      "z": -2.59,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-1",
+      "kind": "symbol",
+      "label": "AdminController",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.778,
+      "y": 5.283,
+      "z": -2.114,
+      "weight": 0.279,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-2",
+      "kind": "symbol",
+      "label": "AcademicController",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.305,
+      "y": 4.619,
+      "z": -2.008,
+      "weight": 0.217,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-3",
+      "kind": "symbol",
+      "label": "FacultyController",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -2.765,
+      "y": 4.066,
+      "z": -3.069,
+      "weight": 0.217,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-4",
+      "kind": "symbol",
+      "label": "ChatController",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -2.561,
+      "y": 3.063,
+      "z": -1.163,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-5",
+      "kind": "symbol",
+      "label": "Storage",
+      "dir": "src/Helpers",
+      "parentIdx": 14,
+      "file": "src/Helpers/Storage.php",
+      "x": 3.376,
+      "y": 1.49,
+      "z": -2.673,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-6",
+      "kind": "symbol",
+      "label": "index.php",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 5.209,
+      "y": 0.489,
+      "z": -0.392,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-7",
+      "kind": "symbol",
+      "label": "CsvController",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -4.643,
+      "y": 3.747,
+      "z": -2.42,
+      "weight": 0.21,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-8",
+      "kind": "symbol",
+      "label": "Auth",
+      "dir": "src/Auth",
+      "parentIdx": 17,
+      "file": "src/Auth/Auth.php",
+      "x": 0.834,
+      "y": 8.653,
+      "z": 3.319,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-9",
+      "kind": "symbol",
+      "label": "AttendanceController",
+      "dir": "src/Controllers",
+      "parentIdx": 18,
+      "file": "src/Controllers/AttendanceController.php",
+      "x": -2.702,
+      "y": 2.489,
+      "z": -2.789,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-10",
+      "kind": "symbol",
+      "label": "UserController",
+      "dir": "src/Controllers",
+      "parentIdx": 19,
+      "file": "src/Controllers/UserController.php",
+      "x": -3.187,
+      "y": 1.56,
+      "z": -2.73,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-11",
+      "kind": "symbol",
+      "label": "dashboard.php",
+      "dir": "public",
+      "parentIdx": 20,
+      "file": "public/dashboard.php",
+      "x": 4.626,
+      "y": 0.798,
+      "z": 0.458,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-12",
+      "kind": "symbol",
+      "label": "profile.php",
+      "dir": "public",
+      "parentIdx": 21,
+      "file": "public/profile.php",
+      "x": 4.967,
+      "y": 0.334,
+      "z": -1.372,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-13",
+      "kind": "symbol",
+      "label": "append()",
+      "dir": "(root)",
+      "parentIdx": 22,
+      "file": "generate_demo_data.php",
+      "x": 5.978,
+      "y": -2.718,
+      "z": 3.569,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-14",
+      "kind": "symbol",
+      "label": "mark()",
+      "dir": "public",
+      "parentIdx": 23,
+      "file": "public/attendance.php",
+      "x": 5.61,
+      "y": 1.689,
+      "z": 0.378,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-15",
+      "kind": "symbol",
+      "label": "loadStudents()",
+      "dir": "public",
+      "parentIdx": 24,
+      "file": "public/manage_parents.php",
+      "x": 3.652,
+      "y": 1.107,
+      "z": -0.999,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-16",
+      "kind": "symbol",
+      "label": "loadClasses()",
+      "dir": "public",
+      "parentIdx": 25,
+      "file": "public/manage_students.php",
+      "x": 6.917,
+      "y": 0.542,
+      "z": -0.319,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-17",
+      "kind": "symbol",
+      "label": "require",
+      "dir": "(root)",
+      "parentIdx": 26,
+      "file": "composer.json",
+      "x": 4.768,
+      "y": -4.875,
+      "z": 3.45,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-18",
+      "kind": "symbol",
+      "label": "db.php",
+      "dir": "config",
+      "parentIdx": 27,
+      "file": "config/db.php",
+      "x": -3.042,
+      "y": -6.169,
+      "z": 3.623,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-19",
+      "kind": "symbol",
+      "label": "csv_export.php",
+      "dir": "public/api",
+      "parentIdx": 28,
+      "file": "public/api/csv_export.php",
+      "x": -0.473,
+      "y": -3.643,
+      "z": -2.02,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-20",
+      "kind": "symbol",
+      "label": "csv_template.php",
+      "dir": "public/api",
+      "parentIdx": 29,
+      "file": "public/api/csv_template.php",
+      "x": -1.847,
+      "y": -5.467,
+      "z": -1.426,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-21",
+      "kind": "symbol",
+      "label": "csv_upload.php",
+      "dir": "public/api",
+      "parentIdx": 30,
+      "file": "public/api/csv_upload.php",
+      "x": -0.577,
+      "y": -4.443,
+      "z": -3.514,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-22",
+      "kind": "symbol",
+      "label": "get_classes.php",
+      "dir": "public/api",
+      "parentIdx": 31,
+      "file": "public/api/get_classes.php",
+      "x": 0.06,
+      "y": -5.415,
+      "z": -0.865,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-23",
+      "kind": "symbol",
+      "label": "get_messages.php",
+      "dir": "public/api",
+      "parentIdx": 32,
+      "file": "public/api/get_messages.php",
+      "x": -1.254,
+      "y": -5.804,
+      "z": -2.946,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-24",
+      "kind": "symbol",
+      "label": "get_students.php",
+      "dir": "public/api",
+      "parentIdx": 33,
+      "file": "public/api/get_students.php",
+      "x": 0.146,
+      "y": -6.602,
+      "z": -1.346,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-25",
+      "kind": "symbol",
+      "label": "children.php",
+      "dir": "public",
+      "parentIdx": 34,
+      "file": "public/children.php",
+      "x": 3.921,
+      "y": 0.225,
+      "z": 0.801,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-26",
+      "kind": "symbol",
+      "label": "classes.php",
+      "dir": "public",
+      "parentIdx": 35,
+      "file": "public/classes.php",
+      "x": 4.674,
+      "y": -0.378,
+      "z": -1.879,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-27",
+      "kind": "symbol",
+      "label": "faculty.php",
+      "dir": "public",
+      "parentIdx": 36,
+      "file": "public/faculty.php",
+      "x": 6.276,
+      "y": -1.021,
+      "z": 0.155,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-28",
+      "kind": "symbol",
+      "label": "friends.php",
+      "dir": "public",
+      "parentIdx": 37,
+      "file": "public/friends.php",
+      "x": 3.103,
+      "y": 0.91,
+      "z": -0.084,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-29",
+      "kind": "symbol",
+      "label": "lms.php",
+      "dir": "public",
+      "parentIdx": 38,
+      "file": "public/lms.php",
+      "x": 6.289,
+      "y": 0.32,
+      "z": -1.563,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-30",
+      "kind": "symbol",
+      "label": "login.php",
+      "dir": "public",
+      "parentIdx": 39,
+      "file": "public/login.php",
+      "x": 5.106,
+      "y": -0.342,
+      "z": 1.142,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-31",
+      "kind": "symbol",
+      "label": "logout.php",
+      "dir": "public",
+      "parentIdx": 40,
+      "file": "public/logout.php",
+      "x": 3.84,
+      "y": -0.717,
+      "z": -1.923,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-32",
+      "kind": "symbol",
+      "label": "manage_classes.php",
+      "dir": "public",
+      "parentIdx": 41,
+      "file": "public/manage_classes.php",
+      "x": 6.59,
+      "y": -1.049,
+      "z": 0.012,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-33",
+      "kind": "symbol",
+      "label": "manage_faculty.php",
+      "dir": "public",
+      "parentIdx": 42,
+      "file": "public/manage_faculty.php",
+      "x": 3.435,
+      "y": -1.598,
+      "z": 0.748,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-34",
+      "kind": "symbol",
+      "label": "manage_schools.php",
+      "dir": "public",
+      "parentIdx": 43,
+      "file": "public/manage_schools.php",
+      "x": 5.07,
+      "y": -2.152,
+      "z": -1.941,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-35",
+      "kind": "symbol",
+      "label": "manage_teachers.php",
+      "dir": "public",
+      "parentIdx": 44,
+      "file": "public/manage_teachers.php",
+      "x": 6.263,
+      "y": -0.091,
+      "z": 0.177,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-36",
+      "kind": "symbol",
+      "label": "my_attendance.php",
+      "dir": "public",
+      "parentIdx": 45,
+      "file": "public/my_attendance.php",
+      "x": 3.306,
+      "y": -1.075,
+      "z": -0.852,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-37",
+      "kind": "symbol",
+      "label": "my_results.php",
+      "dir": "public",
+      "parentIdx": 46,
+      "file": "public/my_results.php",
+      "x": 6.784,
+      "y": -1.112,
+      "z": -0.48,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-38",
+      "kind": "symbol",
+      "label": "register.php",
+      "dir": "public",
+      "parentIdx": 47,
+      "file": "public/register.php",
+      "x": 4.121,
+      "y": -1.801,
+      "z": 0.719,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-39",
+      "kind": "symbol",
+      "label": "results.php",
+      "dir": "public",
+      "parentIdx": 48,
+      "file": "public/results.php",
+      "x": 4.613,
+      "y": -2.252,
+      "z": -1.516,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-40",
+      "kind": "symbol",
+      "label": "schools.php",
+      "dir": "public",
+      "parentIdx": 49,
+      "file": "public/schools.php",
+      "x": 5.868,
+      "y": -2.231,
+      "z": 0.11,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-41",
+      "kind": "symbol",
+      "label": "user_detail.php",
+      "dir": "public",
+      "parentIdx": 50,
+      "file": "public/user_detail.php",
+      "x": 4.306,
+      "y": -3.245,
+      "z": -0.022,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-42",
+      "kind": "symbol",
+      "label": "users.php",
+      "dir": "public",
+      "parentIdx": 51,
+      "file": "public/users.php",
+      "x": 5.247,
+      "y": -1.472,
+      "z": -1.085,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-43",
+      "kind": "symbol",
+      "label": "verify.php",
+      "dir": "public",
+      "parentIdx": 52,
+      "file": "public/verify.php",
+      "x": 4.62,
+      "y": -1.754,
+      "z": -0.036,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-44",
+      "kind": "symbol",
+      "label": "footer.php",
+      "dir": "src/Views",
+      "parentIdx": 53,
+      "file": "src/Views/footer.php",
+      "x": -6.741,
+      "y": 1.626,
+      "z": -0.437,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-45",
+      "kind": "symbol",
+      "label": "header.php",
+      "dir": "src/Views",
+      "parentIdx": 54,
+      "file": "src/Views/header.php",
+      "x": -7.365,
+      "y": -0.088,
+      "z": 1.43,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-46",
+      "kind": "symbol",
+      "label": "sidebar.php",
+      "dir": "src/Views",
+      "parentIdx": 55,
+      "file": "src/Views/sidebar.php",
+      "x": -7.524,
+      "y": -1.819,
+      "z": -0.291,
+      "weight": 0.14,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-47",
+      "kind": "symbol",
+      "label": "isLoggedIn()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 5.111,
+      "y": 4.33,
+      "z": -2.694,
+      "weight": 0.203,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-48",
+      "kind": "symbol",
+      "label": "AdminController.createUser()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.355,
+      "y": 4.153,
+      "z": -2.405,
+      "weight": 0.182,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-49",
+      "kind": "symbol",
+      "label": "AcademicController.uploadToExternalStorage()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.352,
+      "y": 5.278,
+      "z": -1.609,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-50",
+      "kind": "symbol",
+      "label": "FacultyController.createFacultyMember()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -2.776,
+      "y": 4.532,
+      "z": -3.27,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-51",
+      "kind": "symbol",
+      "label": "ChatController.uploadToExternalStorage()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -2.693,
+      "y": 3.744,
+      "z": -0.95,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-52",
+      "kind": "symbol",
+      "label": "Storage.upload()",
+      "dir": "src/Helpers",
+      "parentIdx": 14,
+      "file": "src/Helpers/Storage.php",
+      "x": 3.402,
+      "y": 2.14,
+      "z": -2.943,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-53",
+      "kind": "symbol",
+      "label": "loadChat()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 5.233,
+      "y": 0.765,
+      "z": 0.107,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-54",
+      "kind": "symbol",
+      "label": "CsvController.bulkCreateUsers()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -5.021,
+      "y": 2.611,
+      "z": -2.708,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-55",
+      "kind": "symbol",
+      "label": "Auth.__construct()",
+      "dir": "src/Auth",
+      "parentIdx": 17,
+      "file": "src/Auth/Auth.php",
+      "x": 0.389,
+      "y": 7.676,
+      "z": 3.197,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-56",
+      "kind": "symbol",
+      "label": "AttendanceController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 18,
+      "file": "src/Controllers/AttendanceController.php",
+      "x": -2.022,
+      "y": 3.232,
+      "z": -3,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-57",
+      "kind": "symbol",
+      "label": "UserController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 19,
+      "file": "src/Controllers/UserController.php",
+      "x": -3.362,
+      "y": 2.041,
+      "z": -2.73,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-58",
+      "kind": "symbol",
+      "label": "attendanceChart",
+      "dir": "public",
+      "parentIdx": 20,
+      "file": "public/dashboard.php",
+      "x": 4.76,
+      "y": 1.253,
+      "z": 0.335,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-59",
+      "kind": "symbol",
+      "label": "toggleEditMode()",
+      "dir": "public",
+      "parentIdx": 21,
+      "file": "public/profile.php",
+      "x": 4.706,
+      "y": 0.73,
+      "z": -1.316,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-60",
+      "kind": "symbol",
+      "label": "generate_demo_data.php",
+      "dir": "(root)",
+      "parentIdx": 22,
+      "file": "generate_demo_data.php",
+      "x": 6.535,
+      "y": -2.12,
+      "z": 3.332,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-61",
+      "kind": "symbol",
+      "label": "attendance.php",
+      "dir": "public",
+      "parentIdx": 23,
+      "file": "public/attendance.php",
+      "x": 5.411,
+      "y": 0.024,
+      "z": 0.839,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-62",
+      "kind": "symbol",
+      "label": "manage_parents.php",
+      "dir": "public",
+      "parentIdx": 24,
+      "file": "public/manage_parents.php",
+      "x": 3.712,
+      "y": -0.341,
+      "z": -0.651,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-63",
+      "kind": "symbol",
+      "label": "manage_students.php",
+      "dir": "public",
+      "parentIdx": 25,
+      "file": "public/manage_students.php",
+      "x": 6.182,
+      "y": 0.758,
+      "z": -0.784,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-64",
+      "kind": "symbol",
+      "label": "aws/aws-sdk-php",
+      "dir": "(root)",
+      "parentIdx": 26,
+      "file": "composer.json",
+      "x": 5.195,
+      "y": -4.454,
+      "z": 3.541,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-65",
+      "kind": "symbol",
+      "label": "hasRole()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 5.118,
+      "y": 5.094,
+      "z": -3.233,
+      "weight": 0.196,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-66",
+      "kind": "symbol",
+      "label": "AdminController.assignDesignations()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.126,
+      "y": 4.769,
+      "z": -1.741,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-67",
+      "kind": "symbol",
+      "label": "AcademicController.uploadResource()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.861,
+      "y": 4.215,
+      "z": -1.857,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-68",
+      "kind": "symbol",
+      "label": "FacultyController.canManageUsers()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -2.625,
+      "y": 3.544,
+      "z": -3.568,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-69",
+      "kind": "symbol",
+      "label": "ChatController.formatActivityTime()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -1.674,
+      "y": 2.853,
+      "z": -1.045,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-70",
+      "kind": "symbol",
+      "label": "Storage.__construct()",
+      "dir": "src/Helpers",
+      "parentIdx": 14,
+      "file": "src/Helpers/Storage.php",
+      "x": 2.763,
+      "y": 3.224,
+      "z": -2.38,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-71",
+      "kind": "symbol",
+      "label": "loadConversations()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 5.541,
+      "y": 1.407,
+      "z": -0.159,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-72",
+      "kind": "symbol",
+      "label": "CsvController.handleCsvUpload()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -5.155,
+      "y": 3.274,
+      "z": -2.424,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-73",
+      "kind": "symbol",
+      "label": "Auth.login()",
+      "dir": "src/Auth",
+      "parentIdx": 17,
+      "file": "src/Auth/Auth.php",
+      "x": 1.03,
+      "y": 8.229,
+      "z": 2.765,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-74",
+      "kind": "symbol",
+      "label": "AttendanceController.getAttendance()",
+      "dir": "src/Controllers",
+      "parentIdx": 18,
+      "file": "src/Controllers/AttendanceController.php",
+      "x": -2.103,
+      "y": 1.934,
+      "z": -2.378,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-75",
+      "kind": "symbol",
+      "label": "UserController.changePassword()",
+      "dir": "src/Controllers",
+      "parentIdx": 19,
+      "file": "src/Controllers/UserController.php",
+      "x": -3.797,
+      "y": 1.022,
+      "z": -2.692,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-76",
+      "kind": "symbol",
+      "label": "ctx",
+      "dir": "public",
+      "parentIdx": 20,
+      "file": "public/dashboard.php",
+      "x": 4.42,
+      "y": 0.085,
+      "z": -0.035,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-77",
+      "kind": "symbol",
+      "label": "togglePasswordSection()",
+      "dir": "public",
+      "parentIdx": 21,
+      "file": "public/profile.php",
+      "x": 5.35,
+      "y": 1.59,
+      "z": -1.205,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-78",
+      "kind": "symbol",
+      "label": "composer.json",
+      "dir": "(root)",
+      "parentIdx": 26,
+      "file": "composer.json",
+      "x": 5.802,
+      "y": -4.333,
+      "z": 2.985,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-79",
+      "kind": "symbol",
+      "label": "hasDesignation()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.983,
+      "y": 5.002,
+      "z": -2.115,
+      "weight": 0.189,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-80",
+      "kind": "symbol",
+      "label": "AdminController.bulkCreateUsers()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.928,
+      "y": 4.769,
+      "z": -2.567,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-81",
+      "kind": "symbol",
+      "label": "AcademicController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -2.818,
+      "y": 4.226,
+      "z": -1.77,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-82",
+      "kind": "symbol",
+      "label": "FacultyController.getAllFacultyWithDesignations()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -3.411,
+      "y": 3.632,
+      "z": -3.168,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-83",
+      "kind": "symbol",
+      "label": "ChatController.getStudentProfile()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -1.674,
+      "y": 2.813,
+      "z": -1.045,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-84",
+      "kind": "symbol",
+      "label": "Storage.php",
+      "dir": "src/Helpers",
+      "parentIdx": 14,
+      "file": "src/Helpers/Storage.php",
+      "x": 2.763,
+      "y": 2.895,
+      "z": -2.38,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-85",
+      "kind": "symbol",
+      "label": "loadStudentProfile()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 4.779,
+      "y": 1.393,
+      "z": -0.324,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-86",
+      "kind": "symbol",
+      "label": "CsvController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -4.231,
+      "y": 3.343,
+      "z": -2.851,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-87",
+      "kind": "symbol",
+      "label": "Auth.logout()",
+      "dir": "src/Auth",
+      "parentIdx": 17,
+      "file": "src/Auth/Auth.php",
+      "x": 0.449,
+      "y": 8.229,
+      "z": 3.571,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-88",
+      "kind": "symbol",
+      "label": "AttendanceController.getStudentsForAttendance()",
+      "dir": "src/Controllers",
+      "parentIdx": 18,
+      "file": "src/Controllers/AttendanceController.php",
+      "x": -2.746,
+      "y": 1.891,
+      "z": -3.467,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-89",
+      "kind": "symbol",
+      "label": "UserController.updateProfile()",
+      "dir": "src/Controllers",
+      "parentIdx": 19,
+      "file": "src/Controllers/UserController.php",
+      "x": -2.783,
+      "y": 0.976,
+      "z": -2.346,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-90",
+      "kind": "symbol",
+      "label": "phpmailer/phpmailer",
+      "dir": "(root)",
+      "parentIdx": 26,
+      "file": "composer.json",
+      "x": 5.639,
+      "y": -5.559,
+      "z": 3.423,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-91",
+      "kind": "symbol",
+      "label": "canManageRole()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 5.258,
+      "z": -2.59,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-92",
+      "kind": "symbol",
+      "label": "AdminController.generateSchoolPhoneNumber()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.129,
+      "y": 5.088,
+      "z": -2.198,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-93",
+      "kind": "symbol",
+      "label": "AcademicController.addResult()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.958,
+      "y": 4.647,
+      "z": -1.675,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-94",
+      "kind": "symbol",
+      "label": "FacultyController.getFacultyDesignations()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -2.567,
+      "y": 4.066,
+      "z": -3.82,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-95",
+      "kind": "symbol",
+      "label": "ChatController.sendMessage()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -1.902,
+      "y": 3.029,
+      "z": -0.318,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-96",
+      "kind": "symbol",
+      "label": "sendMessage()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 4.984,
+      "y": 0.588,
+      "z": -0.693,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-97",
+      "kind": "symbol",
+      "label": "CsvController.parseCsv()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -4.643,
+      "y": 2.297,
+      "z": -2.42,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-98",
+      "kind": "symbol",
+      "label": "Auth.sendVerificationEmail()",
+      "dir": "src/Auth",
+      "parentIdx": 17,
+      "file": "src/Auth/Auth.php",
+      "x": 0.389,
+      "y": 9.083,
+      "z": 3.197,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-99",
+      "kind": "symbol",
+      "label": "AttendanceController.markAttendance()",
+      "dir": "src/Controllers",
+      "parentIdx": 18,
+      "file": "src/Controllers/AttendanceController.php",
+      "x": -1.7,
+      "y": 2.957,
+      "z": -3.561,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-100",
+      "kind": "symbol",
+      "label": "UserController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 19,
+      "file": "src/Controllers/UserController.php",
+      "x": -3.128,
+      "y": 1.891,
+      "z": -1.669,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-101",
+      "kind": "symbol",
+      "label": "vlucas/phpdotenv",
+      "dir": "(root)",
+      "parentIdx": 26,
+      "file": "composer.json",
+      "x": 4.919,
+      "y": -4.875,
+      "z": 3.132,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-102",
+      "kind": "symbol",
+      "label": "requirePermission()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 5.307,
+      "y": 4.516,
+      "z": -2.712,
+      "weight": 0.175,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-103",
+      "kind": "symbol",
+      "label": "AdminController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.563,
+      "y": 4.43,
+      "z": -2.168,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-104",
+      "kind": "symbol",
+      "label": "AcademicController.createClass()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.352,
+      "y": 3.523,
+      "z": -1.609,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-105",
+      "kind": "symbol",
+      "label": "FacultyController.hasDesignation()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -3.201,
+      "y": 4.718,
+      "z": -3.496,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-106",
+      "kind": "symbol",
+      "label": "ChatController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -2.326,
+      "y": 3.965,
+      "z": -1.009,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-107",
+      "kind": "symbol",
+      "label": "closeAllMobile()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 5.608,
+      "y": 1.206,
+      "z": -0.709,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-108",
+      "kind": "symbol",
+      "label": "CsvController.validateCsv()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -4.651,
+      "y": 3.093,
+      "z": -1.99,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-109",
+      "kind": "symbol",
+      "label": "Auth.php",
+      "dir": "src/Auth",
+      "parentIdx": 17,
+      "file": "src/Auth/Auth.php",
+      "x": -0.024,
+      "y": 8.009,
+      "z": 2.848,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-110",
+      "kind": "symbol",
+      "label": "AttendanceController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 18,
+      "file": "src/Controllers/AttendanceController.php",
+      "x": -1.479,
+      "y": 1.741,
+      "z": -2.958,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-111",
+      "kind": "symbol",
+      "label": "canEditUser()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 4.193,
+      "z": -2.59,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-112",
+      "kind": "symbol",
+      "label": "AdminController.createSchool()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.355,
+      "y": 5.801,
+      "z": -2.405,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-113",
+      "kind": "symbol",
+      "label": "AcademicController.getClasses()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.114,
+      "y": 4.836,
+      "z": -1.319,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-114",
+      "kind": "symbol",
+      "label": "FacultyController.__construct()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -3.973,
+      "y": 4.35,
+      "z": -3.661,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-115",
+      "kind": "symbol",
+      "label": "ChatController.getConversations()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -1.168,
+      "y": 3.381,
+      "z": -1.235,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-116",
+      "kind": "symbol",
+      "label": "showChatList()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 4.923,
+      "y": 0.717,
+      "z": 0.169,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-117",
+      "kind": "symbol",
+      "label": "CsvController.exportUsers()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -4.814,
+      "y": 2.677,
+      "z": -2.744,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-118",
+      "kind": "symbol",
+      "label": "canManageClasses()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 3.893,
+      "z": -2.59,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-119",
+      "kind": "symbol",
+      "label": "AdminController.deleteUser()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.355,
+      "y": 5.819,
+      "z": -2.405,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-120",
+      "kind": "symbol",
+      "label": "AcademicController.getResources()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.021,
+      "y": 5.006,
+      "z": -2.023,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-121",
+      "kind": "symbol",
+      "label": "FacultyController.assignDesignations()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -3.018,
+      "y": 4.389,
+      "z": -2.824,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-122",
+      "kind": "symbol",
+      "label": "ChatController.getMessages()",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -2.35,
+      "y": 3.381,
+      "z": -1.413,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-123",
+      "kind": "symbol",
+      "label": "toggleMobileMenu()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 6.175,
+      "y": 0.656,
+      "z": -0.475,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-124",
+      "kind": "symbol",
+      "label": "CsvController.generateTemplate()",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -5.02,
+      "y": 2.579,
+      "z": -2.095,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-125",
+      "kind": "symbol",
+      "label": "getFacultyDesignations()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 4.288,
+      "z": -2.59,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-126",
+      "kind": "symbol",
+      "label": "AdminController.exportUsersCSV()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.355,
+      "y": 5.533,
+      "z": -2.405,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-127",
+      "kind": "symbol",
+      "label": "AcademicController.getStudentResults()",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -4.083,
+      "y": 5.085,
+      "z": -1.642,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-128",
+      "kind": "symbol",
+      "label": "FacultyController.getDesignations()",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -2.429,
+      "y": 4.417,
+      "z": -3.965,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-129",
+      "kind": "symbol",
+      "label": "ChatController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 13,
+      "file": "src/Controllers/ChatController.php",
+      "x": -1.781,
+      "y": 3.381,
+      "z": -0.506,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-130",
+      "kind": "symbol",
+      "label": "toggleProfilePanel()",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 4.775,
+      "y": 0.726,
+      "z": -0.874,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-131",
+      "kind": "symbol",
+      "label": "CsvController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 16,
+      "file": "src/Controllers/CsvController.php",
+      "x": -3.977,
+      "y": 2.48,
+      "z": -2.3,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-132",
+      "kind": "symbol",
+      "label": "getMySchoolPhoneNumber()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 4.181,
+      "z": -2.59,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-133",
+      "kind": "symbol",
+      "label": "AdminController.getDesignations()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.355,
+      "y": 5.738,
+      "z": -2.405,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-134",
+      "kind": "symbol",
+      "label": "AcademicController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 11,
+      "file": "src/Controllers/AcademicController.php",
+      "x": -3.211,
+      "y": 4.74,
+      "z": -1.371,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-135",
+      "kind": "symbol",
+      "label": "FacultyController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 12,
+      "file": "src/Controllers/FacultyController.php",
+      "x": -3.983,
+      "y": 4.367,
+      "z": -3.752,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-136",
+      "kind": "symbol",
+      "label": "urlParams",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 5.796,
+      "y": 1,
+      "z": -0.543,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-137",
+      "kind": "symbol",
+      "label": "hasPermission()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.306,
+      "y": 4.488,
+      "z": -2.1,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-138",
+      "kind": "symbol",
+      "label": "AdminController.getSchools()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.507,
+      "y": 4.203,
+      "z": -2.866,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-139",
+      "kind": "symbol",
+      "label": "userIdParam",
+      "dir": "public",
+      "parentIdx": 15,
+      "file": "public/index.php",
+      "x": 5.209,
+      "y": 0.407,
+      "z": -0.392,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-140",
+      "kind": "symbol",
+      "label": "isCreator()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 5.315,
+      "z": -2.59,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-141",
+      "kind": "symbol",
+      "label": "AdminController.getUserDetails()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.111,
+      "y": 5.118,
+      "z": -2.634,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-142",
+      "kind": "symbol",
+      "label": "redirect()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.713,
+      "y": 5.015,
+      "z": -2.031,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-143",
+      "kind": "symbol",
+      "label": "AdminController.getUsers()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.805,
+      "y": 4.769,
+      "z": -2.727,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-144",
+      "kind": "symbol",
+      "label": "requireLogin()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 5.326,
+      "y": 4.516,
+      "z": -2.58,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-145",
+      "kind": "symbol",
+      "label": "AdminController.getUsersByRole()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.72,
+      "y": 4.334,
+      "z": -2.164,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-146",
+      "kind": "symbol",
+      "label": "validateHierarchicalPermission()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 4.279,
+      "z": -2.59,
+      "weight": 0.168,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-147",
+      "kind": "symbol",
+      "label": "AdminController.hasDesignation()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.355,
+      "y": 5.355,
+      "z": -2.405,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-148",
+      "kind": "symbol",
+      "label": "canManageSchools()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.33,
+      "y": 5.054,
+      "z": -2.639,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-149",
+      "kind": "symbol",
+      "label": "AdminController.updateUser()",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -2.553,
+      "y": 5.101,
+      "z": -2.771,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-150",
+      "kind": "symbol",
+      "label": "flash()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.525,
+      "y": 4.751,
+      "z": -2.236,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-151",
+      "kind": "symbol",
+      "label": "AdminController.php",
+      "dir": "src/Controllers",
+      "parentIdx": 10,
+      "file": "src/Controllers/AdminController.php",
+      "x": -3.668,
+      "y": 4.519,
+      "z": -2.88,
+      "weight": 0.147,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-152",
+      "kind": "symbol",
+      "label": "formatDesignationBadges()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 5.303,
+      "y": 4.137,
+      "z": -2.404,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-153",
+      "kind": "symbol",
+      "label": "getSchoolPhoneNumber()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 3.747,
+      "z": -2.59,
+      "weight": 0.161,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-154",
+      "kind": "symbol",
+      "label": "csrf_token()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.662,
+      "y": 5.456,
+      "z": -2.59,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-155",
+      "kind": "symbol",
+      "label": "getCreatorInfo()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.838,
+      "y": 5.312,
+      "z": -2.139,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-156",
+      "kind": "symbol",
+      "label": "jsonResponse()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 3.954,
+      "y": 5.044,
+      "z": -2.912,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-157",
+      "kind": "symbol",
+      "label": "sanitize()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 5.545,
+      "y": 4.751,
+      "z": -2.722,
+      "weight": 0.154,
+      "nodeCount": 1
+    },
+    {
+      "id": "school-management-system-sym-158",
+      "kind": "symbol",
+      "label": "verify_csrf()",
+      "dir": "src/Helpers",
+      "parentIdx": 9,
+      "file": "src/Helpers/functions.php",
+      "x": 4.261,
+      "y": 4.511,
+      "z": -2.179,
+      "weight": 0.154,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.94,
+      0
+    ],
+    [
+      0,
+      2,
+      0.69,
+      0
+    ],
+    [
+      0,
+      3,
+      0.66,
+      0
+    ],
+    [
+      0,
+      4,
+      0.54,
+      0
+    ],
+    [
+      0,
+      5,
+      0.57,
+      0
+    ],
+    [
+      0,
+      6,
+      0.54,
+      0
+    ],
+    [
+      0,
+      7,
+      0.51,
+      0
+    ],
+    [
+      0,
+      8,
+      0.51,
+      0
+    ],
+    [
+      4,
+      9,
+      0.78,
+      0
+    ],
+    [
+      2,
+      10,
+      0.68,
+      0
+    ],
+    [
+      2,
+      11,
+      0.54,
+      0
+    ],
+    [
+      2,
+      12,
+      0.54,
+      0
+    ],
+    [
+      2,
+      13,
+      0.52,
+      0
+    ],
+    [
+      4,
+      14,
+      0.42,
+      0
+    ],
+    [
+      1,
+      15,
+      0.56,
+      0
+    ],
+    [
+      2,
+      16,
+      0.52,
+      0
+    ],
+    [
+      7,
+      17,
+      0.46,
+      0
+    ],
+    [
+      2,
+      18,
+      0.46,
+      0
+    ],
+    [
+      2,
+      19,
+      0.44,
+      0
+    ],
+    [
+      1,
+      20,
+      0.4,
+      0
+    ],
+    [
+      1,
+      21,
+      0.4,
+      0
+    ],
+    [
+      6,
+      22,
+      0.38,
+      0
+    ],
+    [
+      1,
+      23,
+      0.38,
+      0
+    ],
+    [
+      1,
+      24,
+      0.38,
+      0
+    ],
+    [
+      1,
+      25,
+      0.38,
+      0
+    ],
+    [
+      6,
+      26,
+      0.44,
+      0
+    ],
+    [
+      8,
+      27,
+      0.36,
+      0
+    ],
+    [
+      3,
+      28,
+      0.36,
+      0
+    ],
+    [
+      3,
+      29,
+      0.36,
+      0
+    ],
+    [
+      3,
+      30,
+      0.36,
+      0
+    ],
+    [
+      3,
+      31,
+      0.36,
+      0
+    ],
+    [
+      3,
+      32,
+      0.36,
+      0
+    ],
+    [
+      3,
+      33,
+      0.36,
+      0
+    ],
+    [
+      1,
+      34,
+      0.36,
+      0
+    ],
+    [
+      1,
+      35,
+      0.36,
+      0
+    ],
+    [
+      1,
+      36,
+      0.36,
+      0
+    ],
+    [
+      1,
+      37,
+      0.36,
+      0
+    ],
+    [
+      1,
+      38,
+      0.36,
+      0
+    ],
+    [
+      1,
+      39,
+      0.36,
+      0
+    ],
+    [
+      1,
+      40,
+      0.36,
+      0
+    ],
+    [
+      1,
+      41,
+      0.36,
+      0
+    ],
+    [
+      1,
+      42,
+      0.36,
+      0
+    ],
+    [
+      1,
+      43,
+      0.36,
+      0
+    ],
+    [
+      1,
+      44,
+      0.36,
+      0
+    ],
+    [
+      1,
+      45,
+      0.36,
+      0
+    ],
+    [
+      1,
+      46,
+      0.36,
+      0
+    ],
+    [
+      1,
+      47,
+      0.36,
+      0
+    ],
+    [
+      1,
+      48,
+      0.36,
+      0
+    ],
+    [
+      1,
+      49,
+      0.36,
+      0
+    ],
+    [
+      1,
+      50,
+      0.36,
+      0
+    ],
+    [
+      1,
+      51,
+      0.36,
+      0
+    ],
+    [
+      1,
+      52,
+      0.36,
+      0
+    ],
+    [
+      5,
+      53,
+      0.36,
+      0
+    ],
+    [
+      5,
+      54,
+      0.36,
+      0
+    ],
+    [
+      5,
+      55,
+      0.36,
+      0
+    ],
+    [
+      9,
+      56,
+      0.28,
+      0
+    ],
+    [
+      10,
+      57,
+      0.28,
+      0
+    ],
+    [
+      11,
+      58,
+      0.28,
+      0
+    ],
+    [
+      12,
+      59,
+      0.28,
+      0
+    ],
+    [
+      13,
+      60,
+      0.28,
+      0
+    ],
+    [
+      14,
+      61,
+      0.28,
+      0
+    ],
+    [
+      15,
+      62,
+      0.28,
+      0
+    ],
+    [
+      16,
+      63,
+      0.28,
+      0
+    ],
+    [
+      17,
+      64,
+      0.28,
+      0
+    ],
+    [
+      18,
+      65,
+      0.28,
+      0
+    ],
+    [
+      19,
+      66,
+      0.28,
+      0
+    ],
+    [
+      20,
+      67,
+      0.28,
+      0
+    ],
+    [
+      21,
+      68,
+      0.28,
+      0
+    ],
+    [
+      22,
+      69,
+      0.28,
+      0
+    ],
+    [
+      23,
+      70,
+      0.28,
+      0
+    ],
+    [
+      24,
+      71,
+      0.28,
+      0
+    ],
+    [
+      25,
+      72,
+      0.28,
+      0
+    ],
+    [
+      26,
+      73,
+      0.28,
+      0
+    ],
+    [
+      27,
+      74,
+      0.28,
+      0
+    ],
+    [
+      28,
+      75,
+      0.28,
+      0
+    ],
+    [
+      29,
+      76,
+      0.28,
+      0
+    ],
+    [
+      30,
+      77,
+      0.28,
+      0
+    ],
+    [
+      31,
+      78,
+      0.28,
+      0
+    ],
+    [
+      32,
+      79,
+      0.28,
+      0
+    ],
+    [
+      33,
+      80,
+      0.28,
+      0
+    ],
+    [
+      34,
+      81,
+      0.28,
+      0
+    ],
+    [
+      35,
+      82,
+      0.28,
+      0
+    ],
+    [
+      36,
+      83,
+      0.28,
+      0
+    ],
+    [
+      37,
+      84,
+      0.28,
+      0
+    ],
+    [
+      38,
+      85,
+      0.28,
+      0
+    ],
+    [
+      39,
+      86,
+      0.28,
+      0
+    ],
+    [
+      40,
+      87,
+      0.28,
+      0
+    ],
+    [
+      41,
+      88,
+      0.28,
+      0
+    ],
+    [
+      42,
+      89,
+      0.28,
+      0
+    ],
+    [
+      43,
+      90,
+      0.28,
+      0
+    ],
+    [
+      44,
+      91,
+      0.28,
+      0
+    ],
+    [
+      45,
+      92,
+      0.28,
+      0
+    ],
+    [
+      46,
+      93,
+      0.28,
+      0
+    ],
+    [
+      47,
+      94,
+      0.28,
+      0
+    ],
+    [
+      48,
+      95,
+      0.28,
+      0
+    ],
+    [
+      49,
+      96,
+      0.28,
+      0
+    ],
+    [
+      50,
+      97,
+      0.28,
+      0
+    ],
+    [
+      51,
+      98,
+      0.28,
+      0
+    ],
+    [
+      52,
+      99,
+      0.28,
+      0
+    ],
+    [
+      53,
+      100,
+      0.28,
+      0
+    ],
+    [
+      54,
+      101,
+      0.28,
+      0
+    ],
+    [
+      55,
+      102,
+      0.28,
+      0
+    ],
+    [
+      9,
+      103,
+      0.28,
+      0
+    ],
+    [
+      10,
+      104,
+      0.28,
+      0
+    ],
+    [
+      11,
+      105,
+      0.28,
+      0
+    ],
+    [
+      12,
+      106,
+      0.28,
+      0
+    ],
+    [
+      13,
+      107,
+      0.28,
+      0
+    ],
+    [
+      14,
+      108,
+      0.28,
+      0
+    ],
+    [
+      15,
+      109,
+      0.28,
+      0
+    ],
+    [
+      16,
+      110,
+      0.28,
+      0
+    ],
+    [
+      17,
+      111,
+      0.28,
+      0
+    ],
+    [
+      18,
+      112,
+      0.28,
+      0
+    ],
+    [
+      19,
+      113,
+      0.28,
+      0
+    ],
+    [
+      20,
+      114,
+      0.28,
+      0
+    ],
+    [
+      21,
+      115,
+      0.28,
+      0
+    ],
+    [
+      22,
+      116,
+      0.28,
+      0
+    ],
+    [
+      23,
+      117,
+      0.28,
+      0
+    ],
+    [
+      24,
+      118,
+      0.28,
+      0
+    ],
+    [
+      25,
+      119,
+      0.28,
+      0
+    ],
+    [
+      26,
+      120,
+      0.28,
+      0
+    ],
+    [
+      9,
+      121,
+      0.28,
+      0
+    ],
+    [
+      10,
+      122,
+      0.28,
+      0
+    ],
+    [
+      11,
+      123,
+      0.28,
+      0
+    ],
+    [
+      12,
+      124,
+      0.28,
+      0
+    ],
+    [
+      13,
+      125,
+      0.28,
+      0
+    ],
+    [
+      14,
+      126,
+      0.28,
+      0
+    ],
+    [
+      15,
+      127,
+      0.28,
+      0
+    ],
+    [
+      16,
+      128,
+      0.28,
+      0
+    ],
+    [
+      17,
+      129,
+      0.28,
+      0
+    ],
+    [
+      18,
+      130,
+      0.28,
+      0
+    ],
+    [
+      19,
+      131,
+      0.28,
+      0
+    ],
+    [
+      20,
+      132,
+      0.28,
+      0
+    ],
+    [
+      21,
+      133,
+      0.28,
+      0
+    ],
+    [
+      26,
+      134,
+      0.28,
+      0
+    ],
+    [
+      9,
+      135,
+      0.28,
+      0
+    ],
+    [
+      10,
+      136,
+      0.28,
+      0
+    ],
+    [
+      11,
+      137,
+      0.28,
+      0
+    ],
+    [
+      12,
+      138,
+      0.28,
+      0
+    ],
+    [
+      13,
+      139,
+      0.28,
+      0
+    ],
+    [
+      14,
+      140,
+      0.28,
+      0
+    ],
+    [
+      15,
+      141,
+      0.28,
+      0
+    ],
+    [
+      16,
+      142,
+      0.28,
+      0
+    ],
+    [
+      17,
+      143,
+      0.28,
+      0
+    ],
+    [
+      18,
+      144,
+      0.28,
+      0
+    ],
+    [
+      19,
+      145,
+      0.28,
+      0
+    ],
+    [
+      26,
+      146,
+      0.28,
+      0
+    ],
+    [
+      9,
+      147,
+      0.28,
+      0
+    ],
+    [
+      10,
+      148,
+      0.28,
+      0
+    ],
+    [
+      11,
+      149,
+      0.28,
+      0
+    ],
+    [
+      12,
+      150,
+      0.28,
+      0
+    ],
+    [
+      13,
+      151,
+      0.28,
+      0
+    ],
+    [
+      15,
+      152,
+      0.28,
+      0
+    ],
+    [
+      16,
+      153,
+      0.28,
+      0
+    ],
+    [
+      17,
+      154,
+      0.28,
+      0
+    ],
+    [
+      18,
+      155,
+      0.28,
+      0
+    ],
+    [
+      19,
+      156,
+      0.28,
+      0
+    ],
+    [
+      26,
+      157,
+      0.28,
+      0
+    ],
+    [
+      9,
+      158,
+      0.28,
+      0
+    ],
+    [
+      10,
+      159,
+      0.28,
+      0
+    ],
+    [
+      11,
+      160,
+      0.28,
+      0
+    ],
+    [
+      12,
+      161,
+      0.28,
+      0
+    ],
+    [
+      13,
+      162,
+      0.28,
+      0
+    ],
+    [
+      15,
+      163,
+      0.28,
+      0
+    ],
+    [
+      16,
+      164,
+      0.28,
+      0
+    ],
+    [
+      17,
+      165,
+      0.28,
+      0
+    ],
+    [
+      18,
+      166,
+      0.28,
+      0
+    ],
+    [
+      9,
+      167,
+      0.28,
+      0
+    ],
+    [
+      10,
+      168,
+      0.28,
+      0
+    ],
+    [
+      11,
+      169,
+      0.28,
+      0
+    ],
+    [
+      12,
+      170,
+      0.28,
+      0
+    ],
+    [
+      13,
+      171,
+      0.28,
+      0
+    ],
+    [
+      15,
+      172,
+      0.28,
+      0
+    ],
+    [
+      16,
+      173,
+      0.28,
+      0
+    ],
+    [
+      9,
+      174,
+      0.28,
+      0
+    ],
+    [
+      10,
+      175,
+      0.28,
+      0
+    ],
+    [
+      11,
+      176,
+      0.28,
+      0
+    ],
+    [
+      12,
+      177,
+      0.28,
+      0
+    ],
+    [
+      13,
+      178,
+      0.28,
+      0
+    ],
+    [
+      15,
+      179,
+      0.28,
+      0
+    ],
+    [
+      16,
+      180,
+      0.28,
+      0
+    ],
+    [
+      9,
+      181,
+      0.28,
+      0
+    ],
+    [
+      10,
+      182,
+      0.28,
+      0
+    ],
+    [
+      11,
+      183,
+      0.28,
+      0
+    ],
+    [
+      12,
+      184,
+      0.28,
+      0
+    ],
+    [
+      13,
+      185,
+      0.28,
+      0
+    ],
+    [
+      15,
+      186,
+      0.28,
+      0
+    ],
+    [
+      16,
+      187,
+      0.28,
+      0
+    ],
+    [
+      9,
+      188,
+      0.28,
+      0
+    ],
+    [
+      10,
+      189,
+      0.28,
+      0
+    ],
+    [
+      11,
+      190,
+      0.28,
+      0
+    ],
+    [
+      12,
+      191,
+      0.28,
+      0
+    ],
+    [
+      15,
+      192,
+      0.28,
+      0
+    ],
+    [
+      9,
+      193,
+      0.28,
+      0
+    ],
+    [
+      10,
+      194,
+      0.28,
+      0
+    ],
+    [
+      15,
+      195,
+      0.28,
+      0
+    ],
+    [
+      9,
+      196,
+      0.28,
+      0
+    ],
+    [
+      10,
+      197,
+      0.28,
+      0
+    ],
+    [
+      9,
+      198,
+      0.28,
+      0
+    ],
+    [
+      10,
+      199,
+      0.28,
+      0
+    ],
+    [
+      9,
+      200,
+      0.28,
+      0
+    ],
+    [
+      10,
+      201,
+      0.28,
+      0
+    ],
+    [
+      9,
+      202,
+      0.28,
+      0
+    ],
+    [
+      10,
+      203,
+      0.28,
+      0
+    ],
+    [
+      9,
+      204,
+      0.28,
+      0
+    ],
+    [
+      10,
+      205,
+      0.28,
+      0
+    ],
+    [
+      9,
+      206,
+      0.28,
+      0
+    ],
+    [
+      10,
+      207,
+      0.28,
+      0
+    ],
+    [
+      9,
+      208,
+      0.28,
+      0
+    ],
+    [
+      9,
+      209,
+      0.28,
+      0
+    ],
+    [
+      9,
+      210,
+      0.28,
+      0
+    ],
+    [
+      9,
+      211,
+      0.28,
+      0
+    ],
+    [
+      9,
+      212,
+      0.28,
+      0
+    ],
+    [
+      9,
+      213,
+      0.28,
+      0
+    ],
+    [
+      9,
+      214,
+      0.28,
+      0
+    ],
+    [
+      2,
+      4,
+      1,
+      1
+    ],
+    [
+      11,
+      14,
+      0.752,
+      1
+    ],
+    [
+      13,
+      14,
+      0.752,
+      1
+    ],
+    [
+      10,
+      12,
+      0.752,
+      1
+    ],
+    [
+      10,
+      16,
+      0.556,
+      1
+    ],
+    [
+      109,
+      141,
+      0.8,
+      1
+    ],
+    [
+      109,
+      127,
+      0.8,
+      1
+    ],
+    [
+      109,
+      152,
+      0.8,
+      1
+    ],
+    [
+      105,
+      123,
+      0.8,
+      1
+    ],
+    [
+      104,
+      136,
+      0.8,
+      1
+    ],
+    [
+      104,
+      122,
+      0.8,
+      1
+    ],
+    [
+      104,
+      148,
+      0.8,
+      1
+    ],
+    [
+      125,
+      139,
+      0.8,
+      1
+    ],
+    [
+      107,
+      151,
+      0.8,
+      1
+    ],
+    [
+      128,
+      153,
+      0.8,
+      1
+    ],
+    [
+      128,
+      164,
+      0.8,
+      1
+    ],
+    [
+      110,
+      128,
+      0.8,
+      1
+    ],
+    [
+      124,
+      161,
+      0.8,
+      1
+    ],
+    [
+      138,
+      150,
+      0.8,
+      1
+    ],
+    [
+      121,
+      167,
+      0.8,
+      1
+    ],
+    [
+      167,
+      196,
+      0.8,
+      1
+    ],
+    [
+      121,
+      174,
+      0.8,
+      1
+    ],
+    [
+      135,
+      174,
+      0.8,
+      1
+    ],
+    [
+      103,
+      147,
+      0.8,
+      1
+    ],
+    [
+      121,
+      147,
+      0.8,
+      1
+    ],
+    [
+      135,
+      147,
+      0.8,
+      1
+    ],
+    [
+      121,
+      204,
+      0.8,
+      1
+    ],
+    [
+      181,
+      208,
+      0.8,
+      1
+    ],
+    [
+      103,
+      181,
+      0.8,
+      1
+    ],
+    [
+      103,
+      188,
+      0.8,
+      1
+    ],
+    [
+      188,
+      209,
+      0.8,
+      1
+    ],
+    [
+      121,
+      135,
+      0.8,
+      1
+    ],
+    [
+      103,
+      135,
+      0.8,
+      1
+    ],
+    [
+      121,
+      193,
+      0.8,
+      1
+    ],
+    [
+      103,
+      196,
+      0.8,
+      1
+    ],
+    [
+      103,
+      200,
+      0.8,
+      1
+    ],
+    [
+      198,
+      200,
+      0.8,
+      1
+    ],
+    [
+      158,
+      193,
+      0.8,
+      1
+    ],
+    [
+      158,
+      206,
+      0.8,
+      1
+    ],
+    [
+      158,
+      198,
+      0.8,
+      1
+    ],
+    [
+      103,
+      202,
+      0.8,
+      1
+    ],
+    [
+      135,
+      202,
+      0.8,
+      1
+    ],
+    [
+      62,
+      127,
+      0.8,
+      1
+    ],
+    [
+      62,
+      109,
+      0.8,
+      1
+    ],
+    [
+      73,
+      134,
+      0.8,
+      1
+    ],
+    [
+      73,
+      146,
+      0.8,
+      1
+    ],
+    [
+      73,
+      120,
+      0.8,
+      1
+    ],
+    [
+      73,
+      157,
+      0.8,
+      1
+    ],
+    [
+      69,
+      116,
+      0.8,
+      1
+    ],
+    [
+      70,
+      117,
+      0.8,
+      1
+    ],
+    [
+      67,
+      132,
+      0.8,
+      1
+    ],
+    [
+      67,
+      114,
+      0.8,
+      1
+    ],
+    [
+      62,
+      179,
+      0.8,
+      1
+    ],
+    [
+      62,
+      163,
+      0.8,
+      1
+    ],
+    [
+      62,
+      172,
+      0.8,
+      1
+    ],
+    [
+      62,
+      186,
+      0.8,
+      1
+    ],
+    [
+      62,
+      141,
+      0.8,
+      1
+    ],
+    [
+      62,
+      152,
+      0.8,
+      1
+    ],
+    [
+      62,
+      192,
+      0.8,
+      1
+    ],
+    [
+      62,
+      195,
+      0.8,
+      1
+    ],
+    [
+      71,
+      118,
+      0.8,
+      1
+    ],
+    [
+      72,
+      119,
+      0.8,
+      1
+    ],
+    [
+      68,
+      115,
+      0.8,
+      1
+    ],
+    [
+      68,
+      133,
+      0.8,
+      1
+    ],
+    [
+      64,
+      165,
+      0.8,
+      1
+    ],
+    [
+      58,
+      190,
+      0.8,
+      1
+    ],
+    [
+      57,
+      207,
+      0.8,
+      1
+    ],
+    [
+      65,
+      166,
+      0.8,
+      1
+    ],
+    [
+      60,
+      185,
+      0.8,
+      1
+    ],
+    [
+      63,
+      187,
+      0.8,
+      1
+    ],
+    [
+      59,
+      191,
+      0.8,
+      1
+    ],
+    [
+      66,
+      156,
+      0.8,
+      1
+    ],
+    [
+      56,
+      147,
+      0.8,
+      1
+    ],
+    [
+      56,
+      174,
+      0.8,
+      1
+    ],
+    [
+      56,
+      198,
+      0.8,
+      1
+    ],
+    [
+      56,
+      204,
+      0.8,
+      1
+    ],
+    [
+      56,
+      196,
+      0.8,
+      1
+    ],
+    [
+      56,
+      167,
+      0.8,
+      1
+    ],
+    [
+      56,
+      181,
+      0.8,
+      1
+    ],
+    [
+      56,
+      103,
+      0.8,
+      1
+    ],
+    [
+      56,
+      202,
+      0.8,
+      1
+    ],
+    [
+      56,
+      200,
+      0.8,
+      1
+    ],
+    [
+      56,
+      209,
+      0.8,
+      1
+    ],
+    [
+      56,
+      188,
+      0.8,
+      1
+    ],
+    [
+      56,
+      211,
+      0.8,
+      1
+    ],
+    [
+      56,
+      121,
+      0.8,
+      1
+    ],
+    [
+      56,
+      208,
+      0.8,
+      1
+    ],
+    [
+      56,
+      193,
+      0.8,
+      1
+    ],
+    [
+      56,
+      213,
+      0.8,
+      1
+    ],
+    [
+      56,
+      158,
+      0.8,
+      1
+    ],
+    [
+      56,
+      210,
+      0.8,
+      1
+    ],
+    [
+      56,
+      214,
+      0.8,
+      1
+    ],
+    [
+      56,
+      206,
+      0.8,
+      1
+    ],
+    [
+      56,
+      212,
+      0.8,
+      1
+    ],
+    [
+      56,
+      135,
+      0.8,
+      1
+    ],
+    [
+      61,
+      140,
+      0.8,
+      1
+    ],
+    [
+      64,
+      129,
+      0.8,
+      1
+    ],
+    [
+      64,
+      154,
+      0.8,
+      1
+    ],
+    [
+      64,
+      143,
+      0.8,
+      1
+    ],
+    [
+      64,
+      111,
+      0.8,
+      1
+    ],
+    [
+      58,
+      160,
+      0.8,
+      1
+    ],
+    [
+      58,
+      169,
+      0.8,
+      1
+    ],
+    [
+      58,
+      149,
+      0.8,
+      1
+    ],
+    [
+      58,
+      183,
+      0.8,
+      1
+    ],
+    [
+      58,
+      123,
+      0.8,
+      1
+    ],
+    [
+      58,
+      176,
+      0.8,
+      1
+    ],
+    [
+      58,
+      137,
+      0.8,
+      1
+    ],
+    [
+      58,
+      105,
+      0.8,
+      1
+    ],
+    [
+      57,
+      168,
+      0.8,
+      1
+    ],
+    [
+      57,
+      122,
+      0.8,
+      1
+    ],
+    [
+      57,
+      189,
+      0.8,
+      1
+    ],
+    [
+      57,
+      203,
+      0.8,
+      1
+    ],
+    [
+      57,
+      201,
+      0.8,
+      1
+    ],
+    [
+      57,
+      148,
+      0.8,
+      1
+    ],
+    [
+      57,
+      199,
+      0.8,
+      1
+    ],
+    [
+      57,
+      197,
+      0.8,
+      1
+    ],
+    [
+      57,
+      205,
+      0.8,
+      1
+    ],
+    [
+      57,
+      175,
+      0.8,
+      1
+    ],
+    [
+      57,
+      136,
+      0.8,
+      1
+    ],
+    [
+      57,
+      182,
+      0.8,
+      1
+    ],
+    [
+      57,
+      194,
+      0.8,
+      1
+    ],
+    [
+      57,
+      159,
+      0.8,
+      1
+    ],
+    [
+      57,
+      104,
+      0.8,
+      1
+    ],
+    [
+      65,
+      155,
+      0.8,
+      1
+    ],
+    [
+      65,
+      130,
+      0.8,
+      1
+    ],
+    [
+      65,
+      144,
+      0.8,
+      1
+    ],
+    [
+      65,
+      112,
+      0.8,
+      1
+    ],
+    [
+      60,
+      151,
+      0.8,
+      1
+    ],
+    [
+      60,
+      125,
+      0.8,
+      1
+    ],
+    [
+      60,
+      107,
+      0.8,
+      1
+    ],
+    [
+      60,
+      178,
+      0.8,
+      1
+    ],
+    [
+      60,
+      171,
+      0.8,
+      1
+    ],
+    [
+      60,
+      139,
+      0.8,
+      1
+    ],
+    [
+      60,
+      162,
+      0.8,
+      1
+    ],
+    [
+      63,
+      110,
+      0.8,
+      1
+    ],
+    [
+      63,
+      173,
+      0.8,
+      1
+    ],
+    [
+      63,
+      128,
+      0.8,
+      1
+    ],
+    [
+      63,
+      180,
+      0.8,
+      1
+    ],
+    [
+      63,
+      153,
+      0.8,
+      1
+    ],
+    [
+      63,
+      164,
+      0.8,
+      1
+    ],
+    [
+      63,
+      142,
+      0.8,
+      1
+    ],
+    [
+      59,
+      106,
+      0.8,
+      1
+    ],
+    [
+      59,
+      177,
+      0.8,
+      1
+    ],
+    [
+      59,
+      184,
+      0.8,
+      1
+    ],
+    [
+      59,
+      161,
+      0.8,
+      1
+    ],
+    [
+      59,
+      150,
+      0.8,
+      1
+    ],
+    [
+      59,
+      124,
+      0.8,
+      1
+    ],
+    [
+      59,
+      170,
+      0.8,
+      1
+    ],
+    [
+      59,
+      138,
+      0.8,
+      1
+    ],
+    [
+      66,
+      145,
+      0.8,
+      1
+    ],
+    [
+      66,
+      131,
+      0.8,
+      1
+    ],
+    [
+      66,
+      113,
+      0.8,
+      1
+    ],
+    [
+      61,
+      126,
+      0.8,
+      1
+    ],
+    [
+      61,
+      108,
+      0.8,
+      1
+    ],
+    [
+      61,
+      105,
+      0.8,
+      1
+    ],
+    [
+      105,
+      108,
+      0.8,
+      1
+    ],
+    [
+      61,
+      107,
+      0.8,
+      1
+    ],
+    [
+      107,
+      108,
+      0.8,
+      1
+    ],
+    [
+      57,
+      142,
+      0.8,
+      1
+    ],
+    [
+      57,
+      106,
+      0.8,
+      1
+    ],
+    [
+      104,
+      106,
+      0.8,
+      1
+    ]
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "slug": "linkedin-content-generator",
+  "name": "LinkedIn AI Content Generator",
+  "galaxy": "axovion",
+  "domain": "AI Systems & Agents",
+  "status": "Live",
+  "graphSource": "4graph.json",
+  "graphSharedWith": null,
+  "granularity": "hierarchy",
+  "stats": {
+    "nodes": 18,
+    "links": 25,
+    "communities": 5,
+    "files": 2
+  },
+  "counts": {
+    "dirs": 2,
+    "files": 2,
+    "symbols": 18,
+    "hierarchyEdges": 22,
+    "dependencyEdges": 27
+  },
+  "stars": [
+    {
+      "id": "linkedin-content-generator-repo",
+      "kind": "repo",
+      "label": "LinkedIn AI Content Generator",
+      "dir": ".",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "weight": 1,
+      "file": "LinkedinPost.html",
+      "nodeCount": 18,
+      "dirCount": 2,
+      "fileCount": 2,
+      "linkCount": 25
+    },
+    {
+      "id": "linkedin-content-generator-dir-0",
+      "kind": "dir",
+      "label": "(root)",
+      "dir": "(root)",
+      "parentIdx": 0,
+      "orbitRadius": 4.548,
+      "orbitAngle": 0.75,
+      "orbitTilt": 0.43,
+      "orbitSpeed": 0.048,
+      "x": 3.326,
+      "y": 2.819,
+      "z": 1.294,
+      "weight": 0.84,
+      "file": "LinkedinPost.html",
+      "fileCount": 1,
+      "nodeCount": 9
+    },
+    {
+      "id": "linkedin-content-generator-dir-1",
+      "kind": "dir",
+      "label": "New folder",
+      "dir": "New folder",
+      "parentIdx": 0,
+      "orbitRadius": 5.993,
+      "orbitAngle": 3.15,
+      "orbitTilt": -0.687,
+      "orbitSpeed": -0.057,
+      "x": -5.993,
+      "y": -0.041,
+      "z": 0.034,
+      "weight": 0.84,
+      "file": "New folder/LinkedinPost.html",
+      "fileCount": 1,
+      "nodeCount": 9
+    },
+    {
+      "id": "linkedin-content-generator-file-0",
+      "kind": "file",
+      "label": "LinkedinPost",
+      "dir": "(root)",
+      "parentIdx": 1,
+      "file": "LinkedinPost.html",
+      "symbols": [
+        "contentForm Submit Handler",
+        "n8n Cloud Webhook Endpoint (muneebtest.ap..."
+      ],
+      "orbitRadius": 1.017,
+      "orbitSpeed": 0.139,
+      "x": 3.954,
+      "y": 3.619,
+      "z": 1.275,
+      "weight": 0.52,
+      "nodeCount": 9
+    },
+    {
+      "id": "linkedin-content-generator-file-1",
+      "kind": "file",
+      "label": "New Folder / LinkedinPost",
+      "dir": "New folder",
+      "parentIdx": 2,
+      "file": "New folder/LinkedinPost.html",
+      "symbols": [
+        "contentForm Submit Handler (Configurable ...",
+        "webhookUrlInput & localStorage Persistence"
+      ],
+      "orbitRadius": 2.262,
+      "orbitSpeed": -0.116,
+      "x": -3.909,
+      "y": 0.825,
+      "z": 0.176,
+      "weight": 0.52,
+      "nodeCount": 9
+    },
+    {
+      "id": "linkedin-content-generator-sym-0",
+      "kind": "symbol",
+      "label": "contentForm Submit Handler",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 3.954,
+      "y": 4.709,
+      "z": 1.275,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-1",
+      "kind": "symbol",
+      "label": "contentForm Submit Handler (Configurable URL)",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -4.27,
+      "y": 1.263,
+      "z": 0.424,
+      "weight": 0.3,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-2",
+      "kind": "symbol",
+      "label": "n8n Cloud Webhook Endpoint (muneebtest.app.n8n.cl...",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 3.995,
+      "y": 3.787,
+      "z": 0.92,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-3",
+      "kind": "symbol",
+      "label": "webhookUrlInput & localStorage Persistence",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -3.568,
+      "y": 0.825,
+      "z": 0.509,
+      "weight": 0.273,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-4",
+      "kind": "symbol",
+      "label": "testConnection()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 3.224,
+      "y": 3.357,
+      "z": 1.178,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-5",
+      "kind": "symbol",
+      "label": "Content Generator Page (Configurable Webhook)",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -3.275,
+      "y": 0.153,
+      "z": -0.126,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-6",
+      "kind": "symbol",
+      "label": "Content Generator Page (Hardcoded Webhook)",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 3.954,
+      "y": 3.098,
+      "z": 1.275,
+      "weight": 0.22,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-7",
+      "kind": "symbol",
+      "label": "testConnection()",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -3.909,
+      "y": 1.872,
+      "z": 0.176,
+      "weight": 0.247,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-8",
+      "kind": "symbol",
+      "label": "content_generator_webpage Webhook JSON Payload",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 4.369,
+      "y": 4.014,
+      "z": 1.389,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-9",
+      "kind": "symbol",
+      "label": "content_generator_webpage Webhook JSON Payload",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -4.398,
+      "y": 1.012,
+      "z": 0.327,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-10",
+      "kind": "symbol",
+      "label": "showResult(message, type)",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 4.353,
+      "y": 3.619,
+      "z": 0.635,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-11",
+      "kind": "symbol",
+      "label": "showResult(message, type)",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -3.766,
+      "y": 0.656,
+      "z": 0.518,
+      "weight": 0.193,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-12",
+      "kind": "symbol",
+      "label": "Hardcoded n8n Webhook URL Configuration",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 3.595,
+      "y": 3.248,
+      "z": 1.119,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-13",
+      "kind": "symbol",
+      "label": "User-Configured Webhook URL Persistence via local...",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -3.909,
+      "y": 0.127,
+      "z": 0.176,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-14",
+      "kind": "symbol",
+      "label": "window.fillExample1()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 3.954,
+      "y": 4.524,
+      "z": 1.275,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-15",
+      "kind": "symbol",
+      "label": "window.fillExample1()",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -4,
+      "y": 1.456,
+      "z": -0.349,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-16",
+      "kind": "symbol",
+      "label": "window.fillExample2()",
+      "dir": "(root)",
+      "parentIdx": 3,
+      "file": "LinkedinPost.html",
+      "x": 4.682,
+      "y": 3.955,
+      "z": 1.735,
+      "weight": 0.167,
+      "nodeCount": 1
+    },
+    {
+      "id": "linkedin-content-generator-sym-17",
+      "kind": "symbol",
+      "label": "window.fillExample2()",
+      "dir": "New folder",
+      "parentIdx": 4,
+      "file": "New folder/LinkedinPost.html",
+      "x": -4.825,
+      "y": 0.825,
+      "z": 0.204,
+      "weight": 0.167,
+      "nodeCount": 1
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0.51,
+      0
+    ],
+    [
+      0,
+      2,
+      0.51,
+      0
+    ],
+    [
+      1,
+      3,
+      0.52,
+      0
+    ],
+    [
+      2,
+      4,
+      0.52,
+      0
+    ],
+    [
+      3,
+      5,
+      0.28,
+      0
+    ],
+    [
+      4,
+      6,
+      0.28,
+      0
+    ],
+    [
+      3,
+      7,
+      0.28,
+      0
+    ],
+    [
+      4,
+      8,
+      0.28,
+      0
+    ],
+    [
+      3,
+      9,
+      0.28,
+      0
+    ],
+    [
+      4,
+      10,
+      0.28,
+      0
+    ],
+    [
+      3,
+      11,
+      0.28,
+      0
+    ],
+    [
+      4,
+      12,
+      0.28,
+      0
+    ],
+    [
+      3,
+      13,
+      0.28,
+      0
+    ],
+    [
+      4,
+      14,
+      0.28,
+      0
+    ],
+    [
+      3,
+      15,
+      0.28,
+      0
+    ],
+    [
+      4,
+      16,
+      0.28,
+      0
+    ],
+    [
+      3,
+      17,
+      0.28,
+      0
+    ],
+    [
+      4,
+      18,
+      0.28,
+      0
+    ],
+    [
+      3,
+      19,
+      0.28,
+      0
+    ],
+    [
+      4,
+      20,
+      0.28,
+      0
+    ],
+    [
+      3,
+      21,
+      0.28,
+      0
+    ],
+    [
+      4,
+      22,
+      0.28,
+      0
+    ],
+    [
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      4,
+      1,
+      1
+    ],
+    [
+      5,
+      15,
+      0.8,
+      1
+    ],
+    [
+      5,
+      9,
+      0.8,
+      1
+    ],
+    [
+      9,
+      15,
+      0.8,
+      1
+    ],
+    [
+      6,
+      16,
+      0.8,
+      1
+    ],
+    [
+      6,
+      12,
+      0.8,
+      1
+    ],
+    [
+      12,
+      16,
+      0.8,
+      1
+    ],
+    [
+      5,
+      7,
+      0.8,
+      1
+    ],
+    [
+      5,
+      11,
+      0.8,
+      1
+    ],
+    [
+      11,
+      19,
+      0.8,
+      1
+    ],
+    [
+      11,
+      21,
+      0.8,
+      1
+    ],
+    [
+      7,
+      9,
+      0.8,
+      1
+    ],
+    [
+      6,
+      8,
+      0.8,
+      1
+    ],
+    [
+      8,
+      10,
+      0.8,
+      1
+    ],
+    [
+      6,
+      10,
+      0.8,
+      1
+    ],
+    [
+      10,
+      20,
+      0.8,
+      1
+    ],
+    [
+      10,
+      22,
+      0.8,
+      1
+    ],
+    [
+      8,
+      12,
+      0.8,
+      1
+    ],
+    [
+      7,
+      8,
+      0.8,
+      1
+    ],
+    [
+      5,
+      13,
+      0.8,
+      1
+    ],
+    [
+      6,
+      14,
+      0.8,
+      1
+    ],
+    [
+      7,
+      17,
+      0.8,
+      1
+    ],
+    [
+      8,
+      18,
+      0.8,
+      1
+    ],
+    [
+      5,
+      6,
+      0.8,
+      1
+    ],
+    [
+      13,
+      14,
+      0.8,
+      1
+    ],
+    [
+      9,
+      12,
+      0.8,
+      1
+    ]
+  ]
+}

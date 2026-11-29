@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GuideLens, Case Study, Muneeb Ur Rehman</title>
+  <meta name="description" content="Real-time Windows desktop visual copilot built with Rust, Tauri, React, hybrid Windows UIA and VLM grounding, spotlight overlays, and a bi-directional MCP bridge.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='4' fill='%23f5f1e8'/%3E%3Ccircle cx='12' cy='12' r='7.5' stroke='%23232730' stroke-opacity='0.45' stroke-width='1.25'/%3E%3Cpath d='M12 2.5V6M12 18V21.5M2.5 12H6M18 12H21.5' stroke='%23232730' stroke-width='1.25' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%23c43a24'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Rethink+Sans:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/atlas.css">
+  <style>
+    .case-hero {
+      padding-top: calc(var(--nav-h) + var(--space-sm));
+      padding-bottom: clamp(3.5rem, 6vw, 4.75rem);
+    }
+
+    .case-hero__title-col,
+    .case-hero__lead-col {
+      min-width: 0;
+    }
+
+    .case-hero__title {
+      max-width: 28ch;
+    }
+
+    .case-hero__meta .atlas-coord {
+      font-family: var(--font-body);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .case-hero__lead-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .case-metrics {
+      margin-block: var(--space-md);
+      padding-block: var(--space-sm);
+    }
+
+    .case-figure {
+      margin: var(--space-md) 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .case-figure .case-hero__media {
+      margin: 0;
+      width: 100%;
+      max-width: min(100%, 38rem);
+      aspect-ratio: 16 / 9;
+      max-height: none;
+    }
+
+    .case-figure .case-hero__media > img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .case-figure--paired {
+      margin: 0;
+    }
+
+    .case-figure__caption {
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      color: var(--color-muted);
+      line-height: 1.45;
+    }
+
+    .case-constellation__source {
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      color: var(--color-muted);
+      margin: 0;
+    }
+
+    .case-next__dir {
+      font-family: var(--font-body);
+    }
+
+    .case-constellation__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+
+    .case-constellation__stage-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      min-width: 0;
+      height: 100%;
+    }
+
+    .case-constellation__stage-wrap .case-constellation__stage {
+      flex: 1 1 auto;
+    }
+
+    .case-constellation__hint {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      color: var(--color-muted);
+      line-height: 1.45;
+    }
+
+    .case-stage__poster {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-md);
+      color: var(--color-cosmos-ink);
+      transition: opacity var(--dur-short) var(--ease-out);
+    }
+
+    .case-stage__poster svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .case-svg-accent {
+      color: var(--color-cosmos-accent);
+    }
+
+    .case-inspector__head {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xs);
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .case-inspector__state {
+      font-family: var(--font-body);
+      font-weight: var(--weight-medium);
+      font-size: var(--text-xs);
+      color: var(--color-accent);
+    }
+
+    .case-inspector__label {
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: var(--weight-bold);
+      color: var(--color-ink);
+      line-height: 1.24;
+      overflow-wrap: break-word;
+    }
+
+    .case-inspector__file {
+      font-family: var(--font-outlier);
+      font-size: var(--text-xs);
+      color: var(--color-muted);
+      overflow-wrap: anywhere;
+    }
+
+    .case-inspector__count {
+      font-family: var(--font-outlier);
+      font-size: var(--text-xs);
+      color: var(--color-ink-2);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .case-inspector__controls {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-xs);
+    }
+
+    .case-inspector__controls .atlas-cycle-btn {
+      width: 100%;
+      min-width: 0;
+      padding-inline: var(--space-xs);
+      justify-content: center;
+      white-space: nowrap;
+      background-color: var(--color-paper-2);
+      color: var(--color-ink);
+      border: 1px solid var(--color-rule-strong);
+    }
+
+    .case-inspector__controls .atlas-cycle-btn:hover {
+      background-color: var(--color-paper-3);
+      border-color: var(--color-ink);
+      color: var(--color-ink);
+    }
+
+    .case-inspector__controls .atlas-cycle-btn[aria-pressed="true"] {
+      background-color: var(--color-paper-2);
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+    }
+
+    .case-inspector__controls [data-constellation-reset] {
+      grid-column: span 2;
+    }
+
+    .case-modules-heading {
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: var(--weight-medium);
+      color: var(--color-ink);
+      letter-spacing: var(--tracking-body);
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    .case-top-modules {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--color-rule);
+    }
+
+    .case-top-modules__item {
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .case-module-item {
+      width: 100%;
+      height: 44px;
+      min-height: 44px;
+      padding: 0 var(--space-xs);
+      border: 0;
+      border-left: 2px solid transparent;
+      background-color: transparent;
+      color: var(--color-ink);
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      cursor: pointer;
+      transition:
+        background-color var(--dur-short) var(--ease-out),
+        border-color var(--dur-short) var(--ease-out),
+        color var(--dur-short) var(--ease-out);
+    }
+
+    .case-module-item:hover {
+      background-color: var(--color-paper-2);
+      color: var(--color-accent);
+    }
+
+    .case-module-item:active {
+      background-color: var(--color-paper-3);
+    }
+
+    .case-module-item[aria-pressed="true"] {
+      background-color: var(--color-paper-2);
+      border-left-color: var(--color-accent);
+      color: var(--color-ink);
+    }
+
+    .case-module-item__name {
+      font-size: var(--text-sm);
+      font-weight: var(--weight-medium);
+      min-width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .case-module-item__meta {
+      font-family: var(--font-outlier);
+      font-size: var(--text-xs);
+      color: var(--color-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .case-prose {
+      gap: var(--space-2xl);
+    }
+
+    .case-prose__section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .case-prose__section + .case-prose__section {
+      padding-top: var(--space-xl);
+      border-top: 1px solid var(--color-rule);
+    }
+
+    .case-prose__section h2 {
+      margin-top: 0;
+    }
+
+    .case-constellation {
+      padding-top: clamp(5rem, 8.5vw, 7.5rem);
+      padding-bottom: var(--space-4xl);
+    }
+
+    .case-narrative {
+      padding-top: var(--space-4xl);
+      padding-bottom: var(--space-4xl);
+    }
+
+    .case-sidebar__heading {
+      font-size: var(--text-lg);
+      line-height: 1.25;
+      letter-spacing: var(--tracking-snug);
+    }
+
+    .case-sidebar__cta {
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--color-rule-strong);
+    }
+
+    .case-sidebar__cta .btn {
+      width: 100%;
+      white-space: nowrap;
+      height: 48px;
+    }
+
+    @media (min-width: 60.01rem) {
+      .case-narrative__grid {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+        align-items: start;
+      }
+    }
+
+    .case-outcome {
+      padding-top: var(--space-4xl);
+      padding-bottom: var(--section-gap);
+      background-color: var(--color-paper-2);
+      border-top: 1px solid var(--color-rule);
+    }
+
+    .case-outcome__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--gap-columns);
+      align-items: start;
+    }
+
+    .case-outcome__copy {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      min-width: 0;
+    }
+
+    .case-outcome__copy h2 {
+      font-size: var(--text-section);
+      line-height: 1.08;
+    }
+
+    .case-outcome__copy p {
+      max-width: 58ch;
+      line-height: 1.65;
+      color: var(--color-ink-2);
+    }
+
+    .case-verification-plate {
+      padding: var(--space-xl);
+      background-color: var(--color-paper);
+      border-radius: var(--radius-plate);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      min-height: 15.5rem;
+      min-width: 0;
+    }
+
+    .case-verification-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--color-rule);
+    }
+
+    .case-verification-list li {
+      padding-block: var(--space-sm);
+      border-bottom: 1px solid var(--color-rule);
+      font-size: var(--text-sm);
+      color: var(--color-ink);
+      line-height: 1.5;
+    }
+
+    .case-outcome .case-paired {
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-2xl);
+      border-top: 1px solid var(--color-rule-strong);
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: var(--gap-columns);
+      align-items: start;
+    }
+
+    .case-outcome .case-paired__copy {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      min-width: 0;
+    }
+
+    .case-outcome .case-paired__copy h3 {
+      font-size: var(--text-title);
+      line-height: 1.22;
+    }
+
+    @media (max-width: 60rem) {
+      .case-outcome__grid,
+      .case-outcome .case-paired {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 24rem) {
+      .atlas-hero__actions .btn {
+        padding-inline: var(--space-md);
+      }
+    }
+  </style>
+  <script src="../../site.config.js"></script>
+</head>
+<body data-case-slug="guidelens">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-nav" data-site-nav>
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="../../index.html" aria-label="Muneeb Ur Rehman, The Systems Atlas">
+        <svg class="site-nav__mark" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.25" opacity="0.45"></circle>
+          <path d="M10 1.5V5M10 15V18.5M1.5 10H5M15 10H18.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+          <circle cx="10" cy="10" r="2.75" fill="currentColor"></circle>
+        </svg>
+        <span>Muneeb Ur Rehman</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="../../index.html#galaxy-axovion">Axovion.io</a></li>
+          <li><a class="site-nav__link" href="../../index.html#galaxy-institutions">Institutions</a></li>
+          <li><a class="site-nav__link" href="../../index.html#archive">Archive</a></li>
+          <li><a class="site-nav__link" href="../../index.html#the-route">The Route</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-nav__actions">
+        <a class="btn btn--quiet site-nav__cta" href="../../index.html#router">Start a project</a>
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu" data-mobile-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 6H17M3 10H17M3 14H17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="../../index.html#galaxy-axovion">Axovion.io</a></li>
+      <li><a class="mobile-nav__link" href="../../index.html#galaxy-institutions">Institutions</a></li>
+      <li><a class="mobile-nav__link" href="../../index.html#archive">Archive</a></li>
+      <li><a class="mobile-nav__link" href="../../index.html#the-route">The Route</a></li>
+    </ul>
+    <a class="btn btn--quiet mobile-nav__cta" href="../../index.html#router">Start a project</a>
+  </nav>
+
+  <main id="main">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="case-breadcrumb" href="../../index.html">Back to the atlas</a>
+
+        <div class="case-hero__grid">
+          <div class="case-hero__title-col">
+            <h1 id="case-title" class="case-hero__title">GuideLens</h1>
+            <div class="case-hero__meta">
+              <span class="status-badge status-badge--dev">In Development</span>
+              <span class="atlas-coord">Desktop &amp; ERP</span>
+              <span class="atlas-coord">2026</span>
+            </div>
+          </div>
+
+          <div class="case-hero__lead-col">
+            <p class="section-head__lede">Windows visual desktop copilot pairing hybrid UIA grounding with an MCP bridge.</p>
+            <div class="atlas-hero__actions">
+              <a class="btn btn--primary" href="../../index.html?track=ventures#router">Discuss a build</a>
+              
+              <a class="btn btn--quiet" href="#" data-case-landing hidden>Visit product site</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-metrics" aria-label="Verified Graphify codebase metrics">
+          <div class="case-metric">
+            <span class="case-metric__value">2,996</span>
+            <span class="case-metric__label">First-party modules</span>
+          </div>
+          <div class="case-metric">
+            <span class="case-metric__value">7,017</span>
+            <span class="case-metric__label">Code links</span>
+          </div>
+          <div class="case-metric">
+            <span class="case-metric__value">139</span>
+            <span class="case-metric__label">Module communities</span>
+          </div>
+          <div class="case-metric">
+            <span class="case-metric__value">161</span>
+            <span class="case-metric__label">Source files</span>
+          </div>
+        </div>
+
+        <figure class="case-figure">
+          <div class="case-hero__media">
+            <img src="../../assets/mockups/13_guidelens.webp" width="1344" height="756" fetchpriority="high" alt="Product render of GuideLens on Windows displaying a spotlight overlay on native controls alongside a floating command bar and MCP bridge status." data-case-mockup>
+          </div>
+          <figcaption class="case-figure__caption" data-case-caption>Product render.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-constellation" aria-labelledby="constellation-title">
+      <div class="container">
+        <div class="case-constellation__head">
+          <h2 id="constellation-title">Codebase constellation</h2>
+          <p class="case-constellation__source">Graphify source: <code class="atlas-code">Guidelens.json</code></p>
+        </div>
+
+        <div class="case-constellation__grid">
+          <div class="case-constellation__stage-wrap">
+            <div class="case-constellation__stage" tabindex="0" role="region" aria-label="Interactive 3D dependency constellation for GuideLens. Drag to orbit the 3D system, scroll or click modules beside it." data-constellation-url="../../data/constellations/guidelens.json">
+              <div class="case-stage__poster" data-atlas-poster>
+                <svg viewBox="0 0 720 460" fill="none" role="img" aria-label="Module dependency graph diagram for GuideLens">
+          <circle cx="360" cy="230" r="196" stroke="currentColor" stroke-width="0.75" opacity="0.14"></circle>
+          <circle cx="360" cy="230" r="112" stroke="currentColor" stroke-width="0.75" opacity="0.11"></circle>
+          <line x1="36" y1="230" x2="684" y2="230" stroke="currentColor" stroke-width="0.75" opacity="0.1"></line>
+          <line x1="360" y1="24" x2="360" y2="436" stroke="currentColor" stroke-width="0.75" opacity="0.1"></line>
+          <line x1="354.2" y1="135.7" x2="370.9" y2="115.2" stroke="currentColor" stroke-width="0.9" opacity="0.42"></line>
+          <line x1="366.7" y1="136.7" x2="370.9" y2="115.2" stroke="currentColor" stroke-width="0.9" opacity="0.40"></line>
+          <line x1="354.2" y1="135.7" x2="366.7" y2="136.7" stroke="currentColor" stroke-width="0.9" opacity="0.40"></line>
+          <line x1="370.9" y1="115.2" x2="348.2" y2="104.8" stroke="currentColor" stroke-width="0.9" opacity="0.39"></line>
+          <line x1="409.8" y1="176.9" x2="406" y2="174.1" stroke="currentColor" stroke-width="0.9" opacity="0.37"></line>
+          <line x1="385.9" y1="95.6" x2="370.9" y2="115.2" stroke="currentColor" stroke-width="0.9" opacity="0.37"></line>
+          <line x1="370.9" y1="115.2" x2="363.4" y2="108.7" stroke="currentColor" stroke-width="0.9" opacity="0.37"></line>
+          <line x1="419.5" y1="148" x2="429.3" y2="165.3" stroke="currentColor" stroke-width="0.9" opacity="0.37"></line>
+          <line x1="409.8" y1="176.9" x2="429.3" y2="165.3" stroke="currentColor" stroke-width="0.9" opacity="0.37"></line>
+          <line x1="433.1" y1="173.8" x2="429.3" y2="165.3" stroke="currentColor" stroke-width="0.9" opacity="0.37"></line>
+          <line x1="354.2" y1="135.7" x2="363.4" y2="108.7" stroke="currentColor" stroke-width="0.9" opacity="0.36"></line>
+          <line x1="392.5" y1="138.2" x2="370.9" y2="115.2" stroke="currentColor" stroke-width="0.9" opacity="0.36"></line>
+          <line x1="392" y1="332.1" x2="394.5" y2="345.3" stroke="currentColor" stroke-width="0.9" opacity="0.36"></line>
+          <line x1="366.7" y1="136.7" x2="348.2" y2="104.8" stroke="currentColor" stroke-width="0.9" opacity="0.36"></line>
+          <line x1="251.5" y1="138" x2="229.9" y2="166.2" stroke="currentColor" stroke-width="0.9" opacity="0.36"></line>
+          <line x1="251.5" y1="138" x2="254.6" y2="171.4" stroke="currentColor" stroke-width="0.9" opacity="0.35"></line>
+          <line x1="433.1" y1="173.8" x2="406" y2="174.1" stroke="currentColor" stroke-width="0.9" opacity="0.35"></line>
+          <line x1="218.4" y1="142.1" x2="254.6" y2="171.4" stroke="currentColor" stroke-width="0.9" opacity="0.35"></line>
+          <line x1="354.2" y1="135.7" x2="348.2" y2="104.8" stroke="currentColor" stroke-width="0.9" opacity="0.35"></line>
+          <line x1="354.2" y1="135.7" x2="392.5" y2="138.2" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="318.2" y1="248.9" x2="347.4" y2="267.5" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="320.3" y1="208.2" x2="319" y2="212.7" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="363.3" y1="264.1" x2="350.4" y2="277.4" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="313.8" y1="276.9" x2="347.4" y2="267.5" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="251.5" y1="138" x2="263.1" y2="109.7" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="409.8" y1="176.9" x2="419.5" y2="148" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="429.3" y1="165.3" x2="423" y2="198" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="385.9" y1="95.6" x2="348.2" y2="104.8" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="409.8" y1="176.9" x2="423" y2="198" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="218.4" y1="142.1" x2="229.9" y2="166.2" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="406" y1="174.1" x2="423" y2="198" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="336.2" y1="244.6" x2="336.3" y2="266.7" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="363.3" y1="264.1" x2="352.3" y2="293.3" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="419.5" y1="148" x2="433.1" y2="173.8" stroke="currentColor" stroke-width="0.9" opacity="0.34"></line>
+          <line x1="218.4" y1="142.1" x2="223.3" y2="174.9" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="363.3" y1="264.1" x2="347.4" y2="267.5" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="313.8" y1="276.9" x2="318.2" y2="248.9" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="409.8" y1="176.9" x2="433.1" y2="173.8" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="394.5" y1="345.3" x2="381.6" y2="360.2" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="363.3" y1="264.1" x2="336.3" y2="266.7" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="385.9" y1="95.6" x2="392.5" y2="138.2" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="345.1" y1="225.3" x2="346" y2="252.6" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="348.2" y1="104.8" x2="363.4" y2="108.7" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="427.2" y1="172.6" x2="449.8" y2="153" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="267.4" y1="281.9" x2="287.7" y2="275.1" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="320.3" y1="208.2" x2="297.8" y2="192.1" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="293.7" y1="228.3" x2="297.8" y2="192.1" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="410.5" y1="350.9" x2="392" y2="332.1" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="350.4" y1="277.4" x2="336.2" y2="244.6" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="350.4" y1="277.4" x2="352.3" y2="293.3" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="350.4" y1="277.4" x2="319" y2="303.3" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="352.3" y1="293.3" x2="336.3" y2="266.7" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="318.2" y1="248.9" x2="293.7" y2="228.3" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="392" y1="332.1" x2="381.6" y2="360.2" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="336.3" y1="266.7" x2="347.4" y2="267.5" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="234.2" y1="295.2" x2="260.6" y2="270.6" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="313.8" y1="276.9" x2="336.3" y2="266.7" stroke="currentColor" stroke-width="0.9" opacity="0.33"></line>
+          <line x1="223.3" y1="174.9" x2="244.2" y2="146.8" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="392.5" y1="138.2" x2="366.7" y2="136.7" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="352.3" y1="293.3" x2="347.4" y2="267.5" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="239.2" y1="349.6" x2="250.6" y2="311" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="406" y1="174.1" x2="429.3" y2="165.3" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="263.1" y1="109.7" x2="244.2" y2="146.8" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="433.1" y1="173.8" x2="423" y2="198" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="254.6" y1="171.4" x2="244.2" y2="146.8" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="254.6" y1="171.4" x2="229.9" y2="166.2" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="251.5" y1="138" x2="232.6" y2="100.3" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="320.3" y1="208.2" x2="293.7" y2="228.3" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="446.1" y1="249.1" x2="440.7" y2="232.6" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="453.9" y1="226.8" x2="448.1" y2="212" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="448.1" y1="212" x2="427.2" y2="172.6" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="233.9" y1="212.1" x2="254.6" y2="171.4" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="251.5" y1="138" x2="223.3" y2="174.9" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="410.5" y1="350.9" x2="394.5" y2="345.3" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="352.3" y1="293.3" x2="327.5" y2="320.7" stroke="currentColor" stroke-width="0.9" opacity="0.32"></line>
+          <line x1="218.4" y1="142.1" x2="244.2" y2="146.8" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="223.3" y1="174.9" x2="229.9" y2="166.2" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="229.9" y1="166.2" x2="244.2" y2="146.8" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="287.6" y1="298.5" x2="313.8" y2="276.9" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="319" y1="212.7" x2="318.2" y2="248.9" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="385.9" y1="95.6" x2="363.4" y2="108.7" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="233.9" y1="212.1" x2="223.3" y2="174.9" stroke="currentColor" stroke-width="0.9" opacity="0.31"></line>
+          <line x1="463.2" y1="231" x2="446.1" y2="263.5" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="450.9" y1="189" x2="449.8" y2="153" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="267.4" y1="281.9" x2="247.7" y2="253.8" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="247.7" y1="253.8" x2="260.6" y2="270.6" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="267.4" y1="281.9" x2="287.6" y2="298.5" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="267.4" y1="281.9" x2="313.8" y2="276.9" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="446.1" y1="249.1" x2="446.1" y2="263.5" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="410.5" y1="350.9" x2="381.6" y2="360.2" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="392.5" y1="138.2" x2="427.2" y2="172.6" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="427.2" y1="172.6" x2="450.9" y2="189" stroke="currentColor" stroke-width="0.9" opacity="0.30"></line>
+          <line x1="363.3" y1="264.1" x2="336.2" y2="244.6" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="250.6" y1="311" x2="260.6" y2="270.6" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="250.6" y1="311" x2="234.2" y2="295.2" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="466.6" y1="247.4" x2="440.7" y2="232.6" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="463.2" y1="231" x2="446.1" y2="249.1" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="272.7" y1="298.3" x2="250.6" y2="311" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="287.7" y1="275.1" x2="318.2" y2="248.9" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="466.6" y1="247.4" x2="463.2" y2="231" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="440.7" y1="232.6" x2="423" y2="198" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="232.6" y1="100.3" x2="263.1" y2="109.7" stroke="currentColor" stroke-width="0.9" opacity="0.29"></line>
+          <line x1="293.7" y1="228.3" x2="260.6" y2="270.6" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="463.2" y1="231" x2="440.7" y2="232.6" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="466.6" y1="247.4" x2="446.1" y2="249.1" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="440.7" y1="232.6" x2="446.1" y2="263.5" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="419.5" y1="148" x2="406" y2="174.1" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="218.4" y1="142.1" x2="232.6" y2="100.3" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="466.6" y1="247.4" x2="446.1" y2="263.5" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <line x1="229.9" y1="166.2" x2="221.8" y2="210.9" stroke="currentColor" stroke-width="0.9" opacity="0.28"></line>
+          <circle cx="370.9" cy="115.2" r="11" class="case-svg-accent" stroke="currentColor" stroke-width="1.2" opacity="0.85"></circle>
+          <circle cx="370.9" cy="115.2" r="5.5" class="case-svg-accent" fill="currentColor"></circle>
+          <circle cx="354.2" cy="135.7" r="9.2" stroke="currentColor" stroke-width="0.85" opacity="0.38"></circle><circle cx="354.2" cy="135.7" r="5.0" fill="currentColor" opacity="0.92"></circle>
+          <circle cx="366.7" cy="136.7" r="9.3" stroke="currentColor" stroke-width="0.85" opacity="0.38"></circle><circle cx="366.7" cy="136.7" r="5.1" fill="currentColor" opacity="0.93"></circle>
+          <circle cx="318.2" cy="248.9" r="9.3" stroke="currentColor" stroke-width="0.85" opacity="0.38"></circle><circle cx="318.2" cy="248.9" r="5.1" fill="currentColor" opacity="0.93"></circle>
+          <circle cx="423" cy="198" r="5.0" fill="currentColor" opacity="0.92"></circle>
+          <circle cx="347.4" cy="267.5" r="4.7" fill="currentColor" opacity="0.89"></circle>
+          <circle cx="254.6" cy="171.4" r="4.6" fill="currentColor" opacity="0.88"></circle>
+          <circle cx="406" cy="174.1" r="4.5" fill="currentColor" opacity="0.87"></circle>
+          <circle cx="363.4" cy="108.7" r="4.5" fill="currentColor" opacity="0.86"></circle>
+          <circle cx="352.3" cy="293.3" r="4.5" fill="currentColor" opacity="0.86"></circle>
+          <circle cx="363.3" cy="264.1" r="4.5" fill="currentColor" opacity="0.86"></circle>
+          <circle cx="336.2" cy="244.6" r="4.4" fill="currentColor" opacity="0.86"></circle>
+          <circle cx="313.8" cy="276.9" r="4.4" fill="currentColor" opacity="0.85"></circle>
+          <circle cx="348.2" cy="104.8" r="4.3" fill="currentColor" opacity="0.83"></circle>
+          <circle cx="229.9" cy="166.2" r="4.3" fill="currentColor" opacity="0.84"></circle>
+          <circle cx="251.5" cy="138" r="4.2" fill="currentColor" opacity="0.83"></circle>
+          <circle cx="247.7" cy="253.8" r="4.3" fill="currentColor" opacity="0.83"></circle>
+          <circle cx="223.3" cy="174.9" r="4.2" fill="currentColor" opacity="0.83"></circle>
+          <circle cx="392.5" cy="138.2" r="4.2" fill="currentColor" opacity="0.82"></circle>
+          <circle cx="409.8" cy="176.9" r="4.1" fill="currentColor" opacity="0.82"></circle>
+          <circle cx="218.4" cy="142.1" r="4.2" fill="currentColor" opacity="0.83"></circle>
+          <circle cx="429.3" cy="165.3" r="4.1" fill="currentColor" opacity="0.81"></circle>
+          <circle cx="385.9" cy="95.6" r="4.2" fill="currentColor" opacity="0.82"></circle>
+          <circle cx="336.3" cy="266.7" r="4.1" fill="currentColor" opacity="0.81"></circle>
+          <circle cx="260.6" cy="270.6" r="4.2" fill="currentColor" opacity="0.83"></circle>
+          <circle cx="293.7" cy="228.3" r="4.1" fill="currentColor" opacity="0.81"></circle>
+          <circle cx="327.5" cy="320.7" r="4.1" fill="currentColor" opacity="0.82"></circle>
+          <circle cx="350.4" cy="277.4" r="3.9" fill="currentColor" opacity="0.79"></circle>
+          <circle cx="320.3" cy="208.2" r="3.9" fill="currentColor" opacity="0.79"></circle>
+          <circle cx="267.4" cy="281.9" r="3.8" fill="currentColor" opacity="0.78"></circle>
+          <circle cx="346" cy="252.6" r="3.8" fill="currentColor" opacity="0.78"></circle>
+          <circle cx="272.7" cy="298.3" r="3.8" fill="currentColor" opacity="0.77"></circle>
+          <circle cx="319" cy="303.3" r="3.7" fill="currentColor" opacity="0.77"></circle>
+          <circle cx="263.1" cy="109.7" r="3.8" fill="currentColor" opacity="0.77"></circle>
+          <circle cx="433.1" cy="173.8" r="3.6" fill="currentColor" opacity="0.76"></circle>
+          <circle cx="427.2" cy="172.6" r="3.7" fill="currentColor" opacity="0.77"></circle>
+          <circle cx="392" cy="332.1" r="3.6" fill="currentColor" opacity="0.75"></circle>
+          <circle cx="466.6" cy="247.4" r="3.7" fill="currentColor" opacity="0.76"></circle>
+          <circle cx="319" cy="212.7" r="3.5" fill="currentColor" opacity="0.74"></circle>
+          <circle cx="394.5" cy="345.3" r="3.5" fill="currentColor" opacity="0.74"></circle>
+          <circle cx="440.7" cy="232.6" r="3.5" fill="currentColor" opacity="0.74"></circle>
+          <circle cx="244.2" cy="146.8" r="3.4" fill="currentColor" opacity="0.73"></circle>
+          <circle cx="446.1" cy="263.5" r="3.5" fill="currentColor" opacity="0.74"></circle>
+          <circle cx="234.2" cy="295.2" r="3.5" fill="currentColor" opacity="0.75"></circle>
+          <circle cx="221.8" cy="210.9" r="3.6" fill="currentColor" opacity="0.76"></circle>
+          <circle cx="463.2" cy="231" r="3.4" fill="currentColor" opacity="0.74"></circle>
+          <circle cx="250.6" cy="311" r="3.4" fill="currentColor" opacity="0.73"></circle>
+          <circle cx="419.5" cy="148" r="3.3" fill="currentColor" opacity="0.72"></circle>
+          <circle cx="287.6" cy="298.5" r="3.4" fill="currentColor" opacity="0.73"></circle>
+          <circle cx="297.8" cy="192.1" r="3.3" fill="currentColor" opacity="0.72"></circle>
+          <circle cx="233.9" cy="212.1" r="3.3" fill="currentColor" opacity="0.72"></circle>
+          <circle cx="287.7" cy="275.1" r="3.3" fill="currentColor" opacity="0.72"></circle>
+          <circle cx="450.9" cy="189" r="3.2" fill="currentColor" opacity="0.72"></circle>
+          <circle cx="449.8" cy="153" r="3.3" fill="currentColor" opacity="0.72"></circle>
+          <circle cx="381.6" cy="360.2" r="3.1" fill="currentColor" opacity="0.69"></circle>
+          <circle cx="453.9" cy="226.8" r="3.2" fill="currentColor" opacity="0.71"></circle>
+          <circle cx="448.1" cy="212" r="3.1" fill="currentColor" opacity="0.69"></circle>
+          <circle cx="410.5" cy="350.9" r="3.0" fill="currentColor" opacity="0.69"></circle>
+          <circle cx="345.1" cy="225.3" r="3.0" fill="currentColor" opacity="0.69"></circle>
+          <circle cx="239.2" cy="349.6" r="3.0" fill="currentColor" opacity="0.69"></circle>
+          <circle cx="379.4" cy="71.2" r="3.2" fill="currentColor" opacity="0.71"></circle>
+          <circle cx="232.6" cy="100.3" r="2.9" fill="currentColor" opacity="0.67"></circle>
+          <circle cx="308.2" cy="267.8" r="3.0" fill="currentColor" opacity="0.69"></circle>
+          <circle cx="446.1" cy="249.1" r="2.8" fill="currentColor" opacity="0.67"></circle>
+        </svg>
+              </div>
+            </div>
+            <p class="case-constellation__hint">Drag 3D view, scroll, or click modules.</p>
+          </div>
+
+          <div class="case-constellation__inspector" aria-live="polite">
+            <div class="case-inspector__head">
+              <span class="case-inspector__state" data-inspector-state>Primary hub</span>
+              <span class="case-inspector__label" data-inspector-label>Floating Bar and Overlay UI</span>
+              <span class="case-inspector__file" data-inspector-file>apps/desktop/src/lib/ipc.ts</span>
+              <span class="case-inspector__count" data-inspector-count>73 nodes, 7 links</span>
+            </div>
+
+            <div class="case-inspector__controls" role="group" aria-label="Constellation viewer controls">
+              <button class="atlas-cycle-btn" type="button" data-constellation-prev aria-label="Previous module star">Prev</button>
+              <button class="atlas-cycle-btn" type="button" data-constellation-next aria-label="Next module star">Next</button>
+              <button class="atlas-cycle-btn" type="button" data-constellation-orbit-left aria-label="Orbit constellation left">Left</button>
+              <button class="atlas-cycle-btn" type="button" data-constellation-orbit-right aria-label="Orbit constellation right">Right</button>
+              <button class="atlas-cycle-btn" type="button" data-constellation-zoom-in aria-label="Zoom in">In</button>
+              <button class="atlas-cycle-btn" type="button" data-constellation-zoom-out aria-label="Zoom out">Out</button>
+              <button class="atlas-cycle-btn" type="button" data-constellation-reset aria-label="Reset constellation view">Reset</button>
+            </div>
+
+            <h3 class="case-modules-heading">Primary modules</h3>
+            <ul class="case-top-modules">
+              <li class="case-top-modules__item">
+                <button class="case-module-item" type="button" aria-pressed="false" data-star-id="guidelens-detail-s0" data-star-label="Floating Bar and Overlay UI" data-star-file="apps/desktop/src/lib/ipc.ts" data-star-meta="73 nodes, 7 links">
+                  <span class="case-module-item__name">Floating Bar and Overlay UI</span>
+                  <span class="case-module-item__meta">73 nodes</span>
+                </button>
+              </li>
+              <li class="case-top-modules__item">
+                <button class="case-module-item" type="button" aria-pressed="false" data-star-id="guidelens-detail-s3" data-star-label="Local SQLite Database Layer" data-star-file="apps/desktop/src-tauri/src/db/mod.rs" data-star-meta="79 nodes, 5 links">
+                  <span class="case-module-item__name">Local SQLite Database Layer</span>
+                  <span class="case-module-item__meta">79 nodes</span>
+                </button>
+              </li>
+              <li class="case-top-modules__item">
+                <button class="case-module-item" type="button" aria-pressed="false" data-star-id="guidelens-detail-s5" data-star-label="Tauri IPC Command Handlers" data-star-file="apps/desktop/src-tauri/src/brain/commands.rs" data-star-meta="53 nodes, 5 links">
+                  <span class="case-module-item__name">Tauri IPC Command Handlers</span>
+                  <span class="case-module-item__meta">53 nodes</span>
+                </button>
+              </li>
+              <li class="case-top-modules__item">
+                <button class="case-module-item" type="button" aria-pressed="false" data-star-id="guidelens-detail-s6" data-star-label="Groq Cloud Vision Client" data-star-file="services/cloud/app/groq_service.py" data-star-meta="53 nodes, 5 links">
+                  <span class="case-module-item__name">Groq Cloud Vision Client</span>
+                  <span class="case-module-item__meta">53 nodes</span>
+                </button>
+              </li>
+              <li class="case-top-modules__item">
+                <button class="case-module-item" type="button" aria-pressed="false" data-star-id="guidelens-detail-s16" data-star-label="Local HTTP Bridge Server" data-star-file="apps/desktop/src-tauri/src/bridge/mod.rs" data-star-meta="42 nodes, 5 links">
+                  <span class="case-module-item__name">Local HTTP Bridge Server</span>
+                  <span class="case-module-item__meta">42 nodes</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-narrative" aria-label="Why browser agents miss native controls">
+      <div class="container">
+        <div class="case-narrative__grid">
+          <div class="case-prose">
+            <div class="case-prose__section">
+              <h2>Why browser agents miss native controls</h2>
+              <p>Browser chats miss live desktop state, while vision agents guess coordinates. Windows controls already expose deterministic UIA trees.</p>
+            </div>
+
+            <div class="case-prose__section">
+              <h2>Hybrid UIA, OCR, and MCP architecture</h2>
+              <p>Rust and Tauri bind Ctrl+Shift+Space to UIA trees, WinRT OCR, and Set-of-Mark overlays. SQLite memory and guidelens-mcp run locally.</p>
+            </div>
+          </div>
+
+          <aside class="case-sidebar" aria-labelledby="case-record-heading">
+            <h2 id="case-record-heading" class="case-sidebar__heading">GuideLens build record</h2>
+            <dl class="case-sidebar__dl">
+              <div>
+                <dt>Role</dt>
+                <dd>Creator &amp; Architect</dd>
+              </div>
+              <div>
+                <dt>Domain</dt>
+                <dd>Desktop &amp; ERP</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>In Development</dd>
+              </div>
+              <div>
+                <dt>Galaxy</dt>
+                <dd>Desktop Systems</dd>
+              </div>
+              <div>
+                <dt>Graph</dt>
+                <dd class="atlas-code">Guidelens.json</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Rust, Tauri, React, TypeScript</dd>
+              </div>
+              <div>
+                <dt>Deployment</dt>
+                <dd>Windows desktop (Dev)</dd>
+              </div>
+            </dl>
+
+            <div class="case-sidebar__cta">
+              <a class="btn btn--quiet" href="../../index.html?track=ventures#router">Discuss a build</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-outcome" aria-labelledby="outcome-title">
+      <div class="container">
+        <div class="case-outcome__grid">
+          <div class="case-outcome__copy">
+            <h2 id="outcome-title">Measured modules and runtime checks</h2>
+            <p>Largest charted atlas repository at 161 files and 2,996 modules across Rust, TypeScript, and Python.</p>
+          </div>
+
+          <div class="case-verification-plate">
+            <h3 class="case-modules-heading">GuideLens runtime checks</h3>
+            <ul class="case-verification-list">
+              <li>Hybrid UIA tree and Set-of-Mark VLM grounding</li>
+              <li>Bi-directional guidelens-mcp and HTTP bridge</li>
+              <li>Vitest, FastAPI, and vision benchmark harnesses</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-next" aria-labelledby="case-next-heading">
+      <nav class="container" aria-labelledby="case-next-heading">
+        <h2 id="case-next-heading" class="visually-hidden">Adjacent flagship case studies</h2>
+        <div class="case-next__grid">
+          <a class="case-next__link" href="../sited-2027/">
+            <span class="case-next__dir">Previous case study</span>
+            <span class="case-next__name">SITED 2027 Conference Portal</span>
+          </a>
+          <a class="case-next__link case-next__link--next" href="../taxflow-ai/">
+            <span class="case-next__dir">Next case study</span>
+            <span class="case-next__name">TaxFlow AI</span>
+          </a>
+        </div>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__colophon">
+        <span class="site-footer__name">Muneeb Ur Rehman</span>
+        <p class="site-footer__note">AI systems and desktop product builder, founder of Axovion.io, and institutional educator in Lahore, Pakistan.</p>
+      </div>
+      <ul class="site-footer__links">
+        <li><a href="../../index.html">The Systems Atlas</a></li>
+        <li><a href="https://axovian.io" target="_blank" rel="noopener noreferrer" data-config-link="axovion">Axovion.io</a></li>
+        <li><a href="https://astc.ptut.edu.pk" target="_blank" rel="noopener noreferrer" data-config-link="astc">ASTC Portal</a></li>
+        <li><a href="https://github.com/muneeb-8055" target="_blank" rel="noopener noreferrer" data-config-link="github">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/muneeb-rehman-403369255" target="_blank" rel="noopener noreferrer" data-config-link="linkedin">LinkedIn</a></li>
+        <li><a href="mailto:muneebptut@gmail.com" data-config-link="email">muneebptut@gmail.com</a></li>
+        <li data-config-optional hidden><a href="#" target="_blank" rel="noopener noreferrer" data-config-link="youtubeUrl">YouTube (@axovian.si)</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script type="module" src="../../js/case-study.js"></script>
+</body>
+</html>
