@@ -22,20 +22,24 @@
 
     links: {
       /* Verified public URLs */
-      axovion: "https://axovian.io",
+      axovion: "https://www.axovion.io/",
       astc: "https://astc.ptut.edu.pk",
       projects100: "https://project.ptut.edu.pk",
       sited: "https://sited.ptut.edu.pk",
       pourify: "https://pourify.pk",
       email: "muneebptut@gmail.com",
+      workEmail: "ino@axovion.io",
+      portfolioUrl: "https://muneebs-portfolio-alpha.vercel.app",
+      guidelensLanding: "https://joking-really.github.io/GuideLens/",
+      guidelensDemo: "https://youtu.be/x-D5DxyOj_k",
       linkedin: "https://linkedin.com/in/muneeb-rehman-403369255",
       github: "https://github.com/muneeb-8055",
       githubSecondary: "https://github.com/joking-really",
 
       /* Editable slots: fill in when ready; UI degrades gracefully while empty */
       bookingUrl: "",         /* e.g. "https://cal.com/muneeb/discovery" */
-      youtubeUrl: "",         /* Full URL for the @axovian.si developer channel */
-      youtubeHandle: "axovian.si",
+      youtubeUrl: "https://www.youtube.com/@axovionsi",
+      youtubeHandle: "@axovionsi",
       formEndpoint: ""        /* Formspree or custom webhook endpoint for intent briefs */
     },
 
@@ -54,7 +58,7 @@
       "astc-portal": { mockup: "", landingPageUrl: "" },
       "ptut-100-projects": { mockup: "", landingPageUrl: "" },
       "sited-2027": { mockup: "", landingPageUrl: "" },
-      "guidelens": { mockup: "", landingPageUrl: "" },
+      "guidelens": { mockup: "", landingPageUrl: "https://joking-really.github.io/GuideLens/" },
       "taxflow-ai": { mockup: "", landingPageUrl: "" },
       "axovion-crm": { mockup: "", landingPageUrl: "" },
       "ptut-guard-ai": { mockup: "", landingPageUrl: "" },

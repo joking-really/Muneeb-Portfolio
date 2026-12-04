@@ -58,6 +58,10 @@ function round3(n) {
   return Math.round(n * 1000) / 1000;
 }
 
+function round2(n) {
+  return Math.round(n * 100) / 100;
+}
+
 function sanitizeText(str) {
   if (!str || typeof str !== "string") return "";
   return str
@@ -88,7 +92,7 @@ function verifyWebpAsset(webpFileName) {
 }
 
 /* -------------------------------------------------------------------------- */
-/* Galaxies & Non-Overlapping Macro-Cosmos Anchors (~2.6x spatial spread)     */
+/* Galaxies, XY-Facing 3D Solar-System Cloud & Jewel Palette (Schema 4.0.0)   */
 /* -------------------------------------------------------------------------- */
 
 const GALAXIES = [
@@ -96,27 +100,84 @@ const GALAXIES = [
     id: "axovion",
     name: "Axovion.io",
     subtitle: "Commercial AI Automation & Multi-Agent Systems",
-    center: [-70, 34, 10]
+    accentHex: "#ffd166",
+    center: [-32, 0, -28]
   },
   {
     id: "institutions",
     name: "PTUT, ASTC & HEC",
     subtitle: "Sovereign Institutional Platforms & EdTech",
-    center: [70, 34, -5]
+    accentHex: "#38e8ff",
+    center: [36, 4, 24]
   },
   {
     id: "systems",
     name: "Native Desktop & Systems",
     subtitle: "Local-First Rust, Tauri, ERP & Logistics",
-    center: [-62, -42, -10]
+    accentHex: "#f455d8",
+    center: [-26, -6, 36]
   },
   {
     id: "record",
     name: "The Record",
     subtitle: "Milestones, Training & First-Principles Craft",
-    center: [62, -39, 10]
+    accentHex: "#34e89e",
+    center: [5, -92, -16]
   }
 ];
+
+const UNIVERSE_CENTER_X = 5;
+
+const RADIAL_SYSTEM_PLAN = [
+  /* Inner Ring (0..7): 8 Flagships in an XY-facing 3D ellipse (rx ~ 44..50, ry ~ 34..38, z in [-16..+22]) */
+  { slug: "axovion-crm", accentHex: "#ffd166", secondaryHex: "#ff9233", rx: 49, ry: 36, z: 18 },
+  { slug: "astc-portal", accentHex: "#38e8ff", secondaryHex: "#4d8dff", rx: 46, ry: 35, z: -14 },
+  { slug: "ptut-guard-ai", accentHex: "#ff4769", secondaryHex: "#ff9233", rx: 50, ry: 37, z: 21 },
+  { slug: "ptut-100-projects", accentHex: "#34e89e", secondaryHex: "#38e8ff", rx: 45, ry: 34, z: -15 },
+  { slug: "guidelens", accentHex: "#f455d8", secondaryHex: "#a76bff", rx: 48, ry: 36, z: 16 },
+  { slug: "n8n-automation-suite", accentHex: "#ff9233", secondaryHex: "#ffd166", rx: 47, ry: 38, z: -16 },
+  { slug: "sited-2027", accentHex: "#a76bff", secondaryHex: "#38e8ff", rx: 49, ry: 35, z: 22 },
+  { slug: "taxflow-ai", accentHex: "#4d8dff", secondaryHex: "#34e89e", rx: 45, ry: 34, z: -13 },
+
+  /* Outer Ring (8..22): 15 systems staggered around XY cloud (rx ~ 86..104, ry ~ 58..65, z in [-38..+34]) */
+  { slug: "super-ai-business-os", accentHex: "#ff9233", secondaryHex: "#ffd166", rx: 92, ry: 60, z: 30 },
+  { slug: "ptut-timetable-manager", accentHex: "#38e8ff", secondaryHex: "#34e89e", rx: 100, ry: 63, z: -32 },
+  { slug: "docaudit-studio", accentHex: "#f455d8", secondaryHex: "#a76bff", rx: 88, ry: 59, z: 32 },
+  { slug: "100-projects-student-portal", accentHex: "#34e89e", secondaryHex: "#38e8ff", rx: 103, ry: 64, z: -36 },
+  { slug: "auto-qa", accentHex: "#ffd166", secondaryHex: "#ff4769", rx: 90, ry: 61, z: 28 },
+  { slug: "school-management-system", accentHex: "#4d8dff", secondaryHex: "#38e8ff", rx: 101, ry: 65, z: -34 },
+  { slug: "aica-erp", accentHex: "#ff4769", secondaryHex: "#f455d8", rx: 87, ry: 58, z: 34 },
+  { slug: "exampaperpro", accentHex: "#a76bff", secondaryHex: "#38e8ff", rx: 104, ry: 64, z: -38 },
+  { slug: "multimodal-google-agent", accentHex: "#ff9233", secondaryHex: "#ff4769", rx: 91, ry: 60, z: 29 },
+  { slug: "ptut-lms-attendance", accentHex: "#34e89e", secondaryHex: "#ffd166", rx: 99, ry: 63, z: -30 },
+  { slug: "pourify", accentHex: "#38e8ff", secondaryHex: "#4d8dff", rx: 89, ry: 61, z: 33 },
+  { slug: "linkedin-content-generator", accentHex: "#ffd166", secondaryHex: "#ff9233", rx: 102, ry: 64, z: -35 },
+  { slug: "marketintel-report", accentHex: "#f455d8", secondaryHex: "#4d8dff", rx: 93, ry: 59, z: 26 },
+  { slug: "automation-analyzer", accentHex: "#ff4769", secondaryHex: "#a76bff", rx: 98, ry: 62, z: -37 },
+  { slug: "aquadrop", accentHex: "#a76bff", secondaryHex: "#34e89e", rx: 95, ry: 60, z: -3 }
+];
+
+const RADIAL_META_BY_SLUG = Object.fromEntries(
+  RADIAL_SYSTEM_PLAN.map((item, revealOrder) => {
+    const isInner = revealOrder < 8;
+    const theta = isInner
+      ? (revealOrder / 8) * Math.PI * 2 + 0.39
+      : (((revealOrder - 8) + 0.5) / 15) * Math.PI * 2 + 0.39;
+    const x = round3(UNIVERSE_CENTER_X + Math.cos(theta) * item.rx);
+    const y = round3(Math.sin(theta) * item.ry);
+    const z = item.z;
+    return [
+      item.slug,
+      {
+        revealOrder,
+        ringTier: isInner ? "inner" : "outer",
+        accentHex: item.accentHex,
+        secondaryHex: item.secondaryHex,
+        anchor: [x, y, z]
+      }
+    ];
+  })
+);
 
 /* -------------------------------------------------------------------------- */
 /* Clean Community Label Overrides & Naming Helpers                           */
@@ -585,6 +646,7 @@ function buildHierarchyGraphData(spec, graph, options = {}) {
     kind: "repo",
     label: sanitizeText(spec.name),
     dir: ".",
+    dirId: null,
     x: 0,
     y: 0,
     z: 0,
@@ -636,11 +698,13 @@ function buildHierarchyGraphData(spec, graph, options = {}) {
       0.84
     );
 
+    const dirId = `${slug}-dir-${dIdx}`;
     stars.push({
-      id: `${slug}-dir-${dIdx}`,
+      id: dirId,
       kind: "dir",
       label: sanitizeText(dRec.dir),
       dir: sanitizeText(dRec.dir),
+      dirId,
       parentIdx: 0,
       orbitRadius: round3(orbitRadius),
       orbitAngle: round3(orbitAngle),
@@ -729,6 +793,7 @@ function buildHierarchyGraphData(spec, graph, options = {}) {
       kind: "file",
       label: cleanFileLabel(fRec.file),
       dir: sanitizeText(fRec.dir),
+      dirId: stars[parentIdx]?.id || null,
       parentIdx,
       file: fRec.file,
       symbols: topSyms,
@@ -908,6 +973,7 @@ function buildHierarchyGraphData(spec, graph, options = {}) {
           kind: "symbol",
           label: item.label,
           dir: sanitizeText(item.dir),
+          dirId: parentFile?.dirId || null,
           parentIdx: item.fileStarIdx,
           file: item.file,
           x: round3(sx),
@@ -1055,17 +1121,6 @@ function buildHierarchyGraphData(spec, graph, options = {}) {
   };
 }
 
-function buildUniverseHierarchyConstellation(spec, graph) {
-  return buildHierarchyGraphData(spec, graph, {
-    maxFiles: 220,
-    maxSymbols: 0,
-    maxDepEdges: 240,
-    targetRadius: clamp(8.0 + Math.sqrt(Math.max(1, graph.stats.files)) * 0.72, 8.0, 17.0),
-    seedSuffix: "universe",
-    applyLegacyCaseIds: false
-  });
-}
-
 function buildDetailedHierarchyConstellation(spec, graph) {
   const res = buildHierarchyGraphData(spec, graph, {
     maxFiles: 220,
@@ -1078,6 +1133,269 @@ function buildDetailedHierarchyConstellation(spec, graph) {
   return {
     granularity: "hierarchy",
     ...res
+  };
+}
+
+function rotateDiskXY(px, py, pz, tiltX, tiltY) {
+  const cosX = Math.cos(tiltX);
+  const sinX = Math.sin(tiltX);
+  const y1 = py * cosX - pz * sinX;
+  const z1 = py * sinX + pz * cosX;
+  const cosY = Math.cos(tiltY);
+  const sinY = Math.sin(tiltY);
+  const x2 = px * cosY + z1 * sinY;
+  const z2 = -px * sinY + z1 * cosY;
+  return { x: x2, y: y1, z: z2 };
+}
+
+function buildRadialUniverseConstellation(spec, detailRes, radialMeta, graph) {
+  const rng = mulberry32(hashString(`${spec.slug}:radial-v4`));
+  const starsIn = detailRes.stars;
+  const edgesIn = detailRes.edges;
+  const stats = graph.stats;
+
+  const minLog = Math.log2(18);
+  const maxLog = Math.log2(2996);
+  const normLog = clamp((Math.log2(Math.max(18, stats.nodes)) - minLog) / (maxLog - minLog), 0, 1);
+  const planetRadius = round3(3.3 + normLog * 1.7);
+  const solarRadius = round3(clamp(13.5 + normLog * 8.5, 13.5, 22.0));
+
+  const dirIndices = [];
+  const fileIndices = [];
+  const symIndices = [];
+  for (let i = 0; i < starsIn.length; i++) {
+    const k = starsIn[i].kind;
+    if (k === "dir") dirIndices.push(i);
+    else if (k === "file") fileIndices.push(i);
+    else if (k === "symbol") symIndices.push(i);
+  }
+
+  const D = dirIndices.length;
+  const ringCount = D >= 10 ? 7 : D >= 5 ? 6 : 5;
+  const ringStart = planetRadius * 1.48;
+  const ringRadii = [];
+  for (let k = 0; k < ringCount; k++) {
+    const t = k / (ringCount - 1);
+    ringRadii.push(round3(ringStart + t * (solarRadius - ringStart)));
+  }
+
+  const hashOffset = ((hashString(spec.slug) % 360) * Math.PI) / 180;
+  const tiltSignX = rng() < 0.5 ? -1 : 1;
+  const tiltSignY = rng() < 0.5 ? -1 : 1;
+  const diskTiltX = round3(tiltSignX * (0.14 + rng() * 0.21));
+  const diskTiltY = round3(tiltSignY * (0.14 + rng() * 0.21));
+
+  const outStars = new Array(starsIn.length);
+  const dirOrbitInfo = new Map();
+  const dirAngleByPath = new Map();
+  const fileRadialInfo = new Map();
+
+  // Tier 1: Planet Core at local (0, 0, 0)
+  const s0 = starsIn[0];
+  outStars[0] = {
+    id: s0.id,
+    kind: "repo",
+    label: s0.label,
+    dir: ".",
+    dirId: null,
+    file: s0.file,
+    x: 0,
+    y: 0,
+    z: 0,
+    weight: 1.0,
+    nodeCount: s0.nodeCount,
+    dirCount: s0.dirCount,
+    fileCount: s0.fileCount,
+    linkCount: s0.linkCount
+  };
+
+  // Tier 2: Orbiting Directory Moons snapped cleanly onto the 5-7 concentric XY orbital rings
+  for (let dPos = 0; dPos < D; dPos++) {
+    const idx = dirIndices[dPos];
+    const s = starsIn[idx];
+    const orbitRingIdx = dPos % ringRadii.length;
+    const orbitRadius = ringRadii[orbitRingIdx];
+    const orbitAngle = round3((dPos * 2.39996323 + hashOffset) % (Math.PI * 2));
+    const orbitSpeed = round3(clamp(0.12 + rng() * 0.26, 0.12, 0.38));
+    const orbitTiltX = round3(-0.08 + rng() * 0.16);
+    const orbitTiltZ = round3(-0.08 + rng() * 0.16);
+
+    const p = rotateDiskXY(
+      orbitRadius * Math.cos(orbitAngle),
+      orbitRadius * Math.sin(orbitAngle),
+      0,
+      diskTiltX,
+      diskTiltY
+    );
+
+    dirOrbitInfo.set(idx, { orbitRadius, orbitRingIdx, orbitAngle, orbitTiltX, orbitTiltZ });
+    if (s.dir) {
+      dirAngleByPath.set(s.dir, { orbitAngle, orbitRingIdx });
+    }
+    outStars[idx] = {
+      id: s.id,
+      kind: "dir",
+      label: s.label,
+      dir: s.dir,
+      dirId: s.id,
+      file: s.file,
+      x: round3(p.x),
+      y: round3(p.y),
+      z: round3(p.z),
+      weight: s.weight,
+      nodeCount: s.nodeCount,
+      fileCount: s.fileCount,
+      orbitRingIdx,
+      orbitRadius,
+      orbitAngle,
+      orbitSpeed,
+      orbitTiltX,
+      orbitTiltZ
+    };
+  }
+
+  // Group files by parent directory to fan spiral arms around each dir sector
+  const filesByDirIdx = new Map();
+  for (const idx of fileIndices) {
+    const pIdx = starsIn[idx].parentIdx;
+    if (!filesByDirIdx.has(pIdx)) filesByDirIdx.set(pIdx, []);
+    filesByDirIdx.get(pIdx).push(idx);
+  }
+
+  const outerSpan = Math.max(1, solarRadius - ringStart);
+
+  // Tier 3a: File Stars in XY-facing tilted galactic spiral disk
+  for (const [parentIdx, list] of filesByDirIdx.entries()) {
+    const dOrbit = dirOrbitInfo.get(parentIdx) || { orbitRadius: ringRadii[0], orbitAngle: hashOffset };
+    const K = list.length;
+    for (let k = 0; k < K; k++) {
+      const idx = list[k];
+      const s = starsIn[idx];
+      const frac = K <= 1 ? 0.5 : k / (K - 1);
+      const r = clamp(ringStart + Math.pow(frac * 0.85 + rng() * 0.15, 0.82) * outerSpan, ringStart, solarRadius);
+      const spiralTwist = ((r - ringStart) / outerSpan) * 1.1;
+      const sectorSpread = ((k % 5) - 2) * 0.18 + (rng() - 0.5) * 0.52;
+      const angle = dOrbit.orbitAngle + spiralTwist + sectorSpread;
+      const halfThick = 0.65 + (1 - frac * 0.35) * 0.85;
+      const localZ = (rng() - 0.5) * 2 * halfThick;
+
+      const p = rotateDiskXY(r * Math.cos(angle), r * Math.sin(angle), localZ, diskTiltX, diskTiltY);
+      fileRadialInfo.set(idx, { r, angle, localZ });
+      outStars[idx] = {
+        id: s.id,
+        kind: "file",
+        label: s.label,
+        dir: s.dir,
+        dirId: outStars[parentIdx]?.id || s.dirId || null,
+        file: s.file,
+        x: round3(p.x),
+        y: round3(p.y),
+        z: round3(p.z),
+        weight: s.weight,
+        nodeCount: s.nodeCount
+      };
+    }
+  }
+
+  // Tier 3b: Symbol Stars clustered inside the tilted galactic disk around their parent file
+  for (let sPos = 0; sPos < symIndices.length; sPos++) {
+    const idx = symIndices[sPos];
+    const s = starsIn[idx];
+    const fInfo = fileRadialInfo.get(s.parentIdx) || { r: ringRadii[Math.min(1, ringRadii.length - 1)], angle: hashOffset + sPos * 0.5, localZ: 0 };
+    const r = clamp(fInfo.r + (rng() - 0.5) * 2.1, ringStart, solarRadius);
+    const angle = fInfo.angle + (rng() - 0.5) * 0.42;
+    const localZ = clamp(fInfo.localZ + (rng() - 0.5) * 1.4, -1.5, 1.5);
+
+    const p = rotateDiskXY(r * Math.cos(angle), r * Math.sin(angle), localZ, diskTiltX, diskTiltY);
+    outStars[idx] = {
+      id: s.id,
+      kind: "symbol",
+      label: s.label,
+      dir: s.dir,
+      dirId: s.dirId || outStars[s.parentIdx]?.dirId || null,
+      file: s.file,
+      x: round3(p.x),
+      y: round3(p.y),
+      z: round3(p.z),
+      weight: s.weight
+    };
+  }
+
+  // Tier 4: Full-Fidelity 1-Particle = 1-Real-Node/File Particle Cloud (stride-5 flat numeric array)
+  const degreeMap = new Map();
+  for (const l of graph.links) {
+    degreeMap.set(l.source, (degreeMap.get(l.source) || 0) + 1);
+    degreeMap.set(l.target, (degreeMap.get(l.target) || 0) + 1);
+  }
+  let maxDeg = 1;
+  for (const v of degreeMap.values()) {
+    if (v > maxDeg) maxDeg = v;
+  }
+  const logMaxDeg = Math.log2(maxDeg + 1);
+
+  const cloudMinR = planetRadius * 1.28;
+  const cloudMaxR = solarRadius * 1.06;
+  const ringStep = ringRadii.length > 1 ? (solarRadius - ringStart) / (ringRadii.length - 1) : 2.2;
+  const particleCloud = [];
+  const N = graph.nodes.length;
+
+  for (let nIdx = 0; nIdx < N; nIdx++) {
+    const n = graph.nodes[nIdx];
+    const deg = degreeMap.get(n.id) || 0;
+    const degNorm = clamp(Math.log2(deg + 1) / Math.max(1, logMaxDeg), 0, 1);
+    const dirKey = extractDirPath(n.source_file);
+    const dirMatch = dirAngleByPath.get(dirKey);
+
+    let ringIdx;
+    if (dirMatch) {
+      // Cluster module nodes around their directory ring and neighbors for coherent galactic arcs
+      const ringBias = rng() < 0.55 ? dirMatch.orbitRingIdx : (dirMatch.orbitRingIdx + Math.floor(rng() * 3)) % ringRadii.length;
+      ringIdx = ringBias;
+    } else {
+      ringIdx = (hashString(dirKey || n.id || String(nIdx)) + Math.floor(rng() * 2)) % ringRadii.length;
+    }
+
+    const baseRingR = ringRadii[ringIdx];
+    const hugRing = rng() < 0.72;
+    let rawR;
+    if (hugRing) {
+      // Dense glowing dust hugged cleanly along concentric orbital shells
+      const radialSigma = (rng() + rng() - 1) * ringStep * 0.44;
+      rawR = baseRingR + radialSigma;
+    } else {
+      // Soft galactic disk halo spanning inner coronas to outer halo edge
+      rawR = cloudMinR + Math.pow(rng(), 0.78) * (cloudMaxR - cloudMinR);
+    }
+    const r = round2(clamp(rawR, cloudMinR, cloudMaxR));
+
+    const sectorBase = dirMatch
+      ? dirMatch.orbitAngle
+      : (((hashString(dirKey || n.source_file || String(nIdx)) % 360) * Math.PI) / 180 + hashOffset);
+    const spiralTwist = ((r - cloudMinR) / Math.max(1, cloudMaxR - cloudMinR)) * 0.85;
+    const arcSpread = (rng() - 0.5) * (hugRing ? 1.55 : 2.45);
+    const thetaRaw = (sectorBase + spiralTwist + arcSpread) % (Math.PI * 2);
+    const theta = round2(thetaRaw < 0 ? thetaRaw + Math.PI * 2 : thetaRaw);
+
+    const zSign = rng() < 0.5 ? -1 : 1;
+    const zAmp = 0.35 + Math.pow(rng(), 1.15) * 1.15;
+    const yOff = round2(zSign * clamp(zAmp, 0.35, 1.5));
+
+    const callableBoost = n._callable_class ? 0.20 : n._callable ? 0.12 : 0;
+    const weight = round2(clamp(0.25 + degNorm * 0.55 + callableBoost, 0.25, 1.0));
+
+    particleCloud.push(r, theta, yOff, ringIdx, weight);
+  }
+
+  return {
+    planetRadius,
+    solarRadius,
+    diskTilt: [diskTiltX, diskTiltY],
+    orbitalRings: ringRadii,
+    particleCount: graph.nodes.length,
+    particleCloud,
+    counts: detailRes.counts,
+    stars: outStars,
+    edges: edgesIn
   };
 }
 
@@ -1280,7 +1598,7 @@ const PROJECT_SPECS = [
     galaxy: "axovion",
     domain: "AI Systems & Agents",
     status: "In Development",
-    liveUrl: "https://axovian.io",
+    liveUrl: "https://www.axovion.io/",
     mockupPng: "11_axovion_crm.png",
     mockupWebp: "11_axovion_crm.webp",
     pairedMockupPng: null,
@@ -1730,9 +2048,10 @@ const RECORD_STARS = [
     period: "2025 to Present",
     detail:
       "Co-founded Axovion.io in Lahore, architecting and shipping 45+ automated AI and webhook pipelines, voice agents, and multi-tenant CRM systems across e-commerce, SaaS, healthcare, and B2B operations.",
-    x: -18.72,
-    y: 12.48,
-    z: 3.64,
+    accentHex: "#f5c26b",
+    x: -44,
+    y: 7,
+    z: 3,
     weight: 1.0
   },
   {
@@ -1742,9 +2061,10 @@ const RECORD_STARS = [
     period: "July 2026 to Present",
     detail:
       "Co-developed astc.ptut.edu.pk and the 100 Projects FYP Governance platform (project.ptut.edu.pk), and standardized the ASTC Vibe Coding SDLC with 2-week sprint quality gates.",
-    x: 1.04,
-    y: 15.34,
-    z: -2.86,
+    accentHex: "#38bdf8",
+    x: -24,
+    y: 9,
+    z: -3,
     weight: 0.96
   },
   {
@@ -1754,9 +2074,10 @@ const RECORD_STARS = [
     period: "July 2026",
     detail:
       "Selected for the 8-member faculty and student cohort trained on the on-premise GalaxAI Sovereign AI Platform, RAG pipelines, and multi-agent orchestration.",
-    x: 17.94,
-    y: 9.36,
-    z: 2.34,
+    accentHex: "#34d399",
+    x: -5,
+    y: 5,
+    z: 4,
     weight: 0.88
   },
   {
@@ -1766,9 +2087,10 @@ const RECORD_STARS = [
     period: "Aug to Sep 2026",
     detail:
       "Completed and shaped the 72-contact-hour Autonomous AI Agents and Vibe Coding Practicum at PTUT ASTC covering structured spec-first delivery.",
-    x: 9.36,
-    y: 1.82,
-    z: -4.16,
+    accentHex: "#d946ef",
+    x: 15,
+    y: 8,
+    z: -4,
     weight: 0.84
   },
   {
@@ -1778,9 +2100,10 @@ const RECORD_STARS = [
     period: "Oct 2026",
     detail:
       "Cohort 4 Fellow in the Aspire Leaders Program, connecting technical engineering leadership with global collaborative impact.",
-    x: 21.32,
-    y: -6.76,
-    z: -1.56,
+    accentHex: "#818cf8",
+    x: 34,
+    y: 3,
+    z: 2,
     weight: 0.78
   },
   {
@@ -1790,9 +2113,10 @@ const RECORD_STARS = [
     period: "2026",
     detail:
       "Delivered practical, non-hype applied AI training sessions for university officers and institutional teams focused on workflow automation, governance, and data privacy.",
-    x: -4.68,
-    y: 2.34,
-    z: 4.94,
+    accentHex: "#38bdf8",
+    x: -34,
+    y: -4,
+    z: 5,
     weight: 0.92
   },
   {
@@ -1802,9 +2126,10 @@ const RECORD_STARS = [
     period: "2026",
     detail:
       "Authored the interactive 5-station workflow (50-question interview, 10 spec files, Stitch UI, AI Studio MVP, Antigravity IDE, recurring spec audits) and 100-project certification catalog.",
-    x: -17.68,
-    y: -2.34,
-    z: -3.64,
+    accentHex: "#f5c26b",
+    x: -14,
+    y: -6,
+    z: -3,
     weight: 0.86
   },
   {
@@ -1814,9 +2139,10 @@ const RECORD_STARS = [
     period: "PTUT, Lahore",
     detail:
       "Systems foundation spanning Operating Systems and Linux concurrency in C/C++, Data Structures and Algorithms, OOP in C#, DBMS in MySQL, and IEEE Std 830-1998 V&V engineering.",
-    x: 4.16,
-    y: -11.44,
-    z: 3.38,
+    accentHex: "#34d399",
+    x: 8,
+    y: -7,
+    z: 4,
     weight: 0.82
   },
   {
@@ -1826,21 +2152,23 @@ const RECORD_STARS = [
     period: "Ongoing Craft",
     detail:
       "Builds custom DIY 18650 lithium-ion battery packs and power-bank systems from scratch, applying first-principles safety, thermal, and efficiency discipline beyond software.",
-    x: -15.86,
-    y: -14.04,
-    z: 2.08,
+    accentHex: "#ff8c42",
+    x: 28,
+    y: -5,
+    z: -2,
     weight: 0.74
   },
   {
     id: "rec-talks-youtube",
-    label: "Three.js 3D Talks & axovian.si YouTube",
+    label: "Three.js 3D Talks & @axovionsi YouTube",
     category: "Communication",
     period: "Ongoing Craft",
     detail:
-      "Replaces static slide decks with custom interactive Three.js 3D scroll-world presentations for live technical talks and publishes hands-on AI architecture breakdowns on axovian.si.",
-    x: -2.34,
-    y: -16.9,
-    z: -3.9,
+      "Replaces static slide decks with custom interactive Three.js 3D scroll-world presentations for live technical talks and publishes hands-on AI architecture breakdowns on @axovionsi.",
+    accentHex: "#f43f5e",
+    x: 45,
+    y: -8,
+    z: -4,
     weight: 0.76
   }
 ];
@@ -2031,9 +2359,9 @@ const BEYOND_SCREEN = [
       "Replaces static slide decks with custom Three.js interactive 3D scroll-world presentations for live technical talks and workshops."
   },
   {
-    title: "Developer Content (axovian.si)",
+    title: "Developer Content (@axovionsi)",
     detail:
-      "Runs the axovian.si YouTube channel sharing hands-on breakdowns of real AI engineering, workflow automation, and product architecture."
+      "Runs the @axovionsi YouTube channel sharing hands-on breakdowns of real AI engineering, workflow automation, and product architecture."
   },
   {
     title: "Visual Craft (BeyondArtist Standard)",
@@ -2077,13 +2405,18 @@ for (const spec of PROJECT_SPECS) {
   }
 
   let graph = null;
-  let overview = { solarRadius: 8.0, counts: { dirs: 0, files: 0, symbols: 0, hierarchyEdges: 0, dependencyEdges: 0 }, stars: [], edges: [] };
+  let overview = { planetRadius: 2.6, solarRadius: 11.0, orbitalRings: [4.5, 6.4, 8.4], counts: { dirs: 0, files: 0, symbols: 0, hierarchyEdges: 0, dependencyEdges: 0 }, stars: [], edges: [] };
   let detailed = { granularity: "none", solarRadius: 8.5, counts: { dirs: 0, files: 0, symbols: 0, hierarchyEdges: 0, dependencyEdges: 0 }, stars: [], edges: [] };
+
+  const radialMeta = RADIAL_META_BY_SLUG[spec.slug];
+  if (!radialMeta) {
+    throw new Error(`Missing radial solar-system metadata for ${spec.slug}`);
+  }
 
   if (spec.graphFile) {
     graph = loadFilteredGraph(spec.graphFile, spec.filterMode);
-    overview = buildUniverseHierarchyConstellation(spec, graph);
     detailed = buildDetailedHierarchyConstellation(spec, graph);
+    overview = buildRadialUniverseConstellation(spec, detailed, radialMeta, graph);
 
     totals.mappedProjects += 1;
     if (spec.countsInTotals) {
@@ -2118,6 +2451,10 @@ for (const spec of PROJECT_SPECS) {
     graphSource: spec.graphFile || null,
     graphSharedWith: spec.graphSharedWith || null,
     countsInTotals: spec.countsInTotals,
+    revealOrder: radialMeta.revealOrder,
+    ringTier: radialMeta.ringTier,
+    accentHex: radialMeta.accentHex,
+    secondaryHex: radialMeta.secondaryHex,
     oneLiner: sanitizeText(spec.oneLiner),
     stack: spec.stack.map(sanitizeText),
     stats: graph
@@ -2128,8 +2465,13 @@ for (const spec of PROJECT_SPECS) {
           files: graph.stats.files
         }
       : { nodes: 0, links: 0, communities: 0, files: 0 },
+    planetRadius: overview.planetRadius,
     solarRadius: overview.solarRadius,
-    anchor: spec.anchor,
+    diskTilt: overview.diskTilt,
+    orbitalRings: overview.orbitalRings,
+    anchor: radialMeta.anchor,
+    particleCount: overview.particleCount,
+    particleCloud: overview.particleCloud,
     stars: overview.stars,
     edges: overview.edges,
     narrative: spec.narrative
@@ -2146,13 +2488,16 @@ for (const spec of PROJECT_SPECS) {
 
   builtProjects.push(projectEntry);
 
-  // Write detailed per-project constellation JSON
+  // Write detailed per-project constellation JSON (keeps 3D spherical layout for Dossier / Case Studies)
   const detailPayload = {
     slug: spec.slug,
     name: projectEntry.name,
     galaxy: spec.galaxy,
     domain: spec.domain,
     status: spec.status,
+    accentHex: radialMeta.accentHex,
+    secondaryHex: radialMeta.secondaryHex,
+    planetRadius: overview.planetRadius,
     graphSource: spec.graphFile || null,
     graphSharedWith: spec.graphSharedWith || null,
     granularity: detailed.granularity,
@@ -2166,27 +2511,39 @@ for (const spec of PROJECT_SPECS) {
 
   auditRows.push({
     slug: spec.slug,
-    graphFile: spec.graphFile,
-    countsInTotals: spec.countsInTotals,
+    order: radialMeta.revealOrder,
+    ring: radialMeta.ringTier,
+    accent: radialMeta.accentHex,
     nodes: projectEntry.stats.nodes,
-    links: projectEntry.stats.links,
+    particles: projectEntry.particleCount,
     dirs: overview.counts.dirs,
     files: overview.counts.files,
-    univStars: overview.stars.length,
-    univEdges: overview.edges.length,
-    depEdges: overview.counts.dependencyEdges,
-    detailStars: detailed.stars.length,
-    detailEdges: detailed.edges.length,
-    solarR: overview.solarRadius,
-    webpKB: +(webpBytes / 1024).toFixed(1)
+    syms: overview.counts.symbols,
+    stars: overview.stars.length,
+    edges: overview.edges.length,
+    planetR: overview.planetRadius,
+    solarR: overview.solarRadius
   });
 }
 
 const atlasPayload = {
-  schemaVersion: "1.0.0",
+  schemaVersion: "4.0.0",
   generatedBy: "scripts/build-atlas-data.mjs",
+  originNode: {
+    id: "muneeb-core",
+    label: "Muneeb Ur Rehman",
+    subtitle: `23 Repositories \u00b7 ${totals.totalNodes.toLocaleString("en-US")} Indexed Nodes \u00b7 ${totals.totalLinks.toLocaleString("en-US")} Links`,
+    x: 0,
+    y: 0,
+    z: 0
+  },
   coordinateConvention: {
-    projectStars: "local offsets relative to project.anchor",
+    layout: "XY-facing widescreen elliptical 3D cloud around originNode (0,0,0), shifted +5 on X to clear left sidebar",
+    innerRing: "8 flagship systems (revealOrder 0..7), rx ~44..50, ry ~34..38, z in [-16..+22]",
+    outerRing: "15 remaining systems (revealOrder 8..22), rx ~86..104, ry ~58..65, z in [-40..+34]",
+    projectStars: "local offsets relative to project.anchor [x, y, z] rotated by diskTilt [tiltX, tiltY] around +Z",
+    dirMoons: "tilted XY orbits snapped onto orbitalRings[orbitRingIdx], orbitSpeed (0.12..0.38)",
+    particleCloud: "stride-5 flat array [r, theta, yOff, ringIdx, weight] for 100% of filtered graph.nodes",
     recordStars: "local offsets relative to galaxies[id='record'].center"
   },
   totals,
@@ -2221,7 +2578,7 @@ const atlasPayload = {
 };
 
 const atlasPath = path.join(DATA_DIR, "atlas-data.json");
-const atlasJson = JSON.stringify(atlasPayload, null, 2) + "\n";
+const atlasJson = JSON.stringify(atlasPayload) + "\n";
 fs.writeFileSync(atlasPath, atlasJson, "utf8");
 
 /* -------------------------------------------------------------------------- */
@@ -2270,12 +2627,68 @@ for (const protoSlug of ["docaudit-studio", "aica-erp"]) {
   }
 }
 
-// 4. Verify non-overlapping solar system spacing in 3D and XY across all 23 projects & Galaxy IV
+// 4. Verify v4.0.0 XY widescreen spacing, clearances, ring hues, bounding box, and origin clearance
+const revealOrders = new Set();
+let minClearance = Infinity;
+let minSolarRatioGap = Infinity;
+let minPlanetGap = Infinity;
 let minDist3D = Infinity;
-let minClearance3D = Infinity;
-let minDistXY = Infinity;
 let closestPair = "";
 let tightestPair = "";
+let minX = Infinity, maxX = -Infinity;
+let minY = Infinity, maxY = -Infinity;
+let minZ = Infinity, maxZ = -Infinity;
+
+const ordered = [...builtProjects].sort((a, b) => a.revealOrder - b.revealOrder);
+const innerOrdered = ordered.filter(p => p.ringTier === "inner");
+const outerOrdered = ordered.filter(p => p.ringTier === "outer");
+
+for (const ringList of [innerOrdered, outerOrdered]) {
+  for (let k = 0; k < ringList.length; k++) {
+    const curr = ringList[k];
+    const next = ringList[(k + 1) % ringList.length];
+    if (curr.accentHex === next.accentHex) {
+      errors.push(`Adjacent same accentHex on ${curr.ringTier} ring: ${curr.slug} & ${next.slug} (${curr.accentHex})`);
+    }
+  }
+}
+
+for (const p of ordered) {
+  if (revealOrders.has(p.revealOrder)) errors.push(`Duplicate revealOrder ${p.revealOrder}`);
+  revealOrders.add(p.revealOrder);
+  if (!/^#[0-9a-f]{6}$/i.test(p.accentHex || "") || !/^#[0-9a-f]{6}$/i.test(p.secondaryHex || "")) {
+    errors.push(`Invalid accentHex/secondaryHex for ${p.slug}`);
+  }
+  const [ax, ay, az] = p.anchor;
+  if (ax < minX) minX = ax;
+  if (ax > maxX) maxX = ax;
+  if (ay < minY) minY = ay;
+  if (ay > maxY) maxY = ay;
+  if (az < minZ) minZ = az;
+  if (az > maxZ) maxZ = az;
+
+  if (ax < -104 || ax > 112 || ay < -66 || ay > 66 || az < -42 || az > 38) {
+    errors.push(`Anchor out of XY widescreen bounds for ${p.slug}: [${ax}, ${ay}, ${az}]`);
+  }
+  if (p.planetRadius < 3.3 || p.planetRadius > 5.0) {
+    errors.push(`planetRadius out of [3.3, 5.0] for ${p.slug}: ${p.planetRadius}`);
+  }
+  if (p.solarRadius < 13.5 || p.solarRadius > 22.0) {
+    errors.push(`solarRadius out of [13.5, 22.0] for ${p.slug}: ${p.solarRadius}`);
+  }
+  if (!Array.isArray(p.orbitalRings) || p.orbitalRings.length < 5 || p.orbitalRings.length > 7) {
+    errors.push(`orbitalRings count out of [5, 7] for ${p.slug}: ${p.orbitalRings?.length}`);
+  }
+  if (!Array.isArray(p.diskTilt) || p.diskTilt.length !== 2 || Math.abs(p.diskTilt[0]) > 0.36 || Math.abs(p.diskTilt[1]) > 0.36) {
+    errors.push(`diskTilt invalid for ${p.slug}: ${JSON.stringify(p.diskTilt)}`);
+  }
+
+  const distToOrigin = Math.hypot(ax, ay, az);
+  if (distToOrigin <= p.solarRadius + 12.0) {
+    errors.push(`System ${p.slug} too close to originNode (dist=${distToOrigin.toFixed(2)}, req > ${(p.solarRadius + 12).toFixed(2)})`);
+  }
+}
+
 for (let i = 0; i < builtProjects.length; i++) {
   for (let j = i + 1; j < builtProjects.length; j++) {
     const a = builtProjects[i];
@@ -2284,50 +2697,101 @@ for (let i = 0; i < builtProjects.length; i++) {
     const dy = a.anchor[1] - b.anchor[1];
     const dz = a.anchor[2] - b.anchor[2];
     const d3 = Math.sqrt(dx * dx + dy * dy + dz * dz);
-    const dxy = Math.sqrt(dx * dx + dy * dy);
-    const rSum = (a.solarRadius || 10) + (b.solarRadius || 10);
-    const clearance = d3 - rSum;
+    const clearance = d3 - (a.solarRadius + b.solarRadius);
+    const solarReq = (a.solarRadius + b.solarRadius) * 0.78;
+    const planetReq = a.planetRadius + b.planetRadius + 14.0;
+    const solarGap = d3 - solarReq;
+    const planetGap = d3 - planetReq;
+
     if (d3 < minDist3D) {
       minDist3D = d3;
       closestPair = `${a.slug} <-> ${b.slug}`;
     }
-    if (clearance < minClearance3D) {
-      minClearance3D = clearance;
-      tightestPair = `${a.slug} <-> ${b.slug} (d3=${d3.toFixed(2)}, rSum=${rSum.toFixed(2)})`;
+    if (solarGap < minSolarRatioGap) {
+      minSolarRatioGap = solarGap;
+      tightestPair = `${a.slug} <-> ${b.slug} (d3=${d3.toFixed(2)}, req78=${solarReq.toFixed(2)}, rSum=${(a.solarRadius + b.solarRadius).toFixed(2)})`;
     }
-    if (dxy < minDistXY) minDistXY = dxy;
-    if (d3 < rSum + 1.5) {
-      errors.push(`3D solar system overlap risk: ${a.slug} <-> ${b.slug} (dist=${d3.toFixed(2)}, rSum=${rSum.toFixed(2)})`);
+    if (planetGap < minPlanetGap) minPlanetGap = planetGap;
+    if (clearance < minClearance) minClearance = clearance;
+
+    if (d3 <= planetReq) {
+      errors.push(`Planet clearance violation: ${a.slug} <-> ${b.slug} (d3=${d3.toFixed(2)} <= ${planetReq.toFixed(2)})`);
+    }
+    if (d3 <= solarReq) {
+      errors.push(`Solar 0.78x overlap violation: ${a.slug} <-> ${b.slug} (d3=${d3.toFixed(2)} <= ${solarReq.toFixed(2)})`);
     }
   }
 }
 
-// Also verify Galaxy IV recordStars don't collide with any project solar system
+// Verify Galaxy IV recordStars don't collide with radial project systems
 const recCenter = GALAXIES.find(g => g.id === "record").center;
 for (const rs of RECORD_STARS) {
   const wx = recCenter[0] + rs.x;
   const wy = recCenter[1] + rs.y;
   const wz = recCenter[2] + rs.z;
   for (const p of builtProjects) {
-    const dx = wx - p.anchor[0];
-    const dy = wy - p.anchor[1];
-    const dz = wz - p.anchor[2];
-    const d3 = Math.sqrt(dx * dx + dy * dy + dz * dz);
-    const minReq = (p.solarRadius || 10) + 6.0;
-    if (d3 < minReq) {
-      errors.push(`Record star ${rs.id} too close to ${p.slug} (d3=${d3.toFixed(2)}, minReq=${minReq.toFixed(2)})`);
+    const d3 = Math.hypot(wx - p.anchor[0], wy - p.anchor[1], wz - p.anchor[2]);
+    if (d3 < p.solarRadius + 6.0) {
+      errors.push(`Record star ${rs.id} too close to ${p.slug} (d3=${d3.toFixed(2)})`);
     }
   }
 }
 
-// 5. Verify hierarchical star coordinates, kinds, and 4-tuple edge indices are valid
+// 5. Verify atlas-data.json matches constellations/*.json totals, 3-tier star fields, and 1:1 particleCloud
+let sumUnivStars = 0;
+let sumUnivEdges = 0;
+let sumDetailStars = 0;
+let sumDetailEdges = 0;
+let sumParticles = 0;
 const VALID_KINDS = new Set(["repo", "dir", "file", "symbol"]);
 for (const p of builtProjects) {
+  sumUnivStars += p.stars.length;
+  sumUnivEdges += p.edges.length;
+  sumParticles += p.particleCount;
+  const detailObj = JSON.parse(fs.readFileSync(path.join(CONSTELLATIONS_DIR, `${p.slug}.json`), "utf8"));
+  sumDetailStars += detailObj.stars.length;
+  sumDetailEdges += detailObj.edges.length;
+  if (p.stars.length !== detailObj.stars.length || p.edges.length !== detailObj.edges.length) {
+    errors.push(`Mismatch between atlas-data.json and constellations/${p.slug}.json`);
+  }
   if (p.stars.length === 0) errors.push(`Project ${p.slug} has 0 universe stars`);
-  if (p.stars[0]?.kind !== "repo") errors.push(`Project ${p.slug} star[0] must be kind="repo"`);
+  if (p.stars[0]?.kind !== "repo" || p.stars[0].x !== 0 || p.stars[0].y !== 0 || p.stars[0].z !== 0) {
+    errors.push(`Project ${p.slug} star[0] must be kind="repo" at [0,0,0]`);
+  }
+  if (!Array.isArray(p.particleCloud) || p.particleCloud.length !== p.stats.nodes * 5 || p.particleCount !== p.stats.nodes) {
+    errors.push(`particleCloud mismatch for ${p.slug}: len=${p.particleCloud?.length}, count=${p.particleCount}, stats.nodes=${p.stats.nodes}`);
+  }
+  for (let i = 0; i < p.particleCloud.length; i += 5) {
+    const r = p.particleCloud[i];
+    const theta = p.particleCloud[i + 1];
+    const yOff = p.particleCloud[i + 2];
+    const rIdx = p.particleCloud[i + 3];
+    const w = p.particleCloud[i + 4];
+    if (
+      !Number.isFinite(r) ||
+      !Number.isFinite(theta) ||
+      !Number.isFinite(yOff) ||
+      !Number.isInteger(rIdx) ||
+      rIdx < 0 ||
+      rIdx >= p.orbitalRings.length ||
+      w < 0.25 ||
+      w > 1.0
+    ) {
+      errors.push(`Invalid particle tuple in ${p.slug} at index ${i}`);
+      break;
+    }
+  }
   for (const s of p.stars) {
     if (!s.label || !VALID_KINDS.has(s.kind) || Number.isNaN(s.x) || Number.isNaN(s.y) || Number.isNaN(s.z)) {
       errors.push(`Invalid star in ${p.slug}: ${JSON.stringify(s)}`);
+    }
+    if (s.kind === "dir") {
+      if (!p.orbitalRings.includes(s.orbitRadius) || s.orbitSpeed < 0.12 || s.orbitSpeed > 0.38) {
+        errors.push(`Dir orbital parameters not snapped/in-range in ${p.slug}: ${JSON.stringify(s)}`);
+      }
+    }
+    if ((s.kind === "file" || s.kind === "symbol") && !s.dirId) {
+      errors.push(`Missing dirId on ${s.kind} star in ${p.slug}: ${s.id}`);
     }
   }
   for (const e of p.edges) {
@@ -2336,6 +2800,11 @@ for (const p of builtProjects) {
       errors.push(`Invalid edge in ${p.slug}: ${JSON.stringify(e)}`);
     }
   }
+}
+
+const atlasSizeBytes = fs.statSync(atlasPath).size;
+if (atlasSizeBytes >= 4 * 1024 * 1024) {
+  errors.push(`atlas-data.json exceeds 4 MB limit: ${atlasSizeBytes} bytes`);
 }
 
 if (errors.length > 0) {
@@ -2348,31 +2817,36 @@ if (errors.length > 0) {
 /* Print Summary Report                                                       */
 /* -------------------------------------------------------------------------- */
 
-const atlasSizeKB = (fs.statSync(atlasPath).size / 1024).toFixed(1);
+const atlasSizeKB = (atlasSizeBytes / 1024).toFixed(1);
 const detailTotalKB = (
   builtProjects.reduce((sum, p) => sum + fs.statSync(path.join(CONSTELLATIONS_DIR, `${p.slug}.json`)).size, 0) / 1024
 ).toFixed(1);
 
 const universeTotals = {
-  totalStars: auditRows.reduce((s, r) => s + r.univStars, 0),
+  totalParticles: sumParticles,
+  totalStars: sumUnivStars,
+  totalEdges: sumUnivEdges,
+  detailTotalStars: sumDetailStars,
+  detailTotalEdges: sumDetailEdges,
   totalDirs: auditRows.reduce((s, r) => s + r.dirs, 0),
   totalFiles: auditRows.reduce((s, r) => s + r.files, 0),
+  totalSymbols: auditRows.reduce((s, r) => s + r.syms, 0),
   uniqueRepos: totals.uniqueCodebases,
-  uniqueDirs: auditRows.filter(r => r.countsInTotals).reduce((s, r) => s + r.dirs, 0),
-  uniqueFiles: auditRows.filter(r => r.countsInTotals).reduce((s, r) => s + r.files, 0),
-  totalEdges: auditRows.reduce((s, r) => s + r.univEdges, 0),
-  totalHierarchyEdges: auditRows.reduce((s, r) => s + (r.univEdges - r.depEdges), 0),
-  totalDependencyEdges: auditRows.reduce((s, r) => s + r.depEdges, 0),
-  detailTotalStars: auditRows.reduce((s, r) => s + r.detailStars, 0),
-  detailTotalEdges: auditRows.reduce((s, r) => s + r.detailEdges, 0)
+  boundingBox: {
+    x: [round3(minX), round3(maxX)],
+    y: [round3(minY), round3(maxY)],
+    z: [round3(minZ), round3(maxZ)]
+  }
 };
 
-console.log("ATLAS DATA BUILD SUCCEEDED\n");
+console.log("ATLAS DATA BUILD SUCCEEDED (schemaVersion 4.0.0)\n");
 console.log("Deduplicated First-Party Totals (22 unique repos -> 23 charted projects):");
 console.log(JSON.stringify(totals, null, 2));
-console.log("\nUniverse Hierarchy Totals:");
+console.log("\nUniverse Particle Cloud & Hierarchy Totals:");
 console.log(JSON.stringify(universeTotals, null, 2));
-console.log(`\nSpacing Check: minDist3D=${minDist3D.toFixed(2)} (${closestPair}), minClearance3D=${minClearance3D.toFixed(2)} (${tightestPair}), minDistXY=${minDistXY.toFixed(2)}`);
-console.log(`Output Sizes: atlas-data.json=${atlasSizeKB} KB | 23 detail constellations=${detailTotalKB} KB\n`);
+console.log(
+  `\nXY Widescreen Spacing Check: minDist3D=${minDist3D.toFixed(2)} (${closestPair}), minSolarRatioGap=${minSolarRatioGap.toFixed(2)} (${tightestPair}), minPlanetGap=${minPlanetGap.toFixed(2)}, minClearance=${minClearance.toFixed(2)}`
+);
+console.log(`Output Sizes: atlas-data.json=${atlasSizeKB} KB (${atlasSizeBytes} bytes) | 23 detail constellations=${detailTotalKB} KB\n`);
 
 console.table(auditRows);

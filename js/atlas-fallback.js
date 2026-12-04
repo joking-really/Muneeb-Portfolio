@@ -13,10 +13,10 @@
  */
 
 export const PALETTE = Object.freeze({
-  canvas: '#12161F',
-  canvasRgb: [18, 22, 31],
-  surface: '#1B202D',
-  surfaceRgb: [27, 32, 45],
+  canvas: '#03050c',
+  canvasRgb: [3, 5, 12],
+  surface: '#0A0D18',
+  surfaceRgb: [10, 13, 24],
   ink: '#F3EFE6',
   inkRgb: [243, 239, 230],
   inkSoft: '#C2BDB3',
@@ -32,26 +32,62 @@ export const PALETTE = Object.freeze({
   warmMetalRgb: [217, 164, 91],
   slateMetal: '#8B95A8',
   slateMetalRgb: [139, 149, 168],
-  paper: '#12161F',
+  paper: '#03050c',
 });
+
+export function rotateDiskXY(px, py, pz, tiltX, tiltY) {
+  const cosX = Math.cos(tiltX);
+  const sinX = Math.sin(tiltX);
+  const y1 = py * cosX - pz * sinX;
+  const z1 = py * sinX + pz * cosX;
+  const cosY = Math.cos(tiltY);
+  const sinY = Math.sin(tiltY);
+  const x2 = px * cosY + z1 * sinY;
+  const z2 = -px * sinY + z1 * cosY;
+  return [x2, y1, z2];
+}
+
+export const GALAXY_ACCENTS = Object.freeze({
+  axovion: '#f5c26b',
+  institutions: '#38bdf8',
+  systems: '#d946ef',
+  record: '#34d399',
+});
+
+export function hexToRgb(hex, fallback = [245, 194, 107]) {
+  if (typeof hex !== 'string') return [...fallback];
+  const clean = hex.trim().replace(/^#/, '');
+  if (clean.length === 3) {
+    const r = parseInt(clean[0] + clean[0], 16);
+    const g = parseInt(clean[1] + clean[1], 16);
+    const b = parseInt(clean[2] + clean[2], 16);
+    if (Number.isFinite(r) && Number.isFinite(g) && Number.isFinite(b)) return [r, g, b];
+  } else if (clean.length === 6) {
+    const r = parseInt(clean.slice(0, 2), 16);
+    const g = parseInt(clean.slice(2, 4), 16);
+    const b = parseInt(clean.slice(4, 6), 16);
+    if (Number.isFinite(r) && Number.isFinite(g) && Number.isFinite(b)) return [r, g, b];
+  }
+  return [...fallback];
+}
 
 export const GALAXY_ORDER = Object.freeze(['axovion', 'institutions', 'systems', 'record']);
 
 const GALAXY_VIEW_ANGLES = Object.freeze({
-  hero: { az: -0.22, el: 0.16 },
-  axovion: { az: -0.46, el: 0.20 },
-  institutions: { az: 0.34, el: 0.24 },
-  systems: { az: 0.12, el: -0.10 },
-  record: { az: -0.18, el: 0.28 },
-  breath: { az: 0.04, el: 0.22 },
-  peak: { az: 0.0, el: 0.26 },
+  hero: { az: -0.08, el: 0.08 },
+  axovion: { az: -0.10, el: 0.08 },
+  institutions: { az: 0.0, el: 0.08 },
+  systems: { az: 0.10, el: 0.08 },
+  record: { az: 0.0, el: 0.14 },
+  breath: { az: 0.0, el: 0.06 },
+  peak: { az: 0.0, el: 0.06 },
 });
 
 const DEFAULT_GALAXY_CENTERS = Object.freeze({
-  axovion: [-70, 34, 10],
-  institutions: [70, 34, -5],
-  systems: [-62, -42, -10],
-  record: [62, -39, 10],
+  axovion: [-72, 10, 0],
+  institutions: [12, 10, 0],
+  systems: [96, 10, 0],
+  record: [0, -56, 8],
 });
 
 /* -------------------------------------------------------------------------- */
@@ -274,22 +310,152 @@ export function generateUnchartedStars(center, skyRadius, count = 132) {
   return stars;
 }
 
+function upperBoundFloat(sortedArr, val) {
+  let lo = 0;
+  let hi = sortedArr.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (sortedArr[mid] <= val) lo = mid + 1;
+    else hi = mid;
+  }
+  return lo;
+}
+
+export function computeRevealStats(model, progress = 1, activeGalaxy = null, paused = false) {
+  if (!model) {
+    return {
+      projectsRevealed: 0,
+      totalProjects: 23,
+      nodesRevealed: 0,
+      totalNodes: 0,
+      linksRevealed: 0,
+      totalLinks: 0,
+      activeProject: null,
+      activeDir: null,
+      activeNode: null,
+      phase: 'core',
+      progress: 0,
+      paused: Boolean(paused),
+      complete: false,
+    };
+  }
+  const p = clamp(isFiniteCoord(progress) ? progress : 1, 0, 1);
+  const totalProjects = model.projects.length;
+  const totalNodes = model.totalParticleCount || model.totalProjectStars || 0;
+  const totalLinks = model.totals?.totalLinks || model.totalProjectEdges || 0;
+
+  let projectsRevealed = 0;
+  let activeProject = null;
+  const orderList = model.spineProjects || model.projects;
+  for (let i = 0; i < orderList.length; i += 1) {
+    const proj = orderList[i];
+    if (activeGalaxy && activeGalaxy !== 'all' && activeGalaxy !== 'record' && proj.galaxy !== activeGalaxy) {
+      continue;
+    }
+    if (p >= proj.planetRevealAt - 0.0005) {
+      projectsRevealed += 1;
+      activeProject = proj;
+    }
+  }
+
+  if (activeGalaxy && activeGalaxy !== 'all' && activeGalaxy !== 'record') {
+    const galProjects = orderList.filter((pr) => pr.galaxy === activeGalaxy);
+    const nodesInGal = galProjects.reduce((acc, pr) => acc + (pr.particleCount || pr.stars.length), 0);
+    const linksInGal = galProjects.reduce((acc, pr) => acc + (pr.stats?.links || pr.edges.length), 0);
+    const gProj = activeProject || galProjects[0] || null;
+    const gHub = gProj ? gProj.stars[gProj.hubIdx] || gProj.stars[0] || null : null;
+    return {
+      projectsRevealed: galProjects.length,
+      totalProjects,
+      nodesRevealed: nodesInGal,
+      totalNodes,
+      linksRevealed: linksInGal,
+      totalLinks,
+      activeProject: gProj,
+      activeDir: null,
+      activeNode: gHub,
+      phase: activeGalaxy,
+      progress: p,
+      paused: Boolean(paused),
+      complete: true,
+    };
+  }
+
+  const complete = p >= 0.999;
+  const revealTimes = model.sortedParticleRevealTimes || model.sortedStarRevealTimes || [];
+  const nodesRevealed = complete ? totalNodes : upperBoundFloat(revealTimes, p);
+  const linksRevealed = complete ? totalLinks : Math.round(totalLinks * (totalNodes > 0 ? nodesRevealed / totalNodes : p));
+
+  let activeNode = null;
+  let activeDir = null;
+  if (activeProject) {
+    const spots = activeProject.spotlightStars || activeProject.stars;
+    for (let i = 0; i < spots.length; i += 1) {
+      if (spots[i].revealAt <= p) activeNode = spots[i];
+      else break;
+    }
+    if (!activeNode) activeNode = activeProject.stars[activeProject.hubIdx] || activeProject.stars[0] || null;
+    if (activeNode) {
+      if (activeNode.kind === 'dir') {
+        activeDir = activeNode;
+      } else if (activeNode.dirId && activeProject.dirById) {
+        activeDir = activeProject.dirById.get(activeNode.dirId) || null;
+      } else if (activeNode.dir && activeNode.dir !== '.' && activeProject.dirByName) {
+        activeDir = activeProject.dirByName.get(activeNode.dir) || null;
+      }
+    }
+  }
+
+  const phase = complete ? 'complete' : (activeProject ? (p < activeProject.dirsRevealStart ? 'planet' : p < activeProject.swarmRevealStart ? 'moons' : 'swarm') : 'core');
+  return {
+    projectsRevealed,
+    totalProjects,
+    nodesRevealed,
+    totalNodes,
+    linksRevealed,
+    totalLinks,
+    activeProject,
+    activeDir,
+    activeNode,
+    phase,
+    progress: p,
+    paused: Boolean(paused),
+    complete,
+  };
+}
+
 export function normalizeAtlasData(raw) {
   const data = raw && typeof raw === 'object' ? raw : {};
   const rawGalaxies = Array.isArray(data.galaxies) ? data.galaxies : [];
   const rawProjects = Array.isArray(data.projects) ? data.projects : [];
   const rawRecordStars = Array.isArray(data.recordStars) ? data.recordStars : [];
+  const rawOrigin = data.originNode && typeof data.originNode === 'object' ? data.originNode : {};
+  const rawTotalNodes = data.totals?.totalNodes || 13488;
+
+  const originNode = {
+    id: rawOrigin.id || 'muneeb-core',
+    label: rawOrigin.label && !/^central core/i.test(rawOrigin.label) ? rawOrigin.label : 'Muneeb Ur Rehman',
+    subtitle: rawOrigin.subtitle || `23 Repositories · ${rawTotalNodes.toLocaleString('en-US')} Indexed Nodes`,
+    x: isFiniteCoord(rawOrigin.x) ? rawOrigin.x : 0,
+    y: isFiniteCoord(rawOrigin.y) ? rawOrigin.y : 0,
+    z: isFiniteCoord(rawOrigin.z) ? rawOrigin.z : 0,
+    wx: isFiniteCoord(rawOrigin.x) ? rawOrigin.x : 0,
+    wy: isFiniteCoord(rawOrigin.y) ? rawOrigin.y : 0,
+    wz: isFiniteCoord(rawOrigin.z) ? rawOrigin.z : 0,
+  };
 
   const galaxyMap = new Map();
   const galaxies = [];
   for (let i = 0; i < rawGalaxies.length; i += 1) {
     const g = rawGalaxies[i];
     if (!g || !g.id) continue;
+    const gid = String(g.id);
     const norm = {
-      id: String(g.id),
-      name: g.name || String(g.id),
+      id: gid,
+      name: g.name || gid,
       subtitle: g.subtitle || '',
-      center: safeVec3(g.center, DEFAULT_GALAXY_CENTERS[g.id] || [0, 0, 0]),
+      accentHex: g.accentHex || GALAXY_ACCENTS[gid] || '#f5c26b',
+      center: safeVec3(g.center, DEFAULT_GALAXY_CENTERS[gid] || [0, 0, 0]),
     };
     galaxyMap.set(norm.id, norm);
     galaxies.push(norm);
@@ -301,6 +467,7 @@ export function normalizeAtlasData(raw) {
         id: gid,
         name: gid,
         subtitle: '',
+        accentHex: GALAXY_ACCENTS[gid] || '#f5c26b',
         center: [...DEFAULT_GALAXY_CENTERS[gid]],
       };
       galaxyMap.set(gid, norm);
@@ -313,7 +480,8 @@ export function normalizeAtlasData(raw) {
 
   const projects = [];
   const pickableStars = [];
-  const allPoints = [];
+  const allPoints = [[originNode.wx, originNode.wy, originNode.wz]];
+  const radialPoints = [[originNode.wx, originNode.wy, originNode.wz]];
   const flagshipPoints = [];
   const galaxyPoints = {
     axovion: [],
@@ -322,12 +490,24 @@ export function normalizeAtlasData(raw) {
     record: [],
   };
 
+  let totalProjectStars = 0;
+  let totalProjectEdges = 0;
+  let totalParticleCount = 0;
+
   for (let pIdx = 0; pIdx < rawProjects.length; pIdx += 1) {
     const p = rawProjects[pIdx];
     if (!p) continue;
     const galaxyId = galaxyMap.has(p.galaxy) ? p.galaxy : 'systems';
-    const galaxyCenter = galaxyMap.get(galaxyId).center;
+    const galaxyMeta = galaxyMap.get(galaxyId);
+    const galaxyCenter = galaxyMeta.center;
     const anchor = safeVec3(p.anchor, galaxyCenter);
+    const accentHex = p.accentHex || galaxyMeta.accentHex || GALAXY_ACCENTS[galaxyId] || '#f5c26b';
+    const secondaryHex = p.secondaryHex || accentHex;
+    const accentRgb = hexToRgb(accentHex);
+    const secondaryRgb = hexToRgb(secondaryHex, accentRgb);
+    const diskTilt = Array.isArray(p.diskTilt) && p.diskTilt.length >= 2
+      ? [isFiniteCoord(p.diskTilt[0]) ? p.diskTilt[0] : 0.18, isFiniteCoord(p.diskTilt[1]) ? p.diskTilt[1] : -0.16]
+      : [(pIdx % 2 === 0 ? 1 : -1) * 0.22, (pIdx % 3 === 0 ? -1 : 1) * 0.18];
 
     const rawStars = Array.isArray(p.stars) ? p.stars : [];
     const worldSpace = starsAlreadyInWorldSpace(rawStars, anchor);
@@ -341,20 +521,27 @@ export function normalizeAtlasData(raw) {
       const wz = worldSpace ? lz : anchor[2] + lz;
       const weight = clamp(isFiniteCoord(s.weight) ? s.weight : 0.45, 0.15, 1);
       const kind = s.kind || (sIdx === 0 ? 'repo' : 'file');
+      const orbitRadius = isFiniteCoord(s.orbitRadius) ? s.orbitRadius : Math.hypot(lx, lz);
+      const orbitAngle = isFiniteCoord(s.orbitAngle) ? s.orbitAngle : Math.atan2(lz, lx);
+      const orbitTiltX = isFiniteCoord(s.orbitTiltX) ? s.orbitTiltX : (isFiniteCoord(s.orbitTilt) ? s.orbitTilt : 0.12);
+      const orbitTiltZ = isFiniteCoord(s.orbitTiltZ) ? s.orbitTiltZ : 0.06;
+      const orbitSpeed = isFiniteCoord(s.orbitSpeed) ? s.orbitSpeed : (kind === 'dir' ? 0.18 : 0.04);
       return {
         id: s.id != null ? String(s.id) : `${p.slug || pIdx}-s-${sIdx}`,
         kind,
         label: s.label || p.name || `Module ${sIdx + 1}`,
         dir: s.dir || (kind === 'repo' ? '.' : '(root)'),
+        dirId: s.dirId != null ? String(s.dirId) : null,
         parentIdx: Number.isInteger(s.parentIdx) ? s.parentIdx : null,
         dirCount: isFiniteCoord(s.dirCount) ? s.dirCount : null,
         fileCount: isFiniteCoord(s.fileCount) ? s.fileCount : null,
         linkCount: isFiniteCoord(s.linkCount) ? s.linkCount : null,
         symbols: Array.isArray(s.symbols) ? s.symbols : null,
-        orbitRadius: isFiniteCoord(s.orbitRadius) ? s.orbitRadius : null,
-        orbitAngle: isFiniteCoord(s.orbitAngle) ? s.orbitAngle : null,
-        orbitTilt: isFiniteCoord(s.orbitTilt) ? s.orbitTilt : 0.28,
-        orbitSpeed: isFiniteCoord(s.orbitSpeed) ? s.orbitSpeed : (kind === 'dir' ? 0.048 : 0.09),
+        orbitRadius,
+        orbitAngle,
+        orbitTiltX,
+        orbitTiltZ,
+        orbitSpeed,
         x: lx,
         y: ly,
         z: lz,
@@ -364,9 +551,10 @@ export function normalizeAtlasData(raw) {
         baseWx: wx,
         baseWy: wy,
         baseWz: wz,
-        relX: 0,
-        relY: 0,
-        relZ: 0,
+        relX: wx - anchor[0],
+        relY: wy - anchor[1],
+        relZ: wz - anchor[2],
+        revealAt: 0,
         weight,
         file: s.file || '',
         nodeCount: isFiniteCoord(s.nodeCount) ? s.nodeCount : null,
@@ -383,6 +571,7 @@ export function normalizeAtlasData(raw) {
           kind: 'repo',
           label: p.name || 'Project Anchor',
           dir: '.',
+          dirId: null,
           parentIdx: null,
           dirCount: 0,
           fileCount: 0,
@@ -390,7 +579,8 @@ export function normalizeAtlasData(raw) {
           symbols: null,
           orbitRadius: 0,
           orbitAngle: 0,
-          orbitTilt: 0,
+          orbitTiltX: 0,
+          orbitTiltZ: 0,
           orbitSpeed: 0,
           x: 0,
           y: 0,
@@ -404,6 +594,7 @@ export function normalizeAtlasData(raw) {
           relX: 0,
           relY: 0,
           relZ: 0,
+          revealAt: 0,
           weight: p.isFlagship ? 0.85 : 0.55,
           file: '',
           nodeCount: null,
@@ -412,22 +603,6 @@ export function normalizeAtlasData(raw) {
       ];
     }
 
-    // Cache parent-relative orbital offsets (dirs relative to planet anchor, files relative to parent dir)
-    for (let sIdx = 0; sIdx < stars.length; sIdx += 1) {
-      const s = stars[sIdx];
-      if (s.kind === 'dir') {
-        s.relX = s.baseWx - anchor[0];
-        s.relY = s.baseWy - anchor[1];
-        s.relZ = s.baseWz - anchor[2];
-      } else if (s.kind === 'file') {
-        const pStar = Number.isInteger(s.parentIdx) && stars[s.parentIdx] ? stars[s.parentIdx] : stars[0];
-        s.relX = s.baseWx - pStar.baseWx;
-        s.relY = s.baseWy - pStar.baseWy;
-        s.relZ = s.baseWz - pStar.baseWz;
-      }
-    }
-
-    // Identify the primary planetary hub star (prefer kind === 'repo', else highest weight)
     let hubIdx = stars.findIndex((s) => s.kind === 'repo');
     if (hubIdx < 0) {
       hubIdx = 0;
@@ -436,16 +611,65 @@ export function normalizeAtlasData(raw) {
       }
     }
 
+    const dirById = new Map();
+    const dirByName = new Map();
+    const starById = new Map();
+    for (let sIdx = 0; sIdx < stars.length; sIdx += 1) {
+      const st = stars[sIdx];
+      starById.set(st.id, st);
+      if (st.kind === 'dir') {
+        if (st.dirId) dirById.set(st.dirId, st);
+        dirById.set(st.id, st);
+        if (st.dir) dirByName.set(st.dir, st);
+      }
+    }
+
     const edges = resolveEdgeList(stars, p.edges);
     const adjacency = buildAdjacency(stars.length, edges);
     const pts = stars.map((s) => [s.wx, s.wy, s.wz]);
-    const bounds = computePointsBounds(pts);
-    const solarRadius = isFiniteCoord(p.solarRadius) ? Math.max(p.solarRadius, bounds.radius) : bounds.radius;
-    const planetRadius = clamp(1.35 + Math.sqrt(Math.max(stars.length, 4)) * 0.14, 1.45, 3.1) + (p.isFlagship ? 0.25 : 0);
+    const cloudBounds = computePointsBounds(pts);
+    const solarRadius = isFiniteCoord(p.solarRadius) ? Math.max(p.solarRadius, cloudBounds.radius) : cloudBounds.radius;
+    const planetRadius = isFiniteCoord(p.planetRadius)
+      ? p.planetRadius
+      : clamp(3.3 + Math.sqrt(Math.max(stars.length, 4)) * 0.08, 3.3, 5.0);
+    const orbitalRings = Array.isArray(p.orbitalRings) && p.orbitalRings.length
+      ? p.orbitalRings.filter((r) => isFiniteCoord(r))
+      : [planetRadius * 1.48, planetRadius * 2.1, planetRadius * 2.7, planetRadius * 3.3, planetRadius * 3.9];
+
+    let particleCloud = null;
+    if (Array.isArray(p.particleCloud) && p.particleCloud.length >= 5) {
+      particleCloud = new Float32Array(p.particleCloud);
+    } else {
+      const fallbackPts = [];
+      for (let sIdx = 0; sIdx < stars.length; sIdx += 1) {
+        const st = stars[sIdx];
+        if (st.kind === 'repo') continue;
+        const rr = clamp(Math.hypot(st.x, st.y) || (planetRadius * 1.6 + (sIdx % 5) * 1.8), planetRadius * 1.3, solarRadius);
+        const th = Math.atan2(st.y, st.x);
+        fallbackPts.push(rr, th < 0 ? th + Math.PI * 2 : th, (sIdx % 2 === 0 ? 1 : -1) * 0.65, sIdx % orbitalRings.length, st.weight);
+      }
+      particleCloud = new Float32Array(fallbackPts);
+    }
+    const particleCount = Math.floor(particleCloud.length / 5);
+
+    totalProjectStars += stars.length;
+    totalProjectEdges += edges.length;
+    totalParticleCount += particleCount;
 
     const normProject = {
       ...p,
       index: pIdx,
+      revealOrder: isFiniteCoord(p.revealOrder) ? p.revealOrder : pIdx,
+      ringTier: p.ringTier || (p.isFlagship ? 'inner' : 'outer'),
+      accentHex,
+      secondaryHex,
+      accentRgb,
+      secondaryRgb,
+      diskTilt,
+      orbitalRings,
+      particleCloud,
+      particleCount,
+      particleRevealTimes: new Float32Array(particleCount),
       slug: p.slug || p.id || `project-${pIdx}`,
       name: p.name || p.slug || `Project ${pIdx + 1}`,
       galaxy: galaxyId,
@@ -455,21 +679,38 @@ export function normalizeAtlasData(raw) {
       anchor,
       liveAnchor: [...anchor],
       centroid: [...anchor],
+      cloudBounds,
       radius: solarRadius,
       solarRadius,
       planetRadius,
       hubIdx,
       stars,
+      starById,
+      dirById,
+      dirByName,
       edges,
       adjacency,
+      revealStart: 0,
+      planetRevealAt: 0,
+      dirsRevealStart: 0,
+      swarmRevealStart: 0,
+      revealEnd: 1,
+      spotlightStars: [],
     };
 
     projects.push(normProject);
+
+    // Ensure radialBounds covers the full multi-ring solar disk halo of each project
+    radialPoints.push(
+      [anchor[0] - solarRadius, anchor[1] - solarRadius, anchor[2] - solarRadius * 0.36],
+      [anchor[0] + solarRadius, anchor[1] + solarRadius, anchor[2] + solarRadius * 0.36],
+    );
 
     for (let sIdx = 0; sIdx < stars.length; sIdx += 1) {
       const s = stars[sIdx];
       const pt = [s.wx, s.wy, s.wz];
       allPoints.push(pt);
+      radialPoints.push(pt);
       if (galaxyPoints[galaxyId]) galaxyPoints[galaxyId].push(pt);
       if (normProject.isFlagship) flagshipPoints.push(pt);
 
@@ -496,8 +737,103 @@ export function normalizeAtlasData(raw) {
     }
   }
 
-  // Normalize Galaxy IV Record Stars
-  const recordCenter = galaxyMap.get('record')?.center || DEFAULT_GALAXY_CENTERS.record;
+  // Assign 3-tier hierarchical step-by-step reveal schedule across all 23 radial galaxies (0.0 -> 1.0)
+  const spineProjects = [...projects].sort((a, b) => a.revealOrder - b.revealOrder);
+  const totalSlots = Math.max(spineProjects.length, 1);
+  const slotSpan = 0.96 / totalSlots;
+  const starRevealTimes = [];
+  const edgeRevealTimes = [];
+  const particleRevealTimesAll = [];
+
+  for (let orderIdx = 0; orderIdx < spineProjects.length; orderIdx += 1) {
+    const proj = spineProjects[orderIdx];
+    const pStart = orderIdx * slotSpan;
+    const pEnd = pStart + slotSpan;
+    proj.revealStart = pStart;
+    proj.planetRevealAt = pStart + slotSpan * 0.04;
+    proj.dirsRevealStart = pStart + slotSpan * 0.14;
+    proj.swarmRevealStart = pStart + slotSpan * 0.44;
+    proj.revealEnd = pEnd;
+
+    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
+    if (hubStar) {
+      hubStar.revealAt = proj.planetRevealAt;
+      starRevealTimes.push(hubStar.revealAt);
+    }
+
+    const dirIndices = [];
+    const swarmIndices = [];
+    for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
+      if (sIdx === proj.hubIdx) continue;
+      if (proj.stars[sIdx].kind === 'dir') dirIndices.push(sIdx);
+      else swarmIndices.push(sIdx);
+    }
+
+    dirIndices.sort((ia, ib) => {
+      const a = proj.stars[ia];
+      const b = proj.stars[ib];
+      if ((a.orbitRadius || 0) !== (b.orbitRadius || 0)) return (a.orbitRadius || 0) - (b.orbitRadius || 0);
+      return (b.weight || 0) - (a.weight || 0);
+    });
+    for (let d = 0; d < dirIndices.length; d += 1) {
+      const st = proj.stars[dirIndices[d]];
+      const frac = dirIndices.length > 1 ? d / (dirIndices.length - 1) : 0.5;
+      st.revealAt = lerp(proj.dirsRevealStart, proj.swarmRevealStart - slotSpan * 0.04, frac);
+      starRevealTimes.push(st.revealAt);
+    }
+
+    swarmIndices.sort((ia, ib) => {
+      const a = proj.stars[ia];
+      const b = proj.stars[ib];
+      const ka = a.kind === 'file' ? 0 : 1;
+      const kb = b.kind === 'file' ? 0 : 1;
+      if (ka !== kb) return ka - kb;
+      const ra = Math.hypot(a.x || 0, a.y || 0);
+      const rb = Math.hypot(b.x || 0, b.y || 0);
+      return ra - rb;
+    });
+    for (let w = 0; w < swarmIndices.length; w += 1) {
+      const st = proj.stars[swarmIndices[w]];
+      const frac = swarmIndices.length > 1 ? w / (swarmIndices.length - 1) : 0.5;
+      st.revealAt = lerp(proj.swarmRevealStart, pEnd - slotSpan * 0.04, frac);
+      starRevealTimes.push(st.revealAt);
+    }
+
+    // Per-particle reveal timing sorted smoothly from inner orbital shells outward
+    const pOrder = new Array(proj.particleCount);
+    for (let k = 0; k < proj.particleCount; k += 1) pOrder[k] = k;
+    pOrder.sort((ia, ib) => proj.particleCloud[ia * 5] - proj.particleCloud[ib * 5]);
+    for (let r = 0; r < pOrder.length; r += 1) {
+      const k = pOrder[r];
+      const frac = pOrder.length > 1 ? r / (pOrder.length - 1) : 0.5;
+      const tRev = lerp(proj.swarmRevealStart, pEnd - slotSpan * 0.03, frac);
+      proj.particleRevealTimes[k] = tRev;
+      particleRevealTimesAll.push(tRev);
+    }
+
+    const spots = [];
+    if (hubStar) spots.push(hubStar);
+    for (let d = 0; d < dirIndices.length && spots.length < 4; d += Math.max(1, Math.floor(dirIndices.length / 3))) {
+      spots.push(proj.stars[dirIndices[d]]);
+    }
+    const fileSpots = swarmIndices.filter((idx) => proj.stars[idx].kind === 'file');
+    if (fileSpots.length) spots.push(proj.stars[fileSpots[Math.floor(fileSpots.length * 0.3)]]);
+    spots.sort((a, b) => a.revealAt - b.revealAt);
+    proj.spotlightStars = spots;
+
+    for (let eIdx = 0; eIdx < proj.edges.length; eIdx += 1) {
+      const [u, v] = proj.edges[eIdx];
+      const ru = proj.stars[u]?.revealAt ?? pStart;
+      const rv = proj.stars[v]?.revealAt ?? pStart;
+      edgeRevealTimes.push(Math.max(ru, rv));
+    }
+  }
+
+  const sortedStarRevealTimes = new Float32Array(starRevealTimes.sort((a, b) => a - b));
+  const sortedEdgeRevealTimes = new Float32Array(edgeRevealTimes.sort((a, b) => a - b));
+  const sortedParticleRevealTimes = new Float32Array(particleRevealTimesAll.sort((a, b) => a - b));
+
+  const recordCenter = galaxyMap.get('record')?.center || [0, -52, 0];
   const recordWorldSpace = starsAlreadyInWorldSpace(rawRecordStars, recordCenter);
   const recordStars = rawRecordStars.map((rs, idx) => {
     const lx = isFiniteCoord(rs.x) ? rs.x : Math.cos(idx * 0.9) * 8;
@@ -507,11 +843,14 @@ export function normalizeAtlasData(raw) {
     const wy = recordWorldSpace ? ly : recordCenter[1] + ly;
     const wz = recordWorldSpace ? lz : recordCenter[2] + lz;
     const weight = clamp(isFiniteCoord(rs.weight) ? rs.weight : 0.68, 0.25, 1);
+    const accentHex = rs.accentHex || GALAXY_ACCENTS.record;
     const norm = {
       ...rs,
       id: rs.id != null ? String(rs.id) : `record-${idx}`,
       label: rs.label || `Milestone ${idx + 1}`,
       detail: rs.detail || '',
+      accentHex,
+      accentRgb: hexToRgb(accentHex, [52, 211, 153]),
       x: lx,
       y: ly,
       z: lz,
@@ -521,7 +860,6 @@ export function normalizeAtlasData(raw) {
       weight,
     };
     const pt = [wx, wy, wz];
-    allPoints.push(pt);
     galaxyPoints.record.push(pt);
     pickableStars.push({
       pickId: pickableStars.length,
@@ -543,7 +881,6 @@ export function normalizeAtlasData(raw) {
     return norm;
   });
 
-  // Use real recordEdges from atlas-data.json if supplied; otherwise build chronological spine
   const rawRecordEdges = Array.isArray(data.recordEdges) ? data.recordEdges : [];
   let recordEdges = resolveEdgeList(recordStars, rawRecordEdges);
   if (!recordEdges.length && recordStars.length > 1) {
@@ -554,9 +891,9 @@ export function normalizeAtlasData(raw) {
   }
   const recordAdjacency = buildAdjacency(recordStars.length, recordEdges);
 
-  // Build bounding rig dynamically from real data coordinates
   const worldBounds = computePointsBounds(allPoints);
-  const skyRadius = Math.max(worldBounds.radius, 22);
+  const spineBounds = computePointsBounds(radialPoints);
+  const skyRadius = Math.max(spineBounds.radius, 28);
 
   const galaxyBounds = {};
   for (let i = 0; i < galaxies.length; i += 1) {
@@ -574,8 +911,6 @@ export function normalizeAtlasData(raw) {
     }
   }
 
-  // Flagship bounds for Hero composition: frame the Axovion flagship cluster
-  // (Axovion CRM, PTUT Guard AI, n8n Automation Suite) as the primary hero specimen
   const heroClusterPts = [];
   for (let i = 0; i < projects.length; i += 1) {
     const p = projects[i];
@@ -589,12 +924,11 @@ export function normalizeAtlasData(raw) {
     ? computePointsBounds(heroClusterPts)
     : flagshipPoints.length
       ? computePointsBounds(flagshipPoints)
-      : worldBounds;
+      : spineBounds;
 
   const projectBySlug = new Map();
   projects.forEach((p) => projectBySlug.set(p.slug, p));
 
-  // Assign deterministic genesis order (flagships lead each galaxy bloom)
   const galaxyBuckets = new Map();
   for (let i = 0; i < projects.length; i += 1) {
     const p = projects[i];
@@ -602,66 +936,37 @@ export function normalizeAtlasData(raw) {
     galaxyBuckets.get(p.galaxy).push(p);
   }
   galaxyBuckets.forEach((list) => {
-    list.sort((a, b) => (a.isFlagship === b.isFlagship ? a.index - b.index : a.isFlagship ? -1 : 1));
+    list.sort((a, b) => a.revealOrder - b.revealOrder);
     for (let k = 0; k < list.length; k += 1) {
       list[k].galaxyRank = k;
       list[k].galaxyTotal = list.length;
     }
   });
 
-  // Flagship-first keyboard cycle order
-  const cycleOrder = [
-    ...projects.filter((p) => p.isFlagship),
-    ...projects.filter((p) => !p.isFlagship),
-  ];
-
-  // Uncharted outer sky halo (128+ subtle open-ring marks honoring 100+ off-laptop builds)
-  const unchartedStars = generateUnchartedStars(worldBounds.center, skyRadius, 132);
-
-  // Build inter-galaxy curved transit arcs between galaxy hubs
+  const cycleOrder = [...spineProjects];
+  const unchartedStars = generateUnchartedStars(spineBounds.center, skyRadius, 148);
   const transitArcs = [];
-  const hubOrder = GALAXY_ORDER.filter((id) => galaxyBounds[id]);
-  const arcPairs = [
-    [0, 1],
-    [1, 2],
-    [2, 3],
-    [3, 0],
-    [0, 2],
-  ];
-  for (let k = 0; k < arcPairs.length; k += 1) {
-    const [ia, ib] = arcPairs[k];
-    if (ia >= hubOrder.length || ib >= hubOrder.length) continue;
-    const a = galaxyBounds[hubOrder[ia]].center;
-    const b = galaxyBounds[hubOrder[ib]].center;
-    const mid = [
-      (a[0] + b[0]) * 0.5,
-      (a[1] + b[1]) * 0.5 + skyRadius * 0.14 * (k % 2 === 0 ? 1 : -0.7),
-      (a[2] + b[2]) * 0.5 + skyRadius * 0.08 * (k % 2 === 0 ? -1 : 1),
-    ];
-    const pts = [];
-    const steps = 28;
-    for (let s = 0; s <= steps; s += 1) {
-      const t = s / steps;
-      const omt = 1 - t;
-      pts.push([
-        omt * omt * a[0] + 2 * omt * t * mid[0] + t * t * b[0],
-        omt * omt * a[1] + 2 * omt * t * mid[1] + t * t * b[1],
-        omt * omt * a[2] + 2 * omt * t * mid[2] + t * t * b[2],
-      ]);
-    }
-    transitArcs.push({
-      fromGalaxy: hubOrder[ia],
-      toGalaxy: hubOrder[ib],
-      points: pts,
-    });
-  }
 
   return {
-    totals: data.totals || { mappedProjects: projects.length },
+    originNode,
+    totals: {
+      ...(data.totals || {}),
+      mappedProjects: projects.length,
+      totalStars: totalProjectStars,
+      totalEdges: totalProjectEdges,
+    },
+    totalProjectStars,
+    totalProjectEdges,
+    totalParticleCount,
+    sortedStarRevealTimes,
+    sortedEdgeRevealTimes,
+    sortedParticleRevealTimes,
     galaxies,
     galaxyMap,
     galaxyIndexMap,
     projects,
+    spineProjects,
+    orderedProjects: spineProjects,
     projectBySlug,
     cycleOrder,
     recordStars,
@@ -672,6 +977,8 @@ export function normalizeAtlasData(raw) {
     transitArcs,
     rig: {
       worldBounds,
+      spineBounds,
+      radialBounds: spineBounds,
       galaxyBounds,
       flagshipBounds,
       skyRadius,
@@ -918,231 +1225,125 @@ export function computeCameraPose(model, targetState, viewport) {
   const height = Math.max(viewport.height || 800, 1);
   const aspect = width / height;
   const isCompact = width < 960;
-  const fov = isCompact ? 46 : 42;
+  const fov = isCompact ? 50 : 46;
   const safeBox = viewport.heroBox || null;
 
-  const phase = targetState.phase || 'hero';
+  const phase = targetState.phase || 'peak';
   const progress = clamp(isFiniteCoord(targetState.progress) ? targetState.progress : 0, 0, 1);
+  const revealProgress = isFiniteCoord(targetState.revealProgress) ? clamp(targetState.revealProgress, 0, 1) : 1;
+  const tourTracking = Boolean(targetState.tourTracking);
   const scrollProgress = isFiniteCoord(targetState.scrollProgress) ? clamp(targetState.scrollProgress, 0, 1) : null;
   const focusGalaxy = targetState.focusGalaxy || null;
   const focusSlug = targetState.focusSlug || null;
+  const focusStarId = targetState.focusStarId || null;
+  const focusCore = Boolean(targetState.focusCore);
   const flightSlug = targetState.flightSlug || null;
   const pointerX = clamp(targetState.pointerX || 0, -1, 1);
   const pointerY = clamp(targetState.pointerY || 0, -1, 1);
   const userOrbitYaw = isFiniteCoord(targetState.userOrbitYaw) ? targetState.userOrbitYaw : 0;
-  const userOrbitPitch = clamp(isFiniteCoord(targetState.userOrbitPitch) ? targetState.userOrbitPitch : 0, -0.65, 0.65);
-  const userZoom = clamp(isFiniteCoord(targetState.userZoom) ? targetState.userZoom : 1.0, 0.38, 2.15);
+  const userOrbitPitch = clamp(isFiniteCoord(targetState.userOrbitPitch) ? targetState.userOrbitPitch : 0, -0.82, 0.82);
+  const userZoom = clamp(isFiniteCoord(targetState.userZoom) ? targetState.userZoom : 1.0, 0.25, 2.5);
   const elapsed = isFiniteCoord(targetState.elapsed) ? targetState.elapsed : 0;
-  const breatheAz = elapsed > 0 ? Math.sin(elapsed * 0.12) * 0.05 + elapsed * 0.015 : 0;
-  const breatheEl = elapsed > 0 ? Math.cos(elapsed * 0.09) * 0.025 : 0;
+  const breatheAz = elapsed > 0 ? Math.sin(elapsed * 0.12) * 0.025 : 0;
+  const breatheEl = elapsed > 0 ? Math.cos(elapsed * 0.09) * 0.014 : 0;
 
-  const worldCenter = rig.worldBounds.center;
-  const peakDist = safeBox
-    ? fitBoxInSafeRect(rig.worldBounds, fov, aspect, width, height, safeBox, isCompact ? 0.90 : 0.88) * 0.96
-    : fitBoxDistance(rig.worldBounds, fov, aspect, isCompact ? 0.88 : 0.84) * 0.98;
+  const radialBounds = rig.radialBounds || rig.spineBounds || rig.worldBounds;
+  const worldCenter = [isCompact ? 0 : -8.5, 0, 0];
+  const rawPeak = safeBox
+    ? fitBoxInSafeRect(radialBounds, fov, aspect, width, height, safeBox, isCompact ? 0.90 : 0.92)
+    : fitBoxDistance(radialBounds, fov, aspect, isCompact ? 0.88 : 0.90);
+  const peakDist = clamp(rawPeak * 0.92, 160, isCompact ? 340 : 216);
 
   let lookTarget = [...worldCenter];
   let dist = peakDist;
-  let az = 0;
-  let el = 0.28;
-  let shiftRightRatio = 0;
-  let shiftDownRatio = 0;
+  let az = 0.0;
+  let el = 0.09;
   let viewOffsetX = 0;
   let viewOffsetY = 0;
 
-  let inkOpacity = 0.94;
-  let graticuleOpacity = 0.24;
-  let transitOpacity = 0.26;
-  let unchartedOpacity = 0.0;
+  if (safeBox) {
+    viewOffsetX = width * 0.5 - safeBox.cx;
+    viewOffsetY = height * 0.5 - safeBox.cy;
+  }
+
+  let inkOpacity = 0.96;
+  let graticuleOpacity = 0.14;
+  let transitOpacity = 0.18;
+  let unchartedOpacity = 0.55;
   let activeGalaxy = focusGalaxy;
   let activeFlightSlug = null;
 
-  if (flightSlug && model.projectBySlug.has(flightSlug)) {
-    // Fly-Inside Project Universe mode: screen-filling solar view around the textured planet,
-    // banded rings, revolving directory moons, and Graphify source file stars.
-    const proj = model.projectBySlug.get(flightSlug);
-    activeFlightSlug = proj.slug;
-    activeGalaxy = proj.galaxy;
-    lookTarget = [...proj.centroid];
-
-    const safeHeightFill = safeBox
-      ? clamp((safeBox.height / height) * (isCompact ? 0.90 : 0.88), 0.36, 0.82)
-      : (isCompact ? 0.78 : 0.74);
-    const solarR = Math.max((proj.solarRadius || proj.radius) * 0.72, 6.2);
-    const idealDist = fitRadiusDistance(solarR, fov, aspect, safeHeightFill);
-    dist = clamp(idealDist * 0.68, 10.5, safeBox ? 22.0 : 20.0);
-    az = -0.34 + pointerX * 0.055 + userOrbitYaw + breatheAz;
-    el = 0.30 + pointerY * 0.038 + userOrbitPitch + breatheEl;
-
-    if (safeBox && (safeBox.isUniverse || phase === 'hero')) {
-      viewOffsetX = width * 0.5 - safeBox.cx;
-      viewOffsetY = height * 0.5 - safeBox.cy;
-    } else if (phase === 'hero') {
-      viewOffsetX = isCompact ? 0 : -width * 0.18;
-      viewOffsetY = isCompact ? -height * 0.10 : 0;
-    }
-
-    inkOpacity = 1.0;
-    graticuleOpacity = 0.20;
-    transitOpacity = 0.22;
-    unchartedOpacity = phase === 'peak' ? 0.48 : 0.22;
-  } else if (phase === 'hero') {
-    const focusedProj = focusSlug && model.projectBySlug.has(focusSlug)
-      ? model.projectBySlug.get(focusSlug)
-      : null;
-    const heroGalaxyId = focusedProj ? focusedProj.galaxy : (focusGalaxy || 'axovion');
-    activeGalaxy = heroGalaxyId;
-
-    const heroBounds = heroGalaxyId === 'axovion' && rig.flagshipBounds
-      ? rig.flagshipBounds
-      : (rig.galaxyBounds[heroGalaxyId] || rig.flagshipBounds || rig.worldBounds);
-    lookTarget = [...heroBounds.center];
-
-    if (safeBox) {
-      viewOffsetX = width * 0.5 - safeBox.cx;
-      viewOffsetY = height * 0.5 - safeBox.cy;
-      dist = fitBoxInSafeRect(heroBounds, fov, aspect, width, height, safeBox, isCompact ? 0.84 : 0.86) * (1.0 + progress * 0.12);
-      shiftRightRatio = 0;
-      shiftDownRatio = 0;
+  const activeFocusSlug = flightSlug || focusSlug;
+  if (focusCore) {
+    lookTarget = [0, 0, 0];
+    dist = 46;
+    az = 0.06 + pointerX * 0.04 + userOrbitYaw + breatheAz;
+    el = 0.12 + pointerY * 0.025 + userOrbitPitch + breatheEl;
+  } else if (activeFocusSlug && model.projectBySlug.has(activeFocusSlug)) {
+    const proj = model.projectBySlug.get(activeFocusSlug);
+    activeFlightSlug = flightSlug ? proj.slug : null;
+    const focusStar = focusStarId && proj.starById ? proj.starById.get(String(focusStarId)) : null;
+    if (focusStar && focusStar.kind !== 'repo') {
+      lookTarget = [focusStar.wx, focusStar.wy, focusStar.wz];
+      dist = focusStar.kind === 'dir' ? 28 : 22;
     } else {
-      const baseDist = fitBoxDistance(heroBounds, fov, aspect, isCompact ? 0.78 : 0.66);
-      dist = baseDist * (1.0 + progress * 0.14);
-      viewOffsetX = isCompact ? 0 : -width * 0.20;
-      viewOffsetY = isCompact ? -height * 0.12 : 0;
+      lookTarget = [...proj.anchor];
+      const solarR = Math.max(proj.solarRadius || 16, 13);
+      dist = clamp(fitRadiusDistance(solarR, fov, aspect, 0.78), 34, 58);
     }
-
-    az = GALAXY_VIEW_ANGLES.hero.az * 0.85 - 0.14 + progress * 0.22 + userOrbitYaw + breatheAz;
-    el = 0.28 - progress * 0.05 + userOrbitPitch + breatheEl;
-    az += pointerX * 0.065;
-    el += pointerY * 0.042;
-    inkOpacity = 0.96;
-    graticuleOpacity = 0.24;
-    transitOpacity = 0.22;
-    unchartedOpacity = 0.24;
-  } else if (
-    phase === 'axovion' ||
-    phase === 'institutions' ||
-    phase === 'systems' ||
-    phase === 'record'
-  ) {
-    const gId = focusGalaxy || phase;
-    activeGalaxy = gId;
-    const gBounds = rig.galaxyBounds[gId] || rig.worldBounds;
+    az = clamp(proj.anchor[0] * 0.002, -0.22, 0.22) + pointerX * 0.04 + userOrbitYaw + breatheAz;
+    el = 0.14 + pointerY * 0.025 + userOrbitPitch + breatheEl;
+  } else if (focusGalaxy && focusGalaxy !== 'all' && rig.galaxyBounds[focusGalaxy]) {
+    const gBounds = rig.galaxyBounds[focusGalaxy];
+    activeGalaxy = focusGalaxy;
     lookTarget = [...gBounds.center];
-    const targetFill = gId === 'record' ? (isCompact ? 0.84 : 0.84) : (isCompact ? 0.88 : 0.88);
-    const baseDist = safeBox && safeBox.isUniverse
-      ? fitBoxInSafeRect(gBounds, fov, aspect, width, height, safeBox, targetFill)
-      : fitBoxDistance(gBounds, fov, aspect, isCompact ? 0.82 : 0.76);
-    dist = baseDist * (1.0 - Math.sin(progress * Math.PI) * 0.07);
-    const baseAngles = GALAXY_VIEW_ANGLES[gId] || { az: 0, el: 0.24 };
-    az = baseAngles.az * 0.75 + (progress - 0.5) * 0.28 + pointerX * 0.045 + userOrbitYaw + breatheAz;
-    el = 0.28 + baseAngles.el * 0.35 + Math.sin(progress * Math.PI) * 0.05 + pointerY * 0.030 + userOrbitPitch + breatheEl;
-    if (safeBox && safeBox.isUniverse) {
-      shiftRightRatio = 0;
-      shiftDownRatio = 0;
-      viewOffsetX = width * 0.5 - safeBox.cx;
-      viewOffsetY = height * 0.5 - safeBox.cy;
-    } else {
-      shiftRightRatio = isCompact ? 0.0 : (gId === 'systems' ? -0.08 : 0.10);
-    }
-    inkOpacity = 0.96;
-    graticuleOpacity = 0.24;
-    transitOpacity = 0.28;
-    unchartedOpacity = 0.22;
-  } else if (phase === 'breath') {
-    lookTarget = [...worldCenter];
-    dist = peakDist * lerp(0.84, 0.96, progress);
-    az = GALAXY_VIEW_ANGLES.breath.az + (progress - 0.5) * 0.10 + userOrbitYaw + breatheAz;
-    el = 0.28 + progress * 0.05 + userOrbitPitch + breatheEl;
-    if (safeBox && safeBox.isUniverse) {
-      viewOffsetX = width * 0.5 - safeBox.cx;
-      viewOffsetY = height * 0.5 - safeBox.cy;
-    }
-    inkOpacity = 0.56;
-    graticuleOpacity = 0.16;
-    transitOpacity = 0.16;
-    unchartedOpacity = 0.24 + progress * 0.24;
-    activeGalaxy = null;
-  } else if (phase === 'peak') {
-    const pull = smoothstep(0.0, 0.54, progress);
-    lookTarget = [...worldCenter];
-    if (focusGalaxy && rig.galaxyBounds[focusGalaxy]) {
-      const gc = rig.galaxyBounds[focusGalaxy].center;
-      lookTarget[0] = lerp(lookTarget[0], gc[0], 0.32);
-      lookTarget[1] = lerp(lookTarget[1], gc[1], 0.32);
-      lookTarget[2] = lerp(lookTarget[2], gc[2], 0.32);
-    }
-    dist = peakDist * lerp(0.66, focusGalaxy ? 0.88 : 0.98, pull);
-    az = -0.22 + progress * 0.36 + pointerX * 0.05 + userOrbitYaw + breatheAz;
-    el = 0.26 + pull * 0.10 + pointerY * 0.035 + userOrbitPitch + breatheEl;
-    if (safeBox && safeBox.isUniverse) {
-      shiftRightRatio = 0;
-      shiftDownRatio = 0;
-      viewOffsetX = width * 0.5 - safeBox.cx;
-      viewOffsetY = height * 0.5 - safeBox.cy;
-    } else {
-      shiftRightRatio = 0;
-      shiftDownRatio = isCompact ? 0.02 : 0.01;
-    }
-    inkOpacity = lerp(0.88, 0.98, pull);
-    graticuleOpacity = lerp(0.20, 0.28, pull);
-    transitOpacity = lerp(0.24, 0.44, pull);
-    unchartedOpacity = smoothstep(0.04, 0.52, progress) * 0.78;
-    activeGalaxy = focusGalaxy || null;
-  } else {
-    lookTarget = [...worldCenter];
-    dist = peakDist * 1.04;
-    az = 0.14 + progress * 0.12 + userOrbitYaw + breatheAz;
-    el = 0.28 + userOrbitPitch + breatheEl;
-    inkOpacity = 0.42;
-    graticuleOpacity = 0.16;
-    transitOpacity = 0.16;
-    unchartedOpacity = 0.30;
-  }
-
-  // Optional constellation focus steering (when not in dedicated flight mode and same galaxy when galaxy-locked)
-  if (!activeFlightSlug && focusSlug && model.projectBySlug.has(focusSlug)) {
-    const proj = model.projectBySlug.get(focusSlug);
-    const sameGalaxy = !activeGalaxy || proj.galaxy === activeGalaxy;
-    if (phase === 'hero' || phase === 'peak' || sameGalaxy) {
-      const blend = phase === 'peak' ? 0.14 : (phase === 'hero' ? (isCompact ? 0.55 : 0.36) : 0.32);
-      lookTarget[0] = lerp(lookTarget[0], proj.centroid[0], blend);
-      lookTarget[1] = lerp(lookTarget[1], proj.centroid[1], blend);
-      lookTarget[2] = lerp(lookTarget[2], proj.centroid[2], blend);
-      if (phase !== 'peak' && !(safeBox && (safeBox.isUniverse || phase === 'hero'))) {
-        const projDist = fitRadiusDistance(Math.max(proj.radius * 1.35, 11), fov, aspect, 0.70);
-        dist = lerp(dist, projDist, 0.32);
+    const baseDist = safeBox
+      ? fitBoxInSafeRect(gBounds, fov, aspect, width, height, safeBox, isCompact ? 0.84 : 0.84)
+      : fitBoxDistance(gBounds, fov, aspect, isCompact ? 0.82 : 0.80);
+    dist = clamp(baseDist * 0.95, 58, peakDist * 1.05);
+    az = pointerX * 0.04 + userOrbitYaw + breatheAz;
+    el = 0.12 + pointerY * 0.025 + userOrbitPitch + breatheEl;
+  } else if (tourTracking && revealProgress < 0.992) {
+    const orderList = model.orderedProjects || model.projects;
+    let activeProj = orderList[0] || null;
+    for (let i = 0; i < orderList.length; i += 1) {
+      if (revealProgress >= orderList[i].revealStart - 0.001) {
+        activeProj = orderList[i];
+      } else {
+        break;
       }
     }
+    const pullOut = smoothstep(0.84, 0.99, revealProgress);
+    const ax = activeProj ? activeProj.anchor[0] : 0;
+    const ay = activeProj ? activeProj.anchor[1] : 0;
+    const azCoord = activeProj ? activeProj.anchor[2] : 0;
+    const blendTarget = [ax * 0.44 + worldCenter[0] * 0.56, ay * 0.44, azCoord * 0.30];
+    lookTarget = [
+      lerp(blendTarget[0], worldCenter[0], pullOut),
+      lerp(blendTarget[1], worldCenter[1], pullOut),
+      lerp(blendTarget[2], worldCenter[2], pullOut),
+    ];
+    const tourDist = lerp(88, 134, smoothstep(0.05, 0.84, revealProgress));
+    dist = lerp(tourDist, peakDist, pullOut);
+    const camAz = clamp(ax * 0.0022, -0.20, 0.20);
+    az = lerp(camAz, 0.0, pullOut) + pointerX * 0.03 + userOrbitYaw + breatheAz;
+    el = lerp(0.14, 0.09, pullOut) + pointerY * 0.02 + userOrbitPitch + breatheEl;
+  } else {
+    lookTarget = [...worldCenter];
+    dist = peakDist;
+    az = pointerX * 0.035 + userOrbitYaw + breatheAz;
+    el = 0.09 + pointerY * 0.02 + userOrbitPitch + breatheEl;
   }
 
-  dist = clamp(dist * userZoom, 9.5, peakDist * 2.25);
-  el = clamp(el, -1.05, 1.05);
+  dist = clamp(dist * userZoom, 12, peakDist * 2.4);
+  el = clamp(el, -1.15, 1.15);
 
-  // Spherical offset from lookTarget
   const cosEl = Math.cos(el);
   const dirX = Math.sin(az) * cosEl;
   const dirY = Math.sin(el);
   const dirZ = Math.cos(az) * cosEl;
 
-  // Apply screen-space framing offset when viewOffset is not active
-  const forward = vec3Norm([-dirX, -dirY, -dirZ]);
-  const worldUp = [0, 1, 0];
-  const right = vec3Norm(vec3Cross(forward, worldUp));
-  const up = vec3Cross(right, forward);
-
-  const halfFovTan = Math.tan(((fov * 0.5) * Math.PI) / 180);
-  const viewHalfH = dist * halfFovTan;
-  const viewHalfW = viewHalfH * aspect;
-
-  const offsetX = -shiftRightRatio * viewHalfW;
-  const offsetY = shiftDownRatio * viewHalfH;
-
-  const finalTarget = [
-    lookTarget[0] + right[0] * offsetX + up[0] * offsetY,
-    lookTarget[1] + right[1] * offsetX + up[1] * offsetY,
-    lookTarget[2] + right[2] * offsetX + up[2] * offsetY,
-  ];
+  const finalTarget = [...lookTarget];
   const finalPos = [
     finalTarget[0] + dirX * dist,
     finalTarget[1] + dirY * dist,
@@ -1166,8 +1367,12 @@ export function computeCameraPose(model, targetState, viewport) {
     unchartedOpacity,
     activeGalaxy,
     focusSlug,
+    focusStarId,
+    focusCore,
     flightSlug: activeFlightSlug,
     phase,
+    progress,
+    revealProgress,
     scrollProgress,
     isPointerHover: Boolean(targetState.isPointerHover),
   };
@@ -1431,56 +1636,21 @@ export function restoreAtlasPosters(container) {
  * Computes deterministic tilted 3D orbital ellipse rings for a project universe
  * or galaxy centerpiece, shared across Canvas2D fallback and static SVG.
  */
-export function stepAtlasOrbits(model, elapsedSec, pose = null) {
+export function stepAtlasOrbits(model, elapsedSec) {
   if (!model) return null;
   for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
     const proj = model.projects[pIdx];
-    const anchor = proj.anchor;
-    const bloom = computeProjectBloom(proj, pose);
-    proj._bloom = bloom;
-    const ax = anchor[0];
-    const ay = anchor[1] + bloom.driftY;
-    const az = anchor[2];
-    if (!proj.liveAnchor) proj.liveAnchor = [ax, ay, az];
-    else {
-      proj.liveAnchor[0] = ax;
-      proj.liveAnchor[1] = ay;
-      proj.liveAnchor[2] = az;
-    }
-
+    const [ax, ay, az] = proj.anchor;
+    const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
     for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
       const st = proj.stars[sIdx];
-      if (st.kind === 'repo' || sIdx === proj.hubIdx) {
-        st.wx = ax;
-        st.wy = ay;
-        st.wz = az;
-      } else if (st.kind === 'dir') {
-        const ang = elapsedSec * (st.orbitSpeed || 0.048) * 0.65;
-        const ca = Math.cos(ang);
-        const sa = Math.sin(ang);
-        const tilt = st.orbitTilt || 0.28;
-        const rx = st.relX;
-        const ry = st.relY;
-        const rz = st.relZ;
-        const x1 = rx * ca - rz * sa;
-        const z1 = rx * sa + rz * ca;
-        const y1 = ry * Math.cos(tilt * 0.08) + z1 * Math.sin(tilt * 0.08);
-        st.wx = ax + x1 * bloom.dirs;
-        st.wy = ay + y1 * bloom.dirs;
-        st.wz = az + z1 * bloom.dirs;
-      } else if (st.kind === 'file') {
-        const pStar = Number.isInteger(st.parentIdx) && proj.stars[st.parentIdx]
-          ? proj.stars[st.parentIdx]
-          : proj.stars[0];
-        const ang = elapsedSec * (st.orbitSpeed || 0.09) * 0.55;
-        const ca = Math.cos(ang);
-        const sa = Math.sin(ang);
-        const fx = st.relX * ca - st.relZ * sa;
-        const fy = st.relY;
-        const fz = st.relX * sa + st.relZ * ca;
-        st.wx = pStar.wx + fx * bloom.files;
-        st.wy = pStar.wy + fy * bloom.files;
-        st.wz = pStar.wz + fz * bloom.files;
+      if (st.kind === 'dir') {
+        const ang = (st.orbitAngle || 0) + elapsedSec * (st.orbitSpeed || 0.22) * 0.65;
+        const r = st.orbitRadius || 6.4;
+        const [rx, ry, rz] = rotateDiskXY(Math.cos(ang) * r, Math.sin(ang) * r, 0, tiltX, tiltY);
+        st.wx = ax + rx;
+        st.wy = ay + ry;
+        st.wz = az + rz;
       }
       if (st.pickEntry) {
         st.pickEntry.wx = st.wx;
@@ -1489,40 +1659,40 @@ export function stepAtlasOrbits(model, elapsedSec, pose = null) {
       }
     }
   }
-  const wave = getActiveWavefrontProject(model, pose);
-  model._wavefrontProj = wave;
-  return wave;
+  return null;
 }
 
 export function computePlanetRadius(proj) {
+  if (isFiniteCoord(proj?.planetRadius)) return proj.planetRadius;
   const starLen = proj?.stars?.length || 4;
-  return clamp(1.35 + Math.sqrt(Math.max(starLen, 4)) * 0.14, 1.45, 3.1) + (proj?.isFlagship ? 0.25 : 0);
+  return clamp(3.3 + Math.sqrt(Math.max(starLen, 4)) * 0.08, 3.3, 5.0);
 }
 
-export function getProjectOrbitalRings(proj, baseRadius = null) {
-  const cx = proj.centroid ? proj.centroid[0] : 0;
-  const cy = proj.centroid ? proj.centroid[1] : 0;
-  const cz = proj.centroid ? proj.centroid[2] : 0;
-  const planetR = computePlanetRadius(proj);
-  const r = baseRadius || Math.max(planetR * 1.85, 2.8);
-  const seed = ((proj.index || 0) * 1.17) + 0.45;
+export function getProjectOrbitalRings(proj) {
+  const [cx, cy, cz] = proj.anchor || proj.centroid || [0, 0, 0];
+  const radii = Array.isArray(proj.orbitalRings) && proj.orbitalRings.length
+    ? proj.orbitalRings
+    : [5.4, 7.6, 9.8, 12.0, 14.2];
+  const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
+  return radii.map((radius, idx) => ({
+    cx,
+    cy,
+    cz,
+    radius,
+    tiltX,
+    tiltY,
+    tint: idx % 2 === 0 ? 'warm' : 'slate',
+  }));
+}
 
-  if (proj.galaxy === 'axovion') {
-    return [
-      { cx, cy, cz, radius: r * 1.08, tiltX: 0.96 + Math.sin(seed) * 0.16, tiltZ: 0.36, tint: 'warm' },
-      { cx, cy, cz, radius: r * 0.84, tiltX: -0.44, tiltZ: 0.62, tint: 'slate' },
-    ];
+export function buildDiskRingPoints(cx, cy, cz, radius, tiltX, tiltY, segments = 56) {
+  const pts = [];
+  for (let s = 0; s <= segments; s += 1) {
+    const a = (s / segments) * Math.PI * 2;
+    const [rx, ry, rz] = rotateDiskXY(Math.cos(a) * radius, Math.sin(a) * radius, 0, tiltX, tiltY);
+    pts.push([cx + rx, cy + ry, cz + rz]);
   }
-  if (proj.galaxy === 'institutions') {
-    return [
-      { cx, cy, cz, radius: r * 1.14, tiltX: 1.04, tiltZ: 0.34, tint: 'slate' },
-      { cx, cy, cz, radius: r * 0.86, tiltX: 0.42, tiltZ: -0.74, tint: 'warm' },
-    ];
-  }
-  return [
-    { cx, cy, cz, radius: r * 1.12, tiltX: 1.15, tiltZ: 0.22, tint: 'slate' },
-    { cx, cy, cz, radius: r * 0.88, tiltX: 0.35, tiltZ: 0.92, tint: 'warm' },
-  ];
+  return pts;
 }
 
 export function buildTiltedRingPoints(cx, cy, cz, radius, tiltX, tiltZ, segments = 48) {
@@ -2303,8 +2473,378 @@ function drawSurveyReticle2D(ctx, x, y, radius, colorRgb, alpha) {
   ctx.restore();
 }
 
+const GLOW_SPRITE_CACHE = new Map();
+
+function getGlowSprite(colorRgb) {
+  if (typeof document === 'undefined') return null;
+  const key = `${colorRgb[0]},${colorRgb[1]},${colorRgb[2]}`;
+  if (GLOW_SPRITE_CACHE.has(key)) return GLOW_SPRITE_CACHE.get(key);
+  const size = 64;
+  const c = document.createElement('canvas');
+  c.width = size;
+  c.height = size;
+  const gctx = c.getContext('2d');
+  if (!gctx) return null;
+  const half = size * 0.5;
+  const grad = gctx.createRadialGradient(half, half, 0, half, half, half);
+  grad.addColorStop(0, 'rgba(255, 250, 240, 1)');
+  grad.addColorStop(0.24, rgba(colorRgb, 0.78));
+  grad.addColorStop(0.56, rgba(colorRgb, 0.18));
+  grad.addColorStop(0.86, rgba(colorRgb, 0));
+  grad.addColorStop(1, rgba(colorRgb, 0));
+  gctx.fillStyle = grad;
+  gctx.fillRect(0, 0, size, size);
+  GLOW_SPRITE_CACHE.set(key, c);
+  return c;
+}
+
+function drawDiffractionStar2D(ctx, sx, sy, radius, colorRgb, alpha, withSpikes = true) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.globalAlpha = clamp(alpha, 0, 1);
+
+  const haloR = radius * 3.4;
+  const sprite = getGlowSprite(colorRgb);
+  if (sprite) {
+    ctx.drawImage(sprite, sx - haloR, sy - haloR, haloR * 2, haloR * 2);
+  } else {
+    ctx.fillStyle = rgba(colorRgb, 0.85);
+    ctx.beginPath();
+    ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  if (withSpikes) {
+    const spikeLen = radius * 4.6;
+    const hGrad = ctx.createLinearGradient(sx - spikeLen, sy, sx + spikeLen, sy);
+    hGrad.addColorStop(0, 'rgba(255, 240, 196, 0)');
+    hGrad.addColorStop(0.35, rgba(colorRgb, 0.42));
+    hGrad.addColorStop(0.5, 'rgba(255, 252, 242, 0.92)');
+    hGrad.addColorStop(0.65, rgba(colorRgb, 0.42));
+    hGrad.addColorStop(1, 'rgba(255, 240, 196, 0)');
+    ctx.fillStyle = hGrad;
+    ctx.beginPath();
+    ctx.moveTo(sx - spikeLen, sy);
+    ctx.lineTo(sx, sy - Math.max(1.8, radius * 0.14));
+    ctx.lineTo(sx + spikeLen, sy);
+    ctx.lineTo(sx, sy + Math.max(1.8, radius * 0.14));
+    ctx.closePath();
+    ctx.fill();
+
+    const vLen = spikeLen * 0.88;
+    const vGrad = ctx.createLinearGradient(sx, sy - vLen, sx, sy + vLen);
+    vGrad.addColorStop(0, 'rgba(255, 240, 196, 0)');
+    vGrad.addColorStop(0.35, rgba(colorRgb, 0.40));
+    vGrad.addColorStop(0.5, 'rgba(255, 252, 242, 0.90)');
+    vGrad.addColorStop(0.65, rgba(colorRgb, 0.40));
+    vGrad.addColorStop(1, 'rgba(255, 240, 196, 0)');
+    ctx.fillStyle = vGrad;
+    ctx.beginPath();
+    ctx.moveTo(sx, sy - vLen);
+    ctx.lineTo(sx + Math.max(1.8, radius * 0.14), sy);
+    ctx.lineTo(sx, sy + vLen);
+    ctx.lineTo(sx - Math.max(1.8, radius * 0.14), sy);
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  ctx.restore();
+}
+
+function fillAndStrokeRoundRect(ctx, x, y, w, h, r, fillStyle, strokeStyle) {
+  ctx.beginPath();
+  if (typeof ctx.roundRect === 'function') {
+    ctx.roundRect(x, y, w, h, r);
+  } else {
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+  ctx.fillStyle = fillStyle;
+  ctx.fill();
+  ctx.strokeStyle = strokeStyle;
+  ctx.lineWidth = 1;
+  ctx.stroke();
+}
+
+function drawMonospacePill2D(ctx, sx, sy, text, accentHex, accentRgb, clip, placedBoxes) {
+  if (!text) return;
+  ctx.save();
+  ctx.font = '600 11px "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace';
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left';
+  const cleanText = smartTruncate(text, 34);
+  const tw = ctx.measureText(cleanText).width;
+  const dotSpace = 14;
+  const padR = 10;
+  const pillW = tw + dotSpace + padR;
+  const pillH = 22;
+
+  const candidates = [
+    [sx + 22, sy - pillH * 0.5],
+    [sx - pillW - 22, sy - pillH * 0.5],
+    [sx - pillW * 0.5, sy - pillH - 20],
+    [sx - pillW * 0.5, sy + 20],
+  ];
+
+  let lx = candidates[0][0];
+  let ly = candidates[0][1];
+  for (let i = 0; i < candidates.length; i += 1) {
+    const cx = clamp(candidates[i][0], clip.left, Math.max(clip.left, clip.right - pillW));
+    const cy = clamp(candidates[i][1], clip.top, Math.max(clip.top, clip.bottom - pillH));
+    const box = { x0: cx, y0: cy, x1: cx + pillW, y1: cy + pillH };
+    if (!placedBoxes.some((b) => boxesOverlapPad(box, b, 6))) {
+      lx = cx;
+      ly = cy;
+      placedBoxes.push(box);
+      break;
+    }
+  }
+
+  fillAndStrokeRoundRect(ctx, lx + 0.5, ly + 0.5, pillW - 1, pillH - 1, 4, 'rgba(7, 8, 13, 0.90)', rgba(accentRgb, 0.85));
+
+  ctx.fillStyle = accentHex || '#f5c26b';
+  ctx.beginPath();
+  ctx.arc(lx + 8, ly + pillH * 0.5, 2.5, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = '#f8fafc';
+  ctx.fillText(cleanText, lx + dotSpace, ly + pillH * 0.52);
+  ctx.restore();
+}
+
+export function drawRadialUniverseOverlay2D(ctx, {
+  model,
+  basis,
+  width,
+  height,
+  revealProgress = 1,
+  paused = false,
+  elapsed = 0,
+  revealStats = null,
+  hoveredPick = null,
+  selectedPick = null,
+  coreHovered = false,
+  coreSelected = false,
+  focusedSlug = null,
+  cameraDist = 180,
+  activeGalaxy = null,
+  safeBox = null,
+} = {}) {
+  if (!ctx || !model || !basis || width < 40 || height < 40) return;
+
+  const isPhone = width < 580;
+  const clip = safeBox
+    ? {
+        left: Math.max(safeBox.left, 8),
+        right: Math.min(safeBox.right, width - 8),
+        top: Math.max(safeBox.top, 8),
+        bottom: Math.min(safeBox.bottom, height - 8),
+      }
+    : {
+        left: isPhone ? 12 : 24,
+        right: width - (isPhone ? 12 : 24),
+        top: isPhone ? 24 : 20,
+        bottom: height - (isPhone ? 36 : 28),
+      };
+
+  const placedBoxes = [];
+
+  // 1. Central Core Sun pill label: Muneeb Ur Rehman
+  const oNode = model.originNode || { wx: 0, wy: 0, wz: 0, label: 'Muneeb Ur Rehman' };
+  const coreLabel = oNode.label && !/^central core/i.test(oNode.label) ? oNode.label : 'Muneeb Ur Rehman';
+  const oPr = projectPoint(oNode.wx, oNode.wy, oNode.wz, basis);
+  if (oPr && oPr.sx >= clip.left && oPr.sx <= clip.right && oPr.sy >= clip.top && oPr.sy <= clip.bottom) {
+    if (coreHovered || coreSelected) {
+      const pulse = 0.5 + 0.5 * Math.sin(elapsed * 4.0);
+      ctx.save();
+      ctx.strokeStyle = rgba([255, 224, 140], 0.92);
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.arc(oPr.sx, oPr.sy, 22 + pulse * 5, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+    ctx.save();
+    ctx.font = '600 11.5px "IBM Plex Sans", system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const tw = ctx.measureText(coreLabel).width;
+    const pw = tw + 18;
+    const ph = 20;
+    const sunScreenOff = clamp(24 + (140 / Math.max(cameraDist, 28)) * 12, 26, 68);
+    const px = clamp(oPr.sx - pw * 0.5, clip.left, Math.max(clip.left, clip.right - pw));
+    const py = clamp(oPr.sy - sunScreenOff, clip.top, Math.max(clip.top, clip.bottom - ph));
+    fillAndStrokeRoundRect(
+      ctx,
+      px + 0.5,
+      py + 0.5,
+      pw - 1,
+      ph - 1,
+      5,
+      'rgba(8, 11, 20, 0.72)',
+      coreHovered || coreSelected ? 'rgba(255, 214, 102, 0.9)' : 'rgba(255, 214, 102, 0.45)',
+    );
+    ctx.fillStyle = '#fff8e6';
+    ctx.fillText(coreLabel, px + pw * 0.5, py + ph * 0.52);
+    placedBoxes.push({ x0: px, y0: py, x1: px + pw, y1: py + ph });
+    ctx.restore();
+  }
+
+  // 2. Active spotlight ring + pill (hovered > selected > blooming wavefront)
+  const targetPick = hoveredPick || selectedPick;
+  if (targetPick) {
+    const pr = projectPoint(targetPick.wx, targetPick.wy, targetPick.wz, basis);
+    if (pr && pr.sx >= clip.left - 20 && pr.sx <= clip.right + 20 && pr.sy >= clip.top - 20 && pr.sy <= clip.bottom + 20) {
+      const rgb = targetPick.project?.accentRgb || targetPick.star?.accentRgb || [255, 209, 102];
+      const hex = targetPick.project?.accentHex || targetPick.star?.accentHex || '#ffd166';
+      const pulse = 0.5 + 0.5 * Math.sin(elapsed * 4.0);
+
+      ctx.save();
+      ctx.strokeStyle = rgba(rgb, 0.88);
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.arc(pr.sx, pr.sy, (targetPick.isHub ? 16 : 9) + pulse * 3.5, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.strokeStyle = rgba(rgb, 0.36 * (1 - pulse * 0.5));
+      ctx.lineWidth = 1.0;
+      ctx.beginPath();
+      ctx.arc(pr.sx, pr.sy, (targetPick.isHub ? 24 : 15) + pulse * 6, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      const star = targetPick.star || {};
+      const title = targetPick.project ? shortProjectLabel(targetPick.project) : 'Atlas';
+      let pillText = title;
+      if (star.kind === 'dir') {
+        pillText = `${title}: ${star.dir || star.label}/`;
+      } else if (star.kind === 'file' || star.kind === 'symbol') {
+        const fBase = star.file ? String(star.file).split('/').pop() : '';
+        pillText = fBase ? `${star.label} (${fBase})` : star.label;
+      }
+      drawMonospacePill2D(ctx, pr.sx, pr.sy, pillText, hex, rgb, clip, placedBoxes);
+    }
+  } else if (revealStats && revealStats.activeNode && revealStats.activeProject && !revealStats.complete) {
+    const spotNode = revealStats.activeNode;
+    const spotProj = revealStats.activeProject;
+    const pr = projectPoint(spotNode.wx, spotNode.wy, spotNode.wz, basis);
+    if (pr && pr.sx >= clip.left - 16 && pr.sx <= clip.right + 16 && pr.sy >= clip.top - 16 && pr.sy <= clip.bottom + 16) {
+      const wavePhase = ((elapsed * 1.65) % 1 + 1) % 1;
+      ctx.save();
+      ctx.strokeStyle = rgba(spotProj.accentRgb, (1 - wavePhase) * 0.88);
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.arc(pr.sx, pr.sy, 10 + wavePhase * 24, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      const pillLabel = spotNode.kind === 'repo'
+        ? shortProjectLabel(spotProj)
+        : spotNode.kind === 'dir'
+          ? `${shortProjectLabel(spotProj)}: ${spotNode.dir || spotNode.label}/`
+          : spotNode.label || shortProjectLabel(spotProj);
+      drawMonospacePill2D(ctx, pr.sx, pr.sy, pillLabel, spotProj.accentHex, spotProj.accentRgb, clip, placedBoxes);
+    }
+  }
+
+  // 3. Zoom-out LOD: compact translucent pill planet labels (up to 23 on desktop, collision-culled)
+  const orderList = model.orderedProjects || model.projects;
+  const maxPlanetLabels = isPhone ? 9 : 23;
+  const prioritized = [...orderList].sort((a, b) => {
+    const aAct = (focusedSlug === a.slug || revealStats?.activeProject?.slug === a.slug) ? 1 : 0;
+    const bAct = (focusedSlug === b.slug || revealStats?.activeProject?.slug === b.slug) ? 1 : 0;
+    if (aAct !== bAct) return bAct - aAct;
+    if (a.isFlagship !== b.isFlagship) return a.isFlagship ? -1 : 1;
+    return a.revealOrder - b.revealOrder;
+  });
+
+  ctx.save();
+  ctx.font = '500 10.5px "IBM Plex Sans", system-ui, sans-serif';
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'center';
+
+  let shown = 0;
+  for (let i = 0; i < prioritized.length && shown < maxPlanetLabels; i += 1) {
+    const proj = prioritized[i];
+    if (revealProgress < proj.planetRevealAt - 0.001) continue;
+    if (activeGalaxy && activeGalaxy !== 'all' && proj.galaxy !== activeGalaxy) continue;
+    if (targetPick && targetPick.kind === 'project' && targetPick.isHub && targetPick.project?.slug === proj.slug) continue;
+
+    const pr = projectPoint(proj.anchor[0], proj.anchor[1], proj.anchor[2], basis);
+    if (!pr || pr.sx < clip.left + 14 || pr.sx > clip.right - 14 || pr.sy < clip.top + 18 || pr.sy > clip.bottom - 10) continue;
+
+    const label = shortProjectLabel(proj);
+    const tw = ctx.measureText(label).width;
+    const pw = tw + 14;
+    const ph = 18;
+    const px = clamp(pr.sx - pw * 0.5, clip.left, Math.max(clip.left, clip.right - pw));
+    const py = clamp(pr.sy - 21, clip.top, Math.max(clip.top, clip.bottom - ph));
+    const box = { x0: px, y0: py, x1: px + pw, y1: py + ph };
+    if (placedBoxes.some((b) => boxesOverlapPad(box, b, 5))) continue;
+    placedBoxes.push(box);
+
+    fillAndStrokeRoundRect(
+      ctx,
+      px + 0.5,
+      py + 0.5,
+      pw - 1,
+      ph - 1,
+      4,
+      'rgba(6, 9, 18, 0.62)',
+      rgba(proj.accentRgb, focusedSlug === proj.slug ? 0.72 : 0.28),
+    );
+    ctx.fillStyle = 'rgba(241, 245, 249, 0.92)';
+    ctx.fillText(label, px + pw * 0.5, py + ph * 0.52);
+    shown += 1;
+  }
+
+  // 4. Zoom-in / Hover LOD: crisp directory moon labels when focused or zoomed close
+  const detailProj = (focusedSlug && model.projectBySlug.get(focusedSlug))
+    || (hoveredPick?.kind === 'project' ? hoveredPick.project : null);
+  const isZoomedIn = cameraDist < 82 || Boolean(focusedSlug);
+  if (detailProj && isZoomedIn) {
+    const dirStars = detailProj.stars.filter((s) => s.kind === 'dir');
+    ctx.font = '500 10px "IBM Plex Mono", ui-monospace, monospace';
+    let dirShown = 0;
+    for (let i = 0; i < dirStars.length && dirShown < (isPhone ? 3 : 7); i += 1) {
+      const ds = dirStars[i];
+      if (revealProgress < ds.revealAt - 0.001) continue;
+      if (targetPick && targetPick.star?.id === ds.id) continue;
+      const pr = projectPoint(ds.wx, ds.wy, ds.wz, basis);
+      if (!pr || pr.sx < clip.left + 16 || pr.sx > clip.right - 16 || pr.sy < clip.top + 16 || pr.sy > clip.bottom - 16) continue;
+      const text = smartTruncate(`${ds.dir || ds.label}/`, 20);
+      const tw = ctx.measureText(text).width;
+      const pw = tw + 12;
+      const ph = 17;
+      const px = clamp(pr.sx + 10, clip.left, Math.max(clip.left, clip.right - pw));
+      const py = clamp(pr.sy - ph * 0.5, clip.top, Math.max(clip.top, clip.bottom - ph));
+      const box = { x0: px, y0: py, x1: px + pw, y1: py + ph };
+      if (placedBoxes.some((b) => boxesOverlapPad(box, b, 6))) continue;
+      placedBoxes.push(box);
+      fillAndStrokeRoundRect(ctx, px + 0.5, py + 0.5, pw - 1, ph - 1, 3, 'rgba(6, 9, 18, 0.72)', rgba(detailProj.accentRgb, 0.42));
+      ctx.fillStyle = '#dbe4f0';
+      ctx.textAlign = 'left';
+      ctx.fillText(text, px + 6, py + ph * 0.52);
+      dirShown += 1;
+    }
+  }
+
+  ctx.restore();
+}
+
+export const drawSpineUniverseOverlay2D = drawRadialUniverseOverlay2D;
+
 /* -------------------------------------------------------------------------- */
-/*  Fallback 1: Full Atlas Hero & Whole Sky (Canvas2D + SVG fallback)         */
+/*  Fallback 1: Radial 3D Solar-System Galaxy (Canvas2D + SVG fallback)       */
 /* -------------------------------------------------------------------------- */
 
 export function createFallbackAtlasSky({
@@ -2312,15 +2852,18 @@ export function createFallbackAtlasSky({
   dataUrl = null,
   data = null,
   viewportEl = null,
-  initialFocusSlug = 'axovion-crm',
+  initialFocusSlug = null,
   onSelectProject = null,
+  onSelectCore = null,
+  onClearSelection = null,
   onHoverStar = null,
   onSelectRecord = null,
   onFlightChange = null,
   onOrbitChange = null,
   onScrollFocusChange = null,
+  onRevealProgress = null,
   onReady = null,
-  initialPhase = 'hero',
+  initialPhase = 'peak',
   initialDormant = false,
 } = {}) {
   if (!container) {
@@ -2331,10 +2874,9 @@ export function createFallbackAtlasSky({
   const finePtr = hasFinePointer();
   let activeViewportEl = viewportEl;
   let isDormant = Boolean(initialDormant);
-  let wakeSameTick = false;
-  if (isDormant) {
-    container.classList.add('is-dormant');
-  }
+  const TOUR_DURATION_SEC = 24.0;
+
+  if (isDormant) container.classList.add('is-dormant');
   prepareAtlasContainer(container, reduced ? 'canvas2d-reduced' : 'canvas2d');
 
   const canvas = document.createElement('canvas');
@@ -2346,7 +2888,7 @@ export function createFallbackAtlasSky({
   canvas.style.height = '100%';
   canvas.style.display = 'block';
   canvas.style.pointerEvents = 'auto';
-  canvas.style.touchAction = 'pan-y';
+  canvas.style.touchAction = 'none';
 
   const ctx = canvas.getContext ? canvas.getContext('2d') : null;
   let svgHost = null;
@@ -2364,8 +2906,6 @@ export function createFallbackAtlasSky({
     container.setAttribute('data-atlas-mode', 'svg');
   }
 
-  const labelOverlay = createCartographicLabelOverlay(container);
-
   let destroyed = false;
   let model = null;
   let isVisible = true;
@@ -2376,11 +2916,19 @@ export function createFallbackAtlasSky({
   let lastVerifySig = '';
   let cycleIdx = -1;
   let hoveredPick = null;
+  let coreHovered = false;
+  let coreSelected = false;
   let focusedPick = null;
   let selectedProject = null;
-  let flightEntryPhase = null;
-  let flightEntryGalaxy = null;
+  let selectedPickId = -1;
   let projectedPickCache = [];
+  let coreScreenPt = null;
+
+  let isPaused = false;
+  let revealProgress = reduced ? 1.0 : 0.0;
+  let tourTracking = !reduced;
+  let bgStars = [];
+  let lastProgressEmit = -1;
 
   let isDragging = false;
   let downPtrX = 0;
@@ -2390,11 +2938,15 @@ export function createFallbackAtlasSky({
   let draggedDist = 0;
 
   const targetState = {
-    phase: initialPhase || 'hero',
+    phase: initialPhase || 'peak',
     progress: 0,
+    revealProgress: reduced ? 1.0 : 0.0,
+    tourTracking: !reduced,
     scrollProgress: null,
     focusGalaxy: null,
     focusSlug: initialFocusSlug || null,
+    focusStarId: null,
+    focusCore: false,
     flightSlug: null,
     pointerX: 0,
     pointerY: 0,
@@ -2423,16 +2975,32 @@ export function createFallbackAtlasSky({
 
   const currentCam = {
     initialized: false,
-    pos: [0, 14, 64],
-    target: [0, 0, 0],
-    fov: 42,
+    pos: [-8, 19, 212],
+    target: [-8, 0, 0],
+    fov: 46,
     offsetX: 0,
     offsetY: 0,
-    inkOpacity: 0.94,
-    graticuleOpacity: 0.24,
-    transitOpacity: 0.26,
-    unchartedOpacity: 0.2,
   };
+
+  function buildBgStars() {
+    const rng = createSeededRng(0x5A1C05);
+    const out = [];
+    for (let i = 0; i < 6500; i += 1) {
+      const th = rng() * Math.PI * 2;
+      const ph = Math.acos(2 * rng() - 1);
+      const r = 260 + rng() * 420;
+      const x = r * Math.sin(ph) * Math.cos(th);
+      const y = r * Math.cos(ph);
+      const z = r * Math.sin(ph) * Math.sin(th);
+      const size = 0.72 + Math.pow(rng(), 2.0) * 1.65;
+      const phase = rng() * Math.PI * 2;
+      const alpha = Math.min(1, 0.24 + rng() * 0.72);
+      const tint = rng();
+      const rgb = tint < 0.22 ? [255, 218, 152] : tint < 0.50 ? [174, 216, 255] : [238, 244, 255];
+      out.push({ x, y, z, size, phase, alpha, rgb });
+    }
+    return out;
+  }
 
   function getActivePick() {
     return hoveredPick || focusedPick;
@@ -2443,6 +3011,16 @@ export function createFallbackAtlasSky({
     return (
       model.pickableStars.find(
         (pk) => pk.kind === 'project' && pk.projectIdx === proj.index && pk.starIdx === proj.hubIdx,
+      ) || null
+    );
+  }
+
+  function findStarPick(proj, starId) {
+    if (!model || !proj || starId == null) return null;
+    const sId = String(starId);
+    return (
+      model.pickableStars.find(
+        (pk) => pk.kind === 'project' && pk.projectIdx === proj.index && pk.star?.id === sId,
       ) || null
     );
   }
@@ -2462,33 +3040,74 @@ export function createFallbackAtlasSky({
     }
   }
 
+  function drawSunLitPlanet2D(proj, pr, rad, isActive) {
+    if (!pr) return;
+    const rgb = proj.accentRgb || [255, 209, 102];
+    const sec = proj.secondaryRgb || rgb;
+    ctx.save();
+    // Luminous additive aura halo (bright incandescent jewel, zero dark shadow half)
+    const haloR = rad * (isActive ? 3.2 : 2.6);
+    const sprite = getGlowSprite(rgb);
+    if (sprite) {
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.globalAlpha = isActive ? 0.88 : 0.65;
+      ctx.drawImage(sprite, pr.sx - haloR, pr.sy - haloR, haloR * 2, haloR * 2);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.globalAlpha = 1;
+    }
+
+    const grad = ctx.createRadialGradient(
+      pr.sx - rad * 0.14,
+      pr.sy - rad * 0.14,
+      rad * 0.06,
+      pr.sx,
+      pr.sy,
+      rad,
+    );
+    grad.addColorStop(0, '#fffdf4');
+    grad.addColorStop(0.42, rgba(rgb, 0.98));
+    grad.addColorStop(0.84, rgba(sec, 0.94));
+    grad.addColorStop(1, rgba(rgb, 0.72));
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(pr.sx, pr.sy, rad, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Bright Fresnel rim glow
+    ctx.strokeStyle = rgba([255, 250, 240], isActive ? 0.92 : 0.52);
+    ctx.lineWidth = isActive ? 1.5 : 0.9;
+    ctx.beginPath();
+    ctx.arc(pr.sx, pr.sy, rad, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+  }
+
   function renderFrame(snap = false) {
-    if (destroyed || !model) return;
+    if (destroyed || !model) return true;
     if (width <= 1 || height <= 1) measure();
 
-    const pPhase = targetState.phase;
-    const heroBox =
-      activeViewportEl &&
-      (pPhase === 'hero' ||
-        pPhase === 'axovion' ||
-        pPhase === 'institutions' ||
-        pPhase === 'systems' ||
-        pPhase === 'record' ||
-        pPhase === 'peak')
-        ? measureHeroViewportBox(container, activeViewportEl)
-        : null;
-    const pose = computeCameraPose(model, { ...targetState, elapsed: reduced ? 0 : targetState.elapsed, isPointerHover: Boolean(hoveredPick) }, { width, height, heroBox });
-    const waveProj = stepAtlasOrbits(model, reduced ? 0 : targetState.elapsed, pose);
-    if (waveProj && waveProj.slug !== lastWaveSlug && !hoveredPick && !pose.flightSlug) {
-      lastWaveSlug = waveProj.slug;
-      const hubStar = waveProj.stars[waveProj.hubIdx] || waveProj.stars[0] || null;
+    stepAtlasOrbits(model, reduced ? 0 : targetState.elapsed);
+    targetState.revealProgress = revealProgress;
+    targetState.tourTracking = tourTracking;
+
+    const heroBox = activeViewportEl ? measureHeroViewportBox(container, activeViewportEl) : null;
+    const pose = computeCameraPose(
+      model,
+      { ...targetState, elapsed: reduced ? 0 : targetState.elapsed, isPointerHover: Boolean(hoveredPick || coreHovered) },
+      { width, height, heroBox },
+    );
+
+    const revealStats = computeRevealStats(model, revealProgress, targetState.focusGalaxy, isPaused);
+    if (revealStats.activeProject && revealStats.activeProject.slug !== lastWaveSlug) {
+      lastWaveSlug = revealStats.activeProject.slug;
       if (typeof onScrollFocusChange === 'function') {
-        onScrollFocusChange(waveProj, hubStar);
+        const hub = revealStats.activeProject.stars[revealStats.activeProject.hubIdx] || revealStats.activeProject.stars[0];
+        onScrollFocusChange(revealStats.activeProject, hub);
       }
     }
+
     const immediate = snap || reduced || !currentCam.initialized;
     const t = immediate ? 1 : 0.085;
-
     for (let i = 0; i < 3; i += 1) {
       currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], t);
       currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], t);
@@ -2496,10 +3115,6 @@ export function createFallbackAtlasSky({
     currentCam.fov = lerp(currentCam.fov, pose.fov, t);
     currentCam.offsetX = lerp(currentCam.offsetX, pose.viewOffsetX || 0, t);
     currentCam.offsetY = lerp(currentCam.offsetY, pose.viewOffsetY || 0, t);
-    currentCam.inkOpacity = lerp(currentCam.inkOpacity, pose.inkOpacity, t);
-    currentCam.graticuleOpacity = lerp(currentCam.graticuleOpacity, pose.graticuleOpacity, t);
-    currentCam.transitOpacity = lerp(currentCam.transitOpacity, pose.transitOpacity, t);
-    currentCam.unchartedOpacity = lerp(currentCam.unchartedOpacity, pose.unchartedOpacity, t);
     currentCam.initialized = true;
 
     const basis = buildCameraBasis(
@@ -2511,7 +3126,6 @@ export function createFallbackAtlasSky({
       currentCam.offsetX,
       currentCam.offsetY,
     );
-    const activePick = getActivePick();
 
     if (!ctx && svgHost) {
       svgHost.innerHTML = renderAtlasStaticSVG(model, {
@@ -2522,342 +3136,187 @@ export function createFallbackAtlasSky({
         focusSlug: pose.focusSlug,
         pose: { ...pose, pos: currentCam.pos, target: currentCam.target, fov: currentCam.fov },
       });
-      labelOverlay.update({ model, pose, basis, activePick, selectedProject, width, height });
-      const sig = computeVerifySignature(pose.phase, currentCam.pos, model.projects, basis, (p) =>
-        computeConstellationAlpha(p, pose, activePick?.project, selectedProject),
-      model.recordStars);
-      if (sig !== lastVerifySig) {
-        lastVerifySig = sig;
-        container.setAttribute('data-sc-verify-state', sig);
-      }
       revealMountedAtlas(container);
       return true;
     }
 
     ctx.save();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, width, height);
+    ctx.fillStyle = '#03050c';
+    ctx.fillRect(0, 0, width, height);
 
-    // 1. Subtle deep celestial guide rings & transit arcs (softened so galaxies shine cleanly)
-    drawGraticule2D(ctx, model, basis, currentCam.graticuleOpacity * 0.32);
-    drawTransitArcs2D(ctx, model, basis, currentCam.transitOpacity * 0.65, pose.activeGalaxy);
-
-    // 2. Uncharted outer sky halo (100+ delicate open-ring survey marks during Peak)
-    if (currentCam.unchartedOpacity > 0.01) {
-      const uAlpha = currentCam.unchartedOpacity;
-      ctx.save();
-      for (let i = 0; i < model.unchartedStars.length; i += 1) {
-        const u = model.unchartedStars[i];
-        const pr = projectPoint(u.wx, u.wy, u.wz, basis);
-        if (!pr || pr.sx < -12 || pr.sx > width + 12 || pr.sy < -12 || pr.sy > height + 12) continue;
-        const r = clamp((u.size * 22) / Math.max(pr.depth, 18), 1.0, 3.2);
-        if (u.isRing) {
-          ctx.strokeStyle = rgba(PALETTE.inkRgb, uAlpha * 0.56);
-          ctx.lineWidth = 0.85;
-          ctx.beginPath();
-          ctx.arc(pr.sx, pr.sy, r, 0, Math.PI * 2);
-          ctx.stroke();
-        } else {
-          ctx.fillStyle = rgba(PALETTE.inkRgb, uAlpha * 0.50);
-          ctx.beginPath();
-          ctx.arc(pr.sx, pr.sy, Math.max(0.9, r * 0.55), 0, Math.PI * 2);
-          ctx.fill();
-        }
-      }
-      ctx.restore();
+    // 1. Twinkling deep-space stars (zero straight wireframe lines)
+    for (let i = 0; i < bgStars.length; i += 1) {
+      const bs = bgStars[i];
+      const pr = projectPoint(bs.x, bs.y, bs.z, basis);
+      if (!pr || pr.sx < -4 || pr.sx > width + 4 || pr.sy < -4 || pr.sy > height + 4) continue;
+      const twinkle = 0.65 + 0.35 * Math.sin(targetState.elapsed * 1.4 + bs.phase);
+      ctx.fillStyle = rgba(bs.rgb, bs.alpha * twinkle);
+      const s = bs.size * 1.3;
+      ctx.fillRect(pr.sx - s * 0.5, pr.sy - s * 0.5, s, s);
     }
 
-    // 3. Project universes: tilted 3D orbital rings, faceted cores, dependency beams, & 3D spheres
-    projectedPickCache = [];
-    const activeProject = activePick?.kind === 'project' ? activePick.project : null;
+    const activeGalaxyFilter = targetState.focusGalaxy && targetState.focusGalaxy !== 'all' ? targetState.focusGalaxy : null;
+    const oNode = model.originNode || { wx: 0, wy: 0, wz: 0 };
+    const originPr = projectPoint(oNode.wx, oNode.wy, oNode.wz, basis);
+    coreScreenPt = originPr;
 
-    const projectScreenPts = new Array(model.projects.length);
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      const proj = model.projects[pIdx];
-      const alpha = computeConstellationAlpha(proj, { ...pose, inkOpacity: currentCam.inkOpacity }, activeProject, selectedProject);
+    // 2. Depth-sort 23 solar systems back-to-front (NO straight rays or wireframe edge tangles)
+    projectedPickCache = [];
+    const camDist = Math.hypot(currentCam.pos[0], currentCam.pos[1], currentCam.pos[2]);
+
+    const sortedProjs = [...model.projects].map((proj) => {
+      const d = Math.hypot(
+        proj.anchor[0] - currentCam.pos[0],
+        proj.anchor[1] - currentCam.pos[1],
+        proj.anchor[2] - currentCam.pos[2],
+      );
+      return { proj, d };
+    }).sort((a, b) => b.d - a.d);
+
+    const fScale = Math.tan(((currentCam.fov * 0.5) * Math.PI) / 180);
+
+    for (let idx = 0; idx < sortedProjs.length; idx += 1) {
+      const { proj } = sortedProjs[idx];
+      if (revealProgress < proj.planetRevealAt - 0.001) continue;
+
+      const isFocusedProj = targetState.focusSlug === proj.slug || selectedProject?.slug === proj.slug;
+      const isHoveredProj = hoveredPick?.kind === 'project' && hoveredPick.project?.slug === proj.slug;
+      const galDim = activeGalaxyFilter && proj.galaxy !== activeGalaxyFilter ? 0.14 : 1.0;
+
       const pts = new Array(proj.stars.length);
       for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
         const st = proj.stars[sIdx];
-        pts[sIdx] = projectPoint(st.wx, st.wy, st.wz, basis);
+        if (revealProgress < st.revealAt - 0.0005) {
+          pts[sIdx] = null;
+          continue;
+        }
+        const pr = projectPoint(st.wx, st.wy, st.wz, basis);
+        pts[sIdx] = pr;
+        if (pr && pr.sx >= -24 && pr.sx <= width + 24 && pr.sy >= -24 && pr.sy <= height + 24) {
+          if (!activeGalaxyFilter || proj.galaxy === activeGalaxyFilter) {
+            projectedPickCache.push({ pick: st.pickEntry, sx: pr.sx, sy: pr.sy, depth: pr.depth });
+          }
+        }
       }
-      projectScreenPts[pIdx] = { pts, alpha };
 
-      if (alpha < 0.04) continue;
-      const isActiveConstellation =
-        (activeProject && activeProject.slug === proj.slug) ||
-        (selectedProject && selectedProject.slug === proj.slug) ||
-        (pose.focusSlug && pose.focusSlug === proj.slug) ||
-        (pose.flightSlug && pose.flightSlug === proj.slug);
-
-      // Projected tilted 3D planetary orbital rings around each project core
+      // 5-7 glowing concentric XY-facing orbital tracks tilted in diskTilt plane
       const rings = getProjectOrbitalRings(proj);
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.lineWidth = isFocusedProj || isHoveredProj ? 1.15 : 0.78;
+      ctx.strokeStyle = rgba(proj.accentRgb, (isFocusedProj || isHoveredProj ? 0.44 : 0.24) * galDim);
       for (let r = 0; r < rings.length; r += 1) {
         const ring = rings[r];
-        const rPts = buildTiltedRingPoints(ring.cx, ring.cy, ring.cz, ring.radius, ring.tiltX, ring.tiltZ, 40);
-        ctx.strokeStyle = isActiveConstellation
-          ? rgba(ring.tint === 'warm' ? PALETTE.warmMetalRgb : PALETTE.accentRgb, clamp(alpha * 0.44, 0.08, 0.55))
-          : rgba(ring.tint === 'warm' ? PALETTE.warmMetalRgb : PALETTE.sepiaRgb, clamp(alpha * 0.28, 0.04, 0.36));
-        ctx.lineWidth = isActiveConstellation ? 1.15 : 0.85;
+        const rPts = buildDiskRingPoints(ring.cx, ring.cy, ring.cz, ring.radius, ring.tiltX, ring.tiltY, 44);
         drawProjectedPolyline2D(ctx, rPts, basis);
       }
-
-      // Shaded 3D gradient planet sphere + atmospheric glow at live blooming anchor
-      const pBloom = proj._bloom || { planet: 1, dirs: 1, files: 1, total: 1 };
-      const la = proj.liveAnchor || proj.anchor;
-      const corePr = projectPoint(la[0], la[1], la[2], basis);
-      if (corePr && pBloom.planet > 0.04 && corePr.sx >= -48 && corePr.sx <= width + 48 && corePr.sy >= -48 && corePr.sy <= height + 48) {
-        const refD = Math.max(model.rig.skyRadius * 1.45, 52);
-        const coreScale = clamp(refD / Math.max(corePr.depth, 14), 0.45, 2.5);
-        const planetR = (proj.planetRadius || computePlanetRadius(proj)) * 2.35 * coreScale * pBloom.planet;
-        drawProjectCore2D(ctx, proj, corePr, clamp(planetR, 3.2, 30), isActiveConstellation, alpha);
-      }
-
-      // Silky curved orbital light arcs (zero spiky wireframe sticks)
-      const baseBranchA = isActiveConstellation ? 0.16 : 0.065 * alpha;
-      const baseLinkA = isActiveConstellation ? 0.34 : 0.14 * alpha;
-
-      ctx.lineWidth = isActiveConstellation ? 0.9 : 0.65;
-      ctx.strokeStyle = rgba(PALETTE.slateMetalRgb, clamp(baseBranchA * pBloom.dirs, 0.02, 0.24));
-      ctx.beginPath();
-      for (let eIdx = 0; eIdx < proj.edges.length; eIdx += 1) {
-        const [i, j, , edgeKind = 1] = proj.edges[eIdx];
-        if (edgeKind !== 0) continue;
-        const a = pts[i];
-        const b = pts[j];
-        if (!a || !b) continue;
-        const dx = b.sx - a.sx;
-        const dy = b.sy - a.sy;
-        const bow = (eIdx % 2 === 0 ? 1 : -1) * Math.min(Math.hypot(dx, dy) * 0.16, 18);
-        const cpx = (a.sx + b.sx) * 0.5 - dy * (bow / (Math.hypot(dx, dy) || 1));
-        const cpy = (a.sy + b.sy) * 0.5 + dx * (bow / (Math.hypot(dx, dy) || 1));
-        ctx.moveTo(a.sx, a.sy);
-        ctx.quadraticCurveTo(cpx, cpy, b.sx, b.sy);
-      }
-      ctx.stroke();
-
-      ctx.lineWidth = isActiveConstellation ? 1.15 : 0.78;
-      ctx.strokeStyle = rgba(isActiveConstellation ? PALETTE.warmMetalRgb : PALETTE.inkSoftRgb, clamp(baseLinkA * pBloom.files, 0.03, 0.42));
-      ctx.beginPath();
-      for (let eIdx = 0; eIdx < proj.edges.length; eIdx += 1) {
-        const [i, j, , edgeKind = 1] = proj.edges[eIdx];
-        if (edgeKind === 0) continue;
-        const a = pts[i];
-        const b = pts[j];
-        if (!a || !b) continue;
-        const dx = b.sx - a.sx;
-        const dy = b.sy - a.sy;
-        const bow = (eIdx % 2 === 0 ? 1 : -1) * Math.min(Math.hypot(dx, dy) * 0.18, 22);
-        const cpx = (a.sx + b.sx) * 0.5 - dy * (bow / (Math.hypot(dx, dy) || 1));
-        const cpy = (a.sy + b.sy) * 0.5 + dx * (bow / (Math.hypot(dx, dy) || 1));
-        ctx.moveTo(a.sx, a.sy);
-        ctx.quadraticCurveTo(cpx, cpy, b.sx, b.sy);
-      }
-      ctx.stroke();
-    }
-
-    // 4. Galaxy IV Record orrery rings & spine
-    const recordAlpha = computeRecordAlpha(
-      { ...pose, inkOpacity: currentCam.inkOpacity },
-      activePick?.kind === 'record',
-    );
-    const recordCenter = model.rig.galaxyBounds.record?.center;
-    if (recordAlpha > 0.04 && recordCenter) {
-      const recRings = [
-        buildTiltedRingPoints(recordCenter[0], recordCenter[1], recordCenter[2], 7.2, 1.05, 0.25, 48),
-        buildTiltedRingPoints(recordCenter[0], recordCenter[1], recordCenter[2], 4.8, 0.45, -0.65, 40),
-      ];
-      ctx.save();
-      ctx.strokeStyle = rgba(PALETTE.warmMetalRgb, clamp(recordAlpha * 0.34, 0.06, 0.42));
-      ctx.lineWidth = 0.95;
-      recRings.forEach((pts3D) => drawProjectedPolyline2D(ctx, pts3D, basis));
       ctx.restore();
-    }
-    const recordPts = model.recordStars.map((rs) => projectPoint(rs.wx, rs.wy, rs.wz, basis));
-    if (recordAlpha > 0.04 && model.recordEdges.length) {
+
+      // 1 particle = 1 real node from particleCloud with differential orbital swirl
+      const pc = proj.particleCloud;
+      const pCount = proj.particleCount || 0;
+      const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
+      const [ax, ay, az] = proj.anchor;
+      const swirlDir = proj.index % 2 === 0 ? 1 : -1;
+      const secRgb = proj.secondaryRgb || proj.accentRgb;
       ctx.save();
-      ctx.strokeStyle = rgba(PALETTE.warmMetalRgb, clamp(recordAlpha * 0.36, 0.06, 0.62));
-      ctx.lineWidth = 0.95;
-      for (let k = 0; k < model.recordEdges.length; k += 1) {
-        const [i, j] = model.recordEdges[k];
-        const a = recordPts[i];
-        const b = recordPts[j];
-        if (!a || !b) continue;
-        ctx.beginPath();
-        ctx.moveTo(a.sx, a.sy);
-        ctx.lineTo(b.sx, b.sy);
-        ctx.stroke();
+      ctx.globalCompositeOperation = 'lighter';
+      for (let k = 0; k < pCount; k += 1) {
+        const revAt = proj.particleRevealTimes[k];
+        if (revealProgress < revAt - 0.0005) continue;
+        const k5 = k * 5;
+        const r = pc[k5];
+        const theta = pc[k5 + 1] + (reduced ? 0 : targetState.elapsed * swirlDir * (0.045 / (0.4 + r / Math.max(proj.solarRadius, 12))));
+        const yOff = pc[k5 + 2];
+        const weight = pc[k5 + 4];
+        const [rx, ry, rz] = rotateDiskXY(Math.cos(theta) * r, Math.sin(theta) * r, yOff, tiltX, tiltY);
+        const pr = projectPoint(ax + rx, ay + ry, az + rz, basis);
+        if (!pr || pr.sx < -12 || pr.sx > width + 12 || pr.sy < -12 || pr.sy > height + 12) continue;
+        const ds = clamp(160 / Math.max(pr.depth, 18), 0.55, 2.2);
+        const rad = clamp((0.85 + weight * 1.1) * ds, 0.9, 3.2);
+        const rgb = k % 3 === 0 ? secRgb : proj.accentRgb;
+        ctx.fillStyle = rgba(rgb, (0.42 + weight * 0.48) * galDim);
+        ctx.fillRect(pr.sx - rad, pr.sy - rad, rad * 2, rad * 2);
       }
       ctx.restore();
-    }
 
-    // 5. Direct dependency rays in luminous Survey Vermilion for active/hovered star
-    const neighborSet = new Set();
-    if (activePick && activePick.kind === 'project') {
-      const proj = activePick.project;
-      const pts = projectScreenPts[proj.index]?.pts;
-      const adj = proj.adjacency[activePick.starIdx] || [];
-      const srcPt = pts ? pts[activePick.starIdx] : null;
-      if (srcPt && adj.length) {
-        ctx.save();
-        ctx.strokeStyle = rgba(PALETTE.accentRgb, 0.92);
-        ctx.lineWidth = 1.55;
-        for (let k = 0; k < adj.length; k += 1) {
-          const nbIdx = adj[k].neighbor;
-          neighborSet.add(`${proj.index}:${nbIdx}`);
-          const dstPt = pts[nbIdx];
-          if (!dstPt) continue;
-          ctx.beginPath();
-          ctx.moveTo(srcPt.sx, srcPt.sy);
-          ctx.lineTo(dstPt.sx, dstPt.sy);
-          ctx.stroke();
-        }
-        ctx.restore();
+      // Tier 1 incandescent glowing 3D planet
+      const pPr = pts[proj.hubIdx] || projectPoint(proj.anchor[0], proj.anchor[1], proj.anchor[2], basis);
+      if (pPr && pPr.sx >= -80 && pPr.sx <= width + 80 && pPr.sy >= -80 && pPr.sy <= height + 80) {
+        const pxRadius = clamp(((proj.planetRadius || 3.8) / Math.max(pPr.depth * fScale, 4)) * (height * 0.5), 5.5, 56);
+        drawSunLitPlanet2D(proj, pPr, pxRadius, isFocusedProj || isHoveredProj);
       }
-    }
 
-    // 6. Draw module stars as shaded 3D radial-gradient spheres + flagship reticles
-    let pickCursor = 0;
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      const proj = model.projects[pIdx];
-      const { pts, alpha } = projectScreenPts[pIdx];
-      const isSelectedProj = selectedProject && selectedProject.slug === proj.slug;
-
+      // Tier 2 glowing orbiting directory moons
       for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
         const st = proj.stars[sIdx];
+        if (st.kind !== 'dir') continue;
         const pr = pts[sIdx];
-        const pickRecord = model.pickableStars[pickCursor++];
-        if (alpha < 0.04 || !pr || pr.sx < -24 || pr.sx > width + 24 || pr.sy < -24 || pr.sy > height + 24) continue;
-
-        if (alpha >= 0.14) {
-          projectedPickCache.push({
-            pick: pickRecord,
-            sx: pr.sx,
-            sy: pr.sy,
-            depth: pr.depth,
-          });
-        }
-
-        const isActiveStar =
-          activePick &&
-          activePick.kind === 'project' &&
-          activePick.projectIdx === pIdx &&
-          activePick.starIdx === sIdx;
-        const isNeighbor = neighborSet.has(`${pIdx}:${sIdx}`);
-        const isHub = sIdx === proj.hubIdx;
-
-        const refDist = Math.max(model.rig.skyRadius * 1.45, 52);
-        const depthScale = clamp(refDist / Math.max(pr.depth, 12), 0.52, 2.2);
-        const isDir = st.kind === 'dir';
-        const isRepo = st.kind === 'repo' || isHub;
-        const radius = isRepo
-          ? clamp((proj.planetRadius || 1.8) * 2.1 * depthScale, 4.0, 22)
-          : isDir
-            ? clamp((2.3 + st.weight * 2.5) * depthScale, 2.2, 7.2)
-            : clamp((1.15 + st.weight * 1.55) * depthScale, 1.1, 4.2);
-
-        if (isActiveStar) {
-          if (!isRepo) drawShadedSphere2D(ctx, pr.sx, pr.sy, Math.max(radius * 1.25, 4.2), 'accent', 1.0);
-          drawSurveyReticle2D(ctx, pr.sx, pr.sy, Math.max(isRepo ? radius * 1.35 : radius * 2.4, 11), PALETTE.accentRgb, 0.94);
-        } else if (isNeighbor) {
-          if (!isRepo) drawShadedSphere2D(ctx, pr.sx, pr.sy, Math.max(radius * 1.08, 2.8), 'accent', 0.90);
-        } else if (st.isPlaceholder) {
-          ctx.strokeStyle = rgba(PALETTE.inkSoftRgb, alpha * 0.78);
-          ctx.lineWidth = 1.1;
-          ctx.beginPath();
-          ctx.arc(pr.sx, pr.sy, Math.max(radius * 1.15, 3.2), 0, Math.PI * 2);
-          ctx.stroke();
-        } else if (!isRepo) {
-          const kind = isDir ? 'warm' : alpha > 0.5 ? 'ivory' : 'steel';
-          drawShadedSphere2D(ctx, pr.sx, pr.sy, radius, kind, clamp(alpha * (isDir ? 0.92 : 0.72 + st.weight * 0.24), 0.10, 0.98));
-
-          if (isDir && (proj.isFlagship || isSelectedProj) && pose.flightSlug === proj.slug) {
-            drawSurveyReticle2D(ctx, pr.sx, pr.sy, radius + 2.4, PALETTE.warmMetalRgb, clamp(alpha * 0.42, 0.08, 0.45));
-          }
-        } else if (proj.isFlagship || isSelectedProj) {
-          const ringColor = isSelectedProj ? PALETTE.accentRgb : PALETTE.warmMetalRgb;
-          const ringAlpha = isSelectedProj ? 0.84 : clamp(alpha * 0.44, 0.10, 0.50);
-          drawSurveyReticle2D(ctx, pr.sx, pr.sy, radius + 3.8, ringColor, ringAlpha);
-        }
+        if (!pr || pr.sx < -24 || pr.sx > width + 24 || pr.sy < -24 || pr.sy > height + 24) continue;
+        const mRad = clamp((0.72 / Math.max(pr.depth * fScale, 4)) * (height * 0.5), 2.2, 10.5);
+        drawDiffractionStar2D(ctx, pr.sx, pr.sy, mRad * 0.85, proj.accentRgb, 0.86 * galDim, false);
       }
     }
 
-    // 7. Draw Galaxy IV Record Stars (faceted warm-brass diamond crystals)
-    for (let rIdx = 0; rIdx < model.recordStars.length; rIdx += 1) {
-      const rs = model.recordStars[rIdx];
-      const pr = recordPts[rIdx];
-      const pickRecord = model.pickableStars[pickCursor++];
-      if (recordAlpha < 0.04 || !pr || pr.sx < -24 || pr.sx > width + 24 || pr.sy < -24 || pr.sy > height + 24) continue;
-
-      if (recordAlpha >= 0.14) {
-        projectedPickCache.push({
-          pick: pickRecord,
-          sx: pr.sx,
-          sy: pr.sy,
-          depth: pr.depth,
-        });
-      }
-
-      const isActiveRec = activePick && activePick.kind === 'record' && activePick.starIdx === rIdx;
-      const refDist = Math.max(model.rig.skyRadius * 1.65, 52);
-      const depthScale = clamp(refDist / Math.max(pr.depth, 14), 0.64, 1.85);
-      const rad = clamp((2.8 + rs.weight * 3.1) * depthScale, 2.5, 7.6);
-
-      ctx.save();
-      ctx.translate(pr.sx, pr.sy);
-      const g = ctx.createRadialGradient(-rad * 0.25, -rad * 0.25, 0.5, 0, 0, rad);
-      g.addColorStop(0, '#FFF1D2');
-      g.addColorStop(0.65, isActiveRec ? PALETTE.accent : PALETTE.warmMetal);
-      g.addColorStop(1, '#5E421B');
-      ctx.globalAlpha = clamp(recordAlpha, 0.12, 0.96);
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.moveTo(0, -rad);
-      ctx.lineTo(rad, 0);
-      ctx.lineTo(0, rad);
-      ctx.lineTo(-rad, 0);
-      ctx.closePath();
-      ctx.fill();
-      ctx.strokeStyle = isActiveRec ? PALETTE.accent : rgba(PALETTE.warmMetalRgb, clamp(recordAlpha * 0.52, 0.10, 0.62));
-      ctx.lineWidth = 0.95;
-      ctx.beginPath();
-      ctx.arc(0, 0, rad + 3.2, 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.restore();
+    // 3. Blazing Central Core Sun (Muneeb Ur Rehman) at (0,0,0)
+    if (originPr && originPr.sx >= -140 && originPr.sx <= width + 140 && originPr.sy >= -140 && originPr.sy <= height + 140) {
+      const sunPx = clamp((6.0 / Math.max(originPr.depth * fScale, 4)) * (height * 0.5), 9, 54);
+      drawDiffractionStar2D(ctx, originPr.sx, originPr.sy, sunPx * 0.88, [255, 224, 138], 1.0, true);
     }
+
+    // 4. LOD pill overlay labels
+    drawRadialUniverseOverlay2D(ctx, {
+      model,
+      basis,
+      width,
+      height,
+      revealProgress,
+      paused: isPaused,
+      elapsed: targetState.elapsed,
+      revealStats,
+      hoveredPick,
+      selectedPick: focusedPick,
+      coreHovered,
+      coreSelected,
+      focusedSlug: targetState.focusSlug,
+      cameraDist: camDist,
+      activeGalaxy: activeGalaxyFilter,
+      safeBox: heroBox,
+    });
 
     ctx.restore();
 
-    // Update cartographic label & vermilion leader overlay
-    labelOverlay.update({ model, pose, basis, activePick, selectedProject, width, height });
+    if (typeof window !== 'undefined') {
+      let totalMoons = 0;
+      for (let i = 0; i < model.projects.length; i += 1) {
+        totalMoons += model.projects[i].stars.filter((s) => s.kind === 'dir').length;
+      }
+      window.__ATLAS_DEBUG__ = {
+        renderMode: reduced ? 'canvas2d-reduced' : 'canvas2d',
+        particleCount: model.totalParticleCount || model.totalProjectStars,
+        planetCount: model.projects.length,
+        moonCount: totalMoons,
+        bgStarCount: bgStars.length,
+        wireframeLineCount: 0,
+        bloomActive: false,
+        revealProgress,
+      };
+    }
 
-    // Update verify-state ONLY when rounded rendered state changes
-    const baseSig = computeVerifySignature(pose.phase, currentCam.pos, model.projects, basis, (p) =>
-      computeConstellationAlpha(p, { ...pose, inkOpacity: currentCam.inkOpacity }, activeProject, selectedProject),
-    model.recordStars);
-    const sig = pose.flightSlug ? `${baseSig}:fly=${pose.flightSlug}` : baseSig;
+    const sig = `${revealStats.phase}:p=${revealStats.projectsRevealed}:n=${revealStats.nodesRevealed}:cam=${Math.round(currentCam.pos[0])},${Math.round(currentCam.pos[1])},${Math.round(currentCam.pos[2])}`;
     if (sig !== lastVerifySig) {
       lastVerifySig = sig;
       container.setAttribute('data-sc-verify-state', sig);
     }
 
-    revealMountedAtlas(container);
+    if (typeof onRevealProgress === 'function' && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
+      lastProgressEmit = revealProgress;
+      onRevealProgress(revealStats);
+    }
 
-    // Check convergence so idle frames stop spinning unnecessary GPU/CPU work
-    const posDelta =
-      Math.abs(currentCam.pos[0] - pose.pos[0]) +
-      Math.abs(currentCam.pos[1] - pose.pos[1]) +
-      Math.abs(currentCam.pos[2] - pose.pos[2]);
-    const tgtDelta =
-      Math.abs(currentCam.target[0] - pose.target[0]) +
-      Math.abs(currentCam.target[1] - pose.target[1]) +
-      Math.abs(currentCam.target[2] - pose.target[2]);
-    const offDelta =
-      Math.abs(currentCam.offsetX - (pose.viewOffsetX || 0)) +
-      Math.abs(currentCam.offsetY - (pose.viewOffsetY || 0));
-    const scalarDelta =
-      Math.abs(currentCam.inkOpacity - pose.inkOpacity) +
-      Math.abs(currentCam.unchartedOpacity - pose.unchartedOpacity);
-    return posDelta < 0.015 && tgtDelta < 0.015 && offDelta < 0.25 && scalarDelta < 0.004;
+    revealMountedAtlas(container);
+    return false;
   }
 
   function requestRender(snap = false) {
@@ -2880,59 +3339,61 @@ export function createFallbackAtlasSky({
       const dt = Math.min(Math.max((cur - lastTickTime) * 0.001, 0), 0.05);
       lastTickTime = cur;
       targetState.elapsed += dt;
+      if (!isPaused && revealProgress < 1) {
+        revealProgress = Math.min(1, revealProgress + dt / TOUR_DURATION_SEC);
+      }
       renderFrame(false);
       rafId = window.requestAnimationFrame(tick);
     };
     rafId = window.requestAnimationFrame(tick);
   }
 
-  function pickAtLocal(localX, localY, maxRadius = 24) {
-    let best = null;
-    let bestDistSq = Infinity;
-    const fSlug = targetState.flightSlug;
-    if (fSlug) {
-      for (let i = 0; i < projectedPickCache.length; i += 1) {
-        const item = projectedPickCache[i];
-        if (item.pick.kind !== 'project' || item.pick.project?.slug !== fSlug) continue;
-        const dx = item.sx - localX;
-        const dy = item.sy - localY;
-        const d2 = dx * dx + dy * dy;
-        const hitR = item.pick.star?.kind === 'repo' ? Math.max(maxRadius, 30) : maxRadius;
-        if (d2 < hitR * hitR && d2 < bestDistSq) {
-          bestDistSq = d2;
-          best = item;
-        }
-      }
-      if (best) return best;
+  function pickAtLocal(localX, localY, maxRadius = 22) {
+    if (coreScreenPt) {
+      const cd = Math.hypot(coreScreenPt.sx - localX, coreScreenPt.sy - localY);
+      if (cd <= 28) return { isCore: true, sx: coreScreenPt.sx, sy: coreScreenPt.sy, depth: coreScreenPt.depth };
     }
+    let best = null;
+    let bestScore = Infinity;
     for (let i = 0; i < projectedPickCache.length; i += 1) {
       const item = projectedPickCache[i];
       const dx = item.sx - localX;
       const dy = item.sy - localY;
-      const d2 = dx * dx + dy * dy;
-      const hitR = item.pick.star?.kind === 'repo' ? Math.max(maxRadius, 30) : maxRadius;
-      if (d2 < hitR * hitR && (!best || d2 < bestDistSq)) {
-        bestDistSq = d2;
-        best = item;
+      const d = Math.hypot(dx, dy);
+      const isRepo = item.pick.isHub || item.pick.star?.kind === 'repo';
+      const hitR = isRepo ? Math.max(maxRadius, 30) : item.pick.star?.kind === 'dir' ? Math.max(maxRadius, 24) : maxRadius;
+      if (d <= hitR) {
+        const bias = isRepo ? 0.65 : item.pick.star?.kind === 'dir' ? 0.82 : 1.0;
+        const score = d * bias;
+        if (score < bestScore) {
+          bestScore = score;
+          best = item;
+        }
       }
     }
     return best;
   }
 
   function emitHover(hit, clientX, clientY) {
+    const nextCore = Boolean(hit && hit.isCore);
+    const nextPick = hit && !hit.isCore ? hit.pick : null;
     const prevId = hoveredPick ? hoveredPick.pickId : -1;
-    const nextId = hit ? hit.pick.pickId : -1;
-    if (prevId === nextId && !hit) return;
-    hoveredPick = hit ? hit.pick : null;
-    if (canvas) {
-      canvas.style.cursor = hoveredPick ? 'pointer' : '';
+    const nextId = nextPick ? nextPick.pickId : -1;
+    if (prevId === nextId && coreHovered === nextCore && !hit) return;
+
+    coreHovered = nextCore;
+    hoveredPick = nextPick;
+    if (canvas && !isDragging) {
+      canvas.style.cursor = hoveredPick || coreHovered ? 'pointer' : 'grab';
     }
     if (typeof onHoverStar === 'function') {
-      if (hit) {
+      if (nextCore) {
+        onHoverStar({ project: null, star: model?.originNode, isCore: true, screenX: hit.sx, screenY: hit.sy, clientX, clientY });
+      } else if (nextPick) {
         onHoverStar({
-          project: hit.pick.project,
-          star: hit.pick.star,
-          isRecord: hit.pick.kind === 'record',
+          project: nextPick.project,
+          star: nextPick.star,
+          isRecord: nextPick.kind === 'record',
           screenX: hit.sx,
           screenY: hit.sy,
           clientX,
@@ -2942,9 +3403,7 @@ export function createFallbackAtlasSky({
         onHoverStar(null);
       }
     }
-    if (prevId !== nextId) {
-      requestRender(reduced);
-    }
+    if (prevId !== nextId || coreHovered) requestRender(reduced);
   }
 
   function onPointerDown(e) {
@@ -2964,9 +3423,9 @@ export function createFallbackAtlasSky({
     const lx = e.clientX - rect.left;
     const ly = e.clientY - rect.top;
     if (lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height) {
-      const hit = pickAtLocal(lx, ly, 24);
+      const hit = pickAtLocal(lx, ly, 22);
       emitHover(hit, e.clientX, e.clientY);
-    } else if (hoveredPick) {
+    } else if (hoveredPick || coreHovered) {
       emitHover(null, e.clientX, e.clientY);
     }
   }
@@ -2980,11 +3439,12 @@ export function createFallbackAtlasSky({
       lastPtrY = e.clientY;
       draggedDist = Math.hypot(e.clientX - downPtrX, e.clientY - downPtrY);
       if (draggedDist > 4) {
+        tourTracking = false;
         container.classList.add('is-dragging');
         canvas.style.cursor = 'grabbing';
       }
       targetState.userOrbitYaw -= dx * 0.0055;
-      targetState.userOrbitPitch = clamp(targetState.userOrbitPitch + dy * 0.0045, -0.65, 0.65);
+      targetState.userOrbitPitch = clamp(targetState.userOrbitPitch + dy * 0.0045, -0.82, 0.82);
       emitOrbitState();
       if (isVisible && !document.hidden) requestRender(reduced);
       return;
@@ -2994,46 +3454,79 @@ export function createFallbackAtlasSky({
     const vh = window.innerHeight || 1;
     targetState.pointerX = clamp((e.clientX / vw) * 2 - 1, -1, 1);
     targetState.pointerY = clamp((e.clientY / vh) * 2 - 1, -1, 1);
-    if (isVisible && !document.hidden) {
-      requestRender(false);
-    }
   }
 
   function onWindowPointerUp() {
     if (!isDragging) return;
     isDragging = false;
     container.classList.remove('is-dragging');
-    canvas.style.cursor = hoveredPick ? 'pointer' : '';
+    canvas.style.cursor = hoveredPick || coreHovered ? 'pointer' : 'grab';
   }
 
   function onPointerLeave() {
-    if (hoveredPick && !isDragging) {
-      emitHover(null, 0, 0);
-    }
+    if ((hoveredPick || coreHovered) && !isDragging) emitHover(null, 0, 0);
+  }
+
+  function onWheel(e) {
+    if (destroyed || isDormant || !model) return;
+    e.preventDefault();
+    const factor = clamp(1 + e.deltaY * 0.001, 0.78, 1.28);
+    zoomBy(factor);
+  }
+
+  function clearSelectionInternal(notify = true) {
+    const hadSelection = Boolean(selectedProject || focusedPick || coreSelected || targetState.focusSlug || targetState.focusCore || targetState.flightSlug);
+    selectedProject = null;
+    focusedPick = null;
+    coreSelected = false;
+    selectedPickId = -1;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    if (hadSelection) requestRender(reduced);
+    if (notify && typeof onClearSelection === 'function') onClearSelection();
   }
 
   function onClick(e) {
     if (destroyed || isDormant || !model || draggedDist > 6) return;
     const rect = container.getBoundingClientRect();
-    const lx = e.clientX - rect.left;
-    const ly = e.clientY - rect.top;
-    const hit = pickAtLocal(lx, ly, 32);
-    if (!hit) return;
-    if (hit.pick.kind === 'project' && hit.pick.project) {
-      const proj = hit.pick.project;
-      if (typeof onFlightChange === 'function' && targetState.flightSlug !== proj.slug) {
-        flyToProject(proj.slug);
+    const hit = pickAtLocal(e.clientX - rect.left, e.clientY - rect.top, 26);
+    if (!hit) {
+      clearSelectionInternal(true);
+      return;
+    }
+    if (hit.isCore) {
+      if (coreSelected) {
+        clearSelectionInternal(true);
         return;
       }
+      focusCore();
+      if (typeof onSelectCore === 'function') onSelectCore();
+      return;
+    }
+    if (hit.pick.pickId === selectedPickId) {
+      clearSelectionInternal(true);
+      return;
+    }
+    if (hit.pick.kind === 'project' && hit.pick.project) {
+      const proj = hit.pick.project;
+      coreSelected = false;
+      targetState.focusCore = false;
       selectedProject = proj;
       focusedPick = hit.pick;
+      selectedPickId = hit.pick.pickId;
+      targetState.focusSlug = proj.slug;
+      targetState.focusStarId = hit.pick.star?.id || null;
+      tourTracking = false;
       const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
       if (idx >= 0) cycleIdx = idx;
       requestRender(reduced);
-      if (typeof onSelectProject === 'function') {
-        onSelectProject(proj, hit.pick.star);
-      }
+      if (typeof onSelectProject === 'function') onSelectProject(proj, hit.pick.star);
     } else if (hit.pick.kind === 'record' && typeof onSelectRecord === 'function') {
+      focusedPick = hit.pick;
+      selectedPickId = hit.pick.pickId;
+      requestRender(reduced);
       onSelectRecord(hit.pick.star);
     }
   }
@@ -3042,13 +3535,13 @@ export function createFallbackAtlasSky({
   canvas.addEventListener('pointermove', onPointerMove, { passive: true });
   canvas.addEventListener('pointerleave', onPointerLeave, { passive: true });
   canvas.addEventListener('click', onClick);
+  canvas.addEventListener('wheel', onWheel, { passive: false });
   if (typeof window !== 'undefined') {
     window.addEventListener('pointermove', onWindowPointerMove, { passive: true });
     window.addEventListener('pointerup', onWindowPointerUp, { passive: true });
     window.addEventListener('pointercancel', onWindowPointerUp, { passive: true });
   }
 
-  // Visibility, Scroll (hero viewport tracking), & Resize observers
   const onVisibilityChange = () => {
     if (document.hidden && rafId) {
       window.cancelAnimationFrame(rafId);
@@ -3057,17 +3550,7 @@ export function createFallbackAtlasSky({
       requestRender(reduced);
     }
   };
-  if (typeof document !== 'undefined') {
-    document.addEventListener('visibilitychange', onVisibilityChange);
-  }
-
-  const onHeroScroll = () => {
-    if (destroyed || isDormant || !activeViewportEl || targetState.phase !== 'hero') return;
-    requestRender(reduced);
-  };
-  if (typeof window !== 'undefined' && activeViewportEl) {
-    window.addEventListener('scroll', onHeroScroll, { passive: true });
-  }
+  if (typeof document !== 'undefined') document.addEventListener('visibilitychange', onVisibilityChange);
 
   let resizeObserver = null;
   if (typeof ResizeObserver !== 'undefined') {
@@ -3082,9 +3565,7 @@ export function createFallbackAtlasSky({
     measure();
     if (!isDormant) requestRender(true);
   };
-  if (typeof window !== 'undefined') {
-    window.addEventListener('resize', onWindowResize, { passive: true });
-  }
+  if (typeof window !== 'undefined') window.addEventListener('resize', onWindowResize, { passive: true });
 
   let intersectionObserver = null;
   if (typeof IntersectionObserver !== 'undefined') {
@@ -3108,42 +3589,202 @@ export function createFallbackAtlasSky({
     let rawData = data;
     if (!rawData && dataUrl) {
       const resp = await fetch(dataUrl);
-      if (!resp.ok) {
-        throw new Error(`Failed to fetch atlas data (${resp.status}) from ${dataUrl}`);
-      }
+      if (!resp.ok) throw new Error(`Failed to fetch atlas data (${resp.status}) from ${dataUrl}`);
       rawData = await resp.json();
     }
     if (destroyed) return null;
     model = normalizeAtlasData(rawData);
+    bgStars = buildBgStars();
 
-    // Initialize focused constellation so vermilion highlight + leader + Next cycling work on frame 1
-    const initSlug = targetState.focusSlug;
-    const initProj =
-      (initSlug && model.projectBySlug.get(initSlug)) ||
-      (initialFocusSlug !== null ? model.cycleOrder[0] : null);
-    if (initProj) {
+    if (initialFocusSlug && model.projectBySlug.has(initialFocusSlug)) {
+      const initProj = model.projectBySlug.get(initialFocusSlug);
       selectedProject = initProj;
       targetState.focusSlug = initProj.slug;
-      cycleIdx = model.cycleOrder.findIndex((p) => p.slug === initProj.slug);
       focusedPick = findProjectHubPick(initProj);
+      selectedPickId = focusedPick ? focusedPick.pickId : -1;
+      revealProgress = 1.0;
+      tourTracking = false;
     }
 
     measure();
     renderFrame(true);
-    if (isDormant) {
-      labelOverlay.clear();
-    }
+    if (!isDormant && !reduced) requestRender(false);
+
     const info = {
-      mode: ctx ? 'canvas2d' : 'svg',
+      mode: ctx ? (reduced ? 'canvas2d-reduced' : 'canvas2d') : 'svg',
       totals: model.totals,
+      totalProjects: model.projects.length,
+      totalNodes: model.totalParticleCount || model.totalProjectStars,
+      totalParticles: model.totalParticleCount || model.totalProjectStars,
+      totalLinks: model.totals?.totalLinks || model.totalProjectEdges,
       projects: model.projects,
       galaxies: model.galaxies,
+      originNode: model.originNode,
       initialProject: selectedProject,
       initialStar: focusedPick ? focusedPick.star : null,
     };
     if (typeof onReady === 'function') onReady(info);
     return info;
   })();
+
+  function replay() {
+    if (destroyed || !model) return;
+    isPaused = false;
+    revealProgress = reduced ? 1.0 : 0.0;
+    tourTracking = !reduced;
+    targetState.focusGalaxy = null;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = null;
+    focusedPick = null;
+    coreSelected = false;
+    selectedPickId = -1;
+    lastProgressEmit = -1;
+    emitOrbitState();
+    requestRender(true);
+  }
+
+  function togglePause() {
+    if (destroyed) return isPaused;
+    isPaused = !isPaused;
+    if (model && typeof onRevealProgress === 'function') {
+      onRevealProgress(computeRevealStats(model, revealProgress, targetState.focusGalaxy, isPaused));
+    }
+    requestRender(reduced);
+    return isPaused;
+  }
+
+  function skipIntro() {
+    if (destroyed || !model) return;
+    revealProgress = 1.0;
+    isPaused = false;
+    tourTracking = false;
+    targetState.focusGalaxy = null;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    lastProgressEmit = -1;
+    requestRender(true);
+  }
+
+  function setGalaxyFilter(galaxy = null) {
+    if (destroyed || !model) return;
+    const nextGal = !galaxy || galaxy === 'all' ? null : galaxy;
+    targetState.focusGalaxy = nextGal;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    if (nextGal) {
+      revealProgress = 1.0;
+      tourTracking = false;
+    }
+    lastProgressEmit = -1;
+    requestRender(reduced);
+  }
+
+  function focusProject(slug) {
+    if (destroyed || !model) return null;
+    if (!slug) {
+      clearSelectionInternal(false);
+      return null;
+    }
+    const proj = model.projectBySlug.get(slug);
+    if (!proj) return null;
+    revealProgress = Math.max(revealProgress, proj.revealEnd);
+    tourTracking = false;
+    coreSelected = false;
+    targetState.focusCore = false;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = proj;
+    targetState.focusSlug = proj.slug;
+    targetState.focusStarId = null;
+    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
+    if (idx >= 0) cycleIdx = idx;
+    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
+    const pick = findProjectHubPick(proj);
+    focusedPick = pick;
+    selectedPickId = pick ? pick.pickId : -1;
+    hoveredPick = null;
+    requestRender(reduced);
+    return { project: proj, star: hubStar };
+  }
+
+  function focusNode(projectSlug, starId) {
+    if (destroyed || !model) return null;
+    const proj = model.projectBySlug.get(projectSlug);
+    if (!proj) return null;
+    revealProgress = Math.max(revealProgress, proj.revealEnd);
+    tourTracking = false;
+    coreSelected = false;
+    targetState.focusCore = false;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = proj;
+    targetState.focusSlug = proj.slug;
+    targetState.focusStarId = starId != null ? String(starId) : null;
+    const pick = findStarPick(proj, starId) || findProjectHubPick(proj);
+    focusedPick = pick;
+    selectedPickId = pick ? pick.pickId : -1;
+    hoveredPick = null;
+    requestRender(reduced);
+    return { project: proj, star: pick ? pick.star : proj.stars[0] };
+  }
+
+  function focusCore() {
+    if (destroyed || !model) return;
+    tourTracking = false;
+    selectedProject = null;
+    focusedPick = null;
+    selectedPickId = -1;
+    coreSelected = true;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = true;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    requestRender(reduced);
+  }
+
+  function clearSelection() {
+    if (destroyed) return;
+    clearSelectionInternal(true);
+  }
+
+  function zoomBy(factor = 1) {
+    if (destroyed) return;
+    tourTracking = false;
+    const f = isFiniteCoord(factor) && factor > 0 ? factor : 1;
+    targetState.userZoom = clamp(targetState.userZoom * f, 0.25, 2.5);
+    emitOrbitState();
+    requestRender(reduced);
+  }
+
+  function resetView() {
+    if (destroyed) return;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    targetState.focusGalaxy = null;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    coreSelected = false;
+    tourTracking = revealProgress < 0.992 && !reduced;
+    emitOrbitState();
+    requestRender(reduced);
+  }
 
   function setDormant(dormant) {
     if (destroyed) return;
@@ -3156,19 +3797,12 @@ export function createFallbackAtlasSky({
         window.cancelAnimationFrame(rafId);
         rafId = 0;
       }
-      if (hoveredPick) {
-        emitHover(null, 0, 0);
-      }
-      labelOverlay.clear();
+      if (hoveredPick || coreHovered) emitHover(null, 0, 0);
     } else {
       container.classList.remove('is-dormant');
-      wakeSameTick = true;
-      Promise.resolve().then(() => {
-        wakeSameTick = false;
-      });
       if (model) {
         measure();
-        renderFrame(true);
+        requestRender(true);
       }
     }
   }
@@ -3179,148 +3813,42 @@ export function createFallbackAtlasSky({
       activeViewportEl = nextViewportEl;
       if (resizeObserver && activeViewportEl) resizeObserver.observe(activeViewportEl);
     }
-    const nextPhase = phase !== undefined ? phase : targetState.phase;
-    const nextGalaxy = focusGalaxy !== undefined ? focusGalaxy : targetState.focusGalaxy;
-    if (targetState.flightSlug) {
-      const flightProj = model ? model.projectBySlug.get(targetState.flightSlug) : null;
-      const phaseChanged = phase !== undefined && phase !== flightEntryPhase;
-      const galaxyChanged = focusGalaxy !== undefined && focusGalaxy !== flightEntryGalaxy;
-      const staysInSameGalaxyChip = Boolean(flightProj && nextGalaxy && nextGalaxy === flightProj.galaxy);
-      if ((phaseChanged || galaxyChanged) && !staysInSameGalaxyChip) {
-        exitProjectFlight();
-      } else if (staysInSameGalaxyChip) {
-        flightEntryPhase = nextPhase;
-        flightEntryGalaxy = nextGalaxy;
-      }
-    }
-    if (phase !== undefined) {
-      targetState.phase = nextPhase;
-    }
+    if (phase !== undefined) targetState.phase = phase;
     if (progress !== undefined && Number.isFinite(progress)) targetState.progress = clamp(progress, 0, 1);
     if (scrollProgress !== undefined) {
       targetState.scrollProgress = Number.isFinite(scrollProgress) ? clamp(scrollProgress, 0, 1) : null;
     }
-    if (focusGalaxy !== undefined) targetState.focusGalaxy = focusGalaxy;
-    if (focusSlug !== undefined) {
-      targetState.focusSlug = focusSlug;
-      if (model) {
-        if (focusSlug && model.projectBySlug.has(focusSlug)) {
-          selectedProject = model.projectBySlug.get(focusSlug);
-          focusedPick = findProjectHubPick(selectedProject);
-          const idx = model.cycleOrder.findIndex((p) => p.slug === selectedProject.slug);
-          if (idx >= 0) cycleIdx = idx;
-        } else if (!focusSlug) {
-          selectedProject = null;
-          focusedPick = null;
-        }
+    if (focusGalaxy !== undefined) {
+      targetState.focusGalaxy = !focusGalaxy || focusGalaxy === 'all' ? null : focusGalaxy;
+      if (targetState.focusGalaxy) {
+        revealProgress = 1.0;
+        tourTracking = false;
       }
     }
-    requestRender(Boolean(instant) || wakeSameTick || reduced);
+    if (focusSlug !== undefined) {
+      if (focusSlug) focusProject(focusSlug);
+      else clearSelectionInternal(false);
+    }
+    requestRender(Boolean(instant) || reduced);
   }
 
   function flyToProject(slug) {
-    if (destroyed || !model || !slug) return null;
-    const proj = model.projectBySlug.get(slug);
-    if (!proj) return null;
-    targetState.flightSlug = proj.slug;
-    targetState.focusSlug = proj.slug;
-    flightEntryPhase = targetState.phase;
-    flightEntryGalaxy = targetState.focusGalaxy ?? null;
-    selectedProject = proj;
-    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-    if (idx >= 0) cycleIdx = idx;
-    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
-    const pick = findProjectHubPick(proj);
-    focusedPick = pick;
-    hoveredPick = null;
-    requestRender(reduced);
-    if (typeof onFlightChange === 'function') {
-      onFlightChange(proj);
+    const res = focusProject(slug);
+    if (res && res.project) {
+      targetState.flightSlug = res.project.slug;
+      if (typeof onFlightChange === 'function') onFlightChange(res.project);
     }
-    const cached = projectedPickCache.find((c) => c.pick === pick);
-    if (typeof onHoverStar === 'function' && hubStar) {
-      onHoverStar({
-        project: proj,
-        star: hubStar,
-        isRecord: false,
-        screenX: cached ? cached.sx : width * 0.5,
-        screenY: cached ? cached.sy : height * 0.5,
-        clientX: 0,
-        clientY: 0,
-      });
-    }
-    return { project: proj, star: hubStar };
+    return res;
   }
 
   function exitProjectFlight() {
     if (destroyed) return;
     const wasFlying = Boolean(targetState.flightSlug);
     targetState.flightSlug = null;
-    flightEntryPhase = null;
-    flightEntryGalaxy = null;
     if (wasFlying) {
       requestRender(reduced);
-      if (typeof onFlightChange === 'function') {
-        onFlightChange(null);
-      }
+      if (typeof onFlightChange === 'function') onFlightChange(null);
     }
-  }
-
-  function resetOrbit() {
-    if (destroyed) return;
-    targetState.userOrbitYaw = 0;
-    targetState.userOrbitPitch = 0;
-    targetState.userZoom = 1.0;
-    emitOrbitState();
-    requestRender(reduced);
-  }
-
-  function zoomBy(factor = 1) {
-    if (destroyed) return;
-    const f = isFiniteCoord(factor) && factor > 0 ? factor : 1;
-    targetState.userZoom = clamp(targetState.userZoom * f, 0.38, 2.15);
-    emitOrbitState();
-    requestRender(reduced);
-  }
-
-  function focusProject(slug) {
-    if (destroyed || !model) return null;
-    if (!slug) {
-      selectedProject = null;
-      focusedPick = null;
-      targetState.focusSlug = null;
-      emitHover(null, 0, 0);
-      requestRender(reduced);
-      return null;
-    }
-    const proj = model.projectBySlug.get(slug);
-    if (!proj) return null;
-    selectedProject = proj;
-    targetState.focusSlug = proj.slug;
-    if (targetState.flightSlug && targetState.flightSlug !== proj.slug) {
-      targetState.flightSlug = proj.slug;
-      if (typeof onFlightChange === 'function') onFlightChange(proj);
-    }
-    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-    if (idx >= 0) cycleIdx = idx;
-    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
-    const pick = findProjectHubPick(proj);
-    focusedPick = pick;
-    hoveredPick = null;
-    requestRender(true);
-    const cached = projectedPickCache.find((c) => c.pick === pick);
-    if (typeof onHoverStar === 'function' && hubStar) {
-      onHoverStar({
-        project: proj,
-        star: hubStar,
-        isRecord: false,
-        screenX: cached ? cached.sx : width * 0.5,
-        screenY: cached ? cached.sy : height * 0.5,
-        clientX: 0,
-        clientY: 0,
-      });
-    }
-    return { project: proj, star: hubStar };
   }
 
   function cycleFocusProject(dir = 1) {
@@ -3331,15 +3859,15 @@ export function createFallbackAtlasSky({
       cycleIdx = model.cycleOrder.findIndex((p) => p.slug === selectedProject.slug);
     }
     cycleIdx = ((cycleIdx + step) % len + len) % len;
-    const proj = model.cycleOrder[cycleIdx];
-    return focusProject(proj.slug);
+    return focusProject(model.cycleOrder[cycleIdx].slug);
   }
 
-  function hitTestClientPoint(clientX, clientY, maxRadius = 28) {
+  function hitTestClientPoint(clientX, clientY, maxRadius = 26) {
     if (destroyed || !model) return null;
     const rect = container.getBoundingClientRect();
     const hit = pickAtLocal(clientX - rect.left, clientY - rect.top, maxRadius);
     if (!hit) return null;
+    if (hit.isCore) return { project: null, star: model.originNode, isCore: true, screenX: hit.sx, screenY: hit.sy };
     return {
       project: hit.pick.project,
       star: hit.pick.star,
@@ -3362,19 +3890,16 @@ export function createFallbackAtlasSky({
     canvas.removeEventListener('pointermove', onPointerMove);
     canvas.removeEventListener('pointerleave', onPointerLeave);
     canvas.removeEventListener('click', onClick);
+    canvas.removeEventListener('wheel', onWheel);
     if (typeof window !== 'undefined') {
       window.removeEventListener('pointermove', onWindowPointerMove);
       window.removeEventListener('pointerup', onWindowPointerUp);
       window.removeEventListener('pointercancel', onWindowPointerUp);
       window.removeEventListener('resize', onWindowResize);
-      window.removeEventListener('scroll', onHeroScroll);
     }
-    if (typeof document !== 'undefined') {
-      document.removeEventListener('visibilitychange', onVisibilityChange);
-    }
+    if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', onVisibilityChange);
     if (resizeObserver) resizeObserver.disconnect();
     if (intersectionObserver) intersectionObserver.disconnect();
-    labelOverlay.destroy();
     canvas.remove();
     if (svgHost) svgHost.remove();
     restoreAtlasPosters(container);
@@ -3382,14 +3907,23 @@ export function createFallbackAtlasSky({
 
   return {
     ready,
+    replay,
+    skipIntro,
+    showAll: skipIntro,
+    togglePause,
+    setGalaxyFilter,
+    focusProject,
+    focusNode,
+    focusCore,
+    clearSelection,
+    zoomBy,
+    resetView,
+    resetOrbit: resetView,
     setDormant,
     setAtlasTarget,
-    focusProject,
     cycleFocusProject,
     flyToProject,
     exitProjectFlight,
-    resetOrbit,
-    zoomBy,
     hitTestClientPoint,
     getProjects: () => (model ? model.projects : []),
     getSelectedProject: () => selectedProject,
@@ -3409,12 +3943,16 @@ export function createFallbackAtlasSky({
         Math.abs(targetState.userZoom - 1) > 0.05,
     }),
     getState: () => ({
-      mode: ctx ? 'canvas2d' : 'svg',
+      mode: ctx ? (reduced ? 'canvas2d-reduced' : 'canvas2d') : 'svg',
       dormant: isDormant,
+      paused: isPaused,
+      revealProgress,
       phase: targetState.phase,
       progress: targetState.progress,
       focusGalaxy: targetState.focusGalaxy,
       focusSlug: targetState.focusSlug,
+      focusStarId: targetState.focusStarId,
+      focusCore: targetState.focusCore,
       flightSlug: targetState.flightSlug,
       userOrbitYaw: targetState.userOrbitYaw,
       userOrbitPitch: targetState.userOrbitPitch,
@@ -4284,7 +4822,7 @@ export function renderAtlasStaticSVG(
     const rings = getProjectOrbitalRings(proj);
     for (let r = 0; r < rings.length; r += 1) {
       const ring = rings[r];
-      const rPts = buildTiltedRingPoints(ring.cx, ring.cy, ring.cz, ring.radius, ring.tiltX, ring.tiltZ, 32);
+      const rPts = buildDiskRingPoints(ring.cx, ring.cy, ring.cz, ring.radius, ring.tiltX, ring.tiltY, 32);
       let rd = '';
       for (let k = 0; k < rPts.length; k += 1) {
         const pr = projectPoint(rPts[k][0], rPts[k][1], rPts[k][2], basis);
@@ -4292,20 +4830,6 @@ export function renderAtlasStaticSVG(
         rd += `${rd ? 'L' : 'M'}${svgNum(pr.sx)} ${svgNum(pr.sy)}`;
       }
       if (rd) orbitPaths.push(`<path d="${rd}" stroke-opacity="${(alpha * 0.28).toFixed(3)}"/>`);
-    }
-
-    const edgeOpacity = clamp(alpha * 0.34, 0.08, 0.62).toFixed(3);
-    let d = '';
-    for (let eIdx = 0; eIdx < proj.edges.length; eIdx += 1) {
-      const [i, j, , edgeKind = 1] = proj.edges[eIdx];
-      if (edgeKind === 0 && eIdx % 2 !== 0) continue;
-      const a = pts[i];
-      const b = pts[j];
-      if (!a || !b) continue;
-      d += `M${svgNum(a.sx)} ${svgNum(a.sy)}L${svgNum(b.sx)} ${svgNum(b.sy)}`;
-    }
-    if (d) {
-      edgePaths.push(`<path d="${d}" stroke-opacity="${edgeOpacity}"/>`);
     }
 
     for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
@@ -4336,24 +4860,7 @@ export function renderAtlasStaticSVG(
   }
 
   parts.push(`<g fill="none" stroke="${PALETTE.sepia}" stroke-width="0.85">${orbitPaths.join('')}</g>`);
-  parts.push(`<g fill="none" stroke="${PALETTE.inkSoft}" stroke-width="0.85">${edgePaths.join('')}</g>`);
   parts.push(`<g>${starNodes.join('')}</g>`);
-
-  // Record stars (warm brass diamond crystals)
-  const recordAlpha = computeRecordAlpha(pose, false);
-  if (recordAlpha > 0.05 && model.recordStars.length) {
-    parts.push(`<g fill="${PALETTE.warmMetal}" fill-opacity="${recordAlpha.toFixed(3)}">`);
-    for (let i = 0; i < model.recordStars.length; i += 1) {
-      const rs = model.recordStars[i];
-      const pr = projectPoint(rs.wx, rs.wy, rs.wz, basis);
-      if (!pr) continue;
-      const r = 3.4;
-      parts.push(
-        `<polygon points="${svgNum(pr.sx)},${svgNum(pr.sy - r)} ${svgNum(pr.sx + r)},${svgNum(pr.sy)} ${svgNum(pr.sx)},${svgNum(pr.sy + r)} ${svgNum(pr.sx - r)},${svgNum(pr.sy)}"><title>${escapeXml(rs.label)}</title></polygon>`,
-      );
-    }
-    parts.push('</g>');
-  }
 
   parts.push('</svg>');
   return parts.join('');

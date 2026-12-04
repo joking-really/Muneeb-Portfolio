@@ -1,16 +1,16 @@
 /**
- * The Systems Atlas - Dark-Cosmos 3D Solar Observatory (Three.js)
+ * The Systems Atlas - Dense Luminous Multi-Ring Solar-System Galaxy (Three.js WebGL + Canvas2D Fallback)
  *
- * Procedurally textured rotating 3D repository planets, volumetric Fresnel atmospheres,
- * banded planetary ring disks, revolving directory moons & source file stars,
- * GPU-animated telemetry pulse streams across real Graphify links, 1,600-star
- * deep-space backdrop, drag-to-orbit + zoomBy navigation, and fly-inside solar
- * exploration built on locally vendored Three.js (./vendor/three.module.min.js)
- * with seamless Dark-Cosmos Canvas2D/SVG fallback (./atlas-fallback.js).
+ * Central golden Core Sun ("Muneeb Ur Rehman") at (0, 0, 0) surrounded by
+ * 23 radiant multi-ring 3D project solar systems in an XY-facing elliptical cosmos:
+ * - Tier 1: 23 incandescent glowing 3D planets with Fresnel atmospheres, aura halos & 5-7 orbital rings
+ * - Tier 2: 290 orbiting glowing 3D directory moons in one GPU InstancedMesh + halo glow points
+ * - Tier 3: 13,666 real graph nodes (1 particle = 1 node) in one GPU Points ShaderMaterial
+ * - Deep space: 6,800 twinkling stars + 16 ultra-subtle nebula dust sprites + 2-pass GPU bloom
  *
  * Exports:
- * - mountAtlasHeroAndSky({ container, dataUrl, data, viewportEl, initialFocusSlug, onSelectProject, onHoverStar, onSelectRecord, onFlightChange, onOrbitChange, onReady, initialPhase, initialDormant, forceFallback })
- * - mountConstellationViewer({ container, project, detailUrl, data, onHoverStar, onSelectStar, interactive, forceFallback })
+ * - mountAtlasHeroAndSky(options)
+ * - mountConstellationViewer(options)
  * - renderAtlasStaticSVG (re-exported from ./atlas-fallback.js)
  */
 
@@ -20,26 +20,22 @@ import {
   lerp,
   smoothstep,
   createSeededRng,
+  rotateDiskXY,
   prefersReducedMotion,
   hasFinePointer,
   getCappedDpr,
+  hexToRgb,
   normalizeAtlasData,
   normalizeConstellationData,
   measureHeroViewportBox,
   computeCameraPose,
   buildCameraBasis,
   projectPoint,
-  computeVerifySignature,
-  computeConstellationAlpha,
-  computeRecordAlpha,
-  computeProjectBloom,
-  computeQuadArcPoint,
-  stepAtlasOrbits,
-  computePlanetRadius,
+  computeRevealStats,
+  drawRadialUniverseOverlay2D,
   prepareAtlasContainer,
   revealMountedAtlas,
   restoreAtlasPosters,
-  createCartographicLabelOverlay,
   drawConstellationLabels2D,
   createFallbackAtlasSky,
   createFallbackConstellationViewer,
@@ -87,70 +83,363 @@ function probeWebGLSupport() {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  GLSL Shaders - Starfield, Per-Edge Colors, Fresnel Rim & Data Pulses      */
+/*  GLSL Shaders: Deep Sky, Solar Core, Incandescent Planets, Particle Cloud  */
 /* -------------------------------------------------------------------------- */
 
-const DEEP_STAR_VERTEX_SHADER = /* glsl */ `
+const BG_STAR_VERTEX_SHADER = /* glsl */ `
   attribute float aSize;
-  attribute float aShape;
   attribute float aAlpha;
   attribute float aPhase;
   attribute vec3 aColor;
 
   uniform float uPixelRatio;
-  uniform float uRefDist;
   uniform float uTime;
 
-  varying float vShape;
   varying float vAlpha;
-  varying float vPhase;
   varying vec3 vColor;
 
   void main() {
-    vShape = aShape;
-    vAlpha = aAlpha;
-    vPhase = aPhase;
+    float twinkle = 0.68 + 0.32 * sin(uTime * 1.15 + aPhase * 6.28318);
+    vAlpha = clamp(aAlpha * 1.7 * twinkle, 0.0, 1.0);
     vColor = aColor;
-
-    vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
-    float dist = max(-mvPosition.z, 18.0);
-    float perspectiveScale = clamp(uRefDist / dist, 0.45, 1.55);
-    float shimmer = 0.78 + 0.22 * sin(uTime * 1.15 + aPhase * 6.28318);
-    vAlpha = aAlpha * shimmer;
-    gl_PointSize = clamp(aSize * perspectiveScale * uPixelRatio, 1.6 * uPixelRatio, 14.0 * uPixelRatio);
-    gl_Position = projectionMatrix * mvPosition;
+    vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+    float dist = max(-mvPos.z, 36.0);
+    gl_PointSize = clamp(aSize * (340.0 / dist) * uPixelRatio, 1.4 * uPixelRatio, 7.2 * uPixelRatio);
+    gl_Position = projectionMatrix * mvPos;
   }
 `;
 
-const DEEP_STAR_FRAGMENT_SHADER = /* glsl */ `
+const BG_STAR_FRAGMENT_SHADER = /* glsl */ `
   precision mediump float;
-
-  varying float vShape;
   varying float vAlpha;
-  varying float vPhase;
   varying vec3 vColor;
 
   void main() {
     if (vAlpha <= 0.01) discard;
-
     vec2 p = gl_PointCoord * 2.0 - 1.0;
     float d = length(p);
     if (d > 1.0) discard;
+    float core = exp(-d * d * 8.5) * 1.45;
+    float halo = exp(-d * d * 2.4) * 0.36;
+    float lum = clamp((core + halo) * vAlpha, 0.0, 1.0);
+    vec3 col = mix(vColor, vec3(1.0), clamp(core * 0.55, 0.0, 1.0));
+    gl_FragColor = vec4(col, lum);
+  }
+`;
 
-    float mask = 0.0;
-    if (vShape > 0.5) {
-      float ring = smoothstep(0.46, 0.60, d) * (1.0 - smoothstep(0.74, 0.90, d));
-      float pinpoint = (1.0 - smoothstep(0.08, 0.26, d)) * 0.55;
-      mask = max(ring * 0.74, pinpoint);
-    } else {
-      float core = 1.0 - smoothstep(0.08, 0.48, d);
-      float halo = (1.0 - smoothstep(0.18, 0.95, d)) * 0.34;
-      mask = max(core, halo);
+const CORE_SUN_VERTEX_SHADER = /* glsl */ `
+  varying vec2 vUv;
+  varying vec3 vNormalView;
+  varying vec3 vViewDir;
+
+  void main() {
+    vUv = uv;
+    vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+    vNormalView = normalize(normalMatrix * normal);
+    vViewDir = normalize(-mvPos.xyz);
+    gl_Position = projectionMatrix * mvPos;
+  }
+`;
+
+const CORE_SUN_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  uniform float uTime;
+  varying vec2 vUv;
+  varying vec3 vNormalView;
+  varying vec3 vViewDir;
+
+  void main() {
+    float ndotv = clamp(dot(normalize(vNormalView), normalize(vViewDir)), 0.0, 1.0);
+    float plasma = 0.5 + 0.5 * sin(vUv.x * 18.8495 + uTime * 1.4) * cos(vUv.y * 12.5663 - uTime * 1.1);
+    vec3 whiteHot = vec3(1.0, 0.992, 0.94);
+    vec3 warmGold = vec3(1.0, 0.84, 0.42);
+    vec3 amberRim = vec3(1.0, 0.54, 0.16);
+    vec3 col = mix(amberRim, warmGold, smoothstep(0.0, 0.48, ndotv));
+    col = mix(col, whiteHot, smoothstep(0.28, 0.88, ndotv) + plasma * 0.12);
+    gl_FragColor = vec4(col, 1.0);
+  }
+`;
+
+const INCANDESCENT_PLANET_VERTEX_SHADER = /* glsl */ `
+  varying vec2 vUv;
+  varying vec3 vNormalView;
+  varying vec3 vViewDir;
+
+  void main() {
+    vUv = uv;
+    vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+    vNormalView = normalize(normalMatrix * normal);
+    vViewDir = normalize(-mvPos.xyz);
+    gl_Position = projectionMatrix * mvPos;
+  }
+`;
+
+const INCANDESCENT_PLANET_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  uniform sampler2D uMap;
+  uniform vec3 uAccent;
+  uniform vec3 uSecondary;
+  uniform float uBoost;
+  uniform float uTime;
+
+  varying vec2 vUv;
+  varying vec3 vNormalView;
+  varying vec3 vViewDir;
+
+  void main() {
+    float ndotv = clamp(dot(normalize(vNormalView), normalize(vViewDir)), 0.0, 1.0);
+    vec3 texCol = texture2D(uMap, vUv + vec2(uTime * 0.008, 0.0)).rgb;
+    float lum = dot(texCol, vec3(0.299, 0.587, 0.114));
+    vec3 baseTint = mix(uSecondary, uAccent, smoothstep(0.20, 0.80, lum));
+    vec3 hotCore = mix(baseTint, vec3(1.0, 0.98, 0.93), pow(ndotv, 1.85) * 0.56);
+    float rim = pow(clamp(1.0 - ndotv, 0.0, 1.0), 1.8);
+    vec3 col = hotCore * (0.90 + lum * 0.42) + uAccent * rim * 0.72;
+    col *= (1.0 + uBoost * 0.28);
+    gl_FragColor = vec4(col, 1.0);
+  }
+`;
+
+const ORBIT_RING_VERTEX_SHADER = /* glsl */ `
+  varying vec3 vLocalPos;
+  void main() {
+    vLocalPos = position;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+  }
+`;
+
+const ORBIT_RING_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  uniform vec3 uColor;
+  uniform float uRadius;
+  uniform float uHalfWidth;
+  uniform float uOpacity;
+  varying vec3 vLocalPos;
+
+  void main() {
+    float d = abs(length(vLocalPos.xy) - uRadius) / max(uHalfWidth, 0.001);
+    float band = exp(-d * d * 3.8);
+    float alpha = band * uOpacity;
+    if (alpha <= 0.01) discard;
+    gl_FragColor = vec4(mix(uColor, vec3(1.0), band * 0.28), alpha);
+  }
+`;
+
+const MOON_HALO_VERTEX_SHADER = /* glsl */ `
+  attribute vec3 aColor;
+  attribute float aSize;
+  attribute float aAlpha;
+
+  uniform float uPixelRatio;
+  uniform float uRefDist;
+
+  varying vec3 vColor;
+  varying float vAlpha;
+
+  void main() {
+    vColor = aColor;
+    vAlpha = aAlpha;
+    if (aAlpha <= 0.01) {
+      gl_PointSize = 0.0;
+      gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+      return;
+    }
+    vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+    float dist = max(-mvPos.z, 10.0);
+    float scale = clamp(uRefDist / dist, 0.55, 2.8);
+    gl_PointSize = clamp(aSize * scale * uPixelRatio, 3.0 * uPixelRatio, 26.0 * uPixelRatio);
+    gl_Position = projectionMatrix * mvPos;
+  }
+`;
+
+const MOON_HALO_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  varying vec3 vColor;
+  varying float vAlpha;
+
+  void main() {
+    if (vAlpha <= 0.01) discard;
+    vec2 p = gl_PointCoord * 2.0 - 1.0;
+    float d = length(p);
+    if (d > 1.0) discard;
+    float core = exp(-d * d * 12.0);
+    float glow = exp(-d * d * 3.4) * 0.65;
+    vec3 col = mix(vColor, vec3(1.0, 0.99, 0.96), core * 0.72);
+    gl_FragColor = vec4(col, clamp((core + glow) * vAlpha, 0.0, 0.95));
+  }
+`;
+
+const PARTICLE_CLOUD_VERTEX_SHADER = /* glsl */ `
+  attribute vec3 aAnchor;
+  attribute vec2 aDiskTilt;
+  attribute vec3 aColor;
+  attribute float aSize;
+  attribute float aRevealAt;
+  attribute float aSeed;
+  attribute float aSwirlSpeed;
+  attribute float aGalaxyIdx;
+  attribute float aProjectIdx;
+
+  uniform float uReveal;
+  uniform float uTime;
+  uniform float uPixelRatio;
+  uniform float uRefDist;
+  uniform float uFilterGalaxy;
+  uniform float uSelectedProject;
+
+  varying float vAlpha;
+  varying float vFlare;
+  varying vec3 vColor;
+
+  void main() {
+    if (uReveal < aRevealAt - 0.0005) {
+      vAlpha = 0.0;
+      vFlare = 0.0;
+      vColor = aColor;
+      gl_PointSize = 0.0;
+      gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+      return;
     }
 
-    float finalAlpha = mask * vAlpha;
+    float localT = clamp((uReveal - aRevealAt) / 0.018, 0.0, 1.0);
+    float ease = 1.0 - pow(1.0 - localT, 3.0);
+    float flare = sin(localT * 3.14159265) * (1.0 - localT * 0.35);
+
+    float r = position.x * ease;
+    float theta = position.y + uTime * aSwirlSpeed;
+    float yOff = position.z * ease + sin(uTime * 0.9 + aSeed * 6.28318) * 0.09 * ease;
+
+    float px = cos(theta) * r;
+    float py = sin(theta) * r;
+    float pz = yOff;
+
+    float cosX = cos(aDiskTilt.x);
+    float sinX = sin(aDiskTilt.x);
+    float y1 = py * cosX - pz * sinX;
+    float z1 = py * sinX + pz * cosX;
+    float cosY = cos(aDiskTilt.y);
+    float sinY = sin(aDiskTilt.y);
+    float x2 = px * cosY + z1 * sinY;
+    float z2 = -px * sinY + z1 * cosY;
+
+    vec3 worldPos = aAnchor + vec3(x2, y1, z2);
+
+    float galMatch = (uFilterGalaxy < -0.5 || abs(aGalaxyIdx - uFilterGalaxy) < 0.25) ? 1.0 : 0.12;
+    float projMatch = (uSelectedProject < -0.5 || abs(aProjectIdx - uSelectedProject) < 0.25) ? 1.0 : 0.60;
+    float dim = galMatch * projMatch;
+
+    float twinkle = 0.72 + 0.28 * sin(uTime * 1.85 + aSeed * 12.566);
+    vAlpha = clamp((0.76 + flare * 0.34) * twinkle * dim, 0.0, 1.0);
+    vFlare = flare;
+    vColor = mix(aColor, vec3(1.0, 0.99, 0.95), flare * 0.45);
+
+    vec4 mvPos = modelViewMatrix * vec4(worldPos, 1.0);
+    float dist = max(-mvPos.z, 12.0);
+    float scale = clamp(uRefDist / dist, 0.52, 2.75);
+    float sizeBoost = 1.0 + flare * 0.85;
+    gl_PointSize = clamp(aSize * scale * sizeBoost * uPixelRatio, 1.6 * uPixelRatio, 18.0 * uPixelRatio);
+    gl_Position = projectionMatrix * mvPos;
+  }
+`;
+
+const PARTICLE_CLOUD_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  varying float vAlpha;
+  varying float vFlare;
+  varying vec3 vColor;
+
+  void main() {
+    if (vAlpha <= 0.01) discard;
+    vec2 p = gl_PointCoord * 2.0 - 1.0;
+    float d = length(p);
+    if (d > 1.0) discard;
+    float core = exp(-d * d * 24.0);
+    float halo = exp(-d * d * 4.2) * 0.64;
+    float intensity = clamp(core + halo, 0.0, 1.25);
+    vec3 col = mix(vColor, vec3(1.0, 0.99, 0.96), clamp(core * 0.84 + vFlare * 0.22, 0.0, 1.0));
+    float finalAlpha = clamp(intensity * vAlpha, 0.0, 0.96);
     if (finalAlpha <= 0.01) discard;
-    gl_FragColor = vec4(vColor, finalAlpha);
+    gl_FragColor = vec4(col, finalAlpha);
+  }
+`;
+
+const DIFFRACTION_CORE_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  uniform vec3 uColor;
+  uniform float uTime;
+  varying vec2 vUv;
+
+  void main() {
+    vec2 p = vUv * 2.0 - 1.0;
+    float d = length(p);
+    if (d >= 0.95) discard;
+    float edgeMask = smoothstep(0.95, 0.18, d);
+    float pulse = 0.96 + 0.04 * sin(uTime * 2.2);
+    float core = exp(-d * d * 26.0);
+    float innerCorona = exp(-d * d * 7.2) * 0.80;
+    float outerCorona = exp(-d * d * 3.0) * 0.38;
+    float sx = exp(-abs(p.x) * 2.6) * exp(-abs(p.y) * 28.0);
+    float sy = exp(-abs(p.y) * 3.0) * exp(-abs(p.x) * 28.0);
+    float diag = exp(-abs(p.x - p.y) * 22.0) * exp(-abs(p.x + p.y) * 6.8) * 0.22
+               + exp(-abs(p.x + p.y) * 22.0) * exp(-abs(p.x - p.y) * 6.8) * 0.22;
+    float lum = clamp((core + innerCorona + outerCorona + sx * 1.05 + sy * 0.88 + diag) * edgeMask * pulse, 0.0, 1.35);
+    vec3 col = mix(uColor, vec3(1.0, 0.99, 0.95), clamp(core * 0.92 + innerCorona * 0.45 + (sx + sy) * 0.45, 0.0, 1.0));
+    gl_FragColor = vec4(col, clamp(lum, 0.0, 0.98));
+  }
+`;
+
+const BLOOM_BLUR_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  uniform sampler2D tDiffuse;
+  uniform vec2 uDirection;
+  uniform vec2 uTexelSize;
+  uniform float uThreshold;
+  varying vec2 vUv;
+
+  vec3 sampleBright(vec2 uv) {
+    vec3 c = texture2D(tDiffuse, clamp(uv, 0.001, 0.999)).rgb;
+    if (uThreshold <= 0.001) return c;
+    float br = max(c.r, max(c.g, c.b));
+    float soft = clamp((br - uThreshold) / max(1.0 - uThreshold, 0.05), 0.0, 1.0);
+    return c * soft;
+  }
+
+  void main() {
+    vec2 stepUv = uDirection * uTexelSize * 1.45;
+    vec3 acc = sampleBright(vUv) * 0.227027;
+    acc += sampleBright(vUv + stepUv * 1.0) * 0.194595;
+    acc += sampleBright(vUv - stepUv * 1.0) * 0.194595;
+    acc += sampleBright(vUv + stepUv * 2.0) * 0.121622;
+    acc += sampleBright(vUv - stepUv * 2.0) * 0.121622;
+    acc += sampleBright(vUv + stepUv * 3.0) * 0.054054;
+    acc += sampleBright(vUv - stepUv * 3.0) * 0.054054;
+    acc += sampleBright(vUv + stepUv * 4.0) * 0.016216;
+    acc += sampleBright(vUv - stepUv * 4.0) * 0.016216;
+    gl_FragColor = vec4(acc, 1.0);
+  }
+`;
+
+const BLOOM_COMPOSITE_FRAGMENT_SHADER = /* glsl */ `
+  precision mediump float;
+  uniform sampler2D tDiffuse;
+  uniform sampler2D tBloom;
+  uniform float uBloomStrength;
+  varying vec2 vUv;
+
+  void main() {
+    vec3 base = texture2D(tDiffuse, vUv).rgb;
+    vec3 bloom = texture2D(tBloom, vUv).rgb;
+    vec3 col = base + bloom * uBloomStrength;
+    // Soft highlight roll-off to keep glowing planet & sun cores rich without harsh clipping
+    col = col / (vec3(1.0) + col * 0.18);
+    gl_FragColor = vec4(col, 1.0);
+  }
+`;
+
+const PLANE_VERTEX_SHADER = /* glsl */ `
+  varying vec2 vUv;
+  void main() {
+    vUv = uv;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
   }
 `;
 
@@ -169,7 +458,6 @@ const EDGE_VERTEX_SHADER = /* glsl */ `
 
 const EDGE_FRAGMENT_SHADER = /* glsl */ `
   precision mediump float;
-
   varying float vAlpha;
   varying vec3 vColor;
 
@@ -193,119 +481,23 @@ const ATMO_VERTEX_SHADER = /* glsl */ `
 
 const ATMO_FRAGMENT_SHADER = /* glsl */ `
   precision mediump float;
-
   uniform vec3 uGlowColor;
   uniform float uOpacity;
   uniform float uIntensity;
-
   varying vec3 vNormalWorld;
   varying vec3 vViewDir;
 
   void main() {
     float ndotv = clamp(dot(normalize(vNormalWorld), -normalize(vViewDir)), 0.0, 1.0);
-    float rim = pow(clamp(1.0 - ndotv, 0.0, 1.0), 2.35) * smoothstep(0.0, 0.45, 1.0 - ndotv);
+    float rim = pow(clamp(1.0 - ndotv, 0.0, 1.0), 2.2) * smoothstep(0.0, 0.45, 1.0 - ndotv);
     float alpha = rim * uOpacity * uIntensity;
     if (alpha <= 0.01) discard;
     gl_FragColor = vec4(uGlowColor, clamp(alpha, 0.0, 0.92));
   }
 `;
 
-const PULSE_VERTEX_SHADER = /* glsl */ `
-  attribute vec3 aStart;
-  attribute vec3 aCtrl;
-  attribute vec3 aEnd;
-  attribute float aPhase;
-  attribute float aSpeed;
-  attribute float aAlpha;
-  attribute float aColorMix;
-
-  uniform float uTime;
-  uniform float uPixelRatio;
-  uniform float uRefDist;
-
-  varying float vAlpha;
-  varying float vColorMix;
-
-  void main() {
-    float t = fract(uTime * aSpeed + aPhase);
-    float omt = 1.0 - t;
-    vec3 worldPos = (omt * omt) * aStart + (2.0 * omt * t) * aCtrl + (t * t) * aEnd;
-    float arcEnvelope = sin(t * 3.14159265);
-    vAlpha = aAlpha * (0.28 + 0.72 * arcEnvelope);
-    vColorMix = aColorMix;
-
-    vec4 mvPosition = modelViewMatrix * vec4(worldPos, 1.0);
-    float dist = max(-mvPosition.z, 10.0);
-    float scale = clamp(uRefDist / dist, 0.72, 2.4);
-    gl_PointSize = clamp(4.2 * scale * uPixelRatio, 2.6 * uPixelRatio, 15.0 * uPixelRatio);
-    gl_Position = projectionMatrix * mvPosition;
-  }
-`;
-
-const PULSE_FRAGMENT_SHADER = /* glsl */ `
-  precision mediump float;
-
-  uniform vec3 uColorA;
-  uniform vec3 uColorB;
-
-  varying float vAlpha;
-  varying float vColorMix;
-
-  void main() {
-    if (vAlpha <= 0.01) discard;
-    vec2 p = gl_PointCoord * 2.0 - 1.0;
-    float d = length(p);
-    if (d > 1.0) discard;
-    float glow = exp(-d * d * 3.6);
-    vec3 col = mix(uColorA, uColorB, vColorMix);
-    float alpha = glow * vAlpha;
-    if (alpha <= 0.01) discard;
-    gl_FragColor = vec4(col, clamp(alpha, 0.0, 0.95));
-  }
-`;
-
-const STAR_HALO_VERTEX_SHADER = /* glsl */ `
-  attribute float aSize;
-  attribute float aAlpha;
-  attribute vec3 aColor;
-
-  uniform float uPixelRatio;
-  uniform float uRefDist;
-
-  varying float vAlpha;
-  varying vec3 vColor;
-
-  void main() {
-    vAlpha = aAlpha;
-    vColor = aColor;
-    vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
-    float dist = max(-mvPosition.z, 8.0);
-    float scale = clamp(uRefDist / dist, 0.55, 2.4);
-    gl_PointSize = clamp(aSize * scale * uPixelRatio, 2.0 * uPixelRatio, 46.0 * uPixelRatio);
-    gl_Position = projectionMatrix * mvPosition;
-  }
-`;
-
-const STAR_HALO_FRAGMENT_SHADER = /* glsl */ `
-  precision mediump float;
-
-  varying float vAlpha;
-  varying vec3 vColor;
-
-  void main() {
-    if (vAlpha <= 0.01) discard;
-    vec2 p = gl_PointCoord * 2.0 - 1.0;
-    float d = length(p);
-    if (d > 1.0) discard;
-    float corona = exp(-d * d * 3.8) * 0.72 + (1.0 - smoothstep(0.0, 0.35, d)) * 0.45;
-    float alpha = corona * vAlpha;
-    if (alpha <= 0.01) discard;
-    gl_FragColor = vec4(vColor, clamp(alpha, 0.0, 0.92));
-  }
-`;
-
 /* -------------------------------------------------------------------------- */
-/*  Procedural Equirectangular Planet Textures & Atmospheric Assemblies       */
+/*  Procedural Planet Textures & Reusable Solar Assemblies                    */
 /* -------------------------------------------------------------------------- */
 
 function setupDarkCosmosLighting(
@@ -313,23 +505,18 @@ function setupDarkCosmosLighting(
   scene,
   { fogDensity = 0.0024, pointDistance = 120, pointIntensity = 2.6 } = {},
 ) {
-  scene.fog = new THREE.FogExp2(0x12161f, fogDensity);
-
+  scene.fog = new THREE.FogExp2(0x060609, fogDensity);
   const hemi = new THREE.HemisphereLight(0xf3efe6, 0x1a2030, 1.15);
   scene.add(hemi);
-
   const keyLight = new THREE.DirectionalLight(0xfff4e2, 2.25);
   keyLight.position.set(110, 160, 120);
   scene.add(keyLight);
-
   const rimLight = new THREE.DirectionalLight(0xd99b66, 1.05);
   rimLight.position.set(-120, -65, -95);
   scene.add(rimLight);
-
   const focusLight = new THREE.PointLight(0xe85b3f, pointIntensity, pointDistance, 1.25);
   focusLight.position.set(0, 0, 0);
   scene.add(focusLight);
-
   return { hemi, keyLight, rimLight, focusLight };
 }
 
@@ -365,21 +552,19 @@ function createProceduralTextureCache(THREE) {
     const tex = new THREE.CanvasTexture(canvas);
     tex.wrapS = THREE.RepeatWrapping;
     tex.wrapT = THREE.ClampToEdgeWrapping;
-    if (srgb && THREE.SRGBColorSpace) {
-      tex.colorSpace = THREE.SRGBColorSpace;
-    }
+    if (srgb && THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
     tex.needsUpdate = true;
     createdTextures.push(tex);
     return tex;
   }
 
-  function getPlanetPack(galaxyId, seedIdx = 0) {
-    const variant = galaxyId === 'record' ? 0 : (seedIdx % 3);
-    const key = `${galaxyId}:${variant}`;
+  function getPlanetPackByColor(accentHex = '#f5c26b', secondaryHex = '#ff8c42', seedIdx = 0) {
+    const variant = seedIdx % 2;
+    const key = `${accentHex}:${variant}`;
     if (packs.has(key)) return packs.get(key);
 
-    const W = 512;
-    const H = 256;
+    const W = 256;
+    const H = 128;
     const mapCanvas = document.createElement('canvas');
     mapCanvas.width = W;
     mapCanvas.height = H;
@@ -398,12 +583,14 @@ function createProceduralTextureCache(THREE) {
     const emCtx = emCanvas.getContext('2d');
     const emImg = emCtx.createImageData(W, H);
 
-    const baseSeed =
-      (galaxyId === 'axovion' ? 0xA401 : galaxyId === 'institutions' ? 0xB802 : galaxyId === 'record' ? 0xC904 : 0xD703) +
-      variant * 997;
-    const nLow = makePeriodicNoiseGrid(baseSeed, 16, 8);
-    const nMid = makePeriodicNoiseGrid(baseSeed + 31, 32, 16);
-    const nHigh = makePeriodicNoiseGrid(baseSeed + 79, 64, 32);
+    const acc = hexToRgb(accentHex, [245, 194, 107]);
+    const sec = hexToRgb(secondaryHex, acc);
+
+    let hash = 0x9E3779B9;
+    for (let i = 0; i < key.length; i += 1) hash = ((hash * 33) ^ key.charCodeAt(i)) >>> 0;
+    const nLow = makePeriodicNoiseGrid(hash, 16, 8);
+    const nMid = makePeriodicNoiseGrid(hash + 31, 32, 16);
+    const nHigh = makePeriodicNoiseGrid(hash + 79, 64, 32);
 
     const mp = mapImg.data;
     const bp = bumpImg.data;
@@ -416,117 +603,61 @@ function createProceduralTextureCache(THREE) {
         const u = x / W;
         const idx = (y * W + x) * 4;
         const fbm = nLow(u, v) * 0.54 + nMid(u, v) * 0.30 + nHigh(u, v) * 0.16;
-        const ridge = Math.abs(nMid(u * 1.5, v) - 0.5) * 2;
+        const swirl = nMid(u + Math.sin(v * 6.28) * 0.08, v);
+        const ridge = Math.abs(swirl - 0.5) * 2;
 
-        let r = 30;
-        let g = 36;
-        let b = 48;
+        const isLand = fbm > 0.49;
+        let r;
+        let g;
+        let b;
         let hVal = Math.round(fbm * 255);
         let er = 0;
         let eg = 0;
         let eb = 0;
 
-        if (galaxyId === 'axovion') {
-          // Dark obsidian-basalt tectonic crust with ember circuit fissures
-          const crust = smoothstep(0.24, 0.78, fbm);
-          r = Math.round(lerp(18, 52, crust));
-          g = Math.round(lerp(22, 58, crust));
-          b = Math.round(lerp(32, 74, crust));
-          const vein = ridge < 0.075 && fbm > 0.36 ? 1 - ridge / 0.075 : 0;
-          if (vein > 0) {
-            r = Math.round(lerp(r, 240, vein));
-            g = Math.round(lerp(g, 98, vein));
-            b = Math.round(lerp(b, 58, vein));
-            er = Math.round(238 * vein);
-            eg = Math.round(92 * vein);
-            eb = Math.round(52 * vein);
-            hVal = Math.max(0, Math.round(hVal - vein * 110));
-          }
-          if (lat > 0.88) {
-            const cap = smoothstep(0.88, 1.0, lat);
-            r = Math.round(lerp(r, 95, cap * 0.5));
-            g = Math.round(lerp(g, 102, cap * 0.5));
-            b = Math.round(lerp(b, 120, cap * 0.5));
-          }
-        } else if (galaxyId === 'institutions') {
-          // Carved alabaster/parchment continental strata on midnight slate-cobalt oceans
-          const isLand = fbm > 0.50;
-          const isPolar = lat > 0.84 - fbm * 0.08;
-          if (isPolar) {
-            r = 232;
-            g = 228;
-            b = 220;
-            hVal = 195;
-          } else if (isLand) {
-            const elev = smoothstep(0.50, 0.82, fbm);
-            r = Math.round(lerp(184, 244, elev));
-            g = Math.round(lerp(178, 239, elev));
-            b = Math.round(lerp(168, 228, elev));
-            hVal = Math.round(lerp(145, 250, elev));
-            if (fbm > 0.50 && fbm < 0.53) {
-              er = 42;
-              eg = 36;
-              eb = 28;
-            }
-          } else {
-            const depth = smoothstep(0.18, 0.50, fbm);
-            r = Math.round(lerp(20, 44, depth));
-            g = Math.round(lerp(32, 66, depth));
-            b = Math.round(lerp(54, 98, depth));
-            hVal = Math.round(lerp(40, 110, depth));
-          }
-          // Fine cartographic parallel survey arc
-          if (y % 42 === 0 && (x % 6 < 4)) {
-            r = Math.min(255, r + 28);
-            g = Math.min(255, g + 26);
-            b = Math.min(255, b + 24);
-          }
-        } else if (galaxyId === 'record') {
-          // Radiant molten amber & gold chronograph photosphere
-          const cell = smoothstep(0.22, 0.84, fbm);
-          const meridian = x % 64 === 0 || y % 64 === 0 ? 1 : 0;
-          r = Math.round(lerp(156, 250, cell));
-          g = Math.round(lerp(96, 202, cell));
-          b = Math.round(lerp(32, 112, cell));
-          er = Math.round(lerp(120, 230, cell));
-          eg = Math.round(lerp(72, 165, cell));
-          eb = Math.round(lerp(20, 68, cell));
-          if (meridian) {
-            r = Math.max(70, r - 64);
-            g = Math.max(40, g - 52);
-            b = Math.max(20, b - 24);
-          }
-          hVal = Math.round(lerp(90, 240, cell));
+        if (lat > 0.86 - fbm * 0.08) {
+          const cap = smoothstep(0.84, 1.0, lat);
+          r = Math.round(lerp(acc[0] * 0.65, 245, cap * 0.8));
+          g = Math.round(lerp(acc[1] * 0.65, 244, cap * 0.8));
+          b = Math.round(lerp(acc[2] * 0.65, 248, cap * 0.8));
+          er = Math.round(r * 0.18);
+          eg = Math.round(g * 0.18);
+          eb = Math.round(b * 0.18);
+        } else if (isLand) {
+          const elev = smoothstep(0.49, 0.84, fbm);
+          r = Math.round(lerp(acc[0] * 0.68, Math.min(255, acc[0] * 1.18 + 30), elev));
+          g = Math.round(lerp(acc[1] * 0.68, Math.min(255, acc[1] * 1.18 + 30), elev));
+          b = Math.round(lerp(acc[2] * 0.68, Math.min(255, acc[2] * 1.18 + 30), elev));
+          er = Math.round(acc[0] * elev * 0.42);
+          eg = Math.round(acc[1] * elev * 0.42);
+          eb = Math.round(acc[2] * elev * 0.42);
+          hVal = Math.round(lerp(130, 250, elev));
         } else {
-          // Brushed titanium gunmetal plates with bronze tectonic ridges
-          const plateBand = Math.sin(v * Math.PI * 10 + variant) * 0.5 + 0.5;
-          const metal = smoothstep(0.24, 0.78, fbm * 0.75 + plateBand * 0.25);
-          r = Math.round(lerp(68, 146, metal));
-          g = Math.round(lerp(76, 156, metal));
-          b = Math.round(lerp(92, 178, metal));
-          hVal = Math.round(lerp(75, 220, metal));
-          const seam = ridge < 0.068;
-          if (seam) {
-            r = 217;
-            g = 164;
-            b = 91;
-            er = 128;
-            eg = 88;
-            eb = 42;
-            hVal = 240;
-          }
+          const depth = smoothstep(0.16, 0.49, fbm);
+          r = Math.round(lerp(14, sec[0] * 0.46, depth));
+          g = Math.round(lerp(18, sec[1] * 0.46, depth));
+          b = Math.round(lerp(28, sec[2] * 0.46, depth));
+          er = Math.round(sec[0] * depth * 0.14);
+          eg = Math.round(sec[1] * depth * 0.14);
+          eb = Math.round(sec[2] * depth * 0.14);
+          hVal = Math.round(lerp(35, 110, depth));
+        }
+
+        if (ridge < 0.06 && fbm > 0.38) {
+          const glow = 1 - ridge / 0.06;
+          er = Math.min(255, Math.round(er + acc[0] * glow * 0.55));
+          eg = Math.min(255, Math.round(eg + acc[1] * glow * 0.55));
+          eb = Math.min(255, Math.round(eb + acc[2] * glow * 0.55));
         }
 
         mp[idx] = r;
         mp[idx + 1] = g;
         mp[idx + 2] = b;
         mp[idx + 3] = 255;
-
         bp[idx] = hVal;
         bp[idx + 1] = hVal;
         bp[idx + 2] = hVal;
         bp[idx + 3] = 255;
-
         ep[idx] = er;
         ep[idx + 1] = eg;
         ep[idx + 2] = eb;
@@ -547,6 +678,12 @@ function createProceduralTextureCache(THREE) {
     return pack;
   }
 
+  function getPlanetPack(galaxyId, seedIdx = 0) {
+    const acc = galaxyId === 'axovion' ? '#f5c26b' : galaxyId === 'institutions' ? '#38bdf8' : galaxyId === 'record' ? '#34d399' : '#d946ef';
+    const sec = galaxyId === 'axovion' ? '#ff8c42' : galaxyId === 'institutions' ? '#818cf8' : galaxyId === 'record' ? '#f5c26b' : '#38bdf8';
+    return getPlanetPackByColor(acc, sec, seedIdx);
+  }
+
   function getRingTexture(galaxyId) {
     if (ringTextures.has(galaxyId)) return ringTextures.get(galaxyId);
     const S = 256;
@@ -560,12 +697,12 @@ function createProceduralTextureCache(THREE) {
 
     const baseRgb =
       galaxyId === 'axovion'
-        ? '232, 118, 86'
+        ? '245, 194, 107'
         : galaxyId === 'institutions'
-          ? '235, 229, 218'
+          ? '56, 189, 248'
           : galaxyId === 'record'
-            ? '217, 164, 91'
-            : '165, 178, 200';
+            ? '52, 211, 153'
+            : '217, 70, 239';
 
     const inner = S * 0.25;
     const outer = S * 0.495;
@@ -594,26 +731,17 @@ function createProceduralTextureCache(THREE) {
 
   return {
     getPlanetPack,
+    getPlanetPackByColor,
     getRingTexture,
     dispose() {
-      for (let i = 0; i < createdTextures.length; i += 1) {
-        createdTextures[i].dispose();
-      }
+      for (let i = 0; i < createdTextures.length; i += 1) createdTextures[i].dispose();
       packs.clear();
       ringTextures.clear();
     },
   };
 }
 
-function createUniverseCoreAssembly(
-  THREE,
-  galaxyId,
-  planetR = 1.8,
-  hasRingDisk = true,
-  seedIdx = 0,
-  texPack = null,
-  ringTex = null,
-) {
+function createUniverseCoreAssembly(THREE, galaxyId, planetR = 1.8, hasRingDisk = true, seedIdx = 0, texPack = null, ringTex = null) {
   const group = new THREE.Group();
   const axialGroup = new THREE.Group();
   const phase = seedIdx * 0.72;
@@ -622,26 +750,12 @@ function createUniverseCoreAssembly(
 
   const disposables = [];
   const rings = [];
-
   const isAxovion = galaxyId === 'axovion';
   const isInstitutions = galaxyId === 'institutions';
   const isRecord = galaxyId === 'record';
 
-  const glowColor = isRecord
-    ? 0xf0be6f
-    : isAxovion
-      ? 0xe86b4a
-      : isInstitutions
-        ? 0xdce6f7
-        : 0x8ea3c4;
-
-  const emissiveTint = isRecord
-    ? 0xffa640
-    : isAxovion
-      ? 0xff5a36
-      : isInstitutions
-        ? 0x7c8ea8
-        : 0xd9a45b;
+  const glowColor = isRecord ? 0x34d399 : isAxovion ? 0xf5c26b : isInstitutions ? 0x38bdf8 : 0xd946ef;
+  const emissiveTint = isRecord ? 0x34d399 : isAxovion ? 0xff8c42 : isInstitutions ? 0x38bdf8 : 0xd946ef;
 
   const coreMat = new THREE.MeshStandardMaterial({
     color: 0xffffff,
@@ -650,9 +764,9 @@ function createUniverseCoreAssembly(
     bumpScale: 0.085 * planetR,
     emissiveMap: texPack ? texPack.emissiveMap : null,
     emissive: new THREE.Color(emissiveTint),
-    emissiveIntensity: isRecord ? 0.92 : isAxovion ? 0.88 : isInstitutions ? 0.25 : 0.42,
-    metalness: isAxovion ? 0.18 : isInstitutions ? 0.12 : isRecord ? 0.34 : 0.56,
-    roughness: isAxovion ? 0.62 : isInstitutions ? 0.66 : isRecord ? 0.36 : 0.36,
+    emissiveIntensity: 0.55,
+    metalness: 0.16,
+    roughness: 0.58,
     transparent: false,
     depthWrite: true,
     opacity: 1.0,
@@ -664,7 +778,6 @@ function createUniverseCoreAssembly(
   const coreMesh = new THREE.Mesh(coreGeo, coreMat);
   axialGroup.add(coreMesh);
 
-  // Volumetric atmospheric Fresnel rim halo
   const atmoGeo = new THREE.SphereGeometry(planetR * 1.18, 28, 20);
   const atmoMat = new THREE.ShaderMaterial({
     vertexShader: ATMO_VERTEX_SHADER,
@@ -672,7 +785,7 @@ function createUniverseCoreAssembly(
     uniforms: {
       uGlowColor: { value: new THREE.Color(glowColor) },
       uOpacity: { value: 1.0 },
-      uIntensity: { value: isRecord ? 0.88 : isAxovion ? 0.82 : 0.68 },
+      uIntensity: { value: 0.78 },
     },
     side: THREE.BackSide,
     blending: THREE.AdditiveBlending,
@@ -683,7 +796,6 @@ function createUniverseCoreAssembly(
   axialGroup.add(atmoMesh);
   disposables.push(atmoGeo, atmoMat);
 
-  // Banded planetary ring disk on major & flagship repositories
   let diskMat = null;
   let diskMesh = null;
   if (hasRingDisk && ringTex) {
@@ -702,53 +814,6 @@ function createUniverseCoreAssembly(
     disposables.push(diskGeo, diskMat);
   }
 
-  // Slim metallic orbital gimbal tracks
-  const ringSpecs = [];
-  if (isAxovion) {
-    ringSpecs.push({
-      radius: planetR * 1.72,
-      tube: 0.032,
-      tiltX: 1.02 + Math.sin(phase) * 0.12,
-      tiltZ: 0.34,
-      color: 0x8b95a8,
-      speed: 0.16,
-    });
-  } else if (isInstitutions) {
-    ringSpecs.push(
-      { radius: planetR * 1.76, tube: 0.032, tiltX: 1.06, tiltZ: 0.32, color: 0xc2bdb3, speed: 0.14 },
-      { radius: planetR * 1.48, tube: 0.026, tiltX: 0.44, tiltZ: -0.72, color: 0xd9a45b, speed: -0.18 },
-    );
-  } else if (isRecord) {
-    ringSpecs.push(
-      { radius: planetR * 1.92, tube: 0.04, tiltX: 1.08, tiltZ: 0.22, color: 0xd9a45b, speed: 0.14 },
-      { radius: planetR * 1.54, tube: 0.03, tiltX: 0.42, tiltZ: -0.66, color: 0xc2bdb3, speed: -0.16 },
-    );
-  } else {
-    ringSpecs.push(
-      { radius: planetR * 1.78, tube: 0.032, tiltX: 1.14, tiltZ: 0.22, color: 0x8b95a8, speed: 0.15 },
-      { radius: planetR * 1.48, tube: 0.026, tiltX: 0.34, tiltZ: 0.88, color: 0xd9a45b, speed: -0.19 },
-    );
-  }
-
-  for (let i = 0; i < ringSpecs.length; i += 1) {
-    const sp = ringSpecs[i];
-    const rGeo = new THREE.TorusGeometry(sp.radius, sp.tube, 8, 56);
-    const rMat = new THREE.MeshStandardMaterial({
-      color: new THREE.Color(sp.color),
-      emissive: new THREE.Color(0x141923),
-      emissiveIntensity: 0.3,
-      metalness: 0.62,
-      roughness: 0.28,
-      transparent: true,
-      opacity: 0.72,
-    });
-    const rMesh = new THREE.Mesh(rGeo, rMat);
-    rMesh.rotation.set(sp.tiltX, 0, sp.tiltZ);
-    group.add(rMesh);
-    rings.push({ mesh: rMesh, mat: rMat, speed: sp.speed, baseColor: sp.color });
-    disposables.push(rGeo, rMat);
-  }
-
   return {
     group,
     axialGroup,
@@ -760,135 +825,9 @@ function createUniverseCoreAssembly(
     rings,
     planetR,
     dispose() {
-      for (let i = 0; i < disposables.length; i += 1) {
-        disposables[i].dispose();
-      }
+      for (let i = 0; i < disposables.length; i += 1) disposables[i].dispose();
     },
   };
-}
-
-function buildGraticuleMesh(THREE, model) {
-  const center = model.rig.worldBounds.center;
-  const R = model.rig.skyRadius;
-  const positions = [];
-
-  const ringRadii = [R * 0.48, R * 0.86, R * 1.18];
-  const segments = 96;
-  for (let rIdx = 0; rIdx < ringRadii.length; rIdx += 1) {
-    const rad = ringRadii[rIdx];
-    for (let s = 0; s < segments; s += 1) {
-      const a0 = (s / segments) * Math.PI * 2;
-      const a1 = ((s + 1) / segments) * Math.PI * 2;
-      positions.push(
-        center[0] + Math.cos(a0) * rad, center[1] + Math.sin(a0) * rad, center[2],
-        center[0] + Math.cos(a1) * rad, center[1] + Math.sin(a1) * rad, center[2],
-      );
-    }
-  }
-
-  const outerR = R * 1.18;
-  for (let deg = 0; deg < 360; deg += 15) {
-    const a = (deg * Math.PI) / 180;
-    const isCardinal = deg % 90 === 0;
-    const tickIn = outerR - (isCardinal ? R * 0.065 : R * 0.03);
-    positions.push(
-      center[0] + Math.cos(a) * tickIn, center[1] + Math.sin(a) * tickIn, center[2],
-      center[0] + Math.cos(a) * outerR, center[1] + Math.sin(a) * outerR, center[2],
-    );
-  }
-
-  const axisR = R * 1.24;
-  positions.push(
-    center[0] - axisR, center[1], center[2], center[0] + axisR, center[1], center[2],
-    center[0], center[1] - axisR, center[2], center[0], center[1] + axisR, center[2],
-  );
-
-  const merR = R * 1.14;
-  const merSeg = 80;
-  for (let s = 0; s < merSeg; s += 1) {
-    const a0 = (s / merSeg) * Math.PI * 2;
-    const a1 = ((s + 1) / merSeg) * Math.PI * 2;
-    positions.push(
-      center[0] + Math.cos(a0) * merR, center[1], center[2] + Math.sin(a0) * merR,
-      center[0] + Math.cos(a1) * merR, center[1], center[2] + Math.sin(a1) * merR,
-    );
-    positions.push(
-      center[0], center[1] + Math.sin(a0) * merR, center[2] + Math.cos(a0) * merR,
-      center[0], center[1] + Math.sin(a1) * merR, center[2] + Math.cos(a1) * merR,
-    );
-  }
-
-  const tickLen = Math.max(R * 0.045, 2.2);
-  const tickGap = Math.max(R * 0.02, 1.0);
-  for (let i = 0; i < model.galaxies.length; i += 1) {
-    const gb = model.rig.galaxyBounds[model.galaxies[i].id];
-    if (!gb) continue;
-    const [gx, gy, gz] = gb.center;
-    const gRad = Math.max(gb.radius * 0.92, 18);
-    const localRings = [gRad * 0.55, gRad * 1.02];
-    const lSegs = 64;
-    for (let r = 0; r < localRings.length; r += 1) {
-      const rad = localRings[r];
-      for (let s = 0; s < lSegs; s += 1) {
-        const a0 = (s / lSegs) * Math.PI * 2;
-        const a1 = ((s + 1) / lSegs) * Math.PI * 2;
-        positions.push(
-          gx + Math.cos(a0) * rad, gy + Math.sin(a0) * rad, gz,
-          gx + Math.cos(a1) * rad, gy + Math.sin(a1) * rad, gz,
-        );
-      }
-    }
-    for (let deg = 0; deg < 360; deg += 30) {
-      const a = (deg * Math.PI) / 180;
-      const tIn = localRings[1] - (deg % 90 === 0 ? gRad * 0.09 : gRad * 0.045);
-      positions.push(
-        gx + Math.cos(a) * tIn, gy + Math.sin(a) * tIn, gz,
-        gx + Math.cos(a) * localRings[1], gy + Math.sin(a) * localRings[1], gz,
-      );
-    }
-    positions.push(
-      gx - tickGap - tickLen, gy, gz, gx - tickGap, gy, gz,
-      gx + tickGap, gy, gz, gx + tickGap + tickLen, gy, gz,
-      gx, gy - tickGap - tickLen, gz, gx, gy - tickGap, gz,
-      gx, gy + tickGap, gz, gx, gy + tickGap + tickLen, gz,
-    );
-  }
-
-  const geo = new THREE.BufferGeometry();
-  geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-  const mat = new THREE.LineBasicMaterial({
-    color: new THREE.Color(PALETTE.sepia),
-    transparent: true,
-    opacity: 0.22,
-    depthWrite: false,
-  });
-  return new THREE.LineSegments(geo, mat);
-}
-
-function buildTransitArcsGroup(THREE, model) {
-  const group = new THREE.Group();
-  const entries = [];
-  for (let i = 0; i < model.transitArcs.length; i += 1) {
-    const arc = model.transitArcs[i];
-    const positions = [];
-    for (let s = 0; s < arc.points.length - 1; s += 2) {
-      const a = arc.points[s];
-      const b = arc.points[s + 1];
-      positions.push(a[0], a[1], a[2], b[0], b[1], b[2]);
-    }
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-    const mat = new THREE.LineBasicMaterial({
-      color: new THREE.Color(PALETTE.sepia),
-      transparent: true,
-      opacity: 0.24,
-      depthWrite: false,
-    });
-    const line = new THREE.LineSegments(geo, mat);
-    group.add(line);
-    entries.push({ line, mat, fromGalaxy: arc.fromGalaxy, toGalaxy: arc.toGalaxy });
-  }
-  return { group, entries };
 }
 
 function buildSurveyReticleMesh(THREE) {
@@ -896,7 +835,6 @@ function buildSurveyReticleMesh(THREE) {
   group.visible = false;
   group.renderOrder = 12;
 
-  // Outer dashed precision targeting dial + cardinal optical ticks
   const outerPos = [];
   const segs = 48;
   for (let i = 0; i < segs; i += 2) {
@@ -904,16 +842,11 @@ function buildSurveyReticleMesh(THREE) {
     const a1 = ((i + 1) / segs) * Math.PI * 2;
     outerPos.push(Math.cos(a0) * 1.38, Math.sin(a0) * 1.38, 0, Math.cos(a1) * 1.38, Math.sin(a1) * 1.38, 0);
   }
-  outerPos.push(
-    -1.74, 0, 0, -1.28, 0, 0,
-    1.28, 0, 0, 1.74, 0, 0,
-    0, -1.74, 0, 0, -1.28, 0,
-    0, 1.28, 0, 0, 1.74, 0,
-  );
+  outerPos.push(-1.74, 0, 0, -1.28, 0, 0, 1.28, 0, 0, 1.74, 0, 0, 0, -1.74, 0, 0, -1.28, 0, 0, 1.28, 0, 0, 1.74, 0);
   const outerGeo = new THREE.BufferGeometry();
   outerGeo.setAttribute('position', new THREE.Float32BufferAttribute(outerPos, 3));
   const outerMat = new THREE.LineBasicMaterial({
-    color: new THREE.Color(PALETTE.accent),
+    color: new THREE.Color(0xf5c26b),
     transparent: true,
     opacity: 0.92,
     depthTest: false,
@@ -923,7 +856,6 @@ function buildSurveyReticleMesh(THREE) {
   outerRing.renderOrder = 12;
   group.add(outerRing);
 
-  // Inner counter-rotating luminous amber orbital gauge
   const innerPos = [];
   const inSegs = 40;
   for (let i = 0; i < inSegs; i += 1) {
@@ -935,7 +867,7 @@ function buildSurveyReticleMesh(THREE) {
   const innerGeo = new THREE.BufferGeometry();
   innerGeo.setAttribute('position', new THREE.Float32BufferAttribute(innerPos, 3));
   const innerMat = new THREE.LineBasicMaterial({
-    color: new THREE.Color(PALETTE.warmMetal),
+    color: new THREE.Color(0xfff5dc),
     transparent: true,
     opacity: 0.85,
     depthTest: false,
@@ -949,131 +881,8 @@ function buildSurveyReticleMesh(THREE) {
   return group;
 }
 
-function createOriginCoreGroup(THREE, model) {
-  const group = new THREE.Group();
-  const c = model.rig.worldBounds.center;
-  group.position.set(c[0], c[1], c[2]);
-  const disposables = [];
-
-  const starGeo = new THREE.SphereGeometry(0.68, 24, 18);
-  const starMat = new THREE.MeshBasicMaterial({
-    color: new THREE.Color(0xfff5dc),
-    transparent: true,
-    opacity: 0.98,
-  });
-  const coreMesh = new THREE.Mesh(starGeo, starMat);
-  group.add(coreMesh);
-  disposables.push(starGeo, starMat);
-
-  const coronaGeo = new THREE.SphereGeometry(2.6, 24, 18);
-  const coronaMat = new THREE.ShaderMaterial({
-    vertexShader: ATMO_VERTEX_SHADER,
-    fragmentShader: ATMO_FRAGMENT_SHADER,
-    uniforms: {
-      uGlowColor: { value: new THREE.Color(0xf6d48f) },
-      uOpacity: { value: 1.0 },
-      uIntensity: { value: 1.45 },
-    },
-    side: THREE.BackSide,
-    blending: THREE.AdditiveBlending,
-    transparent: true,
-    depthWrite: false,
-  });
-  const coronaMesh = new THREE.Mesh(coronaGeo, coronaMat);
-  group.add(coronaMesh);
-  disposables.push(coronaGeo, coronaMat);
-
-  const outerAuraGeo = new THREE.SphereGeometry(4.8, 24, 18);
-  const outerAuraMat = new THREE.ShaderMaterial({
-    vertexShader: ATMO_VERTEX_SHADER,
-    fragmentShader: ATMO_FRAGMENT_SHADER,
-    uniforms: {
-      uGlowColor: { value: new THREE.Color(0xe88a55) },
-      uOpacity: { value: 0.65 },
-      uIntensity: { value: 0.95 },
-    },
-    side: THREE.BackSide,
-    blending: THREE.AdditiveBlending,
-    transparent: true,
-    depthWrite: false,
-  });
-  const outerAuraMesh = new THREE.Mesh(outerAuraGeo, outerAuraMat);
-  group.add(outerAuraMesh);
-  disposables.push(outerAuraGeo, outerAuraMat);
-
-  const ringPts = [];
-  for (let i = 0; i < 48; i += 1) {
-    const a0 = (i / 48) * Math.PI * 2;
-    const a1 = ((i + 1) / 48) * Math.PI * 2;
-    ringPts.push(Math.cos(a0) * 3.8, Math.sin(a0) * 3.8, 0, Math.cos(a1) * 3.8, Math.sin(a1) * 3.8, 0);
-  }
-  const ringGeo = new THREE.BufferGeometry();
-  ringGeo.setAttribute('position', new THREE.Float32BufferAttribute(ringPts, 3));
-  const ringMat = new THREE.LineBasicMaterial({
-    color: new THREE.Color(0xd9a45b),
-    transparent: true,
-    opacity: 0.44,
-    depthWrite: false,
-  });
-  const ringMesh = new THREE.LineSegments(ringGeo, ringMat);
-  ringMesh.rotation.set(0.82, 0.25, 0);
-  group.add(ringMesh);
-  disposables.push(ringGeo, ringMat);
-
-  const carrierEntries = [];
-  const galaxyIds = ['axovion', 'institutions', 'systems', 'record'];
-  for (let g = 0; g < galaxyIds.length; g += 1) {
-    const gId = galaxyIds[g];
-    const gb = model.rig.galaxyBounds[gId];
-    if (!gb) continue;
-    const ctrl = computeQuadArcPoint(c[0], c[1], c[2], gb.center[0], gb.center[1], gb.center[2], g + 1);
-    const arcPos = [];
-    const arcAlphas = [];
-    const segs = 24;
-    for (let s = 0; s < segs; s += 1) {
-      const t0 = s / segs;
-      const t1 = (s + 1) / segs;
-      const omt0 = 1 - t0;
-      const omt1 = 1 - t1;
-      arcPos.push(
-        omt0 * omt0 * c[0] + 2 * omt0 * t0 * ctrl[0] + t0 * t0 * gb.center[0],
-        omt0 * omt0 * c[1] + 2 * omt0 * t0 * ctrl[1] + t0 * t0 * gb.center[1],
-        omt0 * omt0 * c[2] + 2 * omt0 * t0 * ctrl[2] + t0 * t0 * gb.center[2],
-        omt1 * omt1 * c[0] + 2 * omt1 * t1 * ctrl[0] + t1 * t1 * gb.center[0],
-        omt1 * omt1 * c[1] + 2 * omt1 * t1 * ctrl[1] + t1 * t1 * gb.center[1],
-        omt1 * omt1 * c[2] + 2 * omt1 * t1 * ctrl[2] + t1 * t1 * gb.center[2],
-      );
-      arcAlphas.push(Math.sin(t0 * Math.PI) * 0.9, Math.sin(t1 * Math.PI) * 0.9);
-    }
-    const arcGeo = new THREE.BufferGeometry();
-    arcGeo.setAttribute('position', new THREE.Float32BufferAttribute(arcPos, 3));
-    const colArr = new Float32Array((arcPos.length / 3) * 3);
-    const colObj = new THREE.Color(gId === 'axovion' || gId === 'record' ? 0xd9a45b : 0x9db4d8);
-    for (let k = 0; k < arcPos.length / 3; k += 1) {
-      colArr[k * 3] = colObj.r;
-      colArr[k * 3 + 1] = colObj.g;
-      colArr[k * 3 + 2] = colObj.b;
-    }
-    arcGeo.setAttribute('aColor', new THREE.BufferAttribute(colArr, 3));
-    const alphaAttr = new THREE.Float32BufferAttribute(arcAlphas, 1);
-    arcGeo.setAttribute('aAlpha', alphaAttr);
-    const arcMat = new THREE.ShaderMaterial({
-      vertexShader: EDGE_VERTEX_SHADER,
-      fragmentShader: EDGE_FRAGMENT_SHADER,
-      transparent: true,
-      depthWrite: false,
-    });
-    const arcLine = new THREE.LineSegments(arcGeo, arcMat);
-    arcLine.renderOrder = 1;
-    disposables.push(arcGeo, arcMat);
-    carrierEntries.push({ galaxyId: gId, line: arcLine, baseAlphas: arcAlphas, alphaAttr });
-  }
-
-  return { group, coreMesh, ringMesh, carrierEntries, disposables };
-}
-
 /* -------------------------------------------------------------------------- */
-/*  Export 1: mountAtlasHeroAndSky                                            */
+/*  Export 1: mountAtlasHeroAndSky (Radial 3D Solar-System Galaxy)            */
 /* -------------------------------------------------------------------------- */
 
 export function mountAtlasHeroAndSky(options = {}) {
@@ -1082,15 +891,18 @@ export function mountAtlasHeroAndSky(options = {}) {
     dataUrl = null,
     data = null,
     viewportEl = null,
-    initialFocusSlug = 'axovion-crm',
+    initialFocusSlug = null,
     onSelectProject = null,
+    onSelectCore = null,
+    onClearSelection = null,
     onHoverStar = null,
     onSelectRecord = null,
     onFlightChange = null,
     onOrbitChange = null,
     onScrollFocusChange = null,
+    onRevealProgress = null,
     onReady = null,
-    initialPhase = 'hero',
+    initialPhase = 'peak',
     initialDormant = false,
     forceFallback = false,
   } = options;
@@ -1101,75 +913,61 @@ export function mountAtlasHeroAndSky(options = {}) {
 
   const reduced = prefersReducedMotion();
   if (forceFallback || reduced || !probeWebGLSupport()) {
-    return createFallbackAtlasSky({ ...options, viewportEl, initialFocusSlug, initialDormant });
+    return createFallbackAtlasSky(options);
   }
+
+  const finePtr = hasFinePointer();
+  let activeViewportEl = viewportEl;
+  let isDormant = Boolean(initialDormant);
+  const TOUR_DURATION_SEC = 24.0;
+
+  if (isDormant) container.classList.add('is-dormant');
+  prepareAtlasContainer(container, 'webgl');
 
   let destroyed = false;
   let delegateFallback = null;
-  let activeViewportEl = viewportEl;
-  let isDormant = Boolean(initialDormant);
-  let wakeSameTick = false;
-
-  if (isDormant) {
-    container.classList.add('is-dormant');
-  }
-
-  const targetState = {
-    phase: initialPhase || 'hero',
-    progress: 0,
-    scrollProgress: null,
-    focusGalaxy: null,
-    focusSlug: initialFocusSlug || null,
-    flightSlug: null,
-    pointerX: 0,
-    pointerY: 0,
-    userOrbitYaw: 0,
-    userOrbitPitch: 0,
-    userZoom: 1.0,
-    elapsed: 0,
-    isPointerHover: false,
-  };
-
   let THREE = null;
   let renderer = null;
   let scene = null;
   let camera = null;
-  let model = null;
   let canvas = null;
-  let labelOverlay = null;
+  let labelCanvas = null;
+  let labelCtx = null;
   let texCache = null;
-  let focusLight = null;
-  let graticuleMesh = null;
-  let originCoreBundle = null;
-  let transitBundle = null;
-  let universeAssemblies = [];
-  let recordOrreryAssembly = null;
-  let projectStarsMesh = null;
-  let starHaloPoints = null;
-  let recordCrystalsMesh = null;
-  let deepStarsPoints = null;
-  let baseEdgesLine = null;
-  let highlightEdgesLine = null;
-  let pulsePoints = null;
-  let reticleMesh = null;
+  let model = null;
 
-  let projectPickEntries = [];
-  let recordPickEntries = [];
-  let deepStarAlphaAttr = null;
-  let edgePosAttr = null;
-  let edgeAlphaAttr = null;
-  let edgeMeta = [];
-  let highlightPositions = null;
-  let haloPosAttr = null;
-  let haloSizeAttr = null;
-  let haloAlphaAttr = null;
-  let haloColorAttr = null;
-  let pulseMeta = [];
-  let pulseStartAttr = null;
-  let pulseCtrlAttr = null;
-  let pulseEndAttr = null;
-  let pulseAlphaAttr = null;
-  let lastWaveSlug = null;
+  let bgStarPoints = null;
+  let bgStarMat = null;
+  let bgStarCount = 0;
+  let nebulaSprites = [];
+  let coreSunMesh = null;
+  let coreSunMat = null;
+  let coreFlareMesh = null;
+  let coreFlareMat = null;
+
+  let planetEntries = [];
+  let moonsInstanced = null;
+  let moonMetaList = [];
+  let moonHaloPoints = null;
+  let moonHaloMat = null;
+  let moonHaloPosAttr = null;
+  let moonHaloAlphaAttr = null;
+  let swarmPoints = null;
+  let swarmMat = null;
+  let totalParticleCount = 0;
+  let spotlightGroup = null;
+  let reticleRingGroup = null;
+
+  // Self-contained 2-pass half-res Gaussian bloom pipeline
+  let bloomActive = false;
+  let rtScene = null;
+  let rtBlurA = null;
+  let rtBlurB = null;
+  let bloomCam = null;
+  let bloomBlurScene = null;
+  let bloomBlurMat = null;
+  let bloomCompScene = null;
+  let bloomCompMat = null;
 
   let dummyObj = null;
   let tempColor = null;
@@ -1181,14 +979,22 @@ export function mountAtlasHeroAndSky(options = {}) {
   let rafId = 0;
   let lastTickTime = 0;
   let lastVerifySig = '';
+  let lastProgressEmit = -1;
+  let lastWaveSlug = null;
+
+  let isPaused = false;
+  let revealProgress = 0.0;
+  let tourTracking = true;
+
   let cycleIdx = -1;
   let hoveredPick = null;
+  let coreHovered = false;
+  let coreSelected = false;
   let focusedPick = null;
   let selectedProject = null;
-  let flightEntryPhase = null;
-  let flightEntryGalaxy = null;
-  let projectedPickCache = [];
-  let cachedBasis = null;
+  let selectedPickId = -1;
+  let projectedCoords = null;
+  let coreScreenPt = null;
 
   let isDragging = false;
   let downPtrX = 0;
@@ -1197,31 +1003,38 @@ export function mountAtlasHeroAndSky(options = {}) {
   let lastPtrY = 0;
   let draggedDist = 0;
 
-  const currentCam = {
-    initialized: false,
-    pos: [0, 35, 160],
-    target: [0, 0, 0],
-    fov: 42,
-    offsetX: 0,
-    offsetY: 0,
-    inkOpacity: 0.94,
-    graticuleOpacity: 0.24,
-    transitOpacity: 0.26,
-    unchartedOpacity: 0.24,
+  let resizeObserver = null;
+  let intersectionObserver = null;
+  const disposables = [];
+
+  const targetState = {
+    phase: initialPhase || 'peak',
+    progress: 0,
+    revealProgress: 0.0,
+    tourTracking: true,
+    scrollProgress: null,
+    focusGalaxy: null,
+    focusSlug: initialFocusSlug || null,
+    focusStarId: null,
+    focusCore: false,
+    flightSlug: null,
+    pointerX: 0,
+    pointerY: 0,
+    userOrbitYaw: 0,
+    userOrbitPitch: 0,
+    userZoom: 1.0,
+    elapsed: 0,
+    isPointerHover: false,
   };
 
-  function getActivePick() {
-    return hoveredPick || focusedPick;
-  }
-
-  function findProjectHubPick(proj) {
-    if (!model || !proj) return null;
-    return (
-      model.pickableStars.find(
-        (pk) => pk.kind === 'project' && pk.projectIdx === proj.index && pk.starIdx === proj.hubIdx,
-      ) || null
-    );
-  }
+  const currentCam = {
+    initialized: false,
+    pos: [-8, 19, 212],
+    target: [-8, 0, 0],
+    fov: 46,
+    offsetX: 0,
+    offsetY: 0,
+  };
 
   function emitOrbitState() {
     if (typeof onOrbitChange !== 'function') return;
@@ -1237,41 +1050,114 @@ export function mountAtlasHeroAndSky(options = {}) {
     });
   }
 
-  const finePtr = hasFinePointer();
-  let resizeObserver = null;
-  let intersectionObserver = null;
-  let disposeSceneResources = () => {};
+  function getActivePick() {
+    return hoveredPick || focusedPick;
+  }
+
+  function findProjectHubPick(proj) {
+    if (!model || !proj) return null;
+    return (
+      model.pickableStars.find(
+        (pk) => pk.kind === 'project' && pk.projectIdx === proj.index && pk.starIdx === proj.hubIdx,
+      ) || null
+    );
+  }
+
+  function findStarPick(proj, starId) {
+    if (!model || !proj || starId == null) return null;
+    const sId = String(starId);
+    return (
+      model.pickableStars.find(
+        (pk) => pk.kind === 'project' && pk.projectIdx === proj.index && pk.star?.id === sId,
+      ) || null
+    );
+  }
+
+  function disposeSceneAssets() {
+    for (let i = 0; i < disposables.length; i += 1) {
+      try {
+        disposables[i].dispose();
+      } catch {
+        // Ignore already-disposed GPU handle
+      }
+    }
+    disposables.length = 0;
+    texCache?.dispose();
+    texCache = null;
+    if (spotlightGroup?.userData?.disposables) {
+      spotlightGroup.userData.disposables.forEach((d) => d.dispose());
+    }
+    if (reticleRingGroup?.userData?.disposables) {
+      reticleRingGroup.userData.disposables.forEach((d) => d.dispose());
+    }
+    if (rtScene) {
+      rtScene.dispose();
+      rtScene = null;
+    }
+    if (rtBlurA) {
+      rtBlurA.dispose();
+      rtBlurA = null;
+    }
+    if (rtBlurB) {
+      rtBlurB.dispose();
+      rtBlurB = null;
+    }
+    bloomActive = false;
+  }
+
+  function disposeWebGL() {
+    if (rafId) {
+      window.cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    container.classList.remove('is-dragging');
+    container.classList.remove('is-dormant');
+    if (canvas) {
+      canvas.removeEventListener('pointerdown', onPointerDown);
+      canvas.removeEventListener('pointermove', onPointerMove);
+      canvas.removeEventListener('pointerleave', onPointerLeave);
+      canvas.removeEventListener('click', onClick);
+      canvas.removeEventListener('wheel', onWheel);
+      canvas.removeEventListener('webglcontextlost', onContextLost);
+      canvas.remove();
+      canvas = null;
+    }
+    if (labelCanvas) {
+      labelCanvas.remove();
+      labelCanvas = null;
+      labelCtx = null;
+    }
+    if (typeof window !== 'undefined') {
+      window.removeEventListener('pointermove', onWindowPointerMove);
+      window.removeEventListener('pointerup', onWindowPointerUp);
+      window.removeEventListener('pointercancel', onWindowPointerUp);
+      window.removeEventListener('resize', onWindowResize);
+    }
+    if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', onVisibilityChange);
+    if (resizeObserver) {
+      resizeObserver.disconnect();
+      resizeObserver = null;
+    }
+    if (intersectionObserver) {
+      intersectionObserver.disconnect();
+      intersectionObserver = null;
+    }
+    disposeSceneAssets();
+    if (renderer) {
+      renderer.dispose();
+      renderer = null;
+    }
+  }
 
   function activateFallback(reason) {
     if (destroyed || delegateFallback) return null;
-    disposeWebGL();
-    if (reason && typeof console !== 'undefined' && console.warn) {
-      console.warn('[atlas-canvas] Falling back to Canvas2D renderer:', reason);
+    if (typeof console !== 'undefined' && console.warn) {
+      console.warn('[atlas-canvas] falling back to Canvas2D:', reason);
     }
+    disposeWebGL();
     delegateFallback = createFallbackAtlasSky({
-      container,
-      dataUrl: model ? null : dataUrl,
-      data: model || data,
-      viewportEl: activeViewportEl,
-      initialFocusSlug: targetState.focusSlug,
-      onSelectProject,
-      onHoverStar,
-      onSelectRecord,
-      onFlightChange,
-      onOrbitChange,
-      onScrollFocusChange,
-      onReady,
-      initialPhase: targetState.phase,
+      ...options,
       initialDormant: isDormant,
-    });
-    delegateFallback.setAtlasTarget({
-      phase: targetState.phase,
-      progress: targetState.progress,
-      scrollProgress: targetState.scrollProgress,
-      focusGalaxy: targetState.focusGalaxy,
-      focusSlug: targetState.focusSlug,
-      viewportEl: activeViewportEl,
-      instant: true,
     });
     return delegateFallback.ready;
   }
@@ -1287,959 +1173,669 @@ export function mountAtlasHeroAndSky(options = {}) {
       renderer.setSize(width, height, false);
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
-      if (deepStarsPoints?.material?.uniforms?.uPixelRatio) {
-        deepStarsPoints.material.uniforms.uPixelRatio.value = dpr;
+      if (bloomActive && rtScene && rtBlurA && rtBlurB) {
+        const fw = Math.max(Math.round(width * dpr), 2);
+        const fh = Math.max(Math.round(height * dpr), 2);
+        const hw = Math.max(Math.round(fw * 0.5), 2);
+        const hh = Math.max(Math.round(fh * 0.5), 2);
+        rtScene.setSize(fw, fh);
+        rtBlurA.setSize(hw, hh);
+        rtBlurB.setSize(hw, hh);
       }
-      if (pulsePoints?.material?.uniforms?.uPixelRatio) {
-        pulsePoints.material.uniforms.uPixelRatio.value = dpr;
+    }
+    if (labelCanvas) {
+      const tw = Math.round(width * dpr);
+      const th = Math.round(height * dpr);
+      if (labelCanvas.width !== tw || labelCanvas.height !== th) {
+        labelCanvas.width = tw;
+        labelCanvas.height = th;
       }
-      if (starHaloPoints?.material?.uniforms?.uPixelRatio) {
-        starHaloPoints.material.uniforms.uPixelRatio.value = dpr;
-      }
+    }
+  }
+
+  function createSoftGlowSpriteTexture(hexColor = '#ffffff') {
+    const S = 128;
+    const c = document.createElement('canvas');
+    c.width = S;
+    c.height = S;
+    const ctx = c.getContext('2d');
+    const rgb = hexToRgb(hexColor, [255, 255, 255]);
+    const half = S * 0.5;
+    const g = ctx.createRadialGradient(half, half, 0, half, half, half);
+    g.addColorStop(0, 'rgba(255, 252, 245, 0.95)');
+    g.addColorStop(0.22, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.70)`);
+    g.addColorStop(0.55, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.16)`);
+    g.addColorStop(0.86, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0)`);
+    g.addColorStop(1, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0)`);
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, S, S);
+    const tex = new THREE.CanvasTexture(c);
+    if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
+    tex.needsUpdate = true;
+    disposables.push(tex);
+    return tex;
+  }
+
+  function createNebulaDustTexture(rgb) {
+    const S = 128;
+    const c = document.createElement('canvas');
+    c.width = S;
+    c.height = S;
+    const ctx = c.getContext('2d');
+    const half = S * 0.5;
+    const g = ctx.createRadialGradient(half, half, 0, half, half, half);
+    g.addColorStop(0, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.85)`);
+    g.addColorStop(0.38, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.42)`);
+    g.addColorStop(0.75, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.10)`);
+    g.addColorStop(1, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0)`);
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, S, S);
+    const tex = new THREE.CanvasTexture(c);
+    if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
+    tex.needsUpdate = true;
+    disposables.push(tex);
+    return tex;
+  }
+
+  function initBloomPipeline() {
+    try {
+      const fw = Math.max(Math.round(width * dpr), 2);
+      const fh = Math.max(Math.round(height * dpr), 2);
+      const hw = Math.max(Math.round(fw * 0.5), 2);
+      const hh = Math.max(Math.round(fh * 0.5), 2);
+      const texType = renderer.capabilities?.isWebGL2 && THREE.HalfFloatType ? THREE.HalfFloatType : THREE.UnsignedByteType;
+      const rtOpts = {
+        minFilter: THREE.LinearFilter,
+        magFilter: THREE.LinearFilter,
+        format: THREE.RGBAFormat,
+        type: texType,
+        depthBuffer: true,
+      };
+      rtScene = new THREE.WebGLRenderTarget(fw, fh, rtOpts);
+      rtBlurA = new THREE.WebGLRenderTarget(hw, hh, { ...rtOpts, depthBuffer: false });
+      rtBlurB = new THREE.WebGLRenderTarget(hw, hh, { ...rtOpts, depthBuffer: false });
+
+      bloomCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+      const quadGeo = new THREE.PlaneGeometry(2, 2);
+      disposables.push(quadGeo);
+
+      bloomBlurMat = new THREE.ShaderMaterial({
+        vertexShader: PLANE_VERTEX_SHADER,
+        fragmentShader: BLOOM_BLUR_FRAGMENT_SHADER,
+        uniforms: {
+          tDiffuse: { value: null },
+          uDirection: { value: new THREE.Vector2(1, 0) },
+          uTexelSize: { value: new THREE.Vector2(1 / hw, 1 / hh) },
+          uThreshold: { value: 0.42 },
+        },
+        depthTest: false,
+        depthWrite: false,
+      });
+      bloomBlurScene = new THREE.Scene();
+      bloomBlurScene.add(new THREE.Mesh(quadGeo, bloomBlurMat));
+
+      bloomCompMat = new THREE.ShaderMaterial({
+        vertexShader: PLANE_VERTEX_SHADER,
+        fragmentShader: BLOOM_COMPOSITE_FRAGMENT_SHADER,
+        uniforms: {
+          tDiffuse: { value: rtScene.texture },
+          tBloom: { value: rtBlurB.texture },
+          uBloomStrength: { value: 0.54 },
+        },
+        depthTest: false,
+        depthWrite: false,
+      });
+      bloomCompScene = new THREE.Scene();
+      bloomCompScene.add(new THREE.Mesh(quadGeo, bloomCompMat));
+      disposables.push(bloomBlurMat, bloomCompMat);
+      bloomActive = true;
+    } catch {
+      bloomActive = false;
     }
   }
 
   function buildScene() {
-    scene = new THREE.Scene();
-    camera = new THREE.PerspectiveCamera(42, width / height, 0.4, Math.max(model.rig.skyRadius * 18, 1400));
+    if (!THREE || !scene || !model) return;
     dummyObj = new THREE.Object3D();
     tempColor = new THREE.Color();
     texCache = createProceduralTextureCache(THREE);
 
-    // 1. Studio lighting + Dark Cosmos exponential fog scaled for wide cosmos
-    const lights = setupDarkCosmosLighting(THREE, scene, {
-      fogDensity: 0.0022,
-      pointDistance: 110,
-      pointIntensity: 2.6,
-    });
-    focusLight = lights.focusLight;
-
-    // 2. Origin Star Pulsar Core + subtle curved galactic carrier arcs + dimmed sky frame
-    graticuleMesh = buildGraticuleMesh(THREE, model);
-    scene.add(graticuleMesh);
-
-    originCoreBundle = createOriginCoreGroup(THREE, model);
-    scene.add(originCoreBundle.group);
-    for (let cIdx = 0; cIdx < originCoreBundle.carrierEntries.length; cIdx += 1) {
-      scene.add(originCoreBundle.carrierEntries[cIdx].line);
-    }
-
-    transitBundle = buildTransitArcsGroup(THREE, model);
-    scene.add(transitBundle.group);
-
-    // 3. Textured rotating 3D planets + Fresnel atmospheres + banded rings at all 23 repo centers
-    universeAssemblies = [];
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      const proj = model.projects[pIdx];
-      const planetR = proj.planetRadius || computePlanetRadius(proj);
-      const hasDisk = proj.isFlagship || proj.stars.length >= 24;
-      const texPack = texCache.getPlanetPack(proj.galaxy, pIdx);
-      const ringTex = hasDisk ? texCache.getRingTexture(proj.galaxy) : null;
-      const assembly = createUniverseCoreAssembly(THREE, proj.galaxy, planetR, hasDisk, pIdx, texPack, ringTex);
-      assembly.group.position.set(proj.anchor[0], proj.anchor[1], proj.anchor[2]);
-      scene.add(assembly.group);
-      universeAssemblies.push(assembly);
-    }
-
-    const recordCenter = model.rig.galaxyBounds.record?.center;
-    if (recordCenter) {
-      const recPack = texCache.getPlanetPack('record', 0);
-      const recRing = texCache.getRingTexture('record');
-      recordOrreryAssembly = createUniverseCoreAssembly(THREE, 'record', 2.85, true, 99, recPack, recRing);
-      recordOrreryAssembly.group.position.set(recordCenter[0], recordCenter[1], recordCenter[2]);
-      scene.add(recordOrreryAssembly.group);
-    }
-
-    // 4. Silky 4-segment curved orbital light arcs (zero spiky wireframe polygon cages)
-    const EDGE_SEGS = 4;
-    const tmpCtrl = [0, 0, 0];
-    edgeMeta = [];
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      const proj = model.projects[pIdx];
-      for (let eIdx = 0; eIdx < proj.edges.length; eIdx += 1) {
-        const [i, j, strength, edgeKind = 1] = proj.edges[eIdx];
-        const a = proj.stars[i];
-        const b = proj.stars[j];
-        edgeMeta.push({
-          kind: 'project',
-          projectIdx: pIdx,
-          starA: a,
-          starB: b,
-          strength,
-          edgeKind,
-          seed: pIdx * 97 + eIdx,
-        });
+    // 1. Deep-Space Background Starfield (6,800 3D stars at r = 260..680)
+    bgStarCount = 6800;
+    const rng = createSeededRng(0x5A1C05);
+    const bgPos = new Float32Array(bgStarCount * 3);
+    const bgSize = new Float32Array(bgStarCount);
+    const bgAlpha = new Float32Array(bgStarCount);
+    const bgPhase = new Float32Array(bgStarCount);
+    const bgCol = new Float32Array(bgStarCount * 3);
+    for (let i = 0; i < bgStarCount; i += 1) {
+      const th = rng() * Math.PI * 2;
+      const ph = Math.acos(2 * rng() - 1);
+      const r = 260 + rng() * 420;
+      bgPos[i * 3] = r * Math.sin(ph) * Math.cos(th);
+      bgPos[i * 3 + 1] = r * Math.cos(ph);
+      bgPos[i * 3 + 2] = r * Math.sin(ph) * Math.sin(th);
+      bgSize[i] = 1.6 + Math.pow(rng(), 2.0) * 4.2;
+      bgAlpha[i] = 0.28 + rng() * 0.68;
+      bgPhase[i] = rng();
+      const tint = rng();
+      if (tint < 0.20) {
+        bgCol[i * 3] = 1.0;
+        bgCol[i * 3 + 1] = 0.86;
+        bgCol[i * 3 + 2] = 0.62;
+      } else if (tint < 0.52) {
+        bgCol[i * 3] = 0.68;
+        bgCol[i * 3 + 1] = 0.85;
+        bgCol[i * 3 + 2] = 1.0;
+      } else {
+        bgCol[i * 3] = 0.94;
+        bgCol[i * 3 + 1] = 0.96;
+        bgCol[i * 3 + 2] = 1.0;
       }
     }
-    for (let rIdx = 0; rIdx < model.recordEdges.length; rIdx += 1) {
-      const [i, j, strength] = model.recordEdges[rIdx];
-      const a = model.recordStars[i];
-      const b = model.recordStars[j];
-      edgeMeta.push({
-        kind: 'record',
-        projectIdx: -1,
-        starA: a,
-        starB: b,
-        strength,
-        edgeKind: 1,
-        seed: 4000 + rIdx,
+    const bgGeo = new THREE.BufferGeometry();
+    bgGeo.setAttribute('position', new THREE.BufferAttribute(bgPos, 3));
+    bgGeo.setAttribute('aSize', new THREE.BufferAttribute(bgSize, 1));
+    bgGeo.setAttribute('aAlpha', new THREE.BufferAttribute(bgAlpha, 1));
+    bgGeo.setAttribute('aPhase', new THREE.BufferAttribute(bgPhase, 1));
+    bgGeo.setAttribute('aColor', new THREE.BufferAttribute(bgCol, 3));
+    bgStarMat = new THREE.ShaderMaterial({
+      vertexShader: BG_STAR_VERTEX_SHADER,
+      fragmentShader: BG_STAR_FRAGMENT_SHADER,
+      uniforms: { uPixelRatio: { value: dpr }, uTime: { value: 0 } },
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    bgStarPoints = new THREE.Points(bgGeo, bgStarMat);
+    bgStarPoints.renderOrder = 0;
+    scene.add(bgStarPoints);
+    disposables.push(bgGeo, bgStarMat);
+
+    // 2. 16 Ultra-Subtle Deep-Space Nebula Dust Sprites (0.04..0.09 opacity behind cosmos)
+    nebulaSprites = [];
+    const nebPalettes = [
+      [38, 72, 148],
+      [62, 42, 128],
+      [24, 96, 132],
+      [112, 64, 34],
+    ];
+    const nebTextures = nebPalettes.map((rgb) => createNebulaDustTexture(rgb));
+    for (let i = 0; i < 16; i += 1) {
+      const spMat = new THREE.SpriteMaterial({
+        map: nebTextures[i % nebTextures.length],
+        transparent: true,
+        opacity: 0.045 + rng() * 0.042,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      });
+      const sp = new THREE.Sprite(spMat);
+      sp.position.set(
+        (rng() - 0.5) * 320,
+        (rng() - 0.5) * 190,
+        -110 - rng() * 140,
+      );
+      const sz = 110 + rng() * 140;
+      sp.scale.set(sz * (1.2 + rng() * 0.4), sz, 1);
+      sp.renderOrder = 0;
+      scene.add(sp);
+      nebulaSprites.push(sp);
+      disposables.push(spMat);
+    }
+
+    // 3. Blazing Central Core Sun ("Muneeb Ur Rehman") at (0, 0, 0)
+    const sunGeo = new THREE.SphereGeometry(5.8, 36, 26);
+    coreSunMat = new THREE.ShaderMaterial({
+      vertexShader: CORE_SUN_VERTEX_SHADER,
+      fragmentShader: CORE_SUN_FRAGMENT_SHADER,
+      uniforms: { uTime: { value: 0 } },
+    });
+    coreSunMesh = new THREE.Mesh(sunGeo, coreSunMat);
+    coreSunMesh.position.set(0, 0, 0);
+    coreSunMesh.renderOrder = 4;
+    scene.add(coreSunMesh);
+    disposables.push(sunGeo, coreSunMat);
+
+    const flareGeo = new THREE.PlaneGeometry(82, 82);
+    coreFlareMat = new THREE.ShaderMaterial({
+      vertexShader: PLANE_VERTEX_SHADER,
+      fragmentShader: DIFFRACTION_CORE_FRAGMENT_SHADER,
+      uniforms: { uColor: { value: new THREE.Color(0xffc95c) }, uTime: { value: 0 } },
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    coreFlareMesh = new THREE.Mesh(flareGeo, coreFlareMat);
+    coreFlareMesh.position.set(0, 0, 0);
+    coreFlareMesh.renderOrder = 9;
+    scene.add(coreFlareMesh);
+    disposables.push(flareGeo, coreFlareMat);
+
+    // 4. Tier 1: 23 Incandescent Glowing 3D Planets + Aura Halos + 5-7 Orbital Ring Tracks (NO straight lines!)
+    const projCount = model.projects.length;
+    planetEntries = [];
+    const sphereGeoShared = new THREE.SphereGeometry(1, 32, 24);
+    const atmoGeoShared = new THREE.SphereGeometry(1.24, 24, 18);
+    disposables.push(sphereGeoShared, atmoGeoShared);
+    const glowSpriteTexCache = new Map();
+
+    for (let pIdx = 0; pIdx < projCount; pIdx += 1) {
+      const proj = model.projects[pIdx];
+      const group = new THREE.Group();
+      group.position.set(proj.anchor[0], proj.anchor[1], proj.anchor[2]);
+      group.scale.setScalar(0.0001);
+
+      const texPack = texCache.getPlanetPackByColor(proj.accentHex, proj.secondaryHex, pIdx);
+      const pRadius = proj.planetRadius || 3.8;
+      const accentCol = new THREE.Color(proj.accentHex);
+      const secondaryCol = new THREE.Color(proj.secondaryHex || proj.accentHex);
+
+      const mat = new THREE.ShaderMaterial({
+        vertexShader: INCANDESCENT_PLANET_VERTEX_SHADER,
+        fragmentShader: INCANDESCENT_PLANET_FRAGMENT_SHADER,
+        uniforms: {
+          uMap: { value: texPack.map },
+          uAccent: { value: accentCol },
+          uSecondary: { value: secondaryCol },
+          uBoost: { value: 0 },
+          uTime: { value: 0 },
+        },
+      });
+      const globe = new THREE.Mesh(sphereGeoShared, mat);
+      globe.scale.setScalar(pRadius);
+      globe.rotation.z = (pIdx % 2 === 0 ? 1 : -1) * 0.22;
+      group.add(globe);
+      disposables.push(mat);
+
+      const atmoMat = new THREE.ShaderMaterial({
+        vertexShader: ATMO_VERTEX_SHADER,
+        fragmentShader: ATMO_FRAGMENT_SHADER,
+        uniforms: {
+          uGlowColor: { value: accentCol },
+          uOpacity: { value: 1.0 },
+          uIntensity: { value: 1.35 },
+        },
+        side: THREE.BackSide,
+        blending: THREE.AdditiveBlending,
+        transparent: true,
+        depthWrite: false,
+      });
+      const atmoMesh = new THREE.Mesh(atmoGeoShared, atmoMat);
+      atmoMesh.scale.setScalar(pRadius * 1.24);
+      group.add(atmoMesh);
+      disposables.push(atmoMat);
+
+      if (!glowSpriteTexCache.has(proj.accentHex)) {
+        glowSpriteTexCache.set(proj.accentHex, createSoftGlowSpriteTexture(proj.accentHex));
+      }
+      const auraMat = new THREE.SpriteMaterial({
+        map: glowSpriteTexCache.get(proj.accentHex),
+        transparent: true,
+        opacity: 0.72,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      });
+      const auraSprite = new THREE.Sprite(auraMat);
+      auraSprite.scale.setScalar(pRadius * 5.0);
+      group.add(auraSprite);
+      disposables.push(auraMat);
+
+      // 5-7 razor-thin glowing concentric circular orbital tracks in diskTilt [tiltX, tiltY] plane
+      const diskGroup = new THREE.Group();
+      diskGroup.rotation.order = 'YXZ';
+      const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
+      diskGroup.rotation.set(tiltX, tiltY, 0);
+      group.add(diskGroup);
+
+      const radii = Array.isArray(proj.orbitalRings) && proj.orbitalRings.length
+        ? proj.orbitalRings
+        : [5.4, 7.6, 9.8, 12.0, 14.2];
+      const ringMats = [];
+      for (let r = 0; r < radii.length; r += 1) {
+        const rad = radii[r];
+        const halfW = 0.14;
+        const rGeo = new THREE.RingGeometry(Math.max(rad - halfW, 0.2), rad + halfW, 96);
+        const rMat = new THREE.ShaderMaterial({
+          vertexShader: ORBIT_RING_VERTEX_SHADER,
+          fragmentShader: ORBIT_RING_FRAGMENT_SHADER,
+          uniforms: {
+            uColor: { value: r % 3 === 2 ? secondaryCol : accentCol },
+            uRadius: { value: rad },
+            uHalfWidth: { value: halfW },
+            uOpacity: { value: 0.28 },
+          },
+          side: THREE.DoubleSide,
+          transparent: true,
+          depthWrite: false,
+          blending: THREE.AdditiveBlending,
+        });
+        const rMesh = new THREE.Mesh(rGeo, rMat);
+        rMesh.renderOrder = 2;
+        diskGroup.add(rMesh);
+        ringMats.push(rMat);
+        disposables.push(rGeo, rMat);
+      }
+
+      scene.add(group);
+      planetEntries.push({
+        proj,
+        group,
+        globe,
+        mat,
+        atmoMat,
+        auraMat,
+        ringMats,
+        spinSpeed: 0.18 + (pIdx % 5) * 0.04,
       });
     }
 
-    const vertsPerEdge = EDGE_SEGS * 2;
-    const totalEdgeVerts = Math.max(edgeMeta.length, 1) * vertsPerEdge;
-    const edgePos = new Float32Array(totalEdgeVerts * 3);
-    const edgeCols = new Float32Array(totalEdgeVerts * 3);
-    const edgeAlphas = new Float32Array(totalEdgeVerts);
-    const colBranch = new THREE.Color(0x7c8aa3);
-    const colDep = new THREE.Color(0xf0dfb9);
-    const colRecord = new THREE.Color(PALETTE.warmMetal);
+    // 5. Tier 2: 290 Glowing Orbiting 3D Moons in ONE GPU InstancedMesh + Synced Additive Halo Points
+    moonMetaList = [];
+    for (let pIdx = 0; pIdx < projCount; pIdx += 1) {
+      const proj = model.projects[pIdx];
+      for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
+        const st = proj.stars[sIdx];
+        if (st.kind === 'dir') {
+          moonMetaList.push({ proj, st, sIdx });
+        }
+      }
+    }
+    if (moonMetaList.length) {
+      const mCount = moonMetaList.length;
+      const mGeo = new THREE.SphereGeometry(1, 14, 10);
+      const mMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+      moonsInstanced = new THREE.InstancedMesh(mGeo, mMat, mCount);
+      moonsInstanced.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
 
-    for (let eIdx = 0; eIdx < edgeMeta.length; eIdx += 1) {
-      const m = edgeMeta[eIdx];
-      const a = m.starA;
-      const b = m.starB;
-      computeQuadArcPoint(a.wx, a.wy, a.wz, b.wx, b.wy, b.wz, m.seed, tmpCtrl);
-      const col = m.kind === 'record' ? colRecord : m.edgeKind === 0 ? colBranch : colDep;
-      for (let s = 0; s < EDGE_SEGS; s += 1) {
-        const t0 = s / EDGE_SEGS;
-        const t1 = (s + 1) / EDGE_SEGS;
-        const omt0 = 1 - t0;
-        const omt1 = 1 - t1;
-        const vBase = (eIdx * vertsPerEdge + s * 2) * 3;
-        edgePos[vBase] = omt0 * omt0 * a.wx + 2 * omt0 * t0 * tmpCtrl[0] + t0 * t0 * b.wx;
-        edgePos[vBase + 1] = omt0 * omt0 * a.wy + 2 * omt0 * t0 * tmpCtrl[1] + t0 * t0 * b.wy;
-        edgePos[vBase + 2] = omt0 * omt0 * a.wz + 2 * omt0 * t0 * tmpCtrl[2] + t0 * t0 * b.wz;
-        edgePos[vBase + 3] = omt1 * omt1 * a.wx + 2 * omt1 * t1 * tmpCtrl[0] + t1 * t1 * b.wx;
-        edgePos[vBase + 4] = omt1 * omt1 * a.wy + 2 * omt1 * t1 * tmpCtrl[1] + t1 * t1 * b.wy;
-        edgePos[vBase + 5] = omt1 * omt1 * a.wz + 2 * omt1 * t1 * tmpCtrl[2] + t1 * t1 * b.wz;
-        edgeCols[vBase] = col.r;
-        edgeCols[vBase + 1] = col.g;
-        edgeCols[vBase + 2] = col.b;
-        edgeCols[vBase + 3] = col.r;
-        edgeCols[vBase + 4] = col.g;
-        edgeCols[vBase + 5] = col.b;
+      const mhPos = new Float32Array(mCount * 3);
+      const mhCol = new Float32Array(mCount * 3);
+      const mhSize = new Float32Array(mCount);
+      const mhAlpha = new Float32Array(mCount);
+
+      for (let i = 0; i < mCount; i += 1) {
+        const { proj, st } = moonMetaList[i];
+        tempColor.set(proj.accentHex || '#ffd166').lerp(new THREE.Color(0xffffff), 0.55);
+        moonsInstanced.setColorAt(i, tempColor);
+        dummyObj.position.set(0, 0, 0);
+        dummyObj.scale.setScalar(0.0001);
+        dummyObj.updateMatrix();
+        moonsInstanced.setMatrixAt(i, dummyObj.matrix);
+
+        mhCol[i * 3] = proj.accentRgb[0] / 255;
+        mhCol[i * 3 + 1] = proj.accentRgb[1] / 255;
+        mhCol[i * 3 + 2] = proj.accentRgb[2] / 255;
+        mhSize[i] = 10.5 + st.weight * 5.0;
+        mhAlpha[i] = 0;
+      }
+      moonsInstanced.instanceMatrix.needsUpdate = true;
+      if (moonsInstanced.instanceColor) moonsInstanced.instanceColor.needsUpdate = true;
+      scene.add(moonsInstanced);
+      disposables.push(mGeo, mMat);
+
+      const mhGeo = new THREE.BufferGeometry();
+      moonHaloPosAttr = new THREE.BufferAttribute(mhPos, 3);
+      moonHaloPosAttr.setUsage(THREE.DynamicDrawUsage);
+      moonHaloAlphaAttr = new THREE.BufferAttribute(mhAlpha, 1);
+      moonHaloAlphaAttr.setUsage(THREE.DynamicDrawUsage);
+      mhGeo.setAttribute('position', moonHaloPosAttr);
+      mhGeo.setAttribute('aColor', new THREE.BufferAttribute(mhCol, 3));
+      mhGeo.setAttribute('aSize', new THREE.BufferAttribute(mhSize, 1));
+      mhGeo.setAttribute('aAlpha', moonHaloAlphaAttr);
+
+      moonHaloMat = new THREE.ShaderMaterial({
+        vertexShader: MOON_HALO_VERTEX_SHADER,
+        fragmentShader: MOON_HALO_FRAGMENT_SHADER,
+        uniforms: { uPixelRatio: { value: dpr }, uRefDist: { value: 160 } },
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      });
+      moonHaloPoints = new THREE.Points(mhGeo, moonHaloMat);
+      moonHaloPoints.renderOrder = 7;
+      scene.add(moonHaloPoints);
+      disposables.push(mhGeo, moonHaloMat);
+    }
+
+    // 6. Tier 3: ALL 13,666 Real Nodes (1 particle = 1 node) in ONE GPU Points ShaderMaterial
+    totalParticleCount = model.totalParticleCount || 0;
+    const swPos = new Float32Array(totalParticleCount * 3);
+    const swAnch = new Float32Array(totalParticleCount * 3);
+    const swTilt = new Float32Array(totalParticleCount * 2);
+    const swCol = new Float32Array(totalParticleCount * 3);
+    const swSize = new Float32Array(totalParticleCount);
+    const swRev = new Float32Array(totalParticleCount);
+    const swSeed = new Float32Array(totalParticleCount);
+    const swSwirl = new Float32Array(totalParticleCount);
+    const swGal = new Float32Array(totalParticleCount);
+    const swProj = new Float32Array(totalParticleCount);
+
+    let cursor = 0;
+    for (let pIdx = 0; pIdx < projCount; pIdx += 1) {
+      const proj = model.projects[pIdx];
+      const pc = proj.particleCloud;
+      const pCount = proj.particleCount || 0;
+      const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
+      const solarR = Math.max(proj.solarRadius || 16, 10);
+      const swirlDir = pIdx % 2 === 0 ? 1 : -1;
+      const rAcc = proj.accentRgb[0] / 255;
+      const gAcc = proj.accentRgb[1] / 255;
+      const bAcc = proj.accentRgb[2] / 255;
+      const sec = proj.secondaryRgb || proj.accentRgb;
+      const rSec = sec[0] / 255;
+      const gSec = sec[1] / 255;
+      const bSec = sec[2] / 255;
+
+      for (let k = 0; k < pCount; k += 1) {
+        const k5 = k * 5;
+        const r = pc[k5];
+        const theta = pc[k5 + 1];
+        const yOff = pc[k5 + 2];
+        const weight = pc[k5 + 4];
+        const i3 = cursor * 3;
+        const i2 = cursor * 2;
+
+        swPos[i3] = r;
+        swPos[i3 + 1] = theta;
+        swPos[i3 + 2] = yOff;
+        swAnch[i3] = proj.anchor[0];
+        swAnch[i3 + 1] = proj.anchor[1];
+        swAnch[i3 + 2] = proj.anchor[2];
+        swTilt[i2] = tiltX;
+        swTilt[i2 + 1] = tiltY;
+
+        // Subtle blend of accent, secondary, and starlight warmth across orbital bands
+        const mixSec = (k % 5 === 0) ? 0.65 : (k % 3 === 0) ? 0.30 : 0.0;
+        const starWhite = weight > 0.82 ? 0.25 : 0.06;
+        swCol[i3] = lerp(lerp(rAcc, rSec, mixSec), 1.0, starWhite);
+        swCol[i3 + 1] = lerp(lerp(gAcc, gSec, mixSec), 0.99, starWhite);
+        swCol[i3 + 2] = lerp(lerp(bAcc, bSec, mixSec), 0.96, starWhite);
+
+        swSize[cursor] = 2.6 + weight * 4.2;
+        swRev[cursor] = proj.particleRevealTimes[k] ?? proj.swarmRevealStart;
+        swSeed[cursor] = (cursor * 0.6180339887) % 1;
+        swSwirl[cursor] = swirlDir * (0.045 / (0.4 + r / solarR));
+        swGal[cursor] = proj.galaxyIdx;
+        swProj[cursor] = proj.index;
+        cursor += 1;
       }
     }
 
-    const edgeGeo = new THREE.BufferGeometry();
-    edgePosAttr = new THREE.BufferAttribute(edgePos, 3);
-    edgePosAttr.setUsage(THREE.DynamicDrawUsage);
-    edgeGeo.setAttribute('position', edgePosAttr);
-    edgeGeo.setAttribute('aColor', new THREE.BufferAttribute(edgeCols, 3));
-    edgeAlphaAttr = new THREE.BufferAttribute(edgeAlphas, 1);
-    edgeGeo.setAttribute('aAlpha', edgeAlphaAttr);
-    const edgeMat = new THREE.ShaderMaterial({
-      vertexShader: EDGE_VERTEX_SHADER,
-      fragmentShader: EDGE_FRAGMENT_SHADER,
-      transparent: true,
-      depthWrite: false,
-    });
-    baseEdgesLine = new THREE.LineSegments(edgeGeo, edgeMat);
-    baseEdgesLine.renderOrder = 2;
-    scene.add(baseEdgesLine);
+    const swGeo = new THREE.BufferGeometry();
+    swGeo.setAttribute('position', new THREE.BufferAttribute(swPos, 3));
+    swGeo.setAttribute('aAnchor', new THREE.BufferAttribute(swAnch, 3));
+    swGeo.setAttribute('aDiskTilt', new THREE.BufferAttribute(swTilt, 2));
+    swGeo.setAttribute('aColor', new THREE.BufferAttribute(swCol, 3));
+    swGeo.setAttribute('aSize', new THREE.BufferAttribute(swSize, 1));
+    swGeo.setAttribute('aRevealAt', new THREE.BufferAttribute(swRev, 1));
+    swGeo.setAttribute('aSeed', new THREE.BufferAttribute(swSeed, 1));
+    swGeo.setAttribute('aSwirlSpeed', new THREE.BufferAttribute(swSwirl, 1));
+    swGeo.setAttribute('aGalaxyIdx', new THREE.BufferAttribute(swGal, 1));
+    swGeo.setAttribute('aProjectIdx', new THREE.BufferAttribute(swProj, 1));
 
-    // 5. GPU-animated curved Bezier telemetry pulse particles riding across orbital arcs (~880 pulses)
-    const depIndices = [];
-    const branchIndices = [];
-    for (let eIdx = 0; eIdx < edgeMeta.length; eIdx += 1) {
-      if (edgeMeta[eIdx].edgeKind === 1) depIndices.push(eIdx);
-      else branchIndices.push(eIdx);
-    }
-    const chosenEdges = [];
-    const maxPulses = Math.min(880, edgeMeta.length);
-    const rngPulse = createSeededRng(0xBADC0DE);
-    const depStride = Math.max(1, Math.floor(depIndices.length / 620));
-    for (let k = 0; k < depIndices.length && chosenEdges.length < maxPulses; k += depStride) {
-      chosenEdges.push(depIndices[k]);
-    }
-    const brStride = Math.max(1, Math.floor(branchIndices.length / Math.max(1, maxPulses - chosenEdges.length)));
-    for (let k = 0; k < branchIndices.length && chosenEdges.length < maxPulses; k += brStride) {
-      chosenEdges.push(branchIndices[k]);
-    }
-
-    const pCount = Math.max(chosenEdges.length, 1);
-    const pStart = new Float32Array(pCount * 3);
-    const pCtrl = new Float32Array(pCount * 3);
-    const pEnd = new Float32Array(pCount * 3);
-    const pDummy = new Float32Array(pCount * 3);
-    const pPhase = new Float32Array(pCount);
-    const pSpeed = new Float32Array(pCount);
-    const pAlpha = new Float32Array(pCount);
-    const pColorMix = new Float32Array(pCount);
-    pulseMeta = [];
-    for (let i = 0; i < chosenEdges.length; i += 1) {
-      const m = edgeMeta[chosenEdges[i]];
-      pulseMeta.push(m);
-      pStart[i * 3] = m.starA.wx;
-      pStart[i * 3 + 1] = m.starA.wy;
-      pStart[i * 3 + 2] = m.starA.wz;
-      computeQuadArcPoint(m.starA.wx, m.starA.wy, m.starA.wz, m.starB.wx, m.starB.wy, m.starB.wz, m.seed, tmpCtrl);
-      pCtrl[i * 3] = tmpCtrl[0];
-      pCtrl[i * 3 + 1] = tmpCtrl[1];
-      pCtrl[i * 3 + 2] = tmpCtrl[2];
-      pEnd[i * 3] = m.starB.wx;
-      pEnd[i * 3 + 1] = m.starB.wy;
-      pEnd[i * 3 + 2] = m.starB.wz;
-      pPhase[i] = rngPulse();
-      pSpeed[i] = 0.22 + rngPulse() * 0.34;
-      pAlpha[i] = 0.85;
-      pColorMix[i] = m.edgeKind === 0 ? 0.15 : rngPulse() > 0.65 ? 0.92 : 0.32;
-    }
-
-    const pGeo = new THREE.BufferGeometry();
-    pGeo.setAttribute('position', new THREE.BufferAttribute(pDummy, 3));
-    pulseStartAttr = new THREE.BufferAttribute(pStart, 3);
-    pulseStartAttr.setUsage(THREE.DynamicDrawUsage);
-    pulseCtrlAttr = new THREE.BufferAttribute(pCtrl, 3);
-    pulseCtrlAttr.setUsage(THREE.DynamicDrawUsage);
-    pulseEndAttr = new THREE.BufferAttribute(pEnd, 3);
-    pulseEndAttr.setUsage(THREE.DynamicDrawUsage);
-    pulseAlphaAttr = new THREE.BufferAttribute(pAlpha, 1);
-    pGeo.setAttribute('aStart', pulseStartAttr);
-    pGeo.setAttribute('aCtrl', pulseCtrlAttr);
-    pGeo.setAttribute('aEnd', pulseEndAttr);
-    pGeo.setAttribute('aPhase', new THREE.BufferAttribute(pPhase, 1));
-    pGeo.setAttribute('aSpeed', new THREE.BufferAttribute(pSpeed, 1));
-    pGeo.setAttribute('aAlpha', pulseAlphaAttr);
-    pGeo.setAttribute('aColorMix', new THREE.BufferAttribute(pColorMix, 1));
-
-    const pMat = new THREE.ShaderMaterial({
-      vertexShader: PULSE_VERTEX_SHADER,
-      fragmentShader: PULSE_FRAGMENT_SHADER,
+    swarmMat = new THREE.ShaderMaterial({
+      vertexShader: PARTICLE_CLOUD_VERTEX_SHADER,
+      fragmentShader: PARTICLE_CLOUD_FRAGMENT_SHADER,
       uniforms: {
+        uReveal: { value: 0 },
         uTime: { value: 0 },
         uPixelRatio: { value: dpr },
-        uRefDist: { value: Math.max(model.rig.skyRadius * 1.1, 80) },
-        uColorA: { value: new THREE.Color(0xf6ecd8) },
-        uColorB: { value: new THREE.Color(PALETTE.accent) },
+        uRefDist: { value: 165 },
+        uFilterGalaxy: { value: -1 },
+        uSelectedProject: { value: -1 },
       },
       transparent: true,
-      blending: THREE.AdditiveBlending,
       depthWrite: false,
+      blending: THREE.AdditiveBlending,
     });
-    pulsePoints = new THREE.Points(pGeo, pMat);
-    pulsePoints.frustumCulled = false;
-    pulsePoints.renderOrder = 6;
-    scene.add(pulsePoints);
+    swarmPoints = new THREE.Points(swGeo, swarmMat);
+    swarmPoints.renderOrder = 6;
+    scene.add(swarmPoints);
+    disposables.push(swGeo, swarmMat);
 
-    // 6. Luminous Survey Vermilion curved hover/active dependency rays
-    const maxHighlightVerts = 1536;
-    highlightPositions = new Float32Array(maxHighlightVerts * 3);
-    const hlGeo = new THREE.BufferGeometry();
-    hlGeo.setAttribute('position', new THREE.BufferAttribute(highlightPositions, 3));
-    hlGeo.setDrawRange(0, 0);
-    const hlMat = new THREE.LineBasicMaterial({
-      color: new THREE.Color(PALETTE.accent),
+    // 7. Smooth Additive Spotlight & Selection Target Halo Rings (NO straight wireframe lines)
+    spotlightGroup = new THREE.Group();
+    spotlightGroup.visible = false;
+    spotlightGroup.renderOrder = 11;
+    const spotDisposables = [];
+    const ringMats = [];
+    const ringMeshes = [];
+    [1.0, 1.55].forEach((scaleR, idx) => {
+      const rg = new THREE.RingGeometry(scaleR * 0.90, scaleR, 48);
+      const rm = new THREE.MeshBasicMaterial({
+        color: new THREE.Color(0xffd166),
+        transparent: true,
+        opacity: idx === 0 ? 0.85 : 0.45,
+        side: THREE.DoubleSide,
+        depthTest: false,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      });
+      const mesh = new THREE.Mesh(rg, rm);
+      spotlightGroup.add(mesh);
+      ringMats.push(rm);
+      ringMeshes.push(mesh);
+      spotDisposables.push(rg, rm);
+    });
+    spotlightGroup.userData = { ringMats, ringMeshes, disposables: spotDisposables };
+    scene.add(spotlightGroup);
+
+    reticleRingGroup = new THREE.Group();
+    reticleRingGroup.visible = false;
+    reticleRingGroup.renderOrder = 12;
+    const retGeo = new THREE.RingGeometry(1.18, 1.32, 64);
+    const retMat = new THREE.MeshBasicMaterial({
+      color: new THREE.Color(0xffd166),
       transparent: true,
-      opacity: 0.95,
+      opacity: 0.92,
+      side: THREE.DoubleSide,
       depthTest: false,
       depthWrite: false,
-    });
-    highlightEdgesLine = new THREE.LineSegments(hlGeo, hlMat);
-    highlightEdgesLine.renderOrder = 10;
-    scene.add(highlightEdgesLine);
-
-    // 7. Lit InstancedMesh directory moons & source file stars + radial starlight corona halos
-    projectPickEntries = [];
-    recordPickEntries = [];
-    for (let i = 0; i < model.pickableStars.length; i += 1) {
-      const pk = model.pickableStars[i];
-      if (pk.kind === 'record') recordPickEntries.push(pk);
-      else projectPickEntries.push(pk);
-    }
-
-    const starCount = Math.max(projectPickEntries.length, 1);
-    const haloPos = new Float32Array(starCount * 3);
-    const haloSizes = new Float32Array(starCount);
-    const haloAlphas = new Float32Array(starCount);
-    const haloColors = new Float32Array(starCount * 3);
-    const haloGeo = new THREE.BufferGeometry();
-    haloPosAttr = new THREE.BufferAttribute(haloPos, 3);
-    haloPosAttr.setUsage(THREE.DynamicDrawUsage);
-    haloSizeAttr = new THREE.BufferAttribute(haloSizes, 1);
-    haloSizeAttr.setUsage(THREE.DynamicDrawUsage);
-    haloAlphaAttr = new THREE.BufferAttribute(haloAlphas, 1);
-    haloAlphaAttr.setUsage(THREE.DynamicDrawUsage);
-    haloColorAttr = new THREE.BufferAttribute(haloColors, 3);
-    haloColorAttr.setUsage(THREE.DynamicDrawUsage);
-    haloGeo.setAttribute('position', haloPosAttr);
-    haloGeo.setAttribute('aSize', haloSizeAttr);
-    haloGeo.setAttribute('aAlpha', haloAlphaAttr);
-    haloGeo.setAttribute('aColor', haloColorAttr);
-    const haloMat = new THREE.ShaderMaterial({
-      vertexShader: STAR_HALO_VERTEX_SHADER,
-      fragmentShader: STAR_HALO_FRAGMENT_SHADER,
-      uniforms: {
-        uPixelRatio: { value: dpr },
-        uRefDist: { value: Math.max(model.rig.skyRadius * 0.9, 65) },
-      },
-      transparent: true,
       blending: THREE.AdditiveBlending,
-      depthWrite: false,
     });
-    starHaloPoints = new THREE.Points(haloGeo, haloMat);
-    starHaloPoints.frustumCulled = false;
-    starHaloPoints.renderOrder = 5;
-    scene.add(starHaloPoints);
+    const retMesh = new THREE.Mesh(retGeo, retMat);
+    reticleRingGroup.add(retMesh);
+    reticleRingGroup.userData = { mat: retMat, disposables: [retGeo, retMat] };
+    scene.add(reticleRingGroup);
 
-    const sphereGeo = new THREE.IcosahedronGeometry(1, 1);
-    const sphereMat = new THREE.MeshStandardMaterial({
-      color: 0xffffff,
-      emissive: new THREE.Color(0x28211b),
-      emissiveIntensity: 0.48,
-      roughness: 0.30,
-      metalness: 0.24,
-    });
-    projectStarsMesh = new THREE.InstancedMesh(
-      sphereGeo,
-      sphereMat,
-      starCount,
-    );
-    projectStarsMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-    for (let i = 0; i < projectPickEntries.length; i += 1) {
-      const pk = projectPickEntries[i];
-      const kind = pk.star?.kind;
-      const baseR = kind === 'repo' ? 0.0001 : kind === 'dir' ? 0.36 + pk.weight * 0.26 : 0.14 + pk.weight * 0.14;
-      dummyObj.position.set(pk.wx, pk.wy, pk.wz);
-      dummyObj.rotation.set(0, 0, 0);
-      dummyObj.scale.setScalar(baseR);
-      dummyObj.updateMatrix();
-      projectStarsMesh.setMatrixAt(i, dummyObj.matrix);
-      projectStarsMesh.setColorAt(i, tempColor.set(kind === 'dir' ? PALETTE.warmMetal : PALETTE.ink));
-    }
-    projectStarsMesh.instanceMatrix.needsUpdate = true;
-    if (projectStarsMesh.instanceColor) projectStarsMesh.instanceColor.needsUpdate = true;
-    scene.add(projectStarsMesh);
-
-    // Galaxy IV Record milestone crystals
-    const crystalGeo = new THREE.OctahedronGeometry(1, 0);
-    const crystalMat = new THREE.MeshStandardMaterial({
-      color: 0xffffff,
-      emissive: new THREE.Color(0x2a1d0b),
-      emissiveIntensity: 0.38,
-      roughness: 0.26,
-      metalness: 0.60,
-      flatShading: true,
-    });
-    recordCrystalsMesh = new THREE.InstancedMesh(
-      crystalGeo,
-      crystalMat,
-      Math.max(recordPickEntries.length, 1),
-    );
-    recordCrystalsMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-    for (let i = 0; i < recordPickEntries.length; i += 1) {
-      const pk = recordPickEntries[i];
-      const rad = 0.56 + pk.weight * 0.44;
-      dummyObj.position.set(pk.wx, pk.wy, pk.wz);
-      dummyObj.rotation.set(0, 0, 0);
-      dummyObj.scale.set(rad * 0.85, rad * 1.4, rad * 0.85);
-      dummyObj.updateMatrix();
-      recordCrystalsMesh.setMatrixAt(i, dummyObj.matrix);
-      recordCrystalsMesh.setColorAt(i, tempColor.set(PALETTE.warmMetal));
-    }
-    recordCrystalsMesh.instanceMatrix.needsUpdate = true;
-    if (recordCrystalsMesh.instanceColor) recordCrystalsMesh.instanceColor.needsUpdate = true;
-    scene.add(recordCrystalsMesh);
-
-    // 8. Expanded Deep-Space Starfield (1,600 multi-depth background stars spanning [-480..+480])
-    const dsCount = 1600;
-    const rngDeep = createSeededRng(0x57A9F1D);
-    const center = model.rig.worldBounds.center;
-    const uPos = new Float32Array(dsCount * 3);
-    const uSizes = new Float32Array(dsCount);
-    const uShapes = new Float32Array(dsCount);
-    const uAlphas = new Float32Array(dsCount);
-    const uPhases = new Float32Array(dsCount);
-    const uCols = new Float32Array(dsCount * 3);
-    const colIvory = new THREE.Color(0xf3efe6);
-    const colGold = new THREE.Color(0xf2d6a0);
-    const colCool = new THREE.Color(0x9db4d8);
-
-    for (let i = 0; i < dsCount; i += 1) {
-      let sx;
-      let sy;
-      let sz;
-      if (i < model.unchartedStars.length) {
-        const u = model.unchartedStars[i];
-        sx = u.wx;
-        sy = u.wy;
-        sz = u.wz;
-        uSizes[i] = u.size * 1.75;
-        uShapes[i] = u.isRing;
-      } else {
-        // Multi-depth spherical/volumetric starfield across [-480..+480], avoiding inner cluster core
-        const r = 135 + Math.pow(rngDeep(), 0.72) * 345;
-        const theta = rngDeep() * Math.PI * 2;
-        const cosPhi = rngDeep() * 2 - 1;
-        const sinPhi = Math.sqrt(Math.max(0, 1 - cosPhi * cosPhi));
-        sx = center[0] + r * sinPhi * Math.cos(theta);
-        sy = center[1] + r * sinPhi * Math.sin(theta);
-        sz = center[2] + r * cosPhi * 0.92;
-        uSizes[i] = 1.6 + rngDeep() * 3.4;
-        uShapes[i] = rngDeep() > 0.88 ? 1.0 : 0.0;
-      }
-      uPos[i * 3] = sx;
-      uPos[i * 3 + 1] = sy;
-      uPos[i * 3 + 2] = sz;
-      uAlphas[i] = 0.0;
-      uPhases[i] = rngDeep();
-      const tint = rngDeep();
-      const col = tint > 0.72 ? colGold : tint < 0.34 ? colCool : colIvory;
-      uCols[i * 3] = col.r;
-      uCols[i * 3 + 1] = col.g;
-      uCols[i * 3 + 2] = col.b;
-    }
-
-    const uGeo = new THREE.BufferGeometry();
-    uGeo.setAttribute('position', new THREE.BufferAttribute(uPos, 3));
-    uGeo.setAttribute('aSize', new THREE.BufferAttribute(uSizes, 1));
-    uGeo.setAttribute('aShape', new THREE.BufferAttribute(uShapes, 1));
-    deepStarAlphaAttr = new THREE.BufferAttribute(uAlphas, 1);
-    uGeo.setAttribute('aAlpha', deepStarAlphaAttr);
-    uGeo.setAttribute('aPhase', new THREE.BufferAttribute(uPhases, 1));
-    uGeo.setAttribute('aColor', new THREE.BufferAttribute(uCols, 3));
-
-    const uMat = new THREE.ShaderMaterial({
-      vertexShader: DEEP_STAR_VERTEX_SHADER,
-      fragmentShader: DEEP_STAR_FRAGMENT_SHADER,
-      uniforms: {
-        uPixelRatio: { value: dpr },
-        uRefDist: { value: 145.0 },
-        uTime: { value: 0 },
-      },
-      transparent: true,
-      depthWrite: false,
-    });
-    deepStarsPoints = new THREE.Points(uGeo, uMat);
-    deepStarsPoints.renderOrder = 1;
-    scene.add(deepStarsPoints);
-
-    // 9. Animated double concentric radar target lock on hovered/wavefront node
-    reticleMesh = buildSurveyReticleMesh(THREE);
-    scene.add(reticleMesh);
-
-    disposeSceneResources = () => {
-      texCache?.dispose();
-      texCache = null;
-      graticuleMesh?.geometry?.dispose();
-      graticuleMesh?.material?.dispose();
-      originCoreBundle?.disposables?.forEach((d) => d.dispose());
-      transitBundle?.entries.forEach((e) => {
-        e.line.geometry.dispose();
-        e.mat.dispose();
-      });
-      universeAssemblies.forEach((a) => a.dispose());
-      recordOrreryAssembly?.dispose();
-      baseEdgesLine?.geometry?.dispose();
-      baseEdgesLine?.material?.dispose();
-      pulsePoints?.geometry?.dispose();
-      pulsePoints?.material?.dispose();
-      starHaloPoints?.geometry?.dispose();
-      starHaloPoints?.material?.dispose();
-      highlightEdgesLine?.geometry?.dispose();
-      highlightEdgesLine?.material?.dispose();
-      projectStarsMesh?.geometry?.dispose();
-      projectStarsMesh?.material?.dispose();
-      recordCrystalsMesh?.geometry?.dispose();
-      recordCrystalsMesh?.material?.dispose();
-      deepStarsPoints?.geometry?.dispose();
-      deepStarsPoints?.material?.dispose();
-      reticleMesh?.userData?.disposables?.forEach((d) => d.dispose());
-    };
-  }
-
-  function updateVisualAttributes(pose, dt = 0) {
-    if (dt > 0) {
-      targetState.elapsed += dt;
-    }
-    const waveProj = stepAtlasOrbits(model, targetState.elapsed, pose);
-    if (waveProj && waveProj.slug !== lastWaveSlug && !hoveredPick && !pose.flightSlug) {
-      lastWaveSlug = waveProj.slug;
-      const waveHub = waveProj.stars[waveProj.hubIdx] || waveProj.stars[0] || null;
-      if (typeof onScrollFocusChange === 'function') {
-        onScrollFocusChange(waveProj, waveHub);
-      }
-    }
-
-    const activePick = getActivePick();
-    const activeProject = activePick?.kind === 'project' ? activePick.project : null;
-    const projectAlphas = new Float32Array(model.projects.length);
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      projectAlphas[pIdx] = computeConstellationAlpha(
-        model.projects[pIdx],
-        { ...pose, inkOpacity: currentCam.inkOpacity },
-        activeProject,
-        selectedProject,
-      );
-    }
-    const recordAlpha = computeRecordAlpha(
-      { ...pose, inkOpacity: currentCam.inkOpacity },
-      activePick?.kind === 'record',
-    );
-
-    if (pulsePoints?.material?.uniforms?.uTime) {
-      pulsePoints.material.uniforms.uTime.value = targetState.elapsed;
-    }
-    if (deepStarsPoints?.material?.uniforms?.uTime) {
-      deepStarsPoints.material.uniforms.uTime.value = targetState.elapsed;
-    }
-
-    if (originCoreBundle) {
-      if (dt > 0) {
-        originCoreBundle.ringMesh.rotation.z += dt * 0.14;
-      }
-      const sp = Number.isFinite(pose.scrollProgress) ? pose.scrollProgress : 1;
-      for (let cIdx = 0; cIdx < originCoreBundle.carrierEntries.length; cIdx += 1) {
-        const ce = originCoreBundle.carrierEntries[cIdx];
-        const gate = ce.galaxyId === 'axovion' ? 1.0 : ce.galaxyId === 'institutions' ? smoothstep(0.16, 0.34, sp) : ce.galaxyId === 'systems' ? smoothstep(0.40, 0.58, sp) : smoothstep(0.60, 0.76, sp);
-        const carrierGain = (pose.activeGalaxy === ce.galaxyId ? 0.28 : 0.11) * gate;
-        const arr = ce.alphaAttr.array;
-        for (let k = 0; k < arr.length; k += 1) {
-          arr[k] = ce.baseAlphas[k] * carrierGain;
-        }
-        ce.alphaAttr.needsUpdate = true;
-      }
-    }
-
-    // Dynamic vermilion PointLight tracks hovered, active wavefront, or flown-in planet
-    const focusProj =
-      (pose.flightSlug && model.projectBySlug.get(pose.flightSlug)) ||
-      activeProject ||
-      waveProj ||
-      selectedProject ||
-      null;
-    if (focusLight) {
-      if (focusProj) {
-        const fa = focusProj.liveAnchor || focusProj.anchor;
-        focusLight.position.set(fa[0], fa[1] + 5.0, fa[2] + 5.0);
-        focusLight.intensity = pose.flightSlug ? 3.2 : 2.5;
-      } else {
-        focusLight.intensity = 0;
-      }
-    }
-
-    // Update rotating textured planets with progressive scroll genesis scale & gentle upward settle
-    const colAccent = new THREE.Color(PALETTE.accent);
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      const proj = model.projects[pIdx];
-      const assembly = universeAssemblies[pIdx];
-      if (!assembly) continue;
-      const pBloom = proj._bloom || { planet: 1, dirs: 1, files: 1, total: 1 };
-      const alpha = projectAlphas[pIdx];
-      if (alpha < 0.03 || pBloom.planet < 0.03) {
-        assembly.group.visible = false;
-        continue;
-      }
-      assembly.group.visible = true;
-      const la = proj.liveAnchor || proj.anchor;
-      assembly.group.position.set(la[0], la[1], la[2]);
-      assembly.group.scale.setScalar(clamp(pBloom.planet, 0.05, 1.0));
-
-      const isActiveProj =
-        (activeProject && activeProject.slug === proj.slug) ||
-        (waveProj && waveProj.slug === proj.slug) ||
-        (selectedProject && selectedProject.slug === proj.slug) ||
-        (pose.flightSlug && pose.flightSlug === proj.slug);
-
-      if (dt > 0) {
-        const spinMult = isActiveProj ? 1.0 : 0.45;
-        assembly.coreMesh.rotation.y += dt * 0.24 * spinMult;
-        if (assembly.diskMesh) {
-          assembly.diskMesh.rotation.z += dt * 0.08 * spinMult;
-        }
-        for (let r = 0; r < assembly.rings.length; r += 1) {
-          assembly.rings[r].mesh.rotation.z += dt * assembly.rings[r].speed * spinMult;
-        }
-      }
-
-      const opaqueSolid = alpha >= 0.90;
-      assembly.coreMat.opacity = clamp(alpha, 0.08, 1.0);
-      assembly.coreMat.transparent = !opaqueSolid;
-      assembly.coreMat.depthWrite = opaqueSolid;
-      assembly.coreMat.emissiveIntensity =
-        proj.galaxy === 'axovion'
-          ? (isActiveProj ? 1.08 : 0.85)
-          : proj.galaxy === 'systems'
-            ? (isActiveProj ? 0.58 : 0.42)
-            : (isActiveProj ? 0.45 : 0.26);
-
-      if (assembly.atmoMat?.uniforms?.uOpacity) {
-        assembly.atmoMat.uniforms.uOpacity.value = clamp(alpha * (isActiveProj ? 1.12 : 0.80), 0.05, 1.0);
-      }
-      if (assembly.diskMat) {
-        assembly.diskMat.opacity = clamp(alpha * (isActiveProj ? 0.88 : 0.64), 0.04, 0.88);
-      }
-      for (let r = 0; r < assembly.rings.length; r += 1) {
-        const ring = assembly.rings[r];
-        ring.mat.opacity = isActiveProj ? 0.86 : clamp(alpha * 0.56, 0.06, 0.72);
-        if (isActiveProj && r === 0) {
-          ring.mat.color.copy(colAccent);
-        } else {
-          ring.mat.color.setHex(ring.baseColor);
-        }
-      }
-    }
-
-    if (recordOrreryAssembly) {
-      recordOrreryAssembly.group.visible = recordAlpha >= 0.03;
-      if (recordOrreryAssembly.group.visible) {
-        if (dt > 0) {
-          recordOrreryAssembly.coreMesh.rotation.y += dt * 0.20;
-          if (recordOrreryAssembly.diskMesh) {
-            recordOrreryAssembly.diskMesh.rotation.z += dt * 0.07;
-          }
-          for (let r = 0; r < recordOrreryAssembly.rings.length; r += 1) {
-            recordOrreryAssembly.rings[r].mesh.rotation.z += dt * recordOrreryAssembly.rings[r].speed;
-          }
-        }
-        const recOpaque = recordAlpha >= 0.90;
-        recordOrreryAssembly.coreMat.opacity = clamp(recordAlpha, 0.08, 1.0);
-        recordOrreryAssembly.coreMat.transparent = !recOpaque;
-        recordOrreryAssembly.coreMat.depthWrite = recOpaque;
-        if (recordOrreryAssembly.atmoMat?.uniforms?.uOpacity) {
-          recordOrreryAssembly.atmoMat.uniforms.uOpacity.value = clamp(recordAlpha * 0.92, 0.05, 1.0);
-        }
-        if (recordOrreryAssembly.diskMat) {
-          recordOrreryAssembly.diskMat.opacity = clamp(recordAlpha * 0.78, 0.05, 0.85);
-        }
-        for (let r = 0; r < recordOrreryAssembly.rings.length; r += 1) {
-          recordOrreryAssembly.rings[r].mat.opacity = clamp(recordAlpha * 0.72, 0.06, 0.82);
-        }
-      }
-    }
-
-    // Highlight direct curved vermilion rays ONLY on explicit pointer hover or Fly-Inside focus
-    const hoverOrFlightPick = hoveredPick || (pose.flightSlug ? activePick : null);
-    const neighborKeySet = new Set();
-    let hlCount = 0;
-    const HL_SEGS = 6;
-    const tmpHlCtrl = [0, 0, 0];
-    if (hoverOrFlightPick && hoverOrFlightPick.kind === 'project') {
-      const proj = hoverOrFlightPick.project;
-      const src = proj.stars[hoverOrFlightPick.starIdx];
-      const adj = proj.adjacency[hoverOrFlightPick.starIdx] || [];
-      for (let k = 0; k < adj.length; k += 1) {
-        const nbIdx = adj[k].neighbor;
-        neighborKeySet.add(`${proj.index}:${nbIdx}`);
-        if (hlCount + HL_SEGS * 2 <= highlightPositions.length / 3) {
-          const dst = proj.stars[nbIdx];
-          computeQuadArcPoint(src.wx, src.wy, src.wz, dst.wx, dst.wy, dst.wz, k + 7, tmpHlCtrl);
-          for (let s = 0; s < HL_SEGS; s += 1) {
-            const t0 = s / HL_SEGS;
-            const t1 = (s + 1) / HL_SEGS;
-            const omt0 = 1 - t0;
-            const omt1 = 1 - t1;
-            const base = hlCount * 3;
-            highlightPositions[base] = omt0 * omt0 * src.wx + 2 * omt0 * t0 * tmpHlCtrl[0] + t0 * t0 * dst.wx;
-            highlightPositions[base + 1] = omt0 * omt0 * src.wy + 2 * omt0 * t0 * tmpHlCtrl[1] + t0 * t0 * dst.wy;
-            highlightPositions[base + 2] = omt0 * omt0 * src.wz + 2 * omt0 * t0 * tmpHlCtrl[2] + t0 * t0 * dst.wz;
-            highlightPositions[base + 3] = omt1 * omt1 * src.wx + 2 * omt1 * t1 * tmpHlCtrl[0] + t1 * t1 * dst.wx;
-            highlightPositions[base + 4] = omt1 * omt1 * src.wy + 2 * omt1 * t1 * tmpHlCtrl[1] + t1 * t1 * dst.wy;
-            highlightPositions[base + 5] = omt1 * omt1 * src.wz + 2 * omt1 * t1 * tmpHlCtrl[2] + t1 * t1 * dst.wz;
-            hlCount += 2;
-          }
-        }
-      }
-    } else if (hoverOrFlightPick && hoverOrFlightPick.kind === 'record') {
-      const src = model.recordStars[hoverOrFlightPick.starIdx];
-      const adj = model.recordAdjacency[hoverOrFlightPick.starIdx] || [];
-      for (let k = 0; k < adj.length; k += 1) {
-        const nbIdx = adj[k].neighbor;
-        neighborKeySet.add(`record:${nbIdx}`);
-        if (hlCount + HL_SEGS * 2 <= highlightPositions.length / 3) {
-          const dst = model.recordStars[nbIdx];
-          computeQuadArcPoint(src.wx, src.wy, src.wz, dst.wx, dst.wy, dst.wz, k + 3, tmpHlCtrl);
-          for (let s = 0; s < HL_SEGS; s += 1) {
-            const t0 = s / HL_SEGS;
-            const t1 = (s + 1) / HL_SEGS;
-            const omt0 = 1 - t0;
-            const omt1 = 1 - t1;
-            const base = hlCount * 3;
-            highlightPositions[base] = omt0 * omt0 * src.wx + 2 * omt0 * t0 * tmpHlCtrl[0] + t0 * t0 * dst.wx;
-            highlightPositions[base + 1] = omt0 * omt0 * src.wy + 2 * omt0 * t0 * tmpHlCtrl[1] + t0 * t0 * dst.wy;
-            highlightPositions[base + 2] = omt0 * omt0 * src.wz + 2 * omt0 * t0 * tmpHlCtrl[2] + t0 * t0 * dst.wz;
-            highlightPositions[base + 3] = omt1 * omt1 * src.wx + 2 * omt1 * t1 * tmpHlCtrl[0] + t1 * t1 * dst.wx;
-            highlightPositions[base + 4] = omt1 * omt1 * src.wy + 2 * omt1 * t1 * tmpHlCtrl[1] + t1 * t1 * dst.wy;
-            highlightPositions[base + 5] = omt1 * omt1 * src.wz + 2 * omt1 * t1 * tmpHlCtrl[2] + t1 * t1 * dst.wz;
-            hlCount += 2;
-          }
-        }
-      }
-    }
-    highlightEdgesLine.geometry.attributes.position.needsUpdate = true;
-    highlightEdgesLine.geometry.setDrawRange(0, hlCount);
-
-    // Update silky curved orbital arc positions + soft center-fading vertex alphas
-    const EDGE_SEGS = 4;
-    const vertsPerEdge = EDGE_SEGS * 2;
-    const ARC_FADE = [0.16, 0.76, 1.0, 0.76, 0.16];
-    const tmpCurveCtrl = [0, 0, 0];
-    const edgePosArr = edgePosAttr.array;
-    const edgeArr = edgeAlphaAttr.array;
-    let movedEdges = false;
-
-    for (let eIdx = 0; eIdx < edgeMeta.length; eIdx += 1) {
-      const meta = edgeMeta[eIdx];
-      let a = 0;
-      if (meta.kind === 'project') {
-        const proj = model.projects[meta.projectIdx];
-        const pBloom = proj._bloom || { planet: 1, dirs: 1, files: 1, total: 1 };
-        const cAlpha = projectAlphas[meta.projectIdx];
-        const edgeGate = meta.edgeKind === 0 ? pBloom.dirs : pBloom.files;
-        if (cAlpha < 0.03 || edgeGate < 0.04) {
-          a = 0;
-        } else {
-          const sa = meta.starA;
-          const sb = meta.starB;
-          computeQuadArcPoint(sa.wx, sa.wy, sa.wz, sb.wx, sb.wy, sb.wz, meta.seed, tmpCurveCtrl);
-          for (let s = 0; s < EDGE_SEGS; s += 1) {
-            const t0 = s / EDGE_SEGS;
-            const t1 = (s + 1) / EDGE_SEGS;
-            const omt0 = 1 - t0;
-            const omt1 = 1 - t1;
-            const vBase = (eIdx * vertsPerEdge + s * 2) * 3;
-            edgePosArr[vBase] = omt0 * omt0 * sa.wx + 2 * omt0 * t0 * tmpCurveCtrl[0] + t0 * t0 * sb.wx;
-            edgePosArr[vBase + 1] = omt0 * omt0 * sa.wy + 2 * omt0 * t0 * tmpCurveCtrl[1] + t0 * t0 * sb.wy;
-            edgePosArr[vBase + 2] = omt0 * omt0 * sa.wz + 2 * omt0 * t0 * tmpCurveCtrl[2] + t0 * t0 * sb.wz;
-            edgePosArr[vBase + 3] = omt1 * omt1 * sa.wx + 2 * omt1 * t1 * tmpCurveCtrl[0] + t1 * t1 * sb.wx;
-            edgePosArr[vBase + 4] = omt1 * omt1 * sa.wy + 2 * omt1 * t1 * tmpCurveCtrl[1] + t1 * t1 * sb.wy;
-            edgePosArr[vBase + 5] = omt1 * omt1 * sa.wz + 2 * omt1 * t1 * tmpCurveCtrl[2] + t1 * t1 * sb.wz;
-          }
-          movedEdges = true;
-
-          const isActive =
-            (activeProject && activeProject.slug === proj.slug) ||
-            (waveProj && waveProj.slug === proj.slug) ||
-            (pose.flightSlug && pose.flightSlug === proj.slug);
-          const isDep = meta.edgeKind !== 0;
-          const base = isActive
-            ? (isDep ? 0.30 : 0.14)
-            : (pose.phase === 'peak' ? (isDep ? 0.15 : 0.05) : (isDep ? 0.18 : 0.07)) * cAlpha;
-          a = clamp(base * (0.58 + meta.strength * 0.64) * edgeGate, 0.015, 0.42);
-        }
-      } else {
-        a = recordAlpha < 0.03 ? 0 : clamp(recordAlpha * 0.30, 0.02, 0.38);
-      }
-
-      const aBase = eIdx * vertsPerEdge;
-      for (let s = 0; s < EDGE_SEGS; s += 1) {
-        edgeArr[aBase + s * 2] = a * ARC_FADE[s];
-        edgeArr[aBase + s * 2 + 1] = a * ARC_FADE[s + 1];
-      }
-    }
-    if (movedEdges) edgePosAttr.needsUpdate = true;
-    edgeAlphaAttr.needsUpdate = true;
-
-    // Update curved GPU telemetry pulse endpoints + Bezier midpoint controls
-    const pStartArr = pulseStartAttr.array;
-    const pCtrlArr = pulseCtrlAttr.array;
-    const pEndArr = pulseEndAttr.array;
-    const pAlphaArr = pulseAlphaAttr.array;
-    for (let i = 0; i < pulseMeta.length; i += 1) {
-      const m = pulseMeta[i];
-      const proj = m.kind === 'project' ? model.projects[m.projectIdx] : null;
-      const pBloom = proj?._bloom || { dirs: 1, files: 1 };
-      const gate = m.edgeKind === 0 ? pBloom.dirs : pBloom.files;
-      const pa = m.kind === 'project' ? projectAlphas[m.projectIdx] * gate : recordAlpha;
-      if (pa < 0.05) {
-        pAlphaArr[i] = 0;
-        continue;
-      }
-      if (m.kind === 'project') {
-        const b = i * 3;
-        pStartArr[b] = m.starA.wx;
-        pStartArr[b + 1] = m.starA.wy;
-        pStartArr[b + 2] = m.starA.wz;
-        pEndArr[b] = m.starB.wx;
-        pEndArr[b + 1] = m.starB.wy;
-        pEndArr[b + 2] = m.starB.wz;
-        computeQuadArcPoint(m.starA.wx, m.starA.wy, m.starA.wz, m.starB.wx, m.starB.wy, m.starB.wz, m.seed, tmpCurveCtrl);
-        pCtrlArr[b] = tmpCurveCtrl[0];
-        pCtrlArr[b + 1] = tmpCurveCtrl[1];
-        pCtrlArr[b + 2] = tmpCurveCtrl[2];
-      }
-      pAlphaArr[i] = clamp(pa * (m.edgeKind === 0 ? 0.56 : 0.98), 0.04, 0.96);
-    }
-    pulseStartAttr.needsUpdate = true;
-    pulseCtrlAttr.needsUpdate = true;
-    pulseEndAttr.needsUpdate = true;
-    pulseAlphaAttr.needsUpdate = true;
-
-    // Update 1,916 instanced moons (dir) & leaf stars (file) + radiant Additive aura halos
-    const colNeighbor = new THREE.Color(0xeb8463);
-    const colWarm = new THREE.Color(PALETTE.warmMetal);
-    const colIvory = new THREE.Color(PALETTE.ink);
-    const colSteel = new THREE.Color(PALETTE.slateMetal);
-    const hPos = haloPosAttr.array;
-    const hSize = haloSizeAttr.array;
-    const hAlpha = haloAlphaAttr.array;
-    const hCol = haloColorAttr.array;
-
-    for (let i = 0; i < projectPickEntries.length; i += 1) {
-      const pk = projectPickEntries[i];
-      const st = pk.star;
-      const proj = pk.project;
-      const pBloom = proj._bloom || { dirs: 1, files: 1 };
-      const starGate = st.kind === 'dir' ? pBloom.dirs : st.kind === 'file' ? pBloom.files : 1;
-      const baseA = projectAlphas[pk.projectIdx];
-      const isActiveStar = activePick && activePick.pickId === pk.pickId;
-      const isNeighbor = neighborKeySet.has(`${pk.projectIdx}:${pk.starIdx}`);
-
-      if (st.kind === 'repo' || starGate < 0.04 || (baseA < 0.03 && !isActiveStar && !isNeighbor)) {
-        dummyObj.position.set(st.wx, st.wy, st.wz);
-        dummyObj.scale.setScalar(0.0001);
-        dummyObj.updateMatrix();
-        projectStarsMesh.setMatrixAt(i, dummyObj.matrix);
-        hAlpha[i] = 0;
-        continue;
-      }
-
-      const isDir = st.kind === 'dir';
-      const boost = isActiveStar ? 1.48 : isNeighbor ? 1.22 : 1.0;
-      const baseR = isDir ? 0.38 + pk.weight * 0.28 : 0.14 + pk.weight * 0.15;
-      const visScale = clamp(0.68 + baseA * 0.38, 0.56, 1.06) * clamp(starGate, 0.2, 1.0);
-      dummyObj.position.set(st.wx, st.wy, st.wz);
-      dummyObj.rotation.set(0, 0, 0);
-      dummyObj.scale.setScalar(baseR * boost * visScale);
-      dummyObj.updateMatrix();
-      projectStarsMesh.setMatrixAt(i, dummyObj.matrix);
-
-      const orbColor = isActiveStar
-        ? colAccent
-        : isNeighbor
-          ? colNeighbor
-          : isDir
-            ? colWarm
-            : baseA >= 0.45
-              ? colIvory
-              : colSteel;
-      projectStarsMesh.setColorAt(i, orbColor);
-
-      hPos[i * 3] = st.wx;
-      hPos[i * 3 + 1] = st.wy;
-      hPos[i * 3 + 2] = st.wz;
-      hSize[i] = (isDir ? 22.0 + pk.weight * 14.0 : 10.5 + pk.weight * 8.0) * boost * starGate;
-      hAlpha[i] = clamp(baseA * starGate * (isActiveStar ? 0.98 : isDir ? 0.78 : 0.56), 0.04, 0.96);
-      hCol[i * 3] = orbColor.r;
-      hCol[i * 3 + 1] = orbColor.g;
-      hCol[i * 3 + 2] = orbColor.b;
-    }
-    projectStarsMesh.instanceMatrix.needsUpdate = true;
-    if (projectStarsMesh.instanceColor) projectStarsMesh.instanceColor.needsUpdate = true;
-    haloPosAttr.needsUpdate = true;
-    haloSizeAttr.needsUpdate = true;
-    haloAlphaAttr.needsUpdate = true;
-    haloColorAttr.needsUpdate = true;
-
-    // Update Galaxy IV Record crystal instances
-    for (let i = 0; i < recordPickEntries.length; i += 1) {
-      const pk = recordPickEntries[i];
-      const isActiveRec = activePick && activePick.pickId === pk.pickId;
-      if (recordAlpha < 0.03 && !isActiveRec) {
-        dummyObj.position.set(pk.wx, pk.wy, pk.wz);
-        dummyObj.scale.setScalar(0.0001);
-        dummyObj.updateMatrix();
-        recordCrystalsMesh.setMatrixAt(i, dummyObj.matrix);
-        continue;
-      }
-      const rad = (0.56 + pk.weight * 0.44) * (isActiveRec ? 1.42 : 1.0);
-      dummyObj.position.set(pk.wx, pk.wy, pk.wz);
-      dummyObj.rotation.set(0, dt > 0 ? targetState.elapsed * 0.28 : 0, 0);
-      dummyObj.scale.set(rad * 0.85, rad * 1.4, rad * 0.85);
-      dummyObj.updateMatrix();
-      recordCrystalsMesh.setMatrixAt(i, dummyObj.matrix);
-      recordCrystalsMesh.setColorAt(i, isActiveRec ? colAccent : colWarm);
-    }
-    recordCrystalsMesh.instanceMatrix.needsUpdate = true;
-    if (recordCrystalsMesh.instanceColor) recordCrystalsMesh.instanceColor.needsUpdate = true;
-
-    // Update 1,600 deep-space starfield alphas
-    const uArr = deepStarAlphaAttr.array;
-    const baseFieldAlpha = Math.max(currentCam.unchartedOpacity, 0.52);
-    for (let i = 0; i < uArr.length; i += 1) {
-      uArr[i] = i < model.unchartedStars.length ? Math.max(currentCam.unchartedOpacity, 0.44) : baseFieldAlpha * 0.88;
-    }
-    deepStarAlphaAttr.needsUpdate = true;
-
-    // Whisper-soft background celestial guide rings & transit arcs (avoid loud static wire clutter)
-    graticuleMesh.material.opacity = currentCam.graticuleOpacity * 0.28;
-    const slateCol = new THREE.Color(PALETTE.sepia);
-    for (let i = 0; i < transitBundle.entries.length; i += 1) {
-      const entry = transitBundle.entries[i];
-      const isActive =
-        pose.activeGalaxy &&
-        (entry.fromGalaxy === pose.activeGalaxy || entry.toGalaxy === pose.activeGalaxy);
-      entry.mat.color.copy(isActive ? colAccent : slateCol);
-      entry.mat.opacity = isActive
-        ? Math.min(currentCam.transitOpacity * 0.78, 0.32)
-        : currentCam.transitOpacity * 0.26;
-    }
-
-    // Animated Double Concentric Radar Target Lock tracking hovered node OR active scroll wavefront Planet
-    const reticleStar = hoverOrFlightPick || (waveProj ? findProjectHubPick(waveProj) : null) || (selectedProject ? findProjectHubPick(selectedProject) : null);
-    if (reticleStar) {
-      const rPos = reticleStar.star || reticleStar;
-      reticleMesh.visible = true;
-      reticleMesh.position.set(rPos.wx, rPos.wy, rPos.wz);
-      reticleMesh.quaternion.copy(camera.quaternion);
-      const dist = camera.position.distanceTo(reticleMesh.position);
-      let reticleScale = clamp(dist * 0.018, 0.55, 3.6);
-      if (rPos.kind === 'repo' && reticleStar.project) {
-        const pr = reticleStar.project.planetRadius || 1.8;
-        const pScale = reticleStar.project._bloom?.planet ?? 1;
-        reticleScale = Math.max(reticleScale, pr * 1.56 * Math.max(pScale, 0.35));
-      } else if (rPos.kind === 'dir') {
-        reticleScale = Math.max(reticleScale, 1.05);
-      }
-      const pulseBreathe = dt > 0 ? 1 + Math.sin(targetState.elapsed * 3.0) * 0.045 : 1;
-      reticleMesh.scale.setScalar(reticleScale * pulseBreathe);
-      if (dt > 0 && reticleMesh.userData) {
-        reticleMesh.userData.outerRing.rotation.z += dt * 0.55;
-        reticleMesh.userData.innerRing.rotation.z -= dt * 0.72;
-      }
-    } else {
-      reticleMesh.visible = false;
-    }
-  }
-
-  function rebuildPickCache(pose) {
-    const activePick = getActivePick();
-    const activeProject = activePick?.kind === 'project' ? activePick.project : null;
-    projectedPickCache = [];
-    for (let i = 0; i < model.pickableStars.length; i += 1) {
-      const pk = model.pickableStars[i];
-      const alpha =
-        pk.kind === 'project'
-          ? computeConstellationAlpha(pk.project, { ...pose, inkOpacity: currentCam.inkOpacity }, activeProject, selectedProject)
-          : computeRecordAlpha({ ...pose, inkOpacity: currentCam.inkOpacity }, activePick?.kind === 'record');
-      if (alpha < 0.14) continue;
-      const st = pk.star || pk;
-      const pr = projectPoint(st.wx, st.wy, st.wz, cachedBasis);
-      if (!pr || pr.sx < -32 || pr.sx > width + 32 || pr.sy < -32 || pr.sy > height + 32) continue;
-      projectedPickCache.push({ pick: pk, sx: pr.sx, sy: pr.sy, depth: pr.depth });
-    }
+    projectedCoords = new Float32Array((model.pickableStars?.length || 0) * 3);
+    initBloomPipeline();
   }
 
   function renderFrame(snap = false, dt = 0) {
-    if (destroyed || !renderer || !model) return true;
+    if (destroyed || !renderer || !scene || !camera || !model) return;
     if (width <= 1 || height <= 1) measure();
 
-    const pPhase = targetState.phase;
-    const heroBox =
-      activeViewportEl &&
-      (pPhase === 'hero' ||
-        pPhase === 'axovion' ||
-        pPhase === 'institutions' ||
-        pPhase === 'systems' ||
-        pPhase === 'record' ||
-        pPhase === 'peak')
-        ? measureHeroViewportBox(container, activeViewportEl)
-        : null;
-    const pose = computeCameraPose(model, { ...targetState, isPointerHover: Boolean(hoveredPick) }, { width, height, heroBox });
-    const immediate = snap || !currentCam.initialized;
-    const t = immediate ? 1 : 0.085;
+    targetState.elapsed += dt;
+    targetState.revealProgress = revealProgress;
+    targetState.tourTracking = tourTracking;
 
+    // 1. Step 290 glowing orbiting directory moons along diskTilt orbitalRings
+    const elapsed = targetState.elapsed;
+    const activeGalaxyFilter = targetState.focusGalaxy && targetState.focusGalaxy !== 'all' ? targetState.focusGalaxy : null;
+    if (moonsInstanced && moonMetaList.length) {
+      const mhPosArr = moonHaloPosAttr ? moonHaloPosAttr.array : null;
+      const mhAlphaArr = moonHaloAlphaAttr ? moonHaloAlphaAttr.array : null;
+      for (let i = 0; i < moonMetaList.length; i += 1) {
+        const { proj, st } = moonMetaList[i];
+        const [ax, ay, az] = proj.anchor;
+        const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
+        const ang = (st.orbitAngle || 0) + elapsed * (st.orbitSpeed || 0.22) * 0.65;
+        const r = st.orbitRadius || 6.4;
+        const [rx, ry, rz] = rotateDiskXY(Math.cos(ang) * r, Math.sin(ang) * r, 0, tiltX, tiltY);
+        st.wx = ax + rx;
+        st.wy = ay + ry;
+        st.wz = az + rz;
+        if (st.pickEntry) {
+          st.pickEntry.wx = st.wx;
+          st.pickEntry.wy = st.wy;
+          st.pickEntry.wz = st.wz;
+        }
+        const popT = revealProgress >= st.revealAt - 0.0005
+          ? clamp((revealProgress - st.revealAt) / 0.012, 0, 1)
+          : 0;
+        const ease = 1 - Math.pow(1 - popT, 3);
+        const galDim = !activeGalaxyFilter || proj.galaxy === activeGalaxyFilter ? 1.0 : 0.14;
+        const moonR = (0.48 + st.weight * 0.44) * ease;
+        dummyObj.position.set(st.wx, st.wy, st.wz);
+        dummyObj.scale.setScalar(Math.max(moonR, 0.0001));
+        dummyObj.updateMatrix();
+        moonsInstanced.setMatrixAt(i, dummyObj.matrix);
+
+        if (mhPosArr && mhAlphaArr) {
+          mhPosArr[i * 3] = st.wx;
+          mhPosArr[i * 3 + 1] = st.wy;
+          mhPosArr[i * 3 + 2] = st.wz;
+          mhAlphaArr[i] = ease * 0.85 * galDim;
+        }
+      }
+      moonsInstanced.instanceMatrix.needsUpdate = true;
+      if (moonHaloPosAttr) moonHaloPosAttr.needsUpdate = true;
+      if (moonHaloAlphaAttr) moonHaloAlphaAttr.needsUpdate = true;
+    }
+
+    // 2. Sync interactive file/symbol pick coords in diskTilt plane for crisp raycast picking
+    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
+      const proj = model.projects[pIdx];
+      const swirl = (pIdx % 2 === 0 ? 1 : -1) * 0.032;
+      const ang = elapsed * swirl;
+      const ca = Math.cos(ang);
+      const sa = Math.sin(ang);
+      const [ax, ay, az] = proj.anchor;
+      for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
+        const st = proj.stars[sIdx];
+        if (st.kind !== 'repo' && st.kind !== 'dir') {
+          const rx = st.baseWx - ax;
+          const ry = st.baseWy - ay;
+          st.wx = ax + rx * ca - ry * sa;
+          st.wy = ay + rx * sa + ry * ca;
+          st.wz = st.baseWz;
+          if (st.pickEntry) {
+            st.pickEntry.wx = st.wx;
+            st.pickEntry.wy = st.wy;
+            st.pickEntry.wz = st.wz;
+          }
+        }
+      }
+    }
+
+    const heroBox = activeViewportEl ? measureHeroViewportBox(container, activeViewportEl) : null;
+    const pose = computeCameraPose(
+      model,
+      { ...targetState, isPointerHover: Boolean(hoveredPick || coreHovered) },
+      { width, height, heroBox },
+    );
+
+    const revealStats = computeRevealStats(model, revealProgress, targetState.focusGalaxy, isPaused);
+    if (revealStats.activeProject && revealStats.activeProject.slug !== lastWaveSlug) {
+      lastWaveSlug = revealStats.activeProject.slug;
+      if (typeof onScrollFocusChange === 'function') {
+        const hub = revealStats.activeProject.stars[revealStats.activeProject.hubIdx] || revealStats.activeProject.stars[0];
+        onScrollFocusChange(revealStats.activeProject, hub);
+      }
+    }
+
+    const immediate = snap || !currentCam.initialized;
+    const t = immediate ? 1 : 0.135;
     for (let i = 0; i < 3; i += 1) {
       currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], t);
       currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], t);
@@ -2247,36 +1843,153 @@ export function mountAtlasHeroAndSky(options = {}) {
     currentCam.fov = lerp(currentCam.fov, pose.fov, t);
     currentCam.offsetX = lerp(currentCam.offsetX, pose.viewOffsetX || 0, t);
     currentCam.offsetY = lerp(currentCam.offsetY, pose.viewOffsetY || 0, t);
-    currentCam.inkOpacity = lerp(currentCam.inkOpacity, pose.inkOpacity, t);
-    currentCam.graticuleOpacity = lerp(currentCam.graticuleOpacity, pose.graticuleOpacity, t);
-    currentCam.transitOpacity = lerp(currentCam.transitOpacity, pose.transitOpacity, t);
-    currentCam.unchartedOpacity = lerp(currentCam.unchartedOpacity, pose.unchartedOpacity, t);
     currentCam.initialized = true;
 
     camera.fov = currentCam.fov;
     camera.aspect = width / height;
-    if (Math.abs(currentCam.offsetX) > 0.25 || Math.abs(currentCam.offsetY) > 0.25) {
+    if (Math.abs(currentCam.offsetX) > 0.5 || Math.abs(currentCam.offsetY) > 0.5) {
       camera.setViewOffset(width, height, currentCam.offsetX, currentCam.offsetY, width, height);
-    } else if (camera.view && camera.view.enabled) {
-      camera.clearViewOffset();
     } else {
-      camera.updateProjectionMatrix();
+      camera.clearViewOffset();
     }
-
+    camera.updateProjectionMatrix();
     camera.position.set(currentCam.pos[0], currentCam.pos[1], currentCam.pos[2]);
     camera.lookAt(currentCam.target[0], currentCam.target[1], currentCam.target[2]);
     camera.updateMatrixWorld();
 
-    if (scene && scene.fog) {
-      const camDist = Math.hypot(
-        currentCam.pos[0] - currentCam.target[0],
-        currentCam.pos[1] - currentCam.target[1],
-        currentCam.pos[2] - currentCam.target[2],
-      );
-      scene.fog.density = clamp(0.0024 * (185 / Math.max(camDist, 185)), 0.0011, 0.0024);
+    const filterGalIdx = activeGalaxyFilter ? (model.galaxyIndexMap.get(activeGalaxyFilter) ?? -1) : -1;
+    const selectedProjIdx = selectedProject ? selectedProject.index : -1;
+    const hoveredProjIdx = hoveredPick?.kind === 'project' && hoveredPick.project ? hoveredPick.project.index : -1;
+    const activeProjIdx = hoveredProjIdx >= 0 ? hoveredProjIdx : selectedProjIdx;
+
+    if (bgStarMat) {
+      bgStarMat.uniforms.uTime.value = elapsed;
+      bgStarMat.uniforms.uPixelRatio.value = dpr;
+    }
+    if (coreSunMat) {
+      coreSunMat.uniforms.uTime.value = elapsed;
+    }
+    if (coreFlareMesh && coreFlareMat) {
+      coreFlareMesh.quaternion.copy(camera.quaternion);
+      coreFlareMat.uniforms.uTime.value = elapsed;
+    }
+    if (moonHaloMat) {
+      moonHaloMat.uniforms.uPixelRatio.value = dpr;
+      moonHaloMat.uniforms.uRefDist.value = Math.max(pose.dist * 0.90, 60);
     }
 
-    cachedBasis = buildCameraBasis(
+    // Update Tier 1 incandescent planets, aura sprites & glowing orbital tracks
+    for (let i = 0; i < planetEntries.length; i += 1) {
+      const pe = planetEntries[i];
+      pe.globe.rotation.y += dt * pe.spinSpeed;
+      pe.mat.uniforms.uTime.value = elapsed;
+      const pPop = revealProgress >= pe.proj.planetRevealAt - 0.0005
+        ? clamp((revealProgress - pe.proj.planetRevealAt) / 0.015, 0, 1)
+        : 0;
+      const ease = 1 - Math.pow(1 - pPop, 3);
+      pe.group.scale.setScalar(Math.max(ease, 0.0001));
+      const galDim = !activeGalaxyFilter || pe.proj.galaxy === activeGalaxyFilter ? 1.0 : 0.16;
+      const isFocusedOrHover = activeProjIdx === pe.proj.index;
+      const isSpawning = revealStats.activeProject?.index === pe.proj.index && !revealStats.complete;
+      pe.mat.uniforms.uBoost.value = isFocusedOrHover ? 1.0 : isSpawning ? 0.65 : 0.0;
+      pe.atmoMat.uniforms.uOpacity.value = galDim * (isFocusedOrHover ? 1.25 : 1.0);
+      pe.auraMat.opacity = (isFocusedOrHover ? 0.92 : 0.68) * galDim;
+      const ringAlpha = (isFocusedOrHover ? 0.42 : isSpawning ? 0.36 : 0.24) * galDim;
+      for (let r = 0; r < pe.ringMats.length; r += 1) {
+        pe.ringMats[r].uniforms.uOpacity.value = ringAlpha;
+      }
+    }
+
+    if (swarmMat) {
+      swarmMat.uniforms.uReveal.value = revealProgress;
+      swarmMat.uniforms.uTime.value = elapsed;
+      swarmMat.uniforms.uPixelRatio.value = dpr;
+      swarmMat.uniforms.uRefDist.value = Math.max(pose.dist * 0.92, 60);
+      swarmMat.uniforms.uFilterGalaxy.value = filterGalIdx;
+      swarmMat.uniforms.uSelectedProject.value = selectedProjIdx;
+    }
+
+    const activePick = getActivePick();
+    if (reticleRingGroup) {
+      if (coreHovered || coreSelected) {
+        reticleRingGroup.visible = true;
+        reticleRingGroup.position.set(0, 0, 0);
+        reticleRingGroup.quaternion.copy(camera.quaternion);
+        reticleRingGroup.scale.setScalar(7.0);
+        reticleRingGroup.userData.mat.color.set('#ffd166');
+      } else if (activePick) {
+        reticleRingGroup.visible = true;
+        reticleRingGroup.position.set(activePick.wx, activePick.wy, activePick.wz);
+        reticleRingGroup.quaternion.copy(camera.quaternion);
+        const camD = camera.position.distanceTo(reticleRingGroup.position);
+        const rScale = activePick.isHub
+          ? (activePick.project?.planetRadius || 3.8) * 1.38
+          : clamp(camD * 0.016, 0.95, 2.8);
+        reticleRingGroup.scale.setScalar(rScale);
+        const accent = activePick.project?.accentHex || activePick.star?.accentHex || '#ffd166';
+        reticleRingGroup.userData.mat.color.set(accent);
+      } else {
+        reticleRingGroup.visible = false;
+      }
+    }
+
+    if (spotlightGroup) {
+      if (!activePick && !coreSelected && revealStats.activeNode && revealStats.activeProject && !revealStats.complete) {
+        const sn = revealStats.activeNode;
+        const sp = revealStats.activeProject;
+        spotlightGroup.visible = true;
+        spotlightGroup.position.set(sn.wx, sn.wy, sn.wz);
+        spotlightGroup.quaternion.copy(camera.quaternion);
+        const baseScale = sn.kind === 'repo' ? (sp.planetRadius || 3.8) * 1.35 : 2.2;
+        const wave = ((elapsed * 1.65) % 1 + 1) % 1;
+        const { ringMats, ringMeshes } = spotlightGroup.userData;
+        ringMeshes[0].scale.setScalar(baseScale * (0.85 + wave * 1.4));
+        ringMats[0].color.set(sp.accentHex);
+        ringMats[0].opacity = (1 - wave) * 0.9;
+        const wave2 = (wave + 0.45) % 1;
+        ringMeshes[1].scale.setScalar(baseScale * (0.75 + wave2 * 1.3));
+        ringMats[1].color.set(sp.accentHex);
+        ringMats[1].opacity = (1 - wave2) * 0.55;
+      } else {
+        spotlightGroup.visible = false;
+      }
+    }
+
+    if (bloomActive && rtScene && rtBlurA && rtBlurB && bloomBlurScene && bloomCompScene) {
+      try {
+        renderer.setRenderTarget(rtScene);
+        renderer.clear();
+        renderer.render(scene, camera);
+
+        const hw = rtBlurA.width;
+        const hh = rtBlurA.height;
+        bloomBlurMat.uniforms.uTexelSize.value.set(1 / Math.max(hw, 1), 1 / Math.max(hh, 1));
+
+        bloomBlurMat.uniforms.tDiffuse.value = rtScene.texture;
+        bloomBlurMat.uniforms.uDirection.value.set(1, 0);
+        bloomBlurMat.uniforms.uThreshold.value = 0.40;
+        renderer.setRenderTarget(rtBlurA);
+        renderer.render(bloomBlurScene, bloomCam);
+
+        bloomBlurMat.uniforms.tDiffuse.value = rtBlurA.texture;
+        bloomBlurMat.uniforms.uDirection.value.set(0, 1);
+        bloomBlurMat.uniforms.uThreshold.value = 0.0;
+        renderer.setRenderTarget(rtBlurB);
+        renderer.render(bloomBlurScene, bloomCam);
+
+        renderer.setRenderTarget(null);
+        renderer.render(bloomCompScene, bloomCam);
+      } catch {
+        bloomActive = false;
+        renderer.setRenderTarget(null);
+        renderer.render(scene, camera);
+      }
+    } else {
+      renderer.setRenderTarget(null);
+      renderer.render(scene, camera);
+    }
+
+    const basis = buildCameraBasis(
       currentCam.pos,
       currentCam.target,
       currentCam.fov,
@@ -2285,33 +1998,86 @@ export function mountAtlasHeroAndSky(options = {}) {
       currentCam.offsetX,
       currentCam.offsetY,
     );
-    updateVisualAttributes(pose, dt);
-    rebuildPickCache(pose);
+    const oNode = model.originNode || { wx: 0, wy: 0, wz: 0 };
+    coreScreenPt = projectPoint(oNode.wx, oNode.wy, oNode.wz, basis);
 
-    renderer.render(scene, camera);
-    labelOverlay?.update({
-      model,
-      pose,
-      basis: cachedBasis,
-      activePick: hoveredPick || (pose.flightSlug ? getActivePick() : null),
-      selectedProject,
-      width,
-      height,
-    });
-    revealMountedAtlas(container);
+    if (projectedCoords && model.pickableStars) {
+      const pks = model.pickableStars;
+      for (let i = 0; i < pks.length; i += 1) {
+        const pk = pks[i];
+        const i3 = i * 3;
+        const isRev = pk.kind === 'project'
+          ? revealProgress >= pk.star.revealAt - 0.0005
+          : activeGalaxyFilter === 'record' || revealProgress >= 0.72;
+        if (!isRev || (activeGalaxyFilter && pk.galaxyId !== activeGalaxyFilter)) {
+          projectedCoords[i3] = -99999;
+          projectedCoords[i3 + 1] = -99999;
+          projectedCoords[i3 + 2] = -1;
+          continue;
+        }
+        const pr = projectPoint(pk.wx, pk.wy, pk.wz, basis);
+        if (!pr) {
+          projectedCoords[i3] = -99999;
+          projectedCoords[i3 + 1] = -99999;
+          projectedCoords[i3 + 2] = -1;
+        } else {
+          projectedCoords[i3] = pr.sx;
+          projectedCoords[i3 + 1] = pr.sy;
+          projectedCoords[i3 + 2] = pr.depth;
+        }
+      }
+    }
 
-    const activePick = getActivePick();
-    const activeProject = activePick?.kind === 'project' ? activePick.project : null;
-    const baseSig = computeVerifySignature(pose.phase, currentCam.pos, model.projects, cachedBasis, (p) =>
-      computeConstellationAlpha(p, { ...pose, inkOpacity: currentCam.inkOpacity }, activeProject, selectedProject),
-    model.recordStars);
-    const sig = pose.flightSlug ? `${baseSig}:fly=${pose.flightSlug}` : baseSig;
+    if (labelCtx) {
+      labelCtx.save();
+      labelCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      labelCtx.clearRect(0, 0, width, height);
+      drawRadialUniverseOverlay2D(labelCtx, {
+        model,
+        basis,
+        width,
+        height,
+        revealProgress,
+        paused: isPaused,
+        elapsed,
+        revealStats,
+        hoveredPick,
+        selectedPick: focusedPick,
+        coreHovered,
+        coreSelected,
+        focusedSlug: targetState.focusSlug,
+        cameraDist: Math.hypot(currentCam.pos[0], currentCam.pos[1], currentCam.pos[2]),
+        activeGalaxy: activeGalaxyFilter,
+        safeBox: heroBox,
+      });
+      labelCtx.restore();
+    }
+
+    if (typeof window !== 'undefined') {
+      window.__ATLAS_DEBUG__ = {
+        renderMode: 'webgl',
+        particleCount: totalParticleCount,
+        planetCount: model.projects.length,
+        moonCount: moonMetaList.length,
+        bgStarCount,
+        wireframeLineCount: 0,
+        bloomActive: Boolean(bloomActive),
+        revealProgress,
+      };
+    }
+
+    const sig = `${revealStats.phase}:p=${revealStats.projectsRevealed}:n=${revealStats.nodesRevealed}:cam=${Math.round(currentCam.pos[0])},${Math.round(currentCam.pos[1])},${Math.round(currentCam.pos[2])}`;
     if (sig !== lastVerifySig) {
       lastVerifySig = sig;
       container.setAttribute('data-sc-verify-state', sig);
     }
 
-    return false;
+    if (typeof onRevealProgress === 'function' && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
+      lastProgressEmit = revealProgress;
+      onRevealProgress(revealStats);
+    }
+
+    revealMountedAtlas(container);
   }
 
   function startAnimationLoop() {
@@ -2325,6 +2091,9 @@ export function mountAtlasHeroAndSky(options = {}) {
       const cur = typeof now === 'number' ? now : Date.now();
       const dt = Math.min(Math.max((cur - lastTickTime) * 0.001, 0), 0.05);
       lastTickTime = cur;
+      if (!isPaused && revealProgress < 1) {
+        revealProgress = Math.min(1, revealProgress + dt / TOUR_DURATION_SEC);
+      }
       renderFrame(false, dt);
       rafId = window.requestAnimationFrame(tick);
     };
@@ -2333,68 +2102,37 @@ export function mountAtlasHeroAndSky(options = {}) {
 
   function requestRender(snap = false) {
     if (destroyed || isDormant || !renderer || !model) return;
-    if (snap) {
-      renderFrame(true, 0);
-    }
+    if (snap) renderFrame(true, 0);
     startAnimationLoop();
   }
 
-  function pickAtLocal(localX, localY, maxRadius = 24) {
+  function pickAtLocal(localX, localY, maxRadius = 22) {
+    if (coreScreenPt) {
+      const cd = Math.hypot(coreScreenPt.sx - localX, coreScreenPt.sy - localY);
+      if (cd <= 28) return { isCore: true, sx: coreScreenPt.sx, sy: coreScreenPt.sy, depth: coreScreenPt.depth };
+    }
+    if (!model || !projectedCoords) return null;
+    const pks = model.pickableStars;
     let best = null;
-    let bestDistSq = Infinity;
-    const fSlug = targetState.flightSlug;
-
-    // When flown inside a project solar system, prioritize its own repo, dir moons, and file stars
-    if (fSlug) {
-      for (let i = 0; i < projectedPickCache.length; i += 1) {
-        const item = projectedPickCache[i];
-        if (item.pick.kind !== 'project' || item.pick.project?.slug !== fSlug) continue;
-        const dx = item.sx - localX;
-        const dy = item.sy - localY;
-        const d2 = dx * dx + dy * dy;
-        const isRepo = item.pick.star?.kind === 'repo';
-        const hitR = isRepo ? Math.max(maxRadius, 32) : item.pick.star?.kind === 'dir' ? Math.max(maxRadius, 26) : maxRadius;
-        if (d2 < hitR * hitR && d2 < bestDistSq) {
-          bestDistSq = d2;
-          best = item;
-        }
-      }
-      if (best) return best;
-    }
-
-    for (let i = 0; i < projectedPickCache.length; i += 1) {
-      const item = projectedPickCache[i];
-      const dx = item.sx - localX;
-      const dy = item.sy - localY;
-      const d2 = dx * dx + dy * dy;
-      const hitR = item.pick.star?.kind === 'repo' ? Math.max(maxRadius, 30) : maxRadius;
-      if (d2 < hitR * hitR && d2 < bestDistSq) {
-        bestDistSq = d2;
-        best = item;
-      }
-    }
-    if (best) return best;
-
-    // Fallback pass for large textured planet globes in wide view
-    if (cachedBasis && model) {
-      let bestCentroidD2 = Infinity;
-      for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-        const proj = model.projects[pIdx];
-        const assembly = universeAssemblies[pIdx];
-        if (!assembly || !assembly.group.visible) continue;
-        const pr = projectPoint(proj.anchor[0], proj.anchor[1], proj.anchor[2], cachedBasis);
-        if (!pr) continue;
-        const planetPxR = clamp(((proj.planetRadius || 1.8) * cachedBasis.f * height * 0.5) / Math.max(pr.depth, 4), 16, 60);
-        const hitR = Math.max(maxRadius + 8, planetPxR + 8);
-        const dx = pr.sx - localX;
-        const dy = pr.sy - localY;
-        const d2 = dx * dx + dy * dy;
-        if (d2 < hitR * hitR && d2 < bestCentroidD2) {
-          const hubPick = findProjectHubPick(proj);
-          if (hubPick) {
-            bestCentroidD2 = d2;
-            best = { pick: hubPick, sx: pr.sx, sy: pr.sy, depth: pr.depth };
-          }
+    let bestScore = Infinity;
+    for (let i = 0; i < pks.length; i += 1) {
+      const i3 = i * 3;
+      const sx = projectedCoords[i3];
+      const sy = projectedCoords[i3 + 1];
+      const depth = projectedCoords[i3 + 2];
+      if (depth <= 0) continue;
+      const dx = sx - localX;
+      const dy = sy - localY;
+      const d = Math.hypot(dx, dy);
+      const pk = pks[i];
+      const isRepo = pk.isHub || pk.star?.kind === 'repo';
+      const hitR = isRepo ? Math.max(maxRadius, 30) : pk.star?.kind === 'dir' ? Math.max(maxRadius, 24) : maxRadius;
+      if (d <= hitR) {
+        const bias = isRepo ? 0.65 : pk.star?.kind === 'dir' ? 0.82 : 1.0;
+        const score = d * bias;
+        if (score < bestScore) {
+          bestScore = score;
+          best = { pick: pk, sx, sy, depth };
         }
       }
     }
@@ -2402,19 +2140,25 @@ export function mountAtlasHeroAndSky(options = {}) {
   }
 
   function emitHover(hit, clientX, clientY) {
+    const nextCore = Boolean(hit && hit.isCore);
+    const nextPick = hit && !hit.isCore ? hit.pick : null;
     const prevId = hoveredPick ? hoveredPick.pickId : -1;
-    const nextId = hit ? hit.pick.pickId : -1;
-    if (prevId === nextId && !hit) return;
-    hoveredPick = hit ? hit.pick : null;
+    const nextId = nextPick ? nextPick.pickId : -1;
+    if (prevId === nextId && coreHovered === nextCore && !hit) return;
+
+    coreHovered = nextCore;
+    hoveredPick = nextPick;
     if (canvas && !isDragging) {
-      canvas.style.cursor = hoveredPick ? 'pointer' : 'grab';
+      canvas.style.cursor = hoveredPick || coreHovered ? 'pointer' : 'grab';
     }
     if (typeof onHoverStar === 'function') {
-      if (hit) {
+      if (nextCore) {
+        onHoverStar({ project: null, star: model?.originNode, isCore: true, screenX: hit.sx, screenY: hit.sy, clientX, clientY });
+      } else if (nextPick) {
         onHoverStar({
-          project: hit.pick.project,
-          star: hit.pick.star,
-          isRecord: hit.pick.kind === 'record',
+          project: nextPick.project,
+          star: nextPick.star,
+          isRecord: nextPick.kind === 'record',
           screenX: hit.sx,
           screenY: hit.sy,
           clientX,
@@ -2424,9 +2168,7 @@ export function mountAtlasHeroAndSky(options = {}) {
         onHoverStar(null);
       }
     }
-    if (prevId !== nextId) {
-      requestRender(false);
-    }
+    if (prevId !== nextId || coreHovered) requestRender(false);
   }
 
   function onPointerDown(e) {
@@ -2446,9 +2188,9 @@ export function mountAtlasHeroAndSky(options = {}) {
     const lx = e.clientX - rect.left;
     const ly = e.clientY - rect.top;
     if (lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height) {
-      const hit = pickAtLocal(lx, ly, 24);
+      const hit = pickAtLocal(lx, ly, 22);
       emitHover(hit, e.clientX, e.clientY);
-    } else if (hoveredPick) {
+    } else if (hoveredPick || coreHovered) {
       emitHover(null, e.clientX, e.clientY);
     }
   }
@@ -2462,11 +2204,12 @@ export function mountAtlasHeroAndSky(options = {}) {
       lastPtrY = e.clientY;
       draggedDist = Math.hypot(e.clientX - downPtrX, e.clientY - downPtrY);
       if (draggedDist > 4) {
+        tourTracking = false;
         container.classList.add('is-dragging');
         if (canvas) canvas.style.cursor = 'grabbing';
       }
       targetState.userOrbitYaw -= dx * 0.0055;
-      targetState.userOrbitPitch = clamp(targetState.userOrbitPitch + dy * 0.0045, -0.65, 0.65);
+      targetState.userOrbitPitch = clamp(targetState.userOrbitPitch + dy * 0.0045, -0.82, 0.82);
       emitOrbitState();
       requestRender(false);
       return;
@@ -2476,44 +2219,79 @@ export function mountAtlasHeroAndSky(options = {}) {
     const vh = window.innerHeight || 1;
     targetState.pointerX = clamp((e.clientX / vw) * 2 - 1, -1, 1);
     targetState.pointerY = clamp((e.clientY / vh) * 2 - 1, -1, 1);
-    if (isVisible && !document.hidden) {
-      requestRender(false);
-    }
   }
 
   function onWindowPointerUp() {
     if (!isDragging) return;
     isDragging = false;
     container.classList.remove('is-dragging');
-    if (canvas) {
-      canvas.style.cursor = hoveredPick ? 'pointer' : 'grab';
-    }
+    if (canvas) canvas.style.cursor = hoveredPick || coreHovered ? 'pointer' : 'grab';
   }
 
   function onPointerLeave() {
-    if (hoveredPick && !isDragging) emitHover(null, 0, 0);
+    if ((hoveredPick || coreHovered) && !isDragging) emitHover(null, 0, 0);
+  }
+
+  function onWheel(e) {
+    if (destroyed || isDormant || !model) return;
+    e.preventDefault();
+    const factor = clamp(1 + e.deltaY * 0.001, 0.78, 1.28);
+    zoomBy(factor);
+  }
+
+  function clearSelectionInternal(notify = true) {
+    const hadSelection = Boolean(selectedProject || focusedPick || coreSelected || targetState.focusSlug || targetState.focusCore || targetState.flightSlug);
+    selectedProject = null;
+    focusedPick = null;
+    coreSelected = false;
+    selectedPickId = -1;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    if (hadSelection) requestRender(false);
+    if (notify && typeof onClearSelection === 'function') onClearSelection();
   }
 
   function onClick(e) {
     if (destroyed || isDormant || !model || draggedDist > 6) return;
     const rect = container.getBoundingClientRect();
-    const hit = pickAtLocal(e.clientX - rect.left, e.clientY - rect.top, 32);
-    if (!hit) return;
-    if (hit.pick.kind === 'project' && hit.pick.project) {
-      const proj = hit.pick.project;
-      if (typeof onFlightChange === 'function' && targetState.flightSlug !== proj.slug) {
-        flyToProject(proj.slug);
+    const hit = pickAtLocal(e.clientX - rect.left, e.clientY - rect.top, 26);
+    if (!hit) {
+      clearSelectionInternal(true);
+      return;
+    }
+    if (hit.isCore) {
+      if (coreSelected) {
+        clearSelectionInternal(true);
         return;
       }
+      focusCore();
+      if (typeof onSelectCore === 'function') onSelectCore();
+      return;
+    }
+    if (hit.pick.pickId === selectedPickId) {
+      clearSelectionInternal(true);
+      return;
+    }
+    if (hit.pick.kind === 'project' && hit.pick.project) {
+      const proj = hit.pick.project;
+      coreSelected = false;
+      targetState.focusCore = false;
       selectedProject = proj;
       focusedPick = hit.pick;
+      selectedPickId = hit.pick.pickId;
+      targetState.focusSlug = proj.slug;
+      targetState.focusStarId = hit.pick.star?.id || null;
+      tourTracking = false;
       const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
       if (idx >= 0) cycleIdx = idx;
       requestRender(false);
-      if (typeof onSelectProject === 'function') {
-        onSelectProject(proj, hit.pick.star);
-      }
+      if (typeof onSelectProject === 'function') onSelectProject(proj, hit.pick.star);
     } else if (hit.pick.kind === 'record' && typeof onSelectRecord === 'function') {
+      focusedPick = hit.pick;
+      selectedPickId = hit.pick.pickId;
+      requestRender(false);
       onSelectRecord(hit.pick.star);
     }
   }
@@ -2537,84 +2315,24 @@ export function mountAtlasHeroAndSky(options = {}) {
     if (!isDormant) requestRender(true);
   };
 
-  const onHeroScroll = () => {
-    if (destroyed || isDormant || !activeViewportEl || targetState.phase !== 'hero') return;
-    requestRender(false);
-  };
-
-  function disposeWebGL() {
-    if (rafId) {
-      window.cancelAnimationFrame(rafId);
-      rafId = 0;
-    }
-    container.classList.remove('is-dragging');
-    if (canvas) {
-      canvas.removeEventListener('pointerdown', onPointerDown);
-      canvas.removeEventListener('pointermove', onPointerMove);
-      canvas.removeEventListener('pointerleave', onPointerLeave);
-      canvas.removeEventListener('click', onClick);
-      canvas.removeEventListener('webglcontextlost', onContextLost);
-      canvas.remove();
-      canvas = null;
-    }
-    if (labelOverlay) {
-      labelOverlay.destroy();
-      labelOverlay = null;
-    }
-    if (typeof window !== 'undefined') {
-      window.removeEventListener('pointermove', onWindowPointerMove);
-      window.removeEventListener('pointerup', onWindowPointerUp);
-      window.removeEventListener('pointercancel', onWindowPointerUp);
-      window.removeEventListener('resize', onWindowResize);
-      window.removeEventListener('scroll', onHeroScroll);
-    }
-    if (typeof document !== 'undefined') {
-      document.removeEventListener('visibilitychange', onVisibilityChange);
-    }
-    if (resizeObserver) {
-      resizeObserver.disconnect();
-      resizeObserver = null;
-    }
-    if (intersectionObserver) {
-      intersectionObserver.disconnect();
-      intersectionObserver = null;
-    }
-    disposeSceneResources();
-    if (renderer) {
-      renderer.dispose();
-      renderer = null;
-    }
-  }
-
   const ready = (async () => {
-    let rawData = data;
     try {
-      const [threeMod, fetchedData] = await Promise.all([
+      const [threeMod, rawData] = await Promise.all([
         loadThree(),
-        !rawData && dataUrl
-          ? fetch(dataUrl).then((r) => {
-              if (!r.ok) throw new Error(`HTTP ${r.status} fetching ${dataUrl}`);
-              return r.json();
-            })
-          : Promise.resolve(rawData),
+        data
+          ? Promise.resolve(data)
+          : dataUrl
+            ? fetch(dataUrl).then((r) => {
+                if (!r.ok) throw new Error(`Failed to fetch atlas data (${r.status})`);
+                return r.json();
+              })
+            : Promise.reject(new Error('No data or dataUrl supplied')),
       ]);
       if (destroyed) return null;
+
       THREE = threeMod;
-      rawData = fetchedData;
       model = normalizeAtlasData(rawData);
 
-      const initSlug = targetState.focusSlug;
-      const initProj =
-        (initSlug && model.projectBySlug.get(initSlug)) ||
-        (initialFocusSlug !== null ? model.cycleOrder[0] : null);
-      if (initProj) {
-        selectedProject = initProj;
-        targetState.focusSlug = initProj.slug;
-        cycleIdx = model.cycleOrder.findIndex((p) => p.slug === initProj.slug);
-        focusedPick = findProjectHubPick(initProj);
-      }
-
-      prepareAtlasContainer(container, 'webgl');
       canvas = document.createElement('canvas');
       canvas.className = 'atlas-canvas-el';
       canvas.setAttribute('aria-hidden', 'true');
@@ -2624,11 +2342,21 @@ export function mountAtlasHeroAndSky(options = {}) {
       canvas.style.height = '100%';
       canvas.style.display = 'block';
       canvas.style.pointerEvents = 'auto';
-      canvas.style.touchAction = 'pan-y';
+      canvas.style.touchAction = 'none';
       canvas.style.cursor = 'grab';
       container.insertBefore(canvas, container.firstChild);
 
-      labelOverlay = createCartographicLabelOverlay(container);
+      labelCanvas = document.createElement('canvas');
+      labelCanvas.className = 'atlas-canvas-el';
+      labelCanvas.setAttribute('aria-hidden', 'true');
+      labelCanvas.style.position = 'absolute';
+      labelCanvas.style.inset = '0';
+      labelCanvas.style.width = '100%';
+      labelCanvas.style.height = '100%';
+      labelCanvas.style.display = 'block';
+      labelCanvas.style.pointerEvents = 'none';
+      container.insertBefore(labelCanvas, canvas.nextSibling);
+      labelCtx = labelCanvas.getContext ? labelCanvas.getContext('2d') : null;
 
       renderer = new THREE.WebGLRenderer({
         canvas,
@@ -2637,24 +2365,38 @@ export function mountAtlasHeroAndSky(options = {}) {
         powerPreference: 'high-performance',
         preserveDrawingBuffer: isPosterCaptureQuery(),
       });
-      renderer.setClearColor(0x000000, 0);
+      renderer.setClearColor(0x03050c, 1);
       renderer.setPixelRatio(getCappedDpr());
+
+      scene = new THREE.Scene();
+      camera = new THREE.PerspectiveCamera(46, 1.5, 0.5, 1100);
 
       measure();
       buildScene();
+
+      if (initialFocusSlug && model.projectBySlug.has(initialFocusSlug)) {
+        const initProj = model.projectBySlug.get(initialFocusSlug);
+        selectedProject = initProj;
+        targetState.focusSlug = initProj.slug;
+        focusedPick = findProjectHubPick(initProj);
+        selectedPickId = focusedPick ? focusedPick.pickId : -1;
+        revealProgress = 1.0;
+        tourTracking = false;
+      }
 
       canvas.addEventListener('pointerdown', onPointerDown);
       canvas.addEventListener('pointermove', onPointerMove, { passive: true });
       canvas.addEventListener('pointerleave', onPointerLeave, { passive: true });
       canvas.addEventListener('click', onClick);
+      canvas.addEventListener('wheel', onWheel, { passive: false });
       canvas.addEventListener('webglcontextlost', onContextLost, false);
-      window.addEventListener('pointermove', onWindowPointerMove, { passive: true });
-      window.addEventListener('pointerup', onWindowPointerUp, { passive: true });
-      window.addEventListener('pointercancel', onWindowPointerUp, { passive: true });
-      window.addEventListener('resize', onWindowResize, { passive: true });
-      if (activeViewportEl) window.addEventListener('scroll', onHeroScroll, { passive: true });
-      document.addEventListener('visibilitychange', onVisibilityChange);
-
+      if (typeof window !== 'undefined') {
+        window.addEventListener('pointermove', onWindowPointerMove, { passive: true });
+        window.addEventListener('pointerup', onWindowPointerUp, { passive: true });
+        window.addEventListener('pointercancel', onWindowPointerUp, { passive: true });
+        window.addEventListener('resize', onWindowResize, { passive: true });
+      }
+      if (typeof document !== 'undefined') document.addEventListener('visibilitychange', onVisibilityChange);
       if (typeof ResizeObserver !== 'undefined') {
         resizeObserver = new ResizeObserver(() => {
           measure();
@@ -2681,17 +2423,18 @@ export function mountAtlasHeroAndSky(options = {}) {
       }
 
       renderFrame(true, 0);
-      if (isDormant) {
-        labelOverlay?.clear?.();
-      } else {
-        startAnimationLoop();
-      }
+      if (!isDormant) startAnimationLoop();
 
       const info = {
         mode: 'webgl',
         totals: model.totals,
+        totalProjects: model.projects.length,
+        totalNodes: model.totalParticleCount || model.totalProjectStars,
+        totalParticles: model.totalParticleCount || model.totalProjectStars,
+        totalLinks: model.totals?.totalLinks || model.totalProjectEdges,
         projects: model.projects,
         galaxies: model.galaxies,
+        originNode: model.originNode,
         initialProject: selectedProject,
         initialStar: focusedPick ? focusedPick.star : null,
       };
@@ -2699,16 +2442,181 @@ export function mountAtlasHeroAndSky(options = {}) {
       return info;
     } catch (err) {
       if (destroyed) return null;
-      return activateFallback(err?.message || err);
+      return activateFallback(err);
     }
   })();
 
-  function setDormant(dormant) {
-    if (destroyed) return;
-    if (delegateFallback) {
-      delegateFallback.setDormant(dormant);
-      return;
+  function replay() {
+    if (delegateFallback) return delegateFallback.replay();
+    if (destroyed || !model) return;
+    isPaused = false;
+    revealProgress = 0.0;
+    tourTracking = true;
+    targetState.focusGalaxy = null;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = null;
+    focusedPick = null;
+    coreSelected = false;
+    selectedPickId = -1;
+    lastProgressEmit = -1;
+    emitOrbitState();
+    requestRender(true);
+  }
+
+  function togglePause() {
+    if (delegateFallback) return delegateFallback.togglePause();
+    if (destroyed) return isPaused;
+    isPaused = !isPaused;
+    if (model && typeof onRevealProgress === 'function') {
+      onRevealProgress(computeRevealStats(model, revealProgress, targetState.focusGalaxy, isPaused));
     }
+    return isPaused;
+  }
+
+  function skipIntro() {
+    if (delegateFallback) return delegateFallback.skipIntro();
+    if (destroyed || !model) return;
+    revealProgress = 1.0;
+    isPaused = false;
+    tourTracking = false;
+    targetState.focusGalaxy = null;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    lastProgressEmit = -1;
+    requestRender(true);
+  }
+
+  function setGalaxyFilter(galaxy = null) {
+    if (delegateFallback) return delegateFallback.setGalaxyFilter(galaxy);
+    if (destroyed || !model) return;
+    const nextGal = !galaxy || galaxy === 'all' ? null : galaxy;
+    targetState.focusGalaxy = nextGal;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    if (nextGal) {
+      revealProgress = 1.0;
+      tourTracking = false;
+    }
+    lastProgressEmit = -1;
+    requestRender(true);
+  }
+
+  function focusProject(slug) {
+    if (delegateFallback) return delegateFallback.focusProject(slug);
+    if (destroyed || !model) return null;
+    if (!slug) {
+      clearSelectionInternal(false);
+      return null;
+    }
+    const proj = model.projectBySlug.get(slug);
+    if (!proj) return null;
+    revealProgress = Math.max(revealProgress, proj.revealEnd);
+    tourTracking = false;
+    coreSelected = false;
+    targetState.focusCore = false;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = proj;
+    targetState.focusSlug = proj.slug;
+    targetState.focusStarId = null;
+    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
+    if (idx >= 0) cycleIdx = idx;
+    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
+    const pick = findProjectHubPick(proj);
+    focusedPick = pick;
+    selectedPickId = pick ? pick.pickId : -1;
+    hoveredPick = null;
+    requestRender(false);
+    return { project: proj, star: hubStar };
+  }
+
+  function focusNode(projectSlug, starId) {
+    if (delegateFallback) return delegateFallback.focusNode(projectSlug, starId);
+    if (destroyed || !model) return null;
+    const proj = model.projectBySlug.get(projectSlug);
+    if (!proj) return null;
+    revealProgress = Math.max(revealProgress, proj.revealEnd);
+    tourTracking = false;
+    coreSelected = false;
+    targetState.focusCore = false;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = proj;
+    targetState.focusSlug = proj.slug;
+    targetState.focusStarId = starId != null ? String(starId) : null;
+    const pick = findStarPick(proj, starId) || findProjectHubPick(proj);
+    focusedPick = pick;
+    selectedPickId = pick ? pick.pickId : -1;
+    hoveredPick = null;
+    requestRender(false);
+    return { project: proj, star: pick ? pick.star : proj.stars[0] };
+  }
+
+  function focusCore() {
+    if (delegateFallback) return delegateFallback.focusCore();
+    if (destroyed || !model) return;
+    tourTracking = false;
+    selectedProject = null;
+    focusedPick = null;
+    selectedPickId = -1;
+    coreSelected = true;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = true;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    requestRender(false);
+  }
+
+  function clearSelection() {
+    if (delegateFallback) return delegateFallback.clearSelection();
+    if (destroyed) return;
+    clearSelectionInternal(true);
+  }
+
+  function zoomBy(factor = 1) {
+    if (delegateFallback) return delegateFallback.zoomBy(factor);
+    if (destroyed) return;
+    tourTracking = false;
+    const f = typeof factor === 'number' && Number.isFinite(factor) && factor > 0 ? factor : 1;
+    targetState.userZoom = clamp(targetState.userZoom * f, 0.25, 2.5);
+    emitOrbitState();
+    requestRender(false);
+  }
+
+  function resetView() {
+    if (delegateFallback) return delegateFallback.resetView();
+    if (destroyed) return;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    targetState.focusGalaxy = null;
+    targetState.focusSlug = null;
+    targetState.focusStarId = null;
+    targetState.focusCore = false;
+    targetState.flightSlug = null;
+    coreSelected = false;
+    tourTracking = revealProgress < 0.992;
+    emitOrbitState();
+    requestRender(false);
+  }
+
+  function setDormant(dormant) {
+    if (delegateFallback) return delegateFallback.setDormant(dormant);
+    if (destroyed) return;
     const next = Boolean(dormant);
     if (next === isDormant) return;
     isDormant = next;
@@ -2718,198 +2626,68 @@ export function mountAtlasHeroAndSky(options = {}) {
         window.cancelAnimationFrame(rafId);
         rafId = 0;
       }
-      if (hoveredPick) {
-        emitHover(null, 0, 0);
-      }
-      labelOverlay?.clear?.();
+      if (hoveredPick || coreHovered) emitHover(null, 0, 0);
     } else {
       container.classList.remove('is-dormant');
-      wakeSameTick = true;
-      Promise.resolve().then(() => {
-        wakeSameTick = false;
-      });
-      if (renderer && model) {
+      if (model) {
         measure();
-        renderFrame(true, 0);
-        startAnimationLoop();
+        requestRender(true);
       }
     }
   }
 
   function setAtlasTarget({ phase, progress, scrollProgress, focusGalaxy, focusSlug, instant, viewportEl: nextViewportEl } = {}) {
+    if (delegateFallback) {
+      return delegateFallback.setAtlasTarget({ phase, progress, scrollProgress, focusGalaxy, focusSlug, instant, viewportEl: nextViewportEl });
+    }
     if (destroyed) return;
     if (nextViewportEl !== undefined && nextViewportEl !== activeViewportEl) {
       activeViewportEl = nextViewportEl;
       if (resizeObserver && activeViewportEl) resizeObserver.observe(activeViewportEl);
     }
-    const nextPhase = phase !== undefined ? phase : targetState.phase;
-    const nextGalaxy = focusGalaxy !== undefined ? focusGalaxy : targetState.focusGalaxy;
-    if (targetState.flightSlug) {
-      const flightProj = model ? model.projectBySlug.get(targetState.flightSlug) : null;
-      const phaseChanged = phase !== undefined && phase !== flightEntryPhase;
-      const galaxyChanged = focusGalaxy !== undefined && focusGalaxy !== flightEntryGalaxy;
-      const staysInSameGalaxyChip = Boolean(flightProj && nextGalaxy && nextGalaxy === flightProj.galaxy);
-      if ((phaseChanged || galaxyChanged) && !staysInSameGalaxyChip) {
-        exitProjectFlight();
-      } else if (staysInSameGalaxyChip) {
-        flightEntryPhase = nextPhase;
-        flightEntryGalaxy = nextGalaxy;
-      }
-    }
-    if (phase !== undefined) {
-      targetState.phase = nextPhase;
-    }
+    if (phase !== undefined) targetState.phase = phase;
     if (progress !== undefined && Number.isFinite(progress)) targetState.progress = clamp(progress, 0, 1);
     if (scrollProgress !== undefined) {
       targetState.scrollProgress = Number.isFinite(scrollProgress) ? clamp(scrollProgress, 0, 1) : null;
     }
-    if (focusGalaxy !== undefined) targetState.focusGalaxy = focusGalaxy;
-    if (focusSlug !== undefined) {
-      targetState.focusSlug = focusSlug;
-      if (model) {
-        if (focusSlug && model.projectBySlug.has(focusSlug)) {
-          selectedProject = model.projectBySlug.get(focusSlug);
-          focusedPick = findProjectHubPick(selectedProject);
-          const idx = model.cycleOrder.findIndex((p) => p.slug === selectedProject.slug);
-          if (idx >= 0) cycleIdx = idx;
-        } else if (!focusSlug) {
-          selectedProject = null;
-          focusedPick = null;
-        }
+    if (focusGalaxy !== undefined) {
+      targetState.focusGalaxy = !focusGalaxy || focusGalaxy === 'all' ? null : focusGalaxy;
+      if (targetState.focusGalaxy) {
+        revealProgress = 1.0;
+        tourTracking = false;
       }
     }
-    if (delegateFallback) {
-      delegateFallback.setAtlasTarget({ phase, progress, scrollProgress, focusGalaxy, focusSlug, instant, viewportEl: nextViewportEl });
-      return;
+    if (focusSlug !== undefined) {
+      if (focusSlug) focusProject(focusSlug);
+      else clearSelectionInternal(false);
     }
-    requestRender(Boolean(instant) || wakeSameTick);
+    requestRender(Boolean(instant));
   }
 
   function flyToProject(slug) {
-    if (destroyed) return null;
     if (delegateFallback) return delegateFallback.flyToProject(slug);
-    if (!model || !slug) return null;
-    const proj = model.projectBySlug.get(slug);
-    if (!proj) return null;
-    targetState.flightSlug = proj.slug;
-    targetState.focusSlug = proj.slug;
-    flightEntryPhase = targetState.phase;
-    flightEntryGalaxy = targetState.focusGalaxy ?? null;
-    selectedProject = proj;
-    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-    if (idx >= 0) cycleIdx = idx;
-    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
-    const pick = findProjectHubPick(proj);
-    focusedPick = pick;
-    hoveredPick = null;
-    requestRender(false);
-    if (typeof onFlightChange === 'function') {
-      onFlightChange(proj);
+    const res = focusProject(slug);
+    if (res && res.project) {
+      targetState.flightSlug = res.project.slug;
+      if (typeof onFlightChange === 'function') onFlightChange(res.project);
     }
-    const cached = projectedPickCache.find((c) => c.pick === pick);
-    if (typeof onHoverStar === 'function' && hubStar) {
-      onHoverStar({
-        project: proj,
-        star: hubStar,
-        isRecord: false,
-        screenX: cached ? cached.sx : width * 0.5,
-        screenY: cached ? cached.sy : height * 0.5,
-        clientX: 0,
-        clientY: 0,
-      });
-    }
-    return { project: proj, star: hubStar };
+    return res;
   }
 
   function exitProjectFlight() {
+    if (delegateFallback) return delegateFallback.exitProjectFlight();
     if (destroyed) return;
-    if (delegateFallback) {
-      delegateFallback.exitProjectFlight();
-      return;
-    }
     const wasFlying = Boolean(targetState.flightSlug);
     targetState.flightSlug = null;
-    flightEntryPhase = null;
-    flightEntryGalaxy = null;
     if (wasFlying) {
       requestRender(false);
-      if (typeof onFlightChange === 'function') {
-        onFlightChange(null);
-      }
+      if (typeof onFlightChange === 'function') onFlightChange(null);
     }
-  }
-
-  function resetOrbit() {
-    if (destroyed) return;
-    if (delegateFallback) {
-      delegateFallback.resetOrbit();
-      return;
-    }
-    targetState.userOrbitYaw = 0;
-    targetState.userOrbitPitch = 0;
-    targetState.userZoom = 1.0;
-    emitOrbitState();
-    requestRender(false);
-  }
-
-  function zoomBy(factor = 1) {
-    if (destroyed) return;
-    if (delegateFallback) {
-      delegateFallback.zoomBy(factor);
-      return;
-    }
-    const f = typeof factor === 'number' && Number.isFinite(factor) && factor > 0 ? factor : 1;
-    targetState.userZoom = clamp(targetState.userZoom * f, 0.38, 2.15);
-    emitOrbitState();
-    requestRender(false);
-  }
-
-  function focusProject(slug) {
-    if (destroyed) return null;
-    if (delegateFallback) return delegateFallback.focusProject(slug);
-    if (!model) return null;
-    if (!slug) {
-      selectedProject = null;
-      focusedPick = null;
-      targetState.focusSlug = null;
-      emitHover(null, 0, 0);
-      requestRender(false);
-      return null;
-    }
-    const proj = model.projectBySlug.get(slug);
-    if (!proj) return null;
-    selectedProject = proj;
-    targetState.focusSlug = proj.slug;
-    if (targetState.flightSlug && targetState.flightSlug !== proj.slug) {
-      targetState.flightSlug = proj.slug;
-      if (typeof onFlightChange === 'function') onFlightChange(proj);
-    }
-    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-    if (idx >= 0) cycleIdx = idx;
-    const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
-    const pick = findProjectHubPick(proj);
-    focusedPick = pick;
-    hoveredPick = null;
-    requestRender(true);
-    const cached = projectedPickCache.find((c) => c.pick === pick);
-    if (typeof onHoverStar === 'function' && hubStar) {
-      onHoverStar({
-        project: proj,
-        star: hubStar,
-        isRecord: false,
-        screenX: cached ? cached.sx : width * 0.5,
-        screenY: cached ? cached.sy : height * 0.5,
-        clientX: 0,
-        clientY: 0,
-      });
-    }
-    return { project: proj, star: hubStar };
   }
 
   function cycleFocusProject(dir = 1) {
-    if (destroyed) return null;
     if (delegateFallback) return delegateFallback.cycleFocusProject(dir);
-    if (!model || !model.cycleOrder.length) return null;
+    if (destroyed || !model || !model.cycleOrder.length) return null;
     const step = dir < 0 ? -1 : 1;
     const len = model.cycleOrder.length;
     if (cycleIdx < 0 && selectedProject) {
@@ -2919,13 +2697,13 @@ export function mountAtlasHeroAndSky(options = {}) {
     return focusProject(model.cycleOrder[cycleIdx].slug);
   }
 
-  function hitTestClientPoint(clientX, clientY, maxRadius = 28) {
-    if (destroyed) return null;
+  function hitTestClientPoint(clientX, clientY, maxRadius = 26) {
     if (delegateFallback) return delegateFallback.hitTestClientPoint(clientX, clientY, maxRadius);
-    if (!model) return null;
+    if (destroyed || !model) return null;
     const rect = container.getBoundingClientRect();
     const hit = pickAtLocal(clientX - rect.left, clientY - rect.top, maxRadius);
     if (!hit) return null;
+    if (hit.isCore) return { project: null, star: model.originNode, isCore: true, screenX: hit.sx, screenY: hit.sy };
     return {
       project: hit.pick.project,
       star: hit.pick.star,
@@ -2938,7 +2716,6 @@ export function mountAtlasHeroAndSky(options = {}) {
   function destroy() {
     if (destroyed) return;
     destroyed = true;
-    container.classList.remove('is-dormant');
     if (delegateFallback) {
       delegateFallback.destroy();
       delegateFallback = null;
@@ -2950,14 +2727,23 @@ export function mountAtlasHeroAndSky(options = {}) {
 
   return {
     ready,
+    replay,
+    skipIntro,
+    showAll: skipIntro,
+    togglePause,
+    setGalaxyFilter,
+    focusProject,
+    focusNode,
+    focusCore,
+    clearSelection,
+    zoomBy,
+    resetView,
+    resetOrbit: resetView,
     setDormant,
     setAtlasTarget,
-    focusProject,
     cycleFocusProject,
     flyToProject,
     exitProjectFlight,
-    resetOrbit,
-    zoomBy,
     hitTestClientPoint,
     getProjects: () => (delegateFallback ? delegateFallback.getProjects() : model ? model.projects : []),
     getSelectedProject: () => (delegateFallback ? delegateFallback.getSelectedProject() : selectedProject),
@@ -2988,10 +2774,14 @@ export function mountAtlasHeroAndSky(options = {}) {
         : {
             mode: 'webgl',
             dormant: isDormant,
+            paused: isPaused,
+            revealProgress,
             phase: targetState.phase,
             progress: targetState.progress,
             focusGalaxy: targetState.focusGalaxy,
             focusSlug: targetState.focusSlug,
+            focusStarId: targetState.focusStarId,
+            focusCore: targetState.focusCore,
             flightSlug: targetState.flightSlug,
             userOrbitYaw: targetState.userOrbitYaw,
             userOrbitPitch: targetState.userOrbitPitch,
@@ -3014,7 +2804,7 @@ export function mountAtlasHeroAndSky(options = {}) {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  Export 2: mountConstellationViewer                                        */
+/*  Export 2: mountConstellationViewer (Case Studies & Archive Drawer)        */
 /* -------------------------------------------------------------------------- */
 
 export function mountConstellationViewer(options = {}) {
@@ -3118,8 +2908,12 @@ export function mountConstellationViewer(options = {}) {
     }
     if (reticleMesh) {
       scene?.remove(reticleMesh);
-      reticleMesh.geometry.dispose();
-      reticleMesh.material.dispose();
+      if (reticleMesh.userData?.disposables) {
+        reticleMesh.userData.disposables.forEach((d) => d.dispose());
+      } else {
+        reticleMesh.geometry?.dispose?.();
+        reticleMesh.material?.dispose?.();
+      }
       reticleMesh = null;
     }
   }
@@ -3149,9 +2943,7 @@ export function mountConstellationViewer(options = {}) {
       window.removeEventListener('pointerup', onWindowPointerUp);
       window.removeEventListener('pointercancel', onWindowPointerUp);
     }
-    if (typeof document !== 'undefined') {
-      document.removeEventListener('visibilitychange', onVisibilityChange);
-    }
+    if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', onVisibilityChange);
     if (resizeObserver) {
       resizeObserver.disconnect();
       resizeObserver = null;
@@ -3187,6 +2979,15 @@ export function mountConstellationViewer(options = {}) {
       renderer.setSize(width, height, false);
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
+      if (bloomActive && rtScene && rtBlurA && rtBlurB) {
+        const fw = Math.max(Math.round(width * dpr), 2);
+        const fh = Math.max(Math.round(height * dpr), 2);
+        const hw = Math.max(Math.round(fw * 0.5), 2);
+        const hh = Math.max(Math.round(fh * 0.5), 2);
+        rtScene.setSize(fw, fh);
+        rtBlurA.setSize(hw, hh);
+        rtBlurB.setSize(hw, hh);
+      }
     }
     if (labelCanvas) {
       const tw = Math.round(width * dpr);
@@ -3205,7 +3006,6 @@ export function mountConstellationViewer(options = {}) {
     if (!tempColor) tempColor = new THREE.Color();
     if (!texCache) texCache = createProceduralTextureCache(THREE);
 
-    // Polar survey rings
     const ringPos = [];
     const radii = [model.radius * 0.55, model.radius * 0.96];
     const segs = 72;
@@ -3230,9 +3030,10 @@ export function mountConstellationViewer(options = {}) {
     ringMesh = new THREE.LineSegments(rGeo, rMat);
     scene.add(ringMesh);
 
-    // Textured rotating planetary hub core + Fresnel atmosphere + banded disk
     const gId = model.project?.galaxy || 'systems';
-    const texPack = texCache.getPlanetPack(gId, 0);
+    const texPack = model.project?.accentHex
+      ? texCache.getPlanetPackByColor(model.project.accentHex, model.project.secondaryHex, 0)
+      : texCache.getPlanetPack(gId, 0);
     const ringTex = texCache.getRingTexture(gId);
     hubAssembly = createUniverseCoreAssembly(THREE, gId, 1.55, true, 0, texPack, ringTex);
     scene.add(hubAssembly.group);
@@ -3241,7 +3042,6 @@ export function mountConstellationViewer(options = {}) {
       return;
     }
 
-    // Per-edge colored branches & Graphify code links
     const ePos = [];
     const eCols = [];
     const colBranch = new THREE.Color(0x636f85);
@@ -3269,7 +3069,6 @@ export function mountConstellationViewer(options = {}) {
     edgesLine.renderOrder = 2;
     scene.add(edgesLine);
 
-    // Highlight vermilion rays
     const maxHl = Math.max(model.stars.length * 2, 128);
     highlightPositions = new Float32Array(maxHl * 3);
     const hGeo = new THREE.BufferGeometry();
@@ -3286,7 +3085,6 @@ export function mountConstellationViewer(options = {}) {
     highlightLine.renderOrder = 10;
     scene.add(highlightLine);
 
-    // Module stars as lit 3D InstancedMesh polyhedra
     const n = model.stars.length;
     const landmarks = new Set(model.landmarkIndices || []);
     const sGeo = new THREE.IcosahedronGeometry(1, 1);
@@ -3352,15 +3150,10 @@ export function mountConstellationViewer(options = {}) {
     if (width <= 1 || height <= 1) measure();
 
     if (dt > 0) {
-      if (interactive && !isDragging && hoveredIdx < 0) {
-        targetYaw += dt * 0.14;
-      }
+      if (interactive && !isDragging && hoveredIdx < 0) targetYaw += dt * 0.14;
       if (hubAssembly) {
         hubAssembly.coreMesh.rotation.y += dt * 0.24;
         if (hubAssembly.diskMesh) hubAssembly.diskMesh.rotation.z += dt * 0.08;
-        for (let r = 0; r < hubAssembly.rings.length; r += 1) {
-          hubAssembly.rings[r].mesh.rotation.z += dt * hubAssembly.rings[r].speed;
-        }
       }
     }
 
@@ -3470,17 +3263,11 @@ export function mountConstellationViewer(options = {}) {
         dummyObj.updateMatrix();
         starsInstanced.setMatrixAt(i, dummyObj.matrix);
 
-        if (isAct) {
-          starsInstanced.setColorAt(i, colAccent);
-        } else if (isNb) {
-          starsInstanced.setColorAt(i, colNeighbor);
-        } else if (isDir || isLandmark) {
-          starsInstanced.setColorAt(i, colWarm);
-        } else if (activeIdx >= 0) {
-          starsInstanced.setColorAt(i, colSteel);
-        } else {
-          starsInstanced.setColorAt(i, colIvory);
-        }
+        if (isAct) starsInstanced.setColorAt(i, colAccent);
+        else if (isNb) starsInstanced.setColorAt(i, colNeighbor);
+        else if (isDir || isLandmark) starsInstanced.setColorAt(i, colWarm);
+        else if (activeIdx >= 0) starsInstanced.setColorAt(i, colSteel);
+        else starsInstanced.setColorAt(i, colIvory);
 
         const pr = projectPoint(st.wx, st.wy, st.wz, basis);
         if (pr) projectedCache.push({ idx: i, sx: pr.sx, sy: pr.sy, depth: pr.depth });
@@ -3504,7 +3291,6 @@ export function mountConstellationViewer(options = {}) {
     renderer.render(scene, camera);
     renderLabels2D(basis, activeIdx);
     revealMountedAtlas(container);
-
     return false;
   }
 
@@ -3529,9 +3315,7 @@ export function mountConstellationViewer(options = {}) {
 
   function requestRender(snap = false) {
     if (destroyed || !renderer || !model) return;
-    if (snap) {
-      renderFrame(true, 0);
-    }
+    if (snap) renderFrame(true, 0);
     startAnimationLoop();
   }
 

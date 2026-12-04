@@ -4,6 +4,9 @@
   "galaxy": "axovion",
   "domain": "AI Systems & Agents",
   "status": "In Development",
+  "accentHex": "#ff9233",
+  "secondaryHex": "#ffd166",
+  "planetRadius": 4.537,
   "graphSource": "super.json",
   "graphSharedWith": null,
   "granularity": "hierarchy",
@@ -26,6 +29,7 @@
       "kind": "repo",
       "label": "Super: AI Business OS",
       "dir": ".",
+      "dirId": null,
       "x": 0,
       "y": 0,
       "z": 0,
@@ -41,6 +45,7 @@
       "kind": "dir",
       "label": "ai-business-os/src/app",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 0,
       "orbitRadius": 4.427,
       "orbitAngle": 0.262,
@@ -59,6 +64,7 @@
       "kind": "dir",
       "label": "ai-business-os/src/lib",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 0,
       "orbitRadius": 4.264,
       "orbitAngle": 2.662,
@@ -77,6 +83,7 @@
       "kind": "dir",
       "label": "social-scheduler/src/app",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 0,
       "orbitRadius": 4.566,
       "orbitAngle": 5.062,
@@ -95,6 +102,7 @@
       "kind": "dir",
       "label": "ai-knowledge-base/src/app",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 0,
       "orbitRadius": 4.907,
       "orbitAngle": 1.179,
@@ -113,6 +121,7 @@
       "kind": "dir",
       "label": "geo-checker/src/app",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 0,
       "orbitRadius": 5.134,
       "orbitAngle": 3.578,
@@ -131,6 +140,7 @@
       "kind": "dir",
       "label": "mail-wise/src/app",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 0,
       "orbitRadius": 5.252,
       "orbitAngle": 5.978,
@@ -149,6 +159,7 @@
       "kind": "dir",
       "label": "mail-wise/src/lib",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 0,
       "orbitRadius": 5.587,
       "orbitAngle": 2.095,
@@ -167,6 +178,7 @@
       "kind": "dir",
       "label": "ai-knowledge-base/src/lib",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 0,
       "orbitRadius": 5.932,
       "orbitAngle": 4.495,
@@ -185,6 +197,7 @@
       "kind": "dir",
       "label": "social-scheduler/src/lib",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 0,
       "orbitRadius": 6.023,
       "orbitAngle": 0.612,
@@ -203,6 +216,7 @@
       "kind": "dir",
       "label": "mail-wise",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 0,
       "orbitRadius": 6.674,
       "orbitAngle": 3.012,
@@ -221,6 +235,7 @@
       "kind": "dir",
       "label": "geo-checker/src/lib",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 0,
       "orbitRadius": 7.046,
       "orbitAngle": 5.412,
@@ -239,6 +254,7 @@
       "kind": "dir",
       "label": "ai-business-os",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 0,
       "orbitRadius": 6.987,
       "orbitAngle": 1.529,
@@ -257,6 +273,7 @@
       "kind": "dir",
       "label": "social-scheduler",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 0,
       "orbitRadius": 7.371,
       "orbitAngle": 3.929,
@@ -275,6 +292,7 @@
       "kind": "dir",
       "label": "ai-knowledge-base",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 0,
       "orbitRadius": 7.292,
       "orbitAngle": 0.045,
@@ -293,6 +311,7 @@
       "kind": "dir",
       "label": "geo-checker",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 0,
       "orbitRadius": 8.087,
       "orbitAngle": 2.445,
@@ -311,6 +330,7 @@
       "kind": "dir",
       "label": "mail-wise/src/components",
       "dir": "mail-wise/src/components",
+      "dirId": "super-ai-business-os-dir-15",
       "parentIdx": 0,
       "orbitRadius": 7.978,
       "orbitAngle": 4.845,
@@ -329,6 +349,7 @@
       "kind": "dir",
       "label": "ai-knowledge-base/src/components",
       "dir": "ai-knowledge-base/src/components",
+      "dirId": "super-ai-business-os-dir-16",
       "parentIdx": 0,
       "orbitRadius": 8.394,
       "orbitAngle": 0.962,
@@ -347,6 +368,7 @@
       "kind": "dir",
       "label": "(root)",
       "dir": "(root)",
+      "dirId": "super-ai-business-os-dir-17",
       "parentIdx": 0,
       "orbitRadius": 8.609,
       "orbitAngle": 3.362,
@@ -365,6 +387,7 @@
       "kind": "dir",
       "label": "ai-business-os/src/components",
       "dir": "ai-business-os/src/components",
+      "dirId": "super-ai-business-os-dir-18",
       "parentIdx": 0,
       "orbitRadius": 8.637,
       "orbitAngle": 5.762,
@@ -383,6 +406,7 @@
       "kind": "dir",
       "label": "social-scheduler/src/components",
       "dir": "social-scheduler/src/components",
+      "dirId": "super-ai-business-os-dir-19",
       "parentIdx": 0,
       "orbitRadius": 9.265,
       "orbitAngle": 1.879,
@@ -401,6 +425,7 @@
       "kind": "dir",
       "label": "geo-checker/src/components",
       "dir": "geo-checker/src/components",
+      "dirId": "super-ai-business-os-dir-20",
       "parentIdx": 0,
       "orbitRadius": 9.106,
       "orbitAngle": 4.279,
@@ -419,6 +444,7 @@
       "kind": "dir",
       "label": "ai-voice-agent",
       "dir": "ai-voice-agent",
+      "dirId": "super-ai-business-os-dir-21",
       "parentIdx": 0,
       "orbitRadius": 9.604,
       "orbitAngle": 0.396,
@@ -437,6 +463,7 @@
       "kind": "dir",
       "label": "ai-business-os/prisma",
       "dir": "ai-business-os/prisma",
+      "dirId": "super-ai-business-os-dir-22",
       "parentIdx": 0,
       "orbitRadius": 9.486,
       "orbitAngle": 2.796,
@@ -455,6 +482,7 @@
       "kind": "file",
       "label": "Lib / Auth Helpers",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/auth-helpers.js",
       "symbols": [
@@ -474,6 +502,7 @@
       "kind": "file",
       "label": "Lib / Prisma",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/prisma.js",
       "symbols": [
@@ -493,6 +522,7 @@
       "kind": "file",
       "label": "Ai / Brain",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/ai/brain.js",
       "symbols": [
@@ -512,6 +542,7 @@
       "kind": "file",
       "label": "Lib / Config",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/config.js",
       "symbols": [
@@ -530,6 +561,7 @@
       "kind": "file",
       "label": "Lib / Config",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/config.js",
       "symbols": [
@@ -549,6 +581,7 @@
       "kind": "file",
       "label": "Lib / Config",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 9,
       "file": "social-scheduler/src/lib/config.js",
       "symbols": [
@@ -567,6 +600,7 @@
       "kind": "file",
       "label": "Lib / Auth",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 8,
       "file": "ai-knowledge-base/src/lib/auth.js",
       "symbols": [
@@ -586,6 +620,7 @@
       "kind": "file",
       "label": "Lib / Auth",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 9,
       "file": "social-scheduler/src/lib/auth.js",
       "symbols": [
@@ -605,6 +640,7 @@
       "kind": "file",
       "label": "Messages / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
       "symbols": [
@@ -623,6 +659,7 @@
       "kind": "file",
       "label": "Ai / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/ai/route.js",
       "symbols": [
@@ -641,6 +678,7 @@
       "kind": "file",
       "label": "Lib / Config",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 8,
       "file": "ai-knowledge-base/src/lib/config.js",
       "symbols": [
@@ -659,6 +697,7 @@
       "kind": "file",
       "label": "Lib / Prisma",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 8,
       "file": "ai-knowledge-base/src/lib/prisma.js",
       "symbols": [
@@ -678,6 +717,7 @@
       "kind": "file",
       "label": "Mail Wise / Package",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 10,
       "file": "mail-wise/package.json",
       "symbols": [
@@ -697,6 +737,7 @@
       "kind": "file",
       "label": "Services / Billing",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 8,
       "file": "ai-knowledge-base/src/lib/services/billing.js",
       "symbols": [
@@ -716,6 +757,7 @@
       "kind": "file",
       "label": "Lib / Config",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 11,
       "file": "geo-checker/src/lib/config.js",
       "symbols": [
@@ -734,6 +776,7 @@
       "kind": "file",
       "label": "Services / Billing",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 11,
       "file": "geo-checker/src/lib/services/billing.js",
       "symbols": [
@@ -753,6 +796,7 @@
       "kind": "file",
       "label": "Services / Billing",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/services/billing.js",
       "symbols": [
@@ -772,6 +816,7 @@
       "kind": "file",
       "label": "Services / Billing",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 9,
       "file": "social-scheduler/src/lib/services/billing.js",
       "symbols": [
@@ -791,6 +836,7 @@
       "kind": "file",
       "label": "Sources / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/kb/[id]/sources/route.js",
       "symbols": [
@@ -809,6 +855,7 @@
       "kind": "file",
       "label": "Ai / Rag",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/ai/rag.js",
       "symbols": [
@@ -828,6 +875,7 @@
       "kind": "file",
       "label": "Email / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/email/route.js",
       "symbols": [
@@ -846,6 +894,7 @@
       "kind": "file",
       "label": "Geo / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/geo/route.js",
       "symbols": [
@@ -864,6 +913,7 @@
       "kind": "file",
       "label": "Marketing / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/marketing/route.js",
       "symbols": [
@@ -882,6 +932,7 @@
       "kind": "file",
       "label": "Services / Billing",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/services/billing.js",
       "symbols": [
@@ -901,6 +952,7 @@
       "kind": "file",
       "label": "Lib / Auth",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 11,
       "file": "geo-checker/src/lib/auth.js",
       "symbols": [
@@ -920,6 +972,7 @@
       "kind": "file",
       "label": "Services / Ai",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/services/ai.js",
       "symbols": [
@@ -938,6 +991,7 @@
       "kind": "file",
       "label": "Lib / Prisma",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 11,
       "file": "geo-checker/src/lib/prisma.js",
       "symbols": [
@@ -957,6 +1011,7 @@
       "kind": "file",
       "label": "Voice / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/voice/route.js",
       "symbols": [
@@ -975,6 +1030,7 @@
       "kind": "file",
       "label": "Ai / Prompts",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/ai/prompts.js",
       "symbols": [
@@ -993,6 +1049,7 @@
       "kind": "file",
       "label": "Services / User",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/services/user.js",
       "symbols": [
@@ -1012,6 +1069,7 @@
       "kind": "file",
       "label": "Services / User",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 8,
       "file": "ai-knowledge-base/src/lib/services/user.js",
       "symbols": [
@@ -1031,6 +1089,7 @@
       "kind": "file",
       "label": "Lib / Auth",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/auth.js",
       "symbols": [
@@ -1050,6 +1109,7 @@
       "kind": "file",
       "label": "Ai Business Os / Package",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/package.json",
       "symbols": [
@@ -1069,6 +1129,7 @@
       "kind": "file",
       "label": "Messages / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
       "symbols": [
@@ -1088,6 +1149,7 @@
       "kind": "file",
       "label": "Sources / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/kb/[id]/sources/route.js",
       "symbols": [
@@ -1106,6 +1168,7 @@
       "kind": "file",
       "label": "Kb / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/kb/route.js",
       "symbols": [
@@ -1124,6 +1187,7 @@
       "kind": "file",
       "label": "Generation / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/generation/route.js",
       "symbols": [
@@ -1143,6 +1207,7 @@
       "kind": "file",
       "label": "Mail Wise / Page",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/page.js",
       "symbols": [
@@ -1162,6 +1227,7 @@
       "kind": "file",
       "label": "Lib / Prisma",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/prisma.js",
       "symbols": [
@@ -1181,6 +1247,7 @@
       "kind": "file",
       "label": "Posts / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/posts/route.js",
       "symbols": [
@@ -1200,6 +1267,7 @@
       "kind": "file",
       "label": "Lib / Prisma",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 9,
       "file": "social-scheduler/src/lib/prisma.js",
       "symbols": [
@@ -1219,6 +1287,7 @@
       "kind": "file",
       "label": "Creations / Route",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/api/creations/route.js",
       "symbols": [
@@ -1237,6 +1306,7 @@
       "kind": "file",
       "label": "Keys / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/user/keys/route.js",
       "symbols": [
@@ -1255,6 +1325,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Layout",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/layout.js",
       "symbols": [
@@ -1274,6 +1345,7 @@
       "kind": "file",
       "label": "Geo Checker / Layout",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/layout.js",
       "symbols": [
@@ -1293,6 +1365,7 @@
       "kind": "file",
       "label": "Mail Wise / Layout",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/layout.js",
       "symbols": [
@@ -1312,6 +1385,7 @@
       "kind": "file",
       "label": "Services / Voice",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/services/voice.js",
       "symbols": [
@@ -1331,6 +1405,7 @@
       "kind": "file",
       "label": "Creations / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/creations/route.js",
       "symbols": [
@@ -1350,6 +1425,7 @@
       "kind": "file",
       "label": "Social Scheduler / Layout",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/layout.js",
       "symbols": [
@@ -1369,6 +1445,7 @@
       "kind": "file",
       "label": "Chat / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/kb/[id]/chat/route.js",
       "symbols": [
@@ -1387,6 +1464,7 @@
       "kind": "file",
       "label": "Kb / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/kb/route.js",
       "symbols": [
@@ -1405,6 +1483,7 @@
       "kind": "file",
       "label": "Apikey / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/user/apikey/route.js",
       "symbols": [
@@ -1423,6 +1502,7 @@
       "kind": "file",
       "label": "Ai / File Parsers",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/ai/file-parsers.js",
       "symbols": [
@@ -1442,6 +1522,7 @@
       "kind": "file",
       "label": "Ai Voice Agent / App",
       "dir": "ai-voice-agent",
+      "dirId": "super-ai-business-os-dir-21",
       "parentIdx": 22,
       "file": "ai-voice-agent/app.py",
       "symbols": [
@@ -1461,6 +1542,7 @@
       "kind": "file",
       "label": "Layout / DashboardShell",
       "dir": "ai-business-os/src/components",
+      "dirId": "super-ai-business-os-dir-18",
       "parentIdx": 19,
       "file": "ai-business-os/src/components/layout/DashboardShell.jsx",
       "symbols": [
@@ -1479,6 +1561,7 @@
       "kind": "file",
       "label": "Lib / Auth",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/auth.js",
       "symbols": [
@@ -1498,6 +1581,7 @@
       "kind": "file",
       "label": "Services / Keys",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/services/keys.js",
       "symbols": [
@@ -1516,6 +1600,7 @@
       "kind": "file",
       "label": "Services / User",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 11,
       "file": "geo-checker/src/lib/services/user.js",
       "symbols": [
@@ -1535,6 +1620,7 @@
       "kind": "file",
       "label": "Components / Navbar",
       "dir": "mail-wise/src/components",
+      "dirId": "super-ai-business-os-dir-15",
       "parentIdx": 16,
       "file": "mail-wise/src/components/Navbar.js",
       "symbols": [
@@ -1554,6 +1640,7 @@
       "kind": "file",
       "label": "Services / User",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/services/user.js",
       "symbols": [
@@ -1573,6 +1660,7 @@
       "kind": "file",
       "label": "Components / Navbar",
       "dir": "social-scheduler/src/components",
+      "dirId": "super-ai-business-os-dir-19",
       "parentIdx": 20,
       "file": "social-scheduler/src/components/Navbar.js",
       "symbols": [
@@ -1592,6 +1680,7 @@
       "kind": "file",
       "label": "Services / User",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 9,
       "file": "social-scheduler/src/lib/services/user.js",
       "symbols": [
@@ -1611,6 +1700,7 @@
       "kind": "file",
       "label": "Social Scheduler / Package",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 13,
       "file": "social-scheduler/package.json",
       "symbols": [
@@ -1630,6 +1720,7 @@
       "kind": "file",
       "label": "Ai Business Os / Layout",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/layout.js",
       "symbols": [
@@ -1649,6 +1740,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/billing/checkout/route.js",
       "symbols": [
@@ -1667,6 +1759,7 @@
       "kind": "file",
       "label": "Id / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/marketing/posts/[id]/route.js",
       "symbols": [
@@ -1685,6 +1778,7 @@
       "kind": "file",
       "label": "Layout / Sidebar",
       "dir": "ai-business-os/src/components",
+      "dirId": "super-ai-business-os-dir-18",
       "parentIdx": 19,
       "file": "ai-business-os/src/components/layout/Sidebar.jsx",
       "symbols": [
@@ -1704,6 +1798,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Package",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 14,
       "file": "ai-knowledge-base/package.json",
       "symbols": [
@@ -1723,6 +1818,7 @@
       "kind": "file",
       "label": "Chat / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/route.js",
       "symbols": [
@@ -1741,6 +1837,7 @@
       "kind": "file",
       "label": "Geo Checker / Package",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 15,
       "file": "geo-checker/package.json",
       "symbols": [
@@ -1760,6 +1857,7 @@
       "kind": "file",
       "label": "Ai Business Os / Providers",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/providers.js",
       "symbols": [
@@ -1779,6 +1877,7 @@
       "kind": "file",
       "label": "Apikey / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/user/apikey/route.js",
       "symbols": [
@@ -1797,6 +1896,7 @@
       "kind": "file",
       "label": "Next",
       "dir": "(root)",
+      "dirId": "super-ai-business-os-dir-17",
       "parentIdx": 18,
       "file": "next",
       "symbols": [],
@@ -1813,6 +1913,7 @@
       "kind": "file",
       "label": "Id / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/posts/[id]/route.js",
       "symbols": [
@@ -1831,6 +1932,7 @@
       "kind": "file",
       "label": "Id / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/social/accounts/[id]/route.js",
       "symbols": [
@@ -1849,6 +1951,7 @@
       "kind": "file",
       "label": "Pricing / Page",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/pricing/page.js",
       "symbols": [
@@ -1868,6 +1971,7 @@
       "kind": "file",
       "label": "Layout / Topbar",
       "dir": "ai-business-os/src/components",
+      "dirId": "super-ai-business-os-dir-18",
       "parentIdx": 19,
       "file": "ai-business-os/src/components/layout/Topbar.jsx",
       "symbols": [
@@ -1886,6 +1990,7 @@
       "kind": "file",
       "label": "Lib / Stripe",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 2,
       "file": "ai-business-os/src/lib/stripe.js",
       "symbols": [
@@ -1904,6 +2009,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/checkout/route.js",
       "symbols": [
@@ -1922,6 +2028,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/stripe/checkout/route.js",
       "symbols": [
@@ -1940,6 +2047,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Providers",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/providers.js",
       "symbols": [
@@ -1959,6 +2067,7 @@
       "kind": "file",
       "label": "Components / Navbar",
       "dir": "ai-knowledge-base/src/components",
+      "dirId": "super-ai-business-os-dir-16",
       "parentIdx": 17,
       "file": "ai-knowledge-base/src/components/Navbar.js",
       "symbols": [
@@ -1978,6 +2087,7 @@
       "kind": "file",
       "label": "Lib / Stripe",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 8,
       "file": "ai-knowledge-base/src/lib/stripe.js",
       "symbols": [
@@ -1996,6 +2106,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/checkout/route.js",
       "symbols": [
@@ -2014,6 +2125,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/stripe/checkout/route.js",
       "symbols": [
@@ -2032,6 +2144,7 @@
       "kind": "file",
       "label": "Geo Checker / Providers",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/providers.js",
       "symbols": [
@@ -2051,6 +2164,7 @@
       "kind": "file",
       "label": "Components / Navbar",
       "dir": "geo-checker/src/components",
+      "dirId": "super-ai-business-os-dir-20",
       "parentIdx": 21,
       "file": "geo-checker/src/components/Navbar.js",
       "symbols": [
@@ -2070,6 +2184,7 @@
       "kind": "file",
       "label": "Lib / Stripe",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 11,
       "file": "geo-checker/src/lib/stripe.js",
       "symbols": [
@@ -2088,6 +2203,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/api/billing/checkout/route.js",
       "symbols": [
@@ -2106,6 +2222,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/api/checkout/route.js",
       "symbols": [
@@ -2124,6 +2241,7 @@
       "kind": "file",
       "label": "Mail Wise / Providers",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/providers.js",
       "symbols": [
@@ -2143,6 +2261,7 @@
       "kind": "file",
       "label": "Lib / Stripe",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 7,
       "file": "mail-wise/src/lib/stripe.js",
       "symbols": [
@@ -2161,6 +2280,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/checkout/route.js",
       "symbols": [
@@ -2179,6 +2299,7 @@
       "kind": "file",
       "label": "Accounts / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/social/accounts/route.js",
       "symbols": [
@@ -2197,6 +2318,7 @@
       "kind": "file",
       "label": "Connect / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/social/youtube/connect/route.js",
       "symbols": [
@@ -2215,6 +2337,7 @@
       "kind": "file",
       "label": "Checkout / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/stripe/checkout/route.js",
       "symbols": [
@@ -2233,6 +2356,7 @@
       "kind": "file",
       "label": "Social Scheduler / Providers",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/providers.js",
       "symbols": [
@@ -2252,6 +2376,7 @@
       "kind": "file",
       "label": "Lib / Stripe",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 9,
       "file": "social-scheduler/src/lib/stripe.js",
       "symbols": [
@@ -2270,6 +2395,7 @@
       "kind": "file",
       "label": "Dashboard / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/page.js",
       "symbols": [
@@ -2289,6 +2415,7 @@
       "kind": "file",
       "label": "Prisma / Seed",
       "dir": "ai-business-os/prisma",
+      "dirId": "super-ai-business-os-dir-22",
       "parentIdx": 23,
       "file": "ai-business-os/prisma/seed.js",
       "symbols": [
@@ -2308,6 +2435,7 @@
       "kind": "file",
       "label": "Settings / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/settings/page.js",
       "symbols": [
@@ -2327,6 +2455,7 @@
       "kind": "file",
       "label": "Pricing / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/pricing/page.js",
       "symbols": [
@@ -2346,6 +2475,7 @@
       "kind": "file",
       "label": "Pricing / Page",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/pricing/page.js",
       "symbols": [
@@ -2365,6 +2495,7 @@
       "kind": "file",
       "label": "Muapi / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/webhook/muapi/route.js",
       "symbols": [
@@ -2384,6 +2515,7 @@
       "kind": "file",
       "label": "Pricing / Page",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/pricing/page.js",
       "symbols": [
@@ -2403,6 +2535,7 @@
       "kind": "file",
       "label": "Webhook / Route",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/api/billing/webhook/route.js",
       "symbols": [
@@ -2422,6 +2555,7 @@
       "kind": "file",
       "label": "Gallery / Page",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/gallery/page.js",
       "symbols": [
@@ -2441,6 +2575,7 @@
       "kind": "file",
       "label": "Pricing / Page",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/pricing/page.js",
       "symbols": [
@@ -2460,6 +2595,7 @@
       "kind": "file",
       "label": "Components / CustomSelect",
       "dir": "mail-wise/src/components",
+      "dirId": "super-ai-business-os-dir-15",
       "parentIdx": 16,
       "file": "mail-wise/src/components/CustomSelect.jsx",
       "symbols": [
@@ -2479,6 +2615,7 @@
       "kind": "file",
       "label": "...nextauth / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/auth/[...nextauth]/route.js",
       "symbols": [
@@ -2498,6 +2635,7 @@
       "kind": "file",
       "label": "Webhook / Route",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/api/stripe/webhook/route.js",
       "symbols": [
@@ -2516,6 +2654,7 @@
       "kind": "file",
       "label": "Billing / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/billing/page.js",
       "symbols": [
@@ -2535,6 +2674,7 @@
       "kind": "file",
       "label": "Email / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/email/page.js",
       "symbols": [
@@ -2554,6 +2694,7 @@
       "kind": "file",
       "label": "Dashboard / Layout",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/layout.js",
       "symbols": [
@@ -2573,6 +2714,7 @@
       "kind": "file",
       "label": "...nextauth / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/auth/[...nextauth]/route.js",
       "symbols": [
@@ -2592,6 +2734,7 @@
       "kind": "file",
       "label": "Webhook / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/stripe/webhook/route.js",
       "symbols": [
@@ -2610,6 +2753,7 @@
       "kind": "file",
       "label": "Stripe / Route",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/api/webhook/stripe/route.js",
       "symbols": [
@@ -2628,6 +2772,7 @@
       "kind": "file",
       "label": "Components / Footer",
       "dir": "ai-knowledge-base/src/components",
+      "dirId": "super-ai-business-os-dir-16",
       "parentIdx": 17,
       "file": "ai-knowledge-base/src/components/Footer.js",
       "symbols": [
@@ -2647,6 +2792,7 @@
       "kind": "file",
       "label": "...nextauth / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/auth/[...nextauth]/route.js",
       "symbols": [
@@ -2666,6 +2812,7 @@
       "kind": "file",
       "label": "Webhook / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/stripe/webhook/route.js",
       "symbols": [
@@ -2684,6 +2831,7 @@
       "kind": "file",
       "label": "Stripe / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/webhook/stripe/route.js",
       "symbols": [
@@ -2702,6 +2850,7 @@
       "kind": "file",
       "label": "Components / Footer",
       "dir": "geo-checker/src/components",
+      "dirId": "super-ai-business-os-dir-20",
       "parentIdx": 21,
       "file": "geo-checker/src/components/Footer.js",
       "symbols": [
@@ -2721,6 +2870,7 @@
       "kind": "file",
       "label": "...nextauth / Route",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/api/auth/[...nextauth]/route.js",
       "symbols": [
@@ -2740,6 +2890,7 @@
       "kind": "file",
       "label": "Stripe / Route",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/api/webhook/stripe/route.js",
       "symbols": [
@@ -2758,6 +2909,7 @@
       "kind": "file",
       "label": "Components / CustomToggle",
       "dir": "mail-wise/src/components",
+      "dirId": "super-ai-business-os-dir-15",
       "parentIdx": 16,
       "file": "mail-wise/src/components/CustomToggle.jsx",
       "symbols": [
@@ -2776,6 +2928,7 @@
       "kind": "file",
       "label": "Components / Footer",
       "dir": "mail-wise/src/components",
+      "dirId": "super-ai-business-os-dir-15",
       "parentIdx": 16,
       "file": "mail-wise/src/components/Footer.js",
       "symbols": [
@@ -2795,6 +2948,7 @@
       "kind": "file",
       "label": "...nextauth / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/auth/[...nextauth]/route.js",
       "symbols": [
@@ -2814,6 +2968,7 @@
       "kind": "file",
       "label": "Webhook / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/stripe/webhook/route.js",
       "symbols": [
@@ -2832,6 +2987,7 @@
       "kind": "file",
       "label": "Upload / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/upload/route.js",
       "symbols": [
@@ -2850,6 +3006,7 @@
       "kind": "file",
       "label": "Stripe / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/webhook/stripe/route.js",
       "symbols": [
@@ -2868,6 +3025,7 @@
       "kind": "file",
       "label": "Components / Footer",
       "dir": "social-scheduler/src/components",
+      "dirId": "super-ai-business-os-dir-19",
       "parentIdx": 20,
       "file": "social-scheduler/src/components/Footer.js",
       "symbols": [
@@ -2887,6 +3045,7 @@
       "kind": "file",
       "label": "Dotenv",
       "dir": "(root)",
+      "dirId": "super-ai-business-os-dir-17",
       "parentIdx": 18,
       "file": "dotenv",
       "symbols": [],
@@ -2903,6 +3062,7 @@
       "kind": "file",
       "label": "Social Scheduler / Page",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/page.js",
       "symbols": [
@@ -2922,6 +3082,7 @@
       "kind": "file",
       "label": "Ai Business Os / Next.config.mjs",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/next.config.mjs",
       "symbols": [
@@ -2941,6 +3102,7 @@
       "kind": "file",
       "label": "Ai Business Os / Start Server",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/start-server.js",
       "symbols": [
@@ -2960,6 +3122,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Next.config.mjs",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 14,
       "file": "ai-knowledge-base/next.config.mjs",
       "symbols": [
@@ -2979,6 +3142,7 @@
       "kind": "file",
       "label": "Geo Checker / Next.config.mjs",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 15,
       "file": "geo-checker/next.config.mjs",
       "symbols": [
@@ -2998,6 +3162,7 @@
       "kind": "file",
       "label": "Mail Wise / Next.config.mjs",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 10,
       "file": "mail-wise/next.config.mjs",
       "symbols": [
@@ -3017,6 +3182,7 @@
       "kind": "file",
       "label": "Social Scheduler / Next.config.mjs",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 13,
       "file": "social-scheduler/next.config.mjs",
       "symbols": [
@@ -3036,6 +3202,7 @@
       "kind": "file",
       "label": "Ai Business Os / Jsconfig",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/jsconfig.json",
       "symbols": [
@@ -3055,6 +3222,7 @@
       "kind": "file",
       "label": "Geo / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/geo/page.js",
       "symbols": [
@@ -3074,6 +3242,7 @@
       "kind": "file",
       "label": "Knowledge / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/knowledge/page.js",
       "symbols": [
@@ -3093,6 +3262,7 @@
       "kind": "file",
       "label": "Marketing / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/marketing/page.js",
       "symbols": [
@@ -3112,6 +3282,7 @@
       "kind": "file",
       "label": "Voice / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/voice/page.js",
       "symbols": [
@@ -3131,6 +3302,7 @@
       "kind": "file",
       "label": "Login / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/login/page.js",
       "symbols": [
@@ -3150,6 +3322,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Prisma.config",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 14,
       "file": "ai-knowledge-base/prisma.config.ts",
       "symbols": [
@@ -3168,6 +3341,7 @@
       "kind": "file",
       "label": "Login / Page",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/login/page.js",
       "symbols": [
@@ -3187,6 +3361,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Page",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/page.js",
       "symbols": [
@@ -3206,6 +3381,7 @@
       "kind": "file",
       "label": "Layout / Navbar",
       "dir": "ai-knowledge-base/src/components",
+      "dirId": "super-ai-business-os-dir-16",
       "parentIdx": 17,
       "file": "ai-knowledge-base/src/components/layout/Navbar.jsx",
       "symbols": [
@@ -3225,6 +3401,7 @@
       "kind": "file",
       "label": "Geo Checker / Prisma.config",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 15,
       "file": "geo-checker/prisma.config.ts",
       "symbols": [
@@ -3243,6 +3420,7 @@
       "kind": "file",
       "label": "Scrape / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/scrape/route.js",
       "symbols": [
@@ -3262,6 +3440,7 @@
       "kind": "file",
       "label": "Login / Page",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/login/page.js",
       "symbols": [
@@ -3281,6 +3460,7 @@
       "kind": "file",
       "label": "Geo Checker / Page",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/page.js",
       "symbols": [
@@ -3300,6 +3480,7 @@
       "kind": "file",
       "label": "Mail Wise / Prisma.config",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 10,
       "file": "mail-wise/prisma.config.ts",
       "symbols": [
@@ -3318,6 +3499,7 @@
       "kind": "file",
       "label": "Login / Page",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 6,
       "file": "mail-wise/src/app/login/page.js",
       "symbols": [
@@ -3337,6 +3519,7 @@
       "kind": "file",
       "label": "Mammoth",
       "dir": "(root)",
+      "dirId": "super-ai-business-os-dir-17",
       "parentIdx": 18,
       "file": "mammoth",
       "symbols": [],
@@ -3353,6 +3536,7 @@
       "kind": "file",
       "label": "Pdf Parse",
       "dir": "(root)",
+      "dirId": "super-ai-business-os-dir-17",
       "parentIdx": 18,
       "file": "pdf-parse",
       "symbols": [],
@@ -3369,6 +3553,7 @@
       "kind": "file",
       "label": "Social Scheduler / Prisma.config",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 13,
       "file": "social-scheduler/prisma.config.ts",
       "symbols": [
@@ -3387,6 +3572,7 @@
       "kind": "file",
       "label": "Integrations / Page",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/integrations/page.js",
       "symbols": [
@@ -3406,6 +3592,7 @@
       "kind": "file",
       "label": "Login / Page",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/login/page.js",
       "symbols": [
@@ -3425,6 +3612,7 @@
       "kind": "file",
       "label": "Analytics / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/analytics/page.js",
       "symbols": [
@@ -3444,6 +3632,7 @@
       "kind": "file",
       "label": "Chat / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/dashboard/chat/page.js",
       "symbols": [
@@ -3463,6 +3652,7 @@
       "kind": "file",
       "label": "Ai Business Os / Page",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 1,
       "file": "ai-business-os/src/app/page.js",
       "symbols": [
@@ -3482,6 +3672,7 @@
       "kind": "file",
       "label": "Gallery / Page",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 4,
       "file": "ai-knowledge-base/src/app/gallery/page.js",
       "symbols": [
@@ -3501,6 +3692,7 @@
       "kind": "file",
       "label": "Components / Providers",
       "dir": "ai-knowledge-base/src/components",
+      "dirId": "super-ai-business-os-dir-16",
       "parentIdx": 17,
       "file": "ai-knowledge-base/src/components/Providers.js",
       "symbols": [
@@ -3519,6 +3711,7 @@
       "kind": "file",
       "label": "Download / Route",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/api/download/route.js",
       "symbols": [
@@ -3537,6 +3730,7 @@
       "kind": "file",
       "label": "Gallery / Page",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 5,
       "file": "geo-checker/src/app/gallery/page.js",
       "symbols": [
@@ -3556,6 +3750,7 @@
       "kind": "file",
       "label": "Download / Route",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/api/download/route.js",
       "symbols": [
@@ -3574,6 +3769,7 @@
       "kind": "file",
       "label": "Gallery / Page",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 3,
       "file": "social-scheduler/src/app/gallery/page.js",
       "symbols": [
@@ -3593,6 +3789,7 @@
       "kind": "file",
       "label": "Ai Business Os / Eslint.config.mjs",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/eslint.config.mjs",
       "symbols": [
@@ -3612,6 +3809,7 @@
       "kind": "file",
       "label": "Ai Business Os / Prisma.config",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/prisma.config.ts",
       "symbols": [
@@ -3630,6 +3828,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Jsconfig",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 14,
       "file": "ai-knowledge-base/jsconfig.json",
       "symbols": [
@@ -3649,6 +3848,7 @@
       "kind": "file",
       "label": "Geo Checker / Jsconfig",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 15,
       "file": "geo-checker/jsconfig.json",
       "symbols": [
@@ -3668,6 +3868,7 @@
       "kind": "file",
       "label": "Mail Wise / Jsconfig",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 10,
       "file": "mail-wise/jsconfig.json",
       "symbols": [
@@ -3687,6 +3888,7 @@
       "kind": "file",
       "label": "Social Scheduler / Jsconfig",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 13,
       "file": "social-scheduler/jsconfig.json",
       "symbols": [
@@ -3706,6 +3908,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Eslint.config.mjs",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 14,
       "file": "ai-knowledge-base/eslint.config.mjs",
       "symbols": [
@@ -3725,6 +3928,7 @@
       "kind": "file",
       "label": "Ai Knowledge Base / Postcss.config.mjs",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 14,
       "file": "ai-knowledge-base/postcss.config.mjs",
       "symbols": [
@@ -3744,6 +3948,7 @@
       "kind": "file",
       "label": "Geo Checker / Eslint.config.mjs",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 15,
       "file": "geo-checker/eslint.config.mjs",
       "symbols": [
@@ -3763,6 +3968,7 @@
       "kind": "file",
       "label": "Geo Checker / Postcss.config.mjs",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 15,
       "file": "geo-checker/postcss.config.mjs",
       "symbols": [
@@ -3782,6 +3988,7 @@
       "kind": "file",
       "label": "Mail Wise / Eslint.config.mjs",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 10,
       "file": "mail-wise/eslint.config.mjs",
       "symbols": [
@@ -3801,6 +4008,7 @@
       "kind": "file",
       "label": "Mail Wise / Postcss.config.mjs",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 10,
       "file": "mail-wise/postcss.config.mjs",
       "symbols": [
@@ -3820,6 +4028,7 @@
       "kind": "file",
       "label": "Social Scheduler / Eslint.config.mjs",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 13,
       "file": "social-scheduler/eslint.config.mjs",
       "symbols": [
@@ -3839,6 +4048,7 @@
       "kind": "file",
       "label": "Social Scheduler / Postcss.config.mjs",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 13,
       "file": "social-scheduler/postcss.config.mjs",
       "symbols": [
@@ -3858,6 +4068,7 @@
       "kind": "file",
       "label": "Ai Business Os / Postcss.config.mjs",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 12,
       "file": "ai-business-os/postcss.config.mjs",
       "symbols": [
@@ -3876,6 +4087,7 @@
       "kind": "symbol",
       "label": "getSessionUser()",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 24,
       "file": "ai-business-os/src/lib/auth-helpers.js",
       "x": -0.007,
@@ -3889,6 +4101,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/lib/prisma.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 25,
       "file": "ai-business-os/src/lib/prisma.js",
       "x": -1.65,
@@ -3902,6 +4115,7 @@
       "kind": "symbol",
       "label": "AIBrain",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 26,
       "file": "ai-business-os/src/lib/ai/brain.js",
       "x": -1.149,
@@ -3915,6 +4129,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/lib/config.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 27,
       "file": "ai-business-os/src/lib/config.js",
       "x": -0.02,
@@ -3928,6 +4143,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/lib/config.js",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 28,
       "file": "mail-wise/src/lib/config.js",
       "x": -1.235,
@@ -3941,6 +4157,7 @@
       "kind": "symbol",
       "label": "config",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 29,
       "file": "social-scheduler/src/lib/config.js",
       "x": 3.708,
@@ -3954,6 +4171,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/lib/auth.js",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 30,
       "file": "ai-knowledge-base/src/lib/auth.js",
       "x": -0.243,
@@ -3967,6 +4185,7 @@
       "kind": "symbol",
       "label": "social-scheduler/src/lib/auth.js",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 31,
       "file": "social-scheduler/src/lib/auth.js",
       "x": 3.711,
@@ -3980,6 +4199,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/...",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 32,
       "file": "ai-business-os/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
       "x": 2.357,
@@ -3993,6 +4213,7 @@
       "kind": "symbol",
       "label": "ai/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 33,
       "file": "ai-business-os/src/app/api/ai/route.js",
       "x": 0.96,
@@ -4006,6 +4227,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/lib/config.js",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 34,
       "file": "ai-knowledge-base/src/lib/config.js",
       "x": -0.005,
@@ -4019,6 +4241,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/lib/prisma.js",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 35,
       "file": "ai-knowledge-base/src/lib/prisma.js",
       "x": -0.362,
@@ -4032,6 +4255,7 @@
       "kind": "symbol",
       "label": "mail-wise/package.json",
       "dir": "mail-wise",
+      "dirId": "super-ai-business-os-dir-9",
       "parentIdx": 36,
       "file": "mail-wise/package.json",
       "x": -4.471,
@@ -4045,6 +4269,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/lib/services/billing.js",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 37,
       "file": "ai-knowledge-base/src/lib/services/billing.js",
       "x": -0.223,
@@ -4058,6 +4283,7 @@
       "kind": "symbol",
       "label": "config",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 38,
       "file": "geo-checker/src/lib/config.js",
       "x": 2.068,
@@ -4071,6 +4297,7 @@
       "kind": "symbol",
       "label": "geo-checker/src/lib/services/billing.js",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 39,
       "file": "geo-checker/src/lib/services/billing.js",
       "x": 1.666,
@@ -4084,6 +4311,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/lib/services/billing.js",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 40,
       "file": "mail-wise/src/lib/services/billing.js",
       "x": -0.172,
@@ -4097,6 +4325,7 @@
       "kind": "symbol",
       "label": "social-scheduler/src/lib/services/billing.js",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 41,
       "file": "social-scheduler/src/lib/services/billing.js",
       "x": 3.787,
@@ -4110,6 +4339,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/api/kb/[id]/sources/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 42,
       "file": "ai-business-os/src/app/api/kb/[id]/sources/route.js",
       "x": 2.567,
@@ -4123,6 +4353,7 @@
       "kind": "symbol",
       "label": "rag.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 43,
       "file": "ai-business-os/src/lib/ai/rag.js",
       "x": -2.89,
@@ -4136,6 +4367,7 @@
       "kind": "symbol",
       "label": "email/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 44,
       "file": "ai-business-os/src/app/api/email/route.js",
       "x": 2.614,
@@ -4149,6 +4381,7 @@
       "kind": "symbol",
       "label": "geo/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 45,
       "file": "ai-business-os/src/app/api/geo/route.js",
       "x": 2.076,
@@ -4162,6 +4395,7 @@
       "kind": "symbol",
       "label": "marketing/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 46,
       "file": "ai-business-os/src/app/api/marketing/route.js",
       "x": 2.643,
@@ -4175,6 +4409,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/lib/services/billing.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 47,
       "file": "ai-business-os/src/lib/services/billing.js",
       "x": -1.608,
@@ -4188,6 +4423,7 @@
       "kind": "symbol",
       "label": "geo-checker/src/lib/auth.js",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 48,
       "file": "geo-checker/src/lib/auth.js",
       "x": 2.046,
@@ -4201,6 +4437,7 @@
       "kind": "symbol",
       "label": "ai.js",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 49,
       "file": "mail-wise/src/lib/services/ai.js",
       "x": -2.398,
@@ -4214,6 +4451,7 @@
       "kind": "symbol",
       "label": "geo-checker/src/lib/prisma.js",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 50,
       "file": "geo-checker/src/lib/prisma.js",
       "x": 3.151,
@@ -4227,6 +4465,7 @@
       "kind": "symbol",
       "label": "voice/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 51,
       "file": "ai-business-os/src/app/api/voice/route.js",
       "x": 2.788,
@@ -4240,6 +4479,7 @@
       "kind": "symbol",
       "label": "prompts.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 52,
       "file": "ai-business-os/src/lib/ai/prompts.js",
       "x": -1.734,
@@ -4253,6 +4493,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/lib/services/user.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 53,
       "file": "ai-business-os/src/lib/services/user.js",
       "x": -1.884,
@@ -4266,6 +4507,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/lib/services/user.js",
       "dir": "ai-knowledge-base/src/lib",
+      "dirId": "super-ai-business-os-dir-7",
       "parentIdx": 54,
       "file": "ai-knowledge-base/src/lib/services/user.js",
       "x": -2.351,
@@ -4279,6 +4521,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/lib/auth.js",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 55,
       "file": "mail-wise/src/lib/auth.js",
       "x": -0.344,
@@ -4292,6 +4535,7 @@
       "kind": "symbol",
       "label": "ai-business-os/package.json",
       "dir": "ai-business-os",
+      "dirId": "super-ai-business-os-dir-11",
       "parentIdx": 56,
       "file": "ai-business-os/package.json",
       "x": -1.601,
@@ -4305,6 +4549,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatI...",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 57,
       "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/[chatId]/messages/route.js",
       "x": 0.414,
@@ -4318,6 +4563,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/app/api/kb/[id]/sources/rou...",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 58,
       "file": "ai-knowledge-base/src/app/api/kb/[id]/sources/route.js",
       "x": 0.497,
@@ -4331,6 +4577,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/app/api/kb/route.js",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 59,
       "file": "ai-knowledge-base/src/app/api/kb/route.js",
       "x": 0.467,
@@ -4344,6 +4591,7 @@
       "kind": "symbol",
       "label": "generation/route.js",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 60,
       "file": "geo-checker/src/app/api/generation/route.js",
       "x": -2.213,
@@ -4357,6 +4605,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/app/page.js",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 61,
       "file": "mail-wise/src/app/page.js",
       "x": 4.267,
@@ -4370,6 +4619,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/lib/prisma.js",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 62,
       "file": "mail-wise/src/lib/prisma.js",
       "x": -4.096,
@@ -4383,6 +4633,7 @@
       "kind": "symbol",
       "label": "posts/route.js",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 63,
       "file": "social-scheduler/src/app/api/posts/route.js",
       "x": 3.077,
@@ -4396,6 +4647,7 @@
       "kind": "symbol",
       "label": "social-scheduler/src/lib/prisma.js",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 64,
       "file": "social-scheduler/src/lib/prisma.js",
       "x": 5.561,
@@ -4409,6 +4661,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/app/api/creations/route.js",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 65,
       "file": "mail-wise/src/app/api/creations/route.js",
       "x": 2.936,
@@ -4422,6 +4675,7 @@
       "kind": "symbol",
       "label": "keys/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 66,
       "file": "ai-business-os/src/app/api/user/keys/route.js",
       "x": 2.766,
@@ -4435,6 +4689,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/app/layout.js",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 67,
       "file": "ai-knowledge-base/src/app/layout.js",
       "x": 1.987,
@@ -4448,6 +4703,7 @@
       "kind": "symbol",
       "label": "geo-checker/src/app/layout.js",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 68,
       "file": "geo-checker/src/app/layout.js",
       "x": -4.243,
@@ -4461,6 +4717,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/app/layout.js",
       "dir": "mail-wise/src/app",
+      "dirId": "super-ai-business-os-dir-5",
       "parentIdx": 69,
       "file": "mail-wise/src/app/layout.js",
       "x": 4.881,
@@ -4474,6 +4731,7 @@
       "kind": "symbol",
       "label": "voice.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 70,
       "file": "ai-business-os/src/lib/services/voice.js",
       "x": -2.898,
@@ -4487,6 +4745,7 @@
       "kind": "symbol",
       "label": "geo-checker/src/app/api/creations/route.js",
       "dir": "geo-checker/src/app",
+      "dirId": "super-ai-business-os-dir-4",
       "parentIdx": 71,
       "file": "geo-checker/src/app/api/creations/route.js",
       "x": -1.88,
@@ -4500,6 +4759,7 @@
       "kind": "symbol",
       "label": "social-scheduler/src/app/layout.js",
       "dir": "social-scheduler/src/app",
+      "dirId": "super-ai-business-os-dir-2",
       "parentIdx": 72,
       "file": "social-scheduler/src/app/layout.js",
       "x": 1.145,
@@ -4513,6 +4773,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/api/kb/[id]/chat/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 73,
       "file": "ai-business-os/src/app/api/kb/[id]/chat/route.js",
       "x": 4.295,
@@ -4526,6 +4787,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/api/kb/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 74,
       "file": "ai-business-os/src/app/api/kb/route.js",
       "x": 2.722,
@@ -4539,6 +4801,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/api/user/apikey/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 75,
       "file": "ai-business-os/src/app/api/user/apikey/route.js",
       "x": 2.962,
@@ -4552,6 +4815,7 @@
       "kind": "symbol",
       "label": "file-parsers.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 76,
       "file": "ai-business-os/src/lib/ai/file-parsers.js",
       "x": -4.377,
@@ -4565,6 +4829,7 @@
       "kind": "symbol",
       "label": "app.py",
       "dir": "ai-voice-agent",
+      "dirId": "super-ai-business-os-dir-21",
       "parentIdx": 77,
       "file": "ai-voice-agent/app.py",
       "x": 9.522,
@@ -4578,6 +4843,7 @@
       "kind": "symbol",
       "label": "DashboardShell.jsx",
       "dir": "ai-business-os/src/components",
+      "dirId": "super-ai-business-os-dir-18",
       "parentIdx": 78,
       "file": "ai-business-os/src/components/layout/DashboardShell.jsx",
       "x": 6.839,
@@ -4591,6 +4857,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/lib/auth.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 79,
       "file": "ai-business-os/src/lib/auth.js",
       "x": -2.114,
@@ -4604,6 +4871,7 @@
       "kind": "symbol",
       "label": "keys.js",
       "dir": "ai-business-os/src/lib",
+      "dirId": "super-ai-business-os-dir-1",
       "parentIdx": 80,
       "file": "ai-business-os/src/lib/services/keys.js",
       "x": -2.295,
@@ -4617,6 +4885,7 @@
       "kind": "symbol",
       "label": "geo-checker/src/lib/services/user.js",
       "dir": "geo-checker/src/lib",
+      "dirId": "super-ai-business-os-dir-10",
       "parentIdx": 81,
       "file": "geo-checker/src/lib/services/user.js",
       "x": 2.882,
@@ -4630,6 +4899,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/components/Navbar.js",
       "dir": "mail-wise/src/components",
+      "dirId": "super-ai-business-os-dir-15",
       "parentIdx": 82,
       "file": "mail-wise/src/components/Navbar.js",
       "x": 2.043,
@@ -4643,6 +4913,7 @@
       "kind": "symbol",
       "label": "mail-wise/src/lib/services/user.js",
       "dir": "mail-wise/src/lib",
+      "dirId": "super-ai-business-os-dir-6",
       "parentIdx": 83,
       "file": "mail-wise/src/lib/services/user.js",
       "x": -2.802,
@@ -4656,6 +4927,7 @@
       "kind": "symbol",
       "label": "social-scheduler/src/components/Navbar.js",
       "dir": "social-scheduler/src/components",
+      "dirId": "super-ai-business-os-dir-19",
       "parentIdx": 84,
       "file": "social-scheduler/src/components/Navbar.js",
       "x": -0.227,
@@ -4669,6 +4941,7 @@
       "kind": "symbol",
       "label": "social-scheduler/src/lib/services/user.js",
       "dir": "social-scheduler/src/lib",
+      "dirId": "super-ai-business-os-dir-8",
       "parentIdx": 85,
       "file": "social-scheduler/src/lib/services/user.js",
       "x": 3.723,
@@ -4682,6 +4955,7 @@
       "kind": "symbol",
       "label": "social-scheduler/package.json",
       "dir": "social-scheduler",
+      "dirId": "super-ai-business-os-dir-12",
       "parentIdx": 86,
       "file": "social-scheduler/package.json",
       "x": -4.947,
@@ -4695,6 +4969,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/layout.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 87,
       "file": "ai-business-os/src/app/layout.js",
       "x": 4.263,
@@ -4708,6 +4983,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/api/billing/checkout/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 88,
       "file": "ai-business-os/src/app/api/billing/checkout/route.js",
       "x": 1.98,
@@ -4721,6 +4997,7 @@
       "kind": "symbol",
       "label": "marketing/posts/[id]/route.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 89,
       "file": "ai-business-os/src/app/api/marketing/posts/[id]/route.js",
       "x": 5.365,
@@ -4734,6 +5011,7 @@
       "kind": "symbol",
       "label": "Sidebar.jsx",
       "dir": "ai-business-os/src/components",
+      "dirId": "super-ai-business-os-dir-18",
       "parentIdx": 90,
       "file": "ai-business-os/src/components/layout/Sidebar.jsx",
       "x": 6.046,
@@ -4747,6 +5025,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/package.json",
       "dir": "ai-knowledge-base",
+      "dirId": "super-ai-business-os-dir-13",
       "parentIdx": 91,
       "file": "ai-knowledge-base/package.json",
       "x": 4.42,
@@ -4760,6 +5039,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/app/api/kb/[id]/chat/route.js",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 92,
       "file": "ai-knowledge-base/src/app/api/kb/[id]/chat/route.js",
       "x": 0.783,
@@ -4773,6 +5053,7 @@
       "kind": "symbol",
       "label": "geo-checker/package.json",
       "dir": "geo-checker",
+      "dirId": "super-ai-business-os-dir-14",
       "parentIdx": 93,
       "file": "geo-checker/package.json",
       "x": -6.224,
@@ -4786,6 +5067,7 @@
       "kind": "symbol",
       "label": "ai-business-os/src/app/providers.js",
       "dir": "ai-business-os/src/app",
+      "dirId": "super-ai-business-os-dir-0",
       "parentIdx": 94,
       "file": "ai-business-os/src/app/providers.js",
       "x": 2.915,
@@ -4799,6 +5081,7 @@
       "kind": "symbol",
       "label": "ai-knowledge-base/src/app/api/user/apikey/route.js",
       "dir": "ai-knowledge-base/src/app",
+      "dirId": "super-ai-business-os-dir-3",
       "parentIdx": 95,
       "file": "ai-knowledge-base/src/app/api/user/apikey/route.js",
       "x": 3.27,
