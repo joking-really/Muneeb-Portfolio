@@ -2850,3 +2850,9 @@ console.log(
 console.log(`Output Sizes: atlas-data.json=${atlasSizeKB} KB (${atlasSizeBytes} bytes) | 23 detail constellations=${detailTotalKB} KB\n`);
 
 console.table(auditRows);
+
+// Keep llms.txt, robots.txt, sitemap.xml, and semantic crawler HTML in sync
+import("./build-seo-assets.mjs").catch(err => {
+  console.error("Failed to sync SEO assets:", err);
+  process.exit(1);
+});
