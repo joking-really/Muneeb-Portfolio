@@ -41,6 +41,8 @@ import {
   createFallbackConstellationViewer,
   renderAtlasStaticSVG,
 } from './atlas-fallback.js';
+import { createOriginBigBangController } from './origin-bigbang.js';
+import { createWormholeController } from './wormhole-tunnel.js';
 
 export { renderAtlasStaticSVG };
 
@@ -892,6 +894,7 @@ export function mountAtlasHeroAndSky(options = {}) {
     data = null,
     viewportEl = null,
     initialFocusSlug = null,
+    portraitUrl = './assets/muneeb.webp',
     onSelectProject = null,
     onSelectCore = null,
     onClearSelection = null,
@@ -901,6 +904,7 @@ export function mountAtlasHeroAndSky(options = {}) {
     onOrbitChange = null,
     onScrollFocusChange = null,
     onRevealProgress = null,
+    onActStateChange = null,
     onReady = null,
     initialPhase = 'peak',
     initialDormant = false,
@@ -940,6 +944,9 @@ export function mountAtlasHeroAndSky(options = {}) {
   let bgStarMat = null;
   let bgStarCount = 0;
   let nebulaSprites = [];
+  let universeGroup = null;
+  let originCtrl = null;
+  let wormholeCtrl = null;
   let coreSunMesh = null;
   let coreSunMat = null;
   let coreFlareMesh = null;
@@ -982,9 +989,14 @@ export function mountAtlasHeroAndSky(options = {}) {
   let lastProgressEmit = -1;
   let lastWaveSlug = null;
 
+  const startInUniverse = Boolean(reduced || initialFocusSlug || isPosterCaptureQuery());
+  let actState = startInUniverse ? 'universe' : 'origin';
+  let originWheelAccum = 0;
+  let touchStartY = null;
+
   let isPaused = false;
-  let revealProgress = 0.0;
-  let tourTracking = true;
+  let revealProgress = startInUniverse ? 1.0 : 0.0;
+  let tourTracking = startInUniverse && !reduced;
 
   let cycleIdx = -1;
   let hoveredPick = null;
@@ -1090,6 +1102,10 @@ export function mountAtlasHeroAndSky(options = {}) {
     if (reticleRingGroup?.userData?.disposables) {
       reticleRingGroup.userData.disposables.forEach((d) => d.dispose());
     }
+    originCtrl?.dispose();
+    originCtrl = null;
+    wormholeCtrl?.dispose();
+    wormholeCtrl = null;
     if (rtScene) {
       rtScene.dispose();
       rtScene = null;
@@ -1118,6 +1134,9 @@ export function mountAtlasHeroAndSky(options = {}) {
       canvas.removeEventListener('pointerleave', onPointerLeave);
       canvas.removeEventListener('click', onClick);
       canvas.removeEventListener('wheel', onWheel);
+      canvas.removeEventListener('touchstart', onTouchStart);
+      canvas.removeEventListener('touchmove', onTouchMove);
+      canvas.removeEventListener('touchend', onTouchEnd);
       canvas.removeEventListener('webglcontextlost', onContextLost);
       canvas.remove();
       canvas = null;
@@ -1131,6 +1150,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       window.removeEventListener('pointermove', onWindowPointerMove);
       window.removeEventListener('pointerup', onWindowPointerUp);
       window.removeEventListener('pointercancel', onWindowPointerUp);
+      window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('resize', onWindowResize);
     }
     if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', onVisibilityChange);
@@ -1383,6 +1403,11 @@ export function mountAtlasHeroAndSky(options = {}) {
       disposables.push(spMat);
     }
 
+    universeGroup = new THREE.Group();
+    universeGroup.name = 'solar-universe-group';
+    universeGroup.visible = actState === 'universe';
+    scene.add(universeGroup);
+
     // 3. Blazing Central Core Sun ("Muneeb Ur Rehman") at (0, 0, 0)
     const sunGeo = new THREE.SphereGeometry(5.8, 36, 26);
     coreSunMat = new THREE.ShaderMaterial({
@@ -1393,7 +1418,7 @@ export function mountAtlasHeroAndSky(options = {}) {
     coreSunMesh = new THREE.Mesh(sunGeo, coreSunMat);
     coreSunMesh.position.set(0, 0, 0);
     coreSunMesh.renderOrder = 4;
-    scene.add(coreSunMesh);
+    universeGroup.add(coreSunMesh);
     disposables.push(sunGeo, coreSunMat);
 
     const flareGeo = new THREE.PlaneGeometry(82, 82);
@@ -1408,7 +1433,7 @@ export function mountAtlasHeroAndSky(options = {}) {
     coreFlareMesh = new THREE.Mesh(flareGeo, coreFlareMat);
     coreFlareMesh.position.set(0, 0, 0);
     coreFlareMesh.renderOrder = 9;
-    scene.add(coreFlareMesh);
+    universeGroup.add(coreFlareMesh);
     disposables.push(flareGeo, coreFlareMat);
 
     // 4. Tier 1: 23 Incandescent Glowing 3D Planets + Aura Halos + 5-7 Orbital Ring Tracks (NO straight lines!)
@@ -1516,7 +1541,7 @@ export function mountAtlasHeroAndSky(options = {}) {
         disposables.push(rGeo, rMat);
       }
 
-      scene.add(group);
+      universeGroup.add(group);
       planetEntries.push({
         proj,
         group,
@@ -1569,7 +1594,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       }
       moonsInstanced.instanceMatrix.needsUpdate = true;
       if (moonsInstanced.instanceColor) moonsInstanced.instanceColor.needsUpdate = true;
-      scene.add(moonsInstanced);
+      universeGroup.add(moonsInstanced);
       disposables.push(mGeo, mMat);
 
       const mhGeo = new THREE.BufferGeometry();
@@ -1592,7 +1617,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       });
       moonHaloPoints = new THREE.Points(mhGeo, moonHaloMat);
       moonHaloPoints.renderOrder = 7;
-      scene.add(moonHaloPoints);
+      universeGroup.add(moonHaloPoints);
       disposables.push(mhGeo, moonHaloMat);
     }
 
@@ -1689,7 +1714,7 @@ export function mountAtlasHeroAndSky(options = {}) {
     });
     swarmPoints = new THREE.Points(swGeo, swarmMat);
     swarmPoints.renderOrder = 6;
-    scene.add(swarmPoints);
+    universeGroup.add(swarmPoints);
     disposables.push(swGeo, swarmMat);
 
     // 7. Smooth Additive Spotlight & Selection Target Halo Rings (NO straight wireframe lines)
@@ -1717,7 +1742,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       spotDisposables.push(rg, rm);
     });
     spotlightGroup.userData = { ringMats, ringMeshes, disposables: spotDisposables };
-    scene.add(spotlightGroup);
+    universeGroup.add(spotlightGroup);
 
     reticleRingGroup = new THREE.Group();
     reticleRingGroup.visible = false;
@@ -1735,7 +1760,36 @@ export function mountAtlasHeroAndSky(options = {}) {
     const retMesh = new THREE.Mesh(retGeo, retMat);
     reticleRingGroup.add(retMesh);
     reticleRingGroup.userData = { mat: retMat, disposables: [retGeo, retMat] };
-    scene.add(reticleRingGroup);
+    universeGroup.add(reticleRingGroup);
+
+    // 8. Act 0 Origin & Act 1 Big Bang + Act 2 Code-Walled Wormhole controllers
+    originCtrl = createOriginBigBangController({
+      THREE,
+      scene,
+      portraitUrl,
+      onPortraitReady: () => {
+        if (!destroyed && actState === 'origin') requestRender(true);
+      },
+      onBigBangPeak: () => {
+        if (destroyed || actState !== 'bigbang') return;
+        universeGroup.visible = true;
+        revealProgress = 0.0;
+        tourTracking = true;
+        lastWaveSlug = null;
+        lastProgressEmit = -1;
+        if (typeof onActStateChange === 'function') onActStateChange('universe');
+      },
+      onBigBangComplete: () => {
+        if (destroyed) return;
+        if (actState === 'bigbang') {
+          actState = 'universe';
+          if (originCtrl) originCtrl.setVisible(false);
+        }
+      },
+    });
+    originCtrl.setVisible(actState === 'origin');
+
+    wormholeCtrl = createWormholeController({ THREE, scene });
 
     projectedCoords = new Float32Array((model.pickableStars?.length || 0) * 3);
     initBloomPipeline();
@@ -1749,101 +1803,146 @@ export function mountAtlasHeroAndSky(options = {}) {
     targetState.revealProgress = revealProgress;
     targetState.tourTracking = tourTracking;
 
-    // 1. Step 290 glowing orbiting directory moons along diskTilt orbitalRings
     const elapsed = targetState.elapsed;
     const activeGalaxyFilter = targetState.focusGalaxy && targetState.focusGalaxy !== 'all' ? targetState.focusGalaxy : null;
-    if (moonsInstanced && moonMetaList.length) {
-      const mhPosArr = moonHaloPosAttr ? moonHaloPosAttr.array : null;
-      const mhAlphaArr = moonHaloAlphaAttr ? moonHaloAlphaAttr.array : null;
-      for (let i = 0; i < moonMetaList.length; i += 1) {
-        const { proj, st } = moonMetaList[i];
-        const [ax, ay, az] = proj.anchor;
-        const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
-        const ang = (st.orbitAngle || 0) + elapsed * (st.orbitSpeed || 0.22) * 0.65;
-        const r = st.orbitRadius || 6.4;
-        const [rx, ry, rz] = rotateDiskXY(Math.cos(ang) * r, Math.sin(ang) * r, 0, tiltX, tiltY);
-        st.wx = ax + rx;
-        st.wy = ay + ry;
-        st.wz = az + rz;
-        if (st.pickEntry) {
-          st.pickEntry.wx = st.wx;
-          st.pickEntry.wy = st.wy;
-          st.pickEntry.wz = st.wz;
-        }
-        const popT = revealProgress >= st.revealAt - 0.0005
-          ? clamp((revealProgress - st.revealAt) / 0.012, 0, 1)
-          : 0;
-        const ease = 1 - Math.pow(1 - popT, 3);
-        const galDim = !activeGalaxyFilter || proj.galaxy === activeGalaxyFilter ? 1.0 : 0.14;
-        const moonR = (0.48 + st.weight * 0.44) * ease;
-        dummyObj.position.set(st.wx, st.wy, st.wz);
-        dummyObj.scale.setScalar(Math.max(moonR, 0.0001));
-        dummyObj.updateMatrix();
-        moonsInstanced.setMatrixAt(i, dummyObj.matrix);
 
-        if (mhPosArr && mhAlphaArr) {
-          mhPosArr[i * 3] = st.wx;
-          mhPosArr[i * 3 + 1] = st.wy;
-          mhPosArr[i * 3 + 2] = st.wz;
-          mhAlphaArr[i] = ease * 0.85 * galDim;
-        }
-      }
-      moonsInstanced.instanceMatrix.needsUpdate = true;
-      if (moonHaloPosAttr) moonHaloPosAttr.needsUpdate = true;
-      if (moonHaloAlphaAttr) moonHaloAlphaAttr.needsUpdate = true;
+    if (bgStarMat) {
+      bgStarMat.uniforms.uTime.value = elapsed;
+      bgStarMat.uniforms.uPixelRatio.value = dpr;
     }
 
-    // 2. Sync interactive file/symbol pick coords in diskTilt plane for crisp raycast picking
-    for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
-      const proj = model.projects[pIdx];
-      const swirl = (pIdx % 2 === 0 ? 1 : -1) * 0.032;
-      const ang = elapsed * swirl;
-      const ca = Math.cos(ang);
-      const sa = Math.sin(ang);
-      const [ax, ay, az] = proj.anchor;
-      for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
-        const st = proj.stars[sIdx];
-        if (st.kind !== 'repo' && st.kind !== 'dir') {
-          const rx = st.baseWx - ax;
-          const ry = st.baseWy - ay;
-          st.wx = ax + rx * ca - ry * sa;
-          st.wy = ay + rx * sa + ry * ca;
-          st.wz = st.baseWz;
+    let originUpdate = null;
+    if (originCtrl && (actState === 'origin' || actState === 'bigbang')) {
+      originUpdate = originCtrl.update(dt, elapsed, width, height);
+    }
+
+    const heroBox = activeViewportEl ? measureHeroViewportBox(container, activeViewportEl) : null;
+    const renderUniverse = actState === 'universe' || actState === 'wormhole' || (actState === 'bigbang' && universeGroup && universeGroup.visible);
+    let pose = null;
+    let revealStats = computeRevealStats(model, revealProgress, targetState.focusGalaxy, isPaused);
+
+    if (renderUniverse) {
+      // 1. Step 290 glowing orbiting directory moons along diskTilt orbitalRings
+      if (moonsInstanced && moonMetaList.length) {
+        const mhPosArr = moonHaloPosAttr ? moonHaloPosAttr.array : null;
+        const mhAlphaArr = moonHaloAlphaAttr ? moonHaloAlphaAttr.array : null;
+        for (let i = 0; i < moonMetaList.length; i += 1) {
+          const { proj, st } = moonMetaList[i];
+          const [ax, ay, az] = proj.anchor;
+          const [tiltX, tiltY] = proj.diskTilt || [0.18, -0.16];
+          const ang = (st.orbitAngle || 0) + elapsed * (st.orbitSpeed || 0.22) * 0.65;
+          const r = st.orbitRadius || 6.4;
+          const [rx, ry, rz] = rotateDiskXY(Math.cos(ang) * r, Math.sin(ang) * r, 0, tiltX, tiltY);
+          st.wx = ax + rx;
+          st.wy = ay + ry;
+          st.wz = az + rz;
           if (st.pickEntry) {
             st.pickEntry.wx = st.wx;
             st.pickEntry.wy = st.wy;
             st.pickEntry.wz = st.wz;
           }
+          const popT = revealProgress >= st.revealAt - 0.0005
+            ? clamp((revealProgress - st.revealAt) / 0.012, 0, 1)
+            : 0;
+          const ease = 1 - Math.pow(1 - popT, 3);
+          const galDim = !activeGalaxyFilter || proj.galaxy === activeGalaxyFilter ? 1.0 : 0.14;
+          const moonR = (0.48 + st.weight * 0.44) * ease;
+          dummyObj.position.set(st.wx, st.wy, st.wz);
+          dummyObj.scale.setScalar(Math.max(moonR, 0.0001));
+          dummyObj.updateMatrix();
+          moonsInstanced.setMatrixAt(i, dummyObj.matrix);
+
+          if (mhPosArr && mhAlphaArr) {
+            mhPosArr[i * 3] = st.wx;
+            mhPosArr[i * 3 + 1] = st.wy;
+            mhPosArr[i * 3 + 2] = st.wz;
+            mhAlphaArr[i] = ease * 0.85 * galDim;
+          }
+        }
+        moonsInstanced.instanceMatrix.needsUpdate = true;
+        if (moonHaloPosAttr) moonHaloPosAttr.needsUpdate = true;
+        if (moonHaloAlphaAttr) moonHaloAlphaAttr.needsUpdate = true;
+      }
+
+      // 2. Sync interactive file/symbol pick coords in diskTilt plane for crisp raycast picking
+      for (let pIdx = 0; pIdx < model.projects.length; pIdx += 1) {
+        const proj = model.projects[pIdx];
+        const swirl = (pIdx % 2 === 0 ? 1 : -1) * 0.032;
+        const ang = elapsed * swirl;
+        const ca = Math.cos(ang);
+        const sa = Math.sin(ang);
+        const [ax, ay] = proj.anchor;
+        for (let sIdx = 0; sIdx < proj.stars.length; sIdx += 1) {
+          const st = proj.stars[sIdx];
+          if (st.kind !== 'repo' && st.kind !== 'dir') {
+            const rx = st.baseWx - ax;
+            const ry = st.baseWy - ay;
+            st.wx = ax + rx * ca - ry * sa;
+            st.wy = ay + rx * sa + ry * ca;
+            st.wz = st.baseWz;
+            if (st.pickEntry) {
+              st.pickEntry.wx = st.wx;
+              st.pickEntry.wy = st.wy;
+              st.pickEntry.wz = st.wz;
+            }
+          }
+        }
+      }
+
+      pose = computeCameraPose(
+        model,
+        { ...targetState, isPointerHover: Boolean(hoveredPick || coreHovered) },
+        { width, height, heroBox },
+      );
+
+      if (revealStats.activeProject && revealStats.activeProject.slug !== lastWaveSlug) {
+        lastWaveSlug = revealStats.activeProject.slug;
+        if (typeof onScrollFocusChange === 'function') {
+          const hub = revealStats.activeProject.stars[revealStats.activeProject.hubIdx] || revealStats.activeProject.stars[0];
+          onScrollFocusChange(revealStats.activeProject, hub);
         }
       }
     }
 
-    const heroBox = activeViewportEl ? measureHeroViewportBox(container, activeViewportEl) : null;
-    const pose = computeCameraPose(
-      model,
-      { ...targetState, isPointerHover: Boolean(hoveredPick || coreHovered) },
-      { width, height, heroBox },
-    );
-
-    const revealStats = computeRevealStats(model, revealProgress, targetState.focusGalaxy, isPaused);
-    if (revealStats.activeProject && revealStats.activeProject.slug !== lastWaveSlug) {
-      lastWaveSlug = revealStats.activeProject.slug;
-      if (typeof onScrollFocusChange === 'function') {
-        const hub = revealStats.activeProject.stars[revealStats.activeProject.hubIdx] || revealStats.activeProject.stars[0];
-        onScrollFocusChange(revealStats.activeProject, hub);
+    if (actState === 'origin' && originCtrl) {
+      const op = originCtrl.getCameraPose(width, height);
+      currentCam.pos = [...op.pos];
+      currentCam.target = [...op.target];
+      currentCam.fov = op.fov;
+      currentCam.offsetX = 0;
+      currentCam.offsetY = 0;
+      currentCam.initialized = true;
+    } else if (actState === 'bigbang' && originCtrl) {
+      const op = originCtrl.getCameraPose(width, height);
+      if (!renderUniverse || !pose) {
+        currentCam.pos = [...op.pos];
+        currentCam.target = [...op.target];
+        currentCam.fov = op.fov;
+        currentCam.offsetX = 0;
+        currentCam.offsetY = 0;
+        currentCam.initialized = true;
+      } else {
+        const tCam = snap ? 1 : 0.065;
+        for (let i = 0; i < 3; i += 1) {
+          currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], tCam);
+          currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], tCam);
+        }
+        currentCam.fov = Math.max(lerp(currentCam.fov, pose.fov, tCam), op.fov);
+        currentCam.offsetX = lerp(currentCam.offsetX, pose.viewOffsetX || 0, tCam);
+        currentCam.offsetY = lerp(currentCam.offsetY, pose.viewOffsetY || 0, tCam);
       }
+    } else if (pose) {
+      const immediate = snap || !currentCam.initialized;
+      const t = immediate ? 1 : 0.135;
+      for (let i = 0; i < 3; i += 1) {
+        currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], t);
+        currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], t);
+      }
+      currentCam.fov = lerp(currentCam.fov, pose.fov, t);
+      currentCam.offsetX = lerp(currentCam.offsetX, pose.viewOffsetX || 0, t);
+      currentCam.offsetY = lerp(currentCam.offsetY, pose.viewOffsetY || 0, t);
+      currentCam.initialized = true;
     }
-
-    const immediate = snap || !currentCam.initialized;
-    const t = immediate ? 1 : 0.135;
-    for (let i = 0; i < 3; i += 1) {
-      currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], t);
-      currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], t);
-    }
-    currentCam.fov = lerp(currentCam.fov, pose.fov, t);
-    currentCam.offsetX = lerp(currentCam.offsetX, pose.viewOffsetX || 0, t);
-    currentCam.offsetY = lerp(currentCam.offsetY, pose.viewOffsetY || 0, t);
-    currentCam.initialized = true;
 
     camera.fov = currentCam.fov;
     camera.aspect = width / height;
@@ -1857,106 +1956,129 @@ export function mountAtlasHeroAndSky(options = {}) {
     camera.lookAt(currentCam.target[0], currentCam.target[1], currentCam.target[2]);
     camera.updateMatrixWorld();
 
+    let whUpdate = null;
+    if (wormholeCtrl && wormholeCtrl.isActive()) {
+      whUpdate = wormholeCtrl.update(dt, elapsed, camera);
+      if (whUpdate && whUpdate.active) {
+        camera.fov = whUpdate.fov;
+        currentCam.fov = whUpdate.fov;
+        camera.updateProjectionMatrix();
+        if (Math.abs(whUpdate.rollOffset) > 1e-5) {
+          camera.rotateZ(whUpdate.rollOffset);
+          camera.updateMatrixWorld();
+        }
+      }
+    }
+
+    if (universeGroup) {
+      if (whUpdate && whUpdate.active) {
+        universeGroup.visible = !whUpdate.hideUniverse;
+      } else if (actState === 'universe' || actState === 'wormhole') {
+        universeGroup.visible = true;
+      }
+    }
+
     const filterGalIdx = activeGalaxyFilter ? (model.galaxyIndexMap.get(activeGalaxyFilter) ?? -1) : -1;
     const selectedProjIdx = selectedProject ? selectedProject.index : -1;
     const hoveredProjIdx = hoveredPick?.kind === 'project' && hoveredPick.project ? hoveredPick.project.index : -1;
     const activeProjIdx = hoveredProjIdx >= 0 ? hoveredProjIdx : selectedProjIdx;
 
-    if (bgStarMat) {
-      bgStarMat.uniforms.uTime.value = elapsed;
-      bgStarMat.uniforms.uPixelRatio.value = dpr;
-    }
-    if (coreSunMat) {
-      coreSunMat.uniforms.uTime.value = elapsed;
-    }
-    if (coreFlareMesh && coreFlareMat) {
-      coreFlareMesh.quaternion.copy(camera.quaternion);
-      coreFlareMat.uniforms.uTime.value = elapsed;
-    }
-    if (moonHaloMat) {
-      moonHaloMat.uniforms.uPixelRatio.value = dpr;
-      moonHaloMat.uniforms.uRefDist.value = Math.max(pose.dist * 0.90, 60);
-    }
-
-    // Update Tier 1 incandescent planets, aura sprites & glowing orbital tracks
-    for (let i = 0; i < planetEntries.length; i += 1) {
-      const pe = planetEntries[i];
-      pe.globe.rotation.y += dt * pe.spinSpeed;
-      pe.mat.uniforms.uTime.value = elapsed;
-      const pPop = revealProgress >= pe.proj.planetRevealAt - 0.0005
-        ? clamp((revealProgress - pe.proj.planetRevealAt) / 0.015, 0, 1)
-        : 0;
-      const ease = 1 - Math.pow(1 - pPop, 3);
-      pe.group.scale.setScalar(Math.max(ease, 0.0001));
-      const galDim = !activeGalaxyFilter || pe.proj.galaxy === activeGalaxyFilter ? 1.0 : 0.16;
-      const isFocusedOrHover = activeProjIdx === pe.proj.index;
-      const isSpawning = revealStats.activeProject?.index === pe.proj.index && !revealStats.complete;
-      pe.mat.uniforms.uBoost.value = isFocusedOrHover ? 1.0 : isSpawning ? 0.65 : 0.0;
-      pe.atmoMat.uniforms.uOpacity.value = galDim * (isFocusedOrHover ? 1.25 : 1.0);
-      pe.auraMat.opacity = (isFocusedOrHover ? 0.92 : 0.68) * galDim;
-      const ringAlpha = (isFocusedOrHover ? 0.42 : isSpawning ? 0.36 : 0.24) * galDim;
-      for (let r = 0; r < pe.ringMats.length; r += 1) {
-        pe.ringMats[r].uniforms.uOpacity.value = ringAlpha;
+    if (renderUniverse) {
+      if (coreSunMat) {
+        coreSunMat.uniforms.uTime.value = elapsed;
       }
-    }
-
-    if (swarmMat) {
-      swarmMat.uniforms.uReveal.value = revealProgress;
-      swarmMat.uniforms.uTime.value = elapsed;
-      swarmMat.uniforms.uPixelRatio.value = dpr;
-      swarmMat.uniforms.uRefDist.value = Math.max(pose.dist * 0.92, 60);
-      swarmMat.uniforms.uFilterGalaxy.value = filterGalIdx;
-      swarmMat.uniforms.uSelectedProject.value = selectedProjIdx;
-    }
-
-    const activePick = getActivePick();
-    if (reticleRingGroup) {
-      if (coreHovered || coreSelected) {
-        reticleRingGroup.visible = true;
-        reticleRingGroup.position.set(0, 0, 0);
-        reticleRingGroup.quaternion.copy(camera.quaternion);
-        reticleRingGroup.scale.setScalar(7.0);
-        reticleRingGroup.userData.mat.color.set('#ffd166');
-      } else if (activePick) {
-        reticleRingGroup.visible = true;
-        reticleRingGroup.position.set(activePick.wx, activePick.wy, activePick.wz);
-        reticleRingGroup.quaternion.copy(camera.quaternion);
-        const camD = camera.position.distanceTo(reticleRingGroup.position);
-        const rScale = activePick.isHub
-          ? (activePick.project?.planetRadius || 3.8) * 1.38
-          : clamp(camD * 0.016, 0.95, 2.8);
-        reticleRingGroup.scale.setScalar(rScale);
-        const accent = activePick.project?.accentHex || activePick.star?.accentHex || '#ffd166';
-        reticleRingGroup.userData.mat.color.set(accent);
-      } else {
-        reticleRingGroup.visible = false;
+      if (coreFlareMesh && coreFlareMat) {
+        coreFlareMesh.quaternion.copy(camera.quaternion);
+        coreFlareMat.uniforms.uTime.value = elapsed;
       }
-    }
+      if (moonHaloMat) {
+        moonHaloMat.uniforms.uPixelRatio.value = dpr;
+        moonHaloMat.uniforms.uRefDist.value = Math.max((pose ? pose.dist : 180) * 0.90, 60);
+      }
 
-    if (spotlightGroup) {
-      if (!activePick && !coreSelected && revealStats.activeNode && revealStats.activeProject && !revealStats.complete) {
-        const sn = revealStats.activeNode;
-        const sp = revealStats.activeProject;
-        spotlightGroup.visible = true;
-        spotlightGroup.position.set(sn.wx, sn.wy, sn.wz);
-        spotlightGroup.quaternion.copy(camera.quaternion);
-        const baseScale = sn.kind === 'repo' ? (sp.planetRadius || 3.8) * 1.35 : 2.2;
-        const wave = ((elapsed * 1.65) % 1 + 1) % 1;
-        const { ringMats, ringMeshes } = spotlightGroup.userData;
-        ringMeshes[0].scale.setScalar(baseScale * (0.85 + wave * 1.4));
-        ringMats[0].color.set(sp.accentHex);
-        ringMats[0].opacity = (1 - wave) * 0.9;
-        const wave2 = (wave + 0.45) % 1;
-        ringMeshes[1].scale.setScalar(baseScale * (0.75 + wave2 * 1.3));
-        ringMats[1].color.set(sp.accentHex);
-        ringMats[1].opacity = (1 - wave2) * 0.55;
-      } else {
-        spotlightGroup.visible = false;
+      // Update Tier 1 incandescent planets, aura sprites & glowing orbital tracks
+      for (let i = 0; i < planetEntries.length; i += 1) {
+        const pe = planetEntries[i];
+        pe.globe.rotation.y += dt * pe.spinSpeed;
+        pe.mat.uniforms.uTime.value = elapsed;
+        const pPop = revealProgress >= pe.proj.planetRevealAt - 0.0005
+          ? clamp((revealProgress - pe.proj.planetRevealAt) / 0.015, 0, 1)
+          : 0;
+        const ease = 1 - Math.pow(1 - pPop, 3);
+        pe.group.scale.setScalar(Math.max(ease, 0.0001));
+        const galDim = !activeGalaxyFilter || pe.proj.galaxy === activeGalaxyFilter ? 1.0 : 0.16;
+        const isFocusedOrHover = activeProjIdx === pe.proj.index;
+        const isSpawning = revealStats.activeProject?.index === pe.proj.index && !revealStats.complete;
+        pe.mat.uniforms.uBoost.value = isFocusedOrHover ? 1.0 : isSpawning ? 0.65 : 0.0;
+        pe.atmoMat.uniforms.uOpacity.value = galDim * (isFocusedOrHover ? 1.25 : 1.0);
+        pe.auraMat.opacity = (isFocusedOrHover ? 0.92 : 0.68) * galDim;
+        const ringAlpha = (isFocusedOrHover ? 0.42 : isSpawning ? 0.36 : 0.24) * galDim;
+        for (let r = 0; r < pe.ringMats.length; r += 1) {
+          pe.ringMats[r].uniforms.uOpacity.value = ringAlpha;
+        }
+      }
+
+      if (swarmMat) {
+        swarmMat.uniforms.uReveal.value = revealProgress;
+        swarmMat.uniforms.uTime.value = elapsed;
+        swarmMat.uniforms.uPixelRatio.value = dpr;
+        swarmMat.uniforms.uRefDist.value = Math.max((pose ? pose.dist : 180) * 0.92, 60);
+        swarmMat.uniforms.uFilterGalaxy.value = filterGalIdx;
+        swarmMat.uniforms.uSelectedProject.value = selectedProjIdx;
+      }
+
+      const activePick = getActivePick();
+      if (reticleRingGroup) {
+        if (coreHovered || coreSelected) {
+          reticleRingGroup.visible = true;
+          reticleRingGroup.position.set(0, 0, 0);
+          reticleRingGroup.quaternion.copy(camera.quaternion);
+          reticleRingGroup.scale.setScalar(7.0);
+          reticleRingGroup.userData.mat.color.set('#ffd166');
+        } else if (activePick) {
+          reticleRingGroup.visible = true;
+          reticleRingGroup.position.set(activePick.wx, activePick.wy, activePick.wz);
+          reticleRingGroup.quaternion.copy(camera.quaternion);
+          const camD = camera.position.distanceTo(reticleRingGroup.position);
+          const rScale = activePick.isHub
+            ? (activePick.project?.planetRadius || 3.8) * 1.38
+            : clamp(camD * 0.016, 0.95, 2.8);
+          reticleRingGroup.scale.setScalar(rScale);
+          const accent = activePick.project?.accentHex || activePick.star?.accentHex || '#ffd166';
+          reticleRingGroup.userData.mat.color.set(accent);
+        } else {
+          reticleRingGroup.visible = false;
+        }
+      }
+
+      if (spotlightGroup) {
+        if (!activePick && !coreSelected && revealStats.activeNode && revealStats.activeProject && !revealStats.complete) {
+          const sn = revealStats.activeNode;
+          const sp = revealStats.activeProject;
+          spotlightGroup.visible = true;
+          spotlightGroup.position.set(sn.wx, sn.wy, sn.wz);
+          spotlightGroup.quaternion.copy(camera.quaternion);
+          const baseScale = sn.kind === 'repo' ? (sp.planetRadius || 3.8) * 1.35 : 2.2;
+          const wave = ((elapsed * 1.65) % 1 + 1) % 1;
+          const { ringMats, ringMeshes } = spotlightGroup.userData;
+          ringMeshes[0].scale.setScalar(baseScale * (0.85 + wave * 1.4));
+          ringMats[0].color.set(sp.accentHex);
+          ringMats[0].opacity = (1 - wave) * 0.9;
+          const wave2 = (wave + 0.45) % 1;
+          ringMeshes[1].scale.setScalar(baseScale * (0.75 + wave2 * 1.3));
+          ringMats[1].color.set(sp.accentHex);
+          ringMats[1].opacity = (1 - wave2) * 0.55;
+        } else {
+          spotlightGroup.visible = false;
+        }
       }
     }
 
     if (bloomActive && rtScene && rtBlurA && rtBlurB && bloomBlurScene && bloomCompScene) {
       try {
+        const extraBloom = (originUpdate?.bloomBoost || 0) * 0.40 + (whUpdate?.bloomBoost || 0) * 0.45;
+        bloomCompMat.uniforms.uBloomStrength.value = 0.54 + extraBloom;
+
         renderer.setRenderTarget(rtScene);
         renderer.clear();
         renderer.render(scene, camera);
@@ -2001,7 +2123,7 @@ export function mountAtlasHeroAndSky(options = {}) {
     const oNode = model.originNode || { wx: 0, wy: 0, wz: 0 };
     coreScreenPt = projectPoint(oNode.wx, oNode.wy, oNode.wz, basis);
 
-    if (projectedCoords && model.pickableStars) {
+    if (actState === 'universe' && !(whUpdate && whUpdate.active) && projectedCoords && model.pickableStars) {
       const pks = model.pickableStars;
       for (let i = 0; i < pks.length; i += 1) {
         const pk = pks[i];
@@ -2032,26 +2154,33 @@ export function mountAtlasHeroAndSky(options = {}) {
       labelCtx.save();
       labelCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
       labelCtx.clearRect(0, 0, width, height);
-      drawRadialUniverseOverlay2D(labelCtx, {
-        model,
-        basis,
-        width,
-        height,
-        revealProgress,
-        paused: isPaused,
-        elapsed,
-        revealStats,
-        hoveredPick,
-        selectedPick: focusedPick,
-        coreHovered,
-        coreSelected,
-        focusedSlug: targetState.focusSlug,
-        cameraDist: Math.hypot(currentCam.pos[0], currentCam.pos[1], currentCam.pos[2]),
-        activeGalaxy: activeGalaxyFilter,
-        safeBox: heroBox,
-      });
+      if (actState === 'origin' || (actState === 'bigbang' && !renderUniverse)) {
+        originCtrl?.drawOverlay2D(labelCtx, basis, width, height, elapsed);
+      } else if (actState === 'universe' && !(whUpdate && whUpdate.active)) {
+        drawRadialUniverseOverlay2D(labelCtx, {
+          model,
+          basis,
+          width,
+          height,
+          revealProgress,
+          paused: isPaused,
+          elapsed,
+          revealStats,
+          hoveredPick,
+          selectedPick: focusedPick,
+          coreHovered,
+          coreSelected,
+          focusedSlug: targetState.focusSlug,
+          cameraDist: Math.hypot(currentCam.pos[0], currentCam.pos[1], currentCam.pos[2]),
+          activeGalaxy: activeGalaxyFilter,
+          safeBox: heroBox,
+        });
+      }
       labelCtx.restore();
     }
+
+    const oStats = originCtrl ? originCtrl.getStats() : null;
+    const wStats = wormholeCtrl ? wormholeCtrl.getStats() : null;
 
     if (typeof window !== 'undefined') {
       window.__ATLAS_DEBUG__ = {
@@ -2063,16 +2192,31 @@ export function mountAtlasHeroAndSky(options = {}) {
         wireframeLineCount: 0,
         bloomActive: Boolean(bloomActive),
         revealProgress,
+        actState,
+        originParticleCount: oStats ? oStats.portraitParticleCount : 0,
+        identityClusterCount: oStats ? oStats.identityClusterCount : 0,
+        ambientParticleCount: oStats ? oStats.ambientParticleCount : 0,
+        wormholeActive: Boolean(wStats && wStats.active),
+        wormholePhase: wStats ? wStats.phase : 'idle',
+        wormholeTextureProject: wStats ? wStats.projectSlug : null,
+        wormholeSampleLabels: wStats ? wStats.sampleLabels : [],
+        fov: currentCam.fov,
       };
     }
 
-    const sig = `${revealStats.phase}:p=${revealStats.projectsRevealed}:n=${revealStats.nodesRevealed}:cam=${Math.round(currentCam.pos[0])},${Math.round(currentCam.pos[1])},${Math.round(currentCam.pos[2])}`;
+    const sig = actState === 'origin'
+      ? `origin:p=${oStats?.portraitParticleCount || 0}:c=${oStats?.identityClusterCount || 0}`
+      : actState === 'bigbang'
+        ? `bigbang:${originUpdate?.phase || 'blast'}:p=${revealStats.projectsRevealed}`
+        : actState === 'wormhole' || (wStats && wStats.active)
+          ? `wormhole:${wStats?.phase || 'tunnel'}:${wStats?.projectSlug || ''}`
+          : `${revealStats.phase}:p=${revealStats.projectsRevealed}:n=${revealStats.nodesRevealed}:cam=${Math.round(currentCam.pos[0])},${Math.round(currentCam.pos[1])},${Math.round(currentCam.pos[2])}`;
     if (sig !== lastVerifySig) {
       lastVerifySig = sig;
       container.setAttribute('data-sc-verify-state', sig);
     }
 
-    if (typeof onRevealProgress === 'function' && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
+    if (actState === 'universe' && typeof onRevealProgress === 'function' && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
       lastProgressEmit = revealProgress;
       onRevealProgress(revealStats);
     }
@@ -2091,7 +2235,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       const cur = typeof now === 'number' ? now : Date.now();
       const dt = Math.min(Math.max((cur - lastTickTime) * 0.001, 0), 0.05);
       lastTickTime = cur;
-      if (!isPaused && revealProgress < 1) {
+      if (!isPaused && revealProgress < 1 && (actState === 'universe' || (actState === 'bigbang' && universeGroup && universeGroup.visible))) {
         revealProgress = Math.min(1, revealProgress + dt / TOUR_DURATION_SEC);
       }
       renderFrame(false, dt);
@@ -2171,8 +2315,124 @@ export function mountAtlasHeroAndSky(options = {}) {
     if (prevId !== nextId || coreHovered) requestRender(false);
   }
 
+  function igniteBigBang() {
+    if (delegateFallback) return delegateFallback.igniteBigBang();
+    if (destroyed || !model || actState !== 'origin') return;
+    if (reduced || !originCtrl) {
+      skipIntro();
+      return;
+    }
+    originWheelAccum = 0;
+    actState = 'bigbang';
+    hoveredPick = null;
+    coreHovered = false;
+    if (canvas) canvas.style.cursor = 'default';
+    if (typeof onActStateChange === 'function') onActStateChange('bigbang');
+    originCtrl.triggerBigBang();
+    requestRender(false);
+  }
+
+  function applyDirectProjectFocus(proj, targetStar = null) {
+    revealProgress = Math.max(revealProgress, proj.revealEnd);
+    tourTracking = false;
+    coreSelected = false;
+    targetState.focusCore = false;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = proj;
+    targetState.focusSlug = proj.slug;
+    const starId = targetStar && targetStar.kind !== 'repo' ? String(targetStar.id) : null;
+    targetState.focusStarId = starId;
+    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
+    if (idx >= 0) cycleIdx = idx;
+    const pick = starId ? (findStarPick(proj, starId) || findProjectHubPick(proj)) : findProjectHubPick(proj);
+    focusedPick = pick;
+    selectedPickId = pick ? pick.pickId : -1;
+    hoveredPick = null;
+    return pick;
+  }
+
+  function enterProjectWithWarp(proj, targetStar = null, { warp = true, notifySelectOnDirect = false } = {}) {
+    const resolvedStar = targetStar || proj.stars[proj.hubIdx] || proj.stars[0];
+    const shouldWarp = Boolean(
+      actState === 'universe' &&
+      !reduced &&
+      warp !== false &&
+      wormholeCtrl &&
+      targetState.focusSlug !== proj.slug,
+    );
+
+    if (!shouldWarp) {
+      const pick = applyDirectProjectFocus(proj, resolvedStar);
+      requestRender(false);
+      const outStar = pick ? pick.star : resolvedStar;
+      if (notifySelectOnDirect && typeof onSelectProject === 'function') {
+        onSelectProject(proj, outStar);
+      }
+      return { project: proj, star: outStar, warping: false };
+    }
+
+    actState = 'wormhole';
+    hoveredPick = null;
+    coreHovered = false;
+    if (canvas) canvas.style.cursor = 'default';
+    if (typeof onActStateChange === 'function') onActStateChange('wormhole');
+
+    wormholeCtrl.startWarp(proj, {
+      duration: 1.55,
+      mode: 'project',
+      onMidSwap: () => {
+        if (destroyed) return;
+        applyDirectProjectFocus(proj, resolvedStar);
+        const heroBox = activeViewportEl ? measureHeroViewportBox(container, activeViewportEl) : null;
+        const snapPose = computeCameraPose(
+          model,
+          { ...targetState, isPointerHover: false },
+          { width, height, heroBox },
+        );
+        currentCam.pos = [...snapPose.pos];
+        currentCam.target = [...snapPose.target];
+        currentCam.fov = snapPose.fov;
+        currentCam.offsetX = snapPose.viewOffsetX || 0;
+        currentCam.offsetY = snapPose.viewOffsetY || 0;
+        currentCam.initialized = true;
+      },
+      onArrive: () => {
+        if (destroyed) return;
+        actState = 'universe';
+        if (typeof onActStateChange === 'function') onActStateChange('universe');
+        if (typeof onSelectProject === 'function') onSelectProject(proj, resolvedStar);
+      },
+    });
+    requestRender(false);
+    return { project: proj, star: resolvedStar, warping: true };
+  }
+
+  function warpToCaseStudy(slug, onComplete) {
+    if (delegateFallback) return delegateFallback.warpToCaseStudy(slug, onComplete);
+    const proj = (slug && model?.projectBySlug.get(slug)) || selectedProject || model?.projects?.[0] || null;
+    if (destroyed || reduced || !wormholeCtrl || !proj) {
+      if (typeof onComplete === 'function') onComplete();
+      return { warping: false };
+    }
+    actState = 'wormhole';
+    hoveredPick = null;
+    coreHovered = false;
+    if (typeof onActStateChange === 'function') onActStateChange('wormhole');
+    wormholeCtrl.startWarp(proj, {
+      duration: 0.60,
+      mode: 'case-study',
+      onArrive: () => {
+        if (!destroyed && typeof onComplete === 'function') onComplete();
+      },
+    });
+    requestRender(false);
+    return { warping: true };
+  }
+
   function onPointerDown(e) {
-    if (destroyed || isDormant || !model) return;
+    if (destroyed || isDormant || !model || actState !== 'universe') return;
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     isDragging = true;
     downPtrX = e.clientX;
@@ -2187,6 +2447,18 @@ export function mountAtlasHeroAndSky(options = {}) {
     const rect = container.getBoundingClientRect();
     const lx = e.clientX - rect.left;
     const ly = e.clientY - rect.top;
+    if (actState === 'origin') {
+      if (lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height) {
+        const ndcX = (lx / Math.max(rect.width, 1)) * 2 - 1;
+        const ndcY = -((ly / Math.max(rect.height, 1)) * 2 - 1);
+        originCtrl?.setPointer(ndcX, ndcY, width, height, true);
+        canvas.style.cursor = 'default';
+      } else {
+        originCtrl?.setPointer(0, 0, width, height, false);
+      }
+      return;
+    }
+    if (actState !== 'universe') return;
     if (lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height) {
       const hit = pickAtLocal(lx, ly, 22);
       emitHover(hit, e.clientX, e.clientY);
@@ -2197,6 +2469,18 @@ export function mountAtlasHeroAndSky(options = {}) {
 
   function onWindowPointerMove(e) {
     if (destroyed || isDormant || !model) return;
+    if (actState === 'origin') {
+      const rect = container.getBoundingClientRect();
+      const lx = e.clientX - rect.left;
+      const ly = e.clientY - rect.top;
+      if (lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height) {
+        const ndcX = (lx / Math.max(rect.width, 1)) * 2 - 1;
+        const ndcY = -((ly / Math.max(rect.height, 1)) * 2 - 1);
+        originCtrl?.setPointer(ndcX, ndcY, width, height, true);
+      }
+      return;
+    }
+    if (actState !== 'universe') return;
     if (isDragging) {
       const dx = e.clientX - lastPtrX;
       const dy = e.clientY - lastPtrY;
@@ -2225,18 +2509,81 @@ export function mountAtlasHeroAndSky(options = {}) {
     if (!isDragging) return;
     isDragging = false;
     container.classList.remove('is-dragging');
-    if (canvas) canvas.style.cursor = hoveredPick || coreHovered ? 'pointer' : 'grab';
+    if (canvas) canvas.style.cursor = actState === 'universe' ? (hoveredPick || coreHovered ? 'pointer' : 'grab') : 'default';
   }
 
   function onPointerLeave() {
+    if (actState === 'origin') {
+      originCtrl?.setPointer(0, 0, width, height, false);
+      return;
+    }
     if ((hoveredPick || coreHovered) && !isDragging) emitHover(null, 0, 0);
   }
 
   function onWheel(e) {
     if (destroyed || isDormant || !model) return;
+    if (actState === 'origin') {
+      e.preventDefault();
+      if (e.deltaY > 0) {
+        originWheelAccum += e.deltaY;
+        if (originWheelAccum >= 24) {
+          igniteBigBang();
+        }
+      }
+      return;
+    }
+    if (actState === 'bigbang' || actState === 'wormhole') {
+      e.preventDefault();
+      return;
+    }
     e.preventDefault();
     const factor = clamp(1 + e.deltaY * 0.001, 0.78, 1.28);
     zoomBy(factor);
+  }
+
+  function onTouchStart(e) {
+    if (destroyed || isDormant || !model || !e.touches || !e.touches.length) return;
+    const t = e.touches[0];
+    touchStartY = t.clientY;
+    if (actState === 'origin') {
+      const rect = container.getBoundingClientRect();
+      const ndcX = ((t.clientX - rect.left) / Math.max(rect.width, 1)) * 2 - 1;
+      const ndcY = -(((t.clientY - rect.top) / Math.max(rect.height, 1)) * 2 - 1);
+      originCtrl?.setPointer(ndcX, ndcY, width, height, true);
+    }
+  }
+
+  function onTouchMove(e) {
+    if (destroyed || isDormant || !model || !e.touches || !e.touches.length) return;
+    if (actState === 'origin') {
+      const t = e.touches[0];
+      const rect = container.getBoundingClientRect();
+      const ndcX = ((t.clientX - rect.left) / Math.max(rect.width, 1)) * 2 - 1;
+      const ndcY = -(((t.clientY - rect.top) / Math.max(rect.height, 1)) * 2 - 1);
+      originCtrl?.setPointer(ndcX, ndcY, width, height, true);
+      if (touchStartY !== null && touchStartY - t.clientY >= 36) {
+        e.preventDefault();
+        touchStartY = null;
+        igniteBigBang();
+      }
+    }
+  }
+
+  function onTouchEnd() {
+    touchStartY = null;
+    if (actState === 'origin') {
+      originCtrl?.setPointer(0, 0, width, height, false);
+    }
+  }
+
+  function onKeyDown(e) {
+    if (destroyed || isDormant || !model || actState !== 'origin') return;
+    const tag = e.target && e.target.tagName ? e.target.tagName : '';
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+    if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
+      e.preventDefault();
+      igniteBigBang();
+    }
   }
 
   function clearSelectionInternal(notify = true) {
@@ -2254,7 +2601,7 @@ export function mountAtlasHeroAndSky(options = {}) {
   }
 
   function onClick(e) {
-    if (destroyed || isDormant || !model || draggedDist > 6) return;
+    if (destroyed || isDormant || !model || draggedDist > 6 || actState !== 'universe') return;
     const rect = container.getBoundingClientRect();
     const hit = pickAtLocal(e.clientX - rect.left, e.clientY - rect.top, 26);
     if (!hit) {
@@ -2275,19 +2622,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       return;
     }
     if (hit.pick.kind === 'project' && hit.pick.project) {
-      const proj = hit.pick.project;
-      coreSelected = false;
-      targetState.focusCore = false;
-      selectedProject = proj;
-      focusedPick = hit.pick;
-      selectedPickId = hit.pick.pickId;
-      targetState.focusSlug = proj.slug;
-      targetState.focusStarId = hit.pick.star?.id || null;
-      tourTracking = false;
-      const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-      if (idx >= 0) cycleIdx = idx;
-      requestRender(false);
-      if (typeof onSelectProject === 'function') onSelectProject(proj, hit.pick.star);
+      enterProjectWithWarp(hit.pick.project, hit.pick.star, { warp: true, notifySelectOnDirect: true });
     } else if (hit.pick.kind === 'record' && typeof onSelectRecord === 'function') {
       focusedPick = hit.pick;
       selectedPickId = hit.pick.pickId;
@@ -2389,11 +2724,15 @@ export function mountAtlasHeroAndSky(options = {}) {
       canvas.addEventListener('pointerleave', onPointerLeave, { passive: true });
       canvas.addEventListener('click', onClick);
       canvas.addEventListener('wheel', onWheel, { passive: false });
+      canvas.addEventListener('touchstart', onTouchStart, { passive: true });
+      canvas.addEventListener('touchmove', onTouchMove, { passive: false });
+      canvas.addEventListener('touchend', onTouchEnd, { passive: true });
       canvas.addEventListener('webglcontextlost', onContextLost, false);
       if (typeof window !== 'undefined') {
         window.addEventListener('pointermove', onWindowPointerMove, { passive: true });
         window.addEventListener('pointerup', onWindowPointerUp, { passive: true });
         window.addEventListener('pointercancel', onWindowPointerUp, { passive: true });
+        window.addEventListener('keydown', onKeyDown);
         window.addEventListener('resize', onWindowResize, { passive: true });
       }
       if (typeof document !== 'undefined') document.addEventListener('visibilitychange', onVisibilityChange);
@@ -2424,6 +2763,7 @@ export function mountAtlasHeroAndSky(options = {}) {
 
       renderFrame(true, 0);
       if (!isDormant) startAnimationLoop();
+      if (typeof onActStateChange === 'function') onActStateChange(actState);
 
       const info = {
         mode: 'webgl',
@@ -2449,9 +2789,9 @@ export function mountAtlasHeroAndSky(options = {}) {
   function replay() {
     if (delegateFallback) return delegateFallback.replay();
     if (destroyed || !model) return;
+    wormholeCtrl?.cancel();
     isPaused = false;
-    revealProgress = 0.0;
-    tourTracking = true;
+    originWheelAccum = 0;
     targetState.focusGalaxy = null;
     targetState.focusSlug = null;
     targetState.focusStarId = null;
@@ -2464,8 +2804,24 @@ export function mountAtlasHeroAndSky(options = {}) {
     focusedPick = null;
     coreSelected = false;
     selectedPickId = -1;
+    lastWaveSlug = null;
     lastProgressEmit = -1;
     emitOrbitState();
+    if (!reduced && originCtrl) {
+      actState = 'origin';
+      revealProgress = 0.0;
+      tourTracking = false;
+      if (universeGroup) universeGroup.visible = false;
+      originCtrl.resetToOrigin();
+      if (canvas) canvas.style.cursor = 'default';
+      if (typeof onActStateChange === 'function') onActStateChange('origin');
+    } else {
+      actState = 'universe';
+      revealProgress = 1.0;
+      tourTracking = false;
+      if (universeGroup) universeGroup.visible = true;
+      if (typeof onActStateChange === 'function') onActStateChange('universe');
+    }
     requestRender(true);
   }
 
@@ -2482,6 +2838,10 @@ export function mountAtlasHeroAndSky(options = {}) {
   function skipIntro() {
     if (delegateFallback) return delegateFallback.skipIntro();
     if (destroyed || !model) return;
+    wormholeCtrl?.cancel();
+    originCtrl?.setVisible(false);
+    actState = 'universe';
+    if (universeGroup) universeGroup.visible = true;
     revealProgress = 1.0;
     isPaused = false;
     tourTracking = false;
@@ -2491,12 +2851,18 @@ export function mountAtlasHeroAndSky(options = {}) {
     targetState.focusCore = false;
     targetState.flightSlug = null;
     lastProgressEmit = -1;
+    if (canvas) canvas.style.cursor = 'grab';
+    if (typeof onActStateChange === 'function') onActStateChange('universe');
     requestRender(true);
   }
 
   function setGalaxyFilter(galaxy = null) {
     if (delegateFallback) return delegateFallback.setGalaxyFilter(galaxy);
     if (destroyed || !model) return;
+    wormholeCtrl?.cancel();
+    originCtrl?.setVisible(false);
+    actState = 'universe';
+    if (universeGroup) universeGroup.visible = true;
     const nextGal = !galaxy || galaxy === 'all' ? null : galaxy;
     targetState.focusGalaxy = nextGal;
     targetState.focusSlug = null;
@@ -2511,8 +2877,8 @@ export function mountAtlasHeroAndSky(options = {}) {
     requestRender(true);
   }
 
-  function focusProject(slug) {
-    if (delegateFallback) return delegateFallback.focusProject(slug);
+  function focusProject(slug, opts = {}) {
+    if (delegateFallback) return delegateFallback.focusProject(slug, opts);
     if (destroyed || !model) return null;
     if (!slug) {
       clearSelectionInternal(false);
@@ -2520,48 +2886,17 @@ export function mountAtlasHeroAndSky(options = {}) {
     }
     const proj = model.projectBySlug.get(slug);
     if (!proj) return null;
-    revealProgress = Math.max(revealProgress, proj.revealEnd);
-    tourTracking = false;
-    coreSelected = false;
-    targetState.focusCore = false;
-    targetState.userOrbitYaw = 0;
-    targetState.userOrbitPitch = 0;
-    targetState.userZoom = 1.0;
-    selectedProject = proj;
-    targetState.focusSlug = proj.slug;
-    targetState.focusStarId = null;
-    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-    if (idx >= 0) cycleIdx = idx;
     const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
-    const pick = findProjectHubPick(proj);
-    focusedPick = pick;
-    selectedPickId = pick ? pick.pickId : -1;
-    hoveredPick = null;
-    requestRender(false);
-    return { project: proj, star: hubStar };
+    return enterProjectWithWarp(proj, hubStar, { warp: opts?.warp, notifySelectOnDirect: false });
   }
 
-  function focusNode(projectSlug, starId) {
-    if (delegateFallback) return delegateFallback.focusNode(projectSlug, starId);
+  function focusNode(projectSlug, starId, opts = {}) {
+    if (delegateFallback) return delegateFallback.focusNode(projectSlug, starId, opts);
     if (destroyed || !model) return null;
     const proj = model.projectBySlug.get(projectSlug);
     if (!proj) return null;
-    revealProgress = Math.max(revealProgress, proj.revealEnd);
-    tourTracking = false;
-    coreSelected = false;
-    targetState.focusCore = false;
-    targetState.userOrbitYaw = 0;
-    targetState.userOrbitPitch = 0;
-    targetState.userZoom = 1.0;
-    selectedProject = proj;
-    targetState.focusSlug = proj.slug;
-    targetState.focusStarId = starId != null ? String(starId) : null;
     const pick = findStarPick(proj, starId) || findProjectHubPick(proj);
-    focusedPick = pick;
-    selectedPickId = pick ? pick.pickId : -1;
-    hoveredPick = null;
-    requestRender(false);
-    return { project: proj, star: pick ? pick.star : proj.stars[0] };
+    return enterProjectWithWarp(proj, pick ? pick.star : proj.stars[0], { warp: opts?.warp, notifySelectOnDirect: false });
   }
 
   function focusCore() {
@@ -2727,6 +3062,8 @@ export function mountAtlasHeroAndSky(options = {}) {
 
   return {
     ready,
+    igniteBigBang,
+    warpToCaseStudy,
     replay,
     skipIntro,
     showAll: skipIntro,
@@ -2773,6 +3110,7 @@ export function mountAtlasHeroAndSky(options = {}) {
         ? delegateFallback.getState()
         : {
             mode: 'webgl',
+            actState,
             dormant: isDormant,
             paused: isPaused,
             revealProgress,

@@ -1336,7 +1336,8 @@ body.universe-app {
   place-items: center;
 }
 
-.universe-shell.is-sidebar-collapsed .universe-canvas-slot {
+.universe-shell.is-sidebar-collapsed .universe-canvas-slot,
+.universe-shell.is-origin .universe-canvas-slot {
   left: 0;
 }
 
@@ -1361,11 +1362,13 @@ body.universe-app {
   backdrop-filter: blur(14px);
   border-right: 1px solid rgba(255, 255, 255, 0.12);
   color: var(--color-cosmos-ink);
-  transition: transform var(--dur-med) var(--ease-out);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.55s ease;
   pointer-events: auto;
 }
 
-.universe-shell.is-sidebar-collapsed .universe-sidebar {
+.universe-shell.is-sidebar-collapsed .universe-sidebar,
+.universe-shell.is-origin .universe-sidebar {
+  opacity: 0;
   transform: translateX(-100%);
   pointer-events: none;
 }
@@ -1653,7 +1656,13 @@ body.universe-app {
   font-weight: var(--weight-medium);
   cursor: pointer;
   pointer-events: auto;
-  transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.55s ease, border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+}
+
+.universe-shell.is-origin .universe-sidebar-tab {
+  opacity: 0;
+  transform: translateX(-100%);
+  pointer-events: none;
 }
 
 .universe-sidebar-tab:hover {
@@ -1978,6 +1987,66 @@ body.universe-app {
 @media (min-width: 56rem) {
   .universe-shell.is-drawer-open .universe-tour-pill {
     transform: translateX(calc(-1 * var(--drawer-w)));
+  }
+}
+
+/* Act 0 Origin Bottom-Center Scroll Cue */
+@keyframes originCueFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(3px); }
+}
+
+.origin-scroll-cue {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 28;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 16px;
+  border: 1px solid rgba(255, 209, 102, 0.34);
+  border-radius: var(--radius-pill);
+  background-color: rgba(6, 9, 18, 0.72);
+  backdrop-filter: blur(12px);
+  color: var(--color-cosmos-ink);
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+}
+
+.origin-scroll-cue:hover {
+  background-color: rgba(16, 22, 38, 0.9);
+  border-color: rgba(255, 209, 102, 0.72);
+}
+
+.origin-scroll-cue svg {
+  animation: originCueFloat 2.1s ease-in-out infinite;
+}
+
+.origin-scroll-cue.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 10px);
+}
+
+@media (max-width: 34rem) {
+  .origin-scroll-cue {
+    bottom: 62px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .origin-scroll-cue svg {
+    animation: none;
   }
 }
 

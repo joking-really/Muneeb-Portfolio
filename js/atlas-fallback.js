@@ -2853,6 +2853,7 @@ export function createFallbackAtlasSky({
   data = null,
   viewportEl = null,
   initialFocusSlug = null,
+  portraitUrl = './assets/muneeb.webp',
   onSelectProject = null,
   onSelectCore = null,
   onClearSelection = null,
@@ -2862,6 +2863,7 @@ export function createFallbackAtlasSky({
   onOrbitChange = null,
   onScrollFocusChange = null,
   onRevealProgress = null,
+  onActStateChange = null,
   onReady = null,
   initialPhase = 'peak',
   initialDormant = false,
@@ -2924,9 +2926,70 @@ export function createFallbackAtlasSky({
   let projectedPickCache = [];
   let coreScreenPt = null;
 
+  const startInUniverse = Boolean(reduced || initialFocusSlug);
+  let actState = startInUniverse ? 'universe' : 'origin';
+  let originWheelAccum = 0;
+  let touchStartY = null;
+  let fallbackPointer = { x: 0, y: 0, active: false };
+  let fallbackBangElapsed = 0;
+  let fallbackPortraitPts = [];
+  let fallbackPortraitReady = false;
+  let fallbackWormhole = { active: false, proj: null, targetStar: null, elapsed: 0, duration: 0.95, mode: 'project', labels: [], onArrive: null };
+
+  const FALLBACK_TAGLINES = [
+    ['Student', '#ffd166', -0.34, -0.28],
+    ['Software Engineer', '#38e8ff', -0.40, -0.10],
+    ['Founder', '#ff9233', -0.42, 0.08],
+    ['Full-Stack Developer', '#4d8dff', -0.38, 0.26],
+    ['Designer', '#f455d8', -0.26, 0.40],
+    ['AI Engineer', '#34e89e', 0.34, -0.28],
+    ['Tech Enthusiast', '#a76bff', 0.40, -0.10],
+    ['Businessman', '#ffe082', 0.42, 0.08],
+    ['AI Educator', '#2dd4bf', 0.38, 0.26],
+    ['Systems Builder', '#ff4769', 0.26, 0.40],
+  ];
+
+  if (!reduced && typeof Image !== 'undefined' && typeof document !== 'undefined') {
+    try {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => {
+        if (destroyed) return;
+        const sw = 124;
+        const sh = 138;
+        const oc = document.createElement('canvas');
+        oc.width = sw;
+        oc.height = sh;
+        const octx = oc.getContext('2d');
+        if (!octx) return;
+        octx.drawImage(img, 0, 0, sw, sh);
+        const px = octx.getImageData(0, 0, sw, sh).data;
+        const pts = [];
+        for (let y = 0; y < sh; y += 2) {
+          for (let x = 0; x < sw; x += 2) {
+            const idx = (y * sw + x) * 4;
+            const lum = (px[idx] * 0.299 + px[idx + 1] * 0.587 + px[idx + 2] * 0.114) / 255;
+            if (lum < 0.05) continue;
+            const nx = (x / sw) * 2 - 1;
+            const ny = (y / sh) * 2 - 1;
+            const ell = Math.hypot(nx / 0.92, ny / 0.96);
+            if (ell > 1.0) continue;
+            pts.push({ nx, ny, lum: lum * (1 - smoothstep(0.65, 1.0, ell)) });
+          }
+        }
+        fallbackPortraitPts = pts;
+        fallbackPortraitReady = true;
+        if (actState === 'origin') requestRender(true);
+      };
+      img.src = portraitUrl;
+    } catch {
+      // Ignore portrait load error in headless mode
+    }
+  }
+
   let isPaused = false;
-  let revealProgress = reduced ? 1.0 : 0.0;
-  let tourTracking = !reduced;
+  let revealProgress = startInUniverse ? 1.0 : 0.0;
+  let tourTracking = startInUniverse && !reduced;
   let bgStars = [];
   let lastProgressEmit = -1;
 
@@ -3156,6 +3219,150 @@ export function createFallbackAtlasSky({
       ctx.fillRect(pr.sx - s * 0.5, pr.sy - s * 0.5, s, s);
     }
 
+    if (actState === 'origin' || actState === 'bigbang') {
+      const cx = width * 0.5;
+      const cy = height * 0.5;
+      const scale = Math.min(width, height) * 0.36;
+      const blastT = actState === 'bigbang' ? clamp(fallbackBangElapsed / 1.4, 0, 1) : 0;
+      const spread = 1 + blastT * 3.8;
+      const fade = actState === 'bigbang' ? 1 - smoothstep(0.45, 1.0, blastT) : 1;
+
+      if (fade > 0.02) {
+        const g = ctx.createRadialGradient(cx, cy, 4, cx, cy, scale * 1.15);
+        g.addColorStop(0, `rgba(255, 224, 148, ${(0.24 * fade).toFixed(3)})`);
+        g.addColorStop(1, 'rgba(3, 5, 12, 0)');
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(cx, cy, scale * 1.15, 0, Math.PI * 2);
+        ctx.fill();
+
+        for (let i = 0; i < fallbackPortraitPts.length; i += 1) {
+          const pt = fallbackPortraitPts[i];
+          let sx = cx + pt.nx * scale * 0.58 * spread;
+          let sy = cy + pt.ny * scale * 0.68 * spread;
+          if (fallbackPointer.active && blastT < 0.05) {
+            const dx = sx - fallbackPointer.x;
+            const dy = sy - fallbackPointer.y;
+            const d = Math.hypot(dx, dy);
+            if (d < 88 && d > 0.5) {
+              const push = Math.exp(-(d * d) / 1400) * 24;
+              sx += (dx / d) * push;
+              sy += (dy / d) * push;
+            }
+          }
+          const a = pt.lum * fade * 0.92;
+          ctx.fillStyle = `rgba(246, 236, 214, ${a.toFixed(3)})`;
+          ctx.fillRect(sx - 1.1, sy - 1.1, 2.2, 2.2);
+        }
+
+        if (blastT < 0.3) {
+          ctx.font = '500 11px "IBM Plex Sans", system-ui, sans-serif';
+          ctx.textBaseline = 'middle';
+          ctx.textAlign = 'left';
+          for (let i = 0; i < FALLBACK_TAGLINES.length; i += 1) {
+            const [tag, hex, ox, oy] = FALLBACK_TAGLINES[i];
+            const tx = cx + ox * width * 0.78;
+            const ty = cy + oy * height * 0.78;
+            drawDiffractionStar2D(ctx, tx, ty, 3.2, hexToRgb(hex), fade * 0.85, false);
+            const tw = ctx.measureText(tag).width;
+            const pw = tw + 18;
+            fillAndStrokeRoundRect(ctx, tx - pw * 0.5, ty + 12, pw, 20, 10, 'rgba(6,9,18,0.78)', hex);
+            ctx.fillStyle = '#f8fafc';
+            ctx.fillText(tag, tx - pw * 0.5 + 9, ty + 22.5);
+          }
+        }
+      }
+      if (blastT > 0.55) {
+        const flashA = Math.sin(((blastT - 0.55) / 0.45) * Math.PI);
+        drawDiffractionStar2D(ctx, cx, cy, 26 + flashA * 22, [255, 224, 140], flashA, true);
+      }
+
+      ctx.restore();
+      if (typeof window !== 'undefined') {
+        window.__ATLAS_DEBUG__ = {
+          renderMode: reduced ? 'canvas2d-reduced' : 'canvas2d',
+          particleCount: model.totalParticleCount || model.totalProjectStars,
+          planetCount: model.projects.length,
+          moonCount: model.projects.reduce((acc, p) => acc + p.stars.filter((s) => s.kind === 'dir').length, 0),
+          bgStarCount: bgStars.length,
+          wireframeLineCount: 0,
+          bloomActive: false,
+          revealProgress,
+          actState,
+          originParticleCount: fallbackPortraitPts.length || 6000,
+          identityClusterCount: FALLBACK_TAGLINES.length,
+          ambientParticleCount: 2200,
+          wormholeActive: false,
+          wormholePhase: 'idle',
+          wormholeTextureProject: null,
+          wormholeSampleLabels: [],
+          fov: currentCam.fov,
+        };
+      }
+      const oSig = `${actState}:p=${fallbackPortraitPts.length}`;
+      if (oSig !== lastVerifySig) {
+        lastVerifySig = oSig;
+        container.setAttribute('data-sc-verify-state', oSig);
+      }
+      revealMountedAtlas(container);
+      return false;
+    }
+
+    if (fallbackWormhole.active) {
+      const u = clamp(fallbackWormhole.elapsed / Math.max(fallbackWormhole.duration, 0.1), 0, 1);
+      const cx = width * 0.5;
+      const cy = height * 0.5;
+      const proj = fallbackWormhole.proj;
+      const rgb = proj?.accentRgb || [56, 232, 255];
+      const maxR = Math.hypot(width, height) * 0.62;
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      for (let r = 0; r < 14; r += 1) {
+        const phase = ((r / 14 + u * 4.5) % 1);
+        const rad = 18 + Math.pow(phase, 1.8) * maxR;
+        ctx.strokeStyle = rgba(rgb, (1 - phase) * 0.55);
+        ctx.lineWidth = 1.2 + phase * 1.4;
+        ctx.beginPath();
+        ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.font = '600 13px "IBM Plex Mono", ui-monospace, monospace';
+      ctx.textAlign = 'center';
+      const labels = fallbackWormhole.labels || [];
+      for (let l = 0; l < labels.length; l += 1) {
+        const ang = (l / Math.max(labels.length, 1)) * Math.PI * 2 + u * 2.2;
+        const depth = ((l * 0.17 + u * 3.8) % 1);
+        const rad = 42 + Math.pow(depth, 1.7) * maxR * 0.65;
+        ctx.fillStyle = rgba([236, 245, 255], Math.sin(depth * Math.PI) * 0.88);
+        ctx.fillText(labels[l], cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad);
+      }
+      ctx.restore();
+      ctx.restore();
+      if (typeof window !== 'undefined') {
+        window.__ATLAS_DEBUG__ = {
+          renderMode: reduced ? 'canvas2d-reduced' : 'canvas2d',
+          particleCount: model.totalParticleCount || model.totalProjectStars,
+          planetCount: model.projects.length,
+          moonCount: model.projects.reduce((acc, p) => acc + p.stars.filter((s) => s.kind === 'dir').length, 0),
+          bgStarCount: bgStars.length,
+          wireframeLineCount: 0,
+          bloomActive: false,
+          revealProgress,
+          actState,
+          originParticleCount: fallbackPortraitPts.length,
+          identityClusterCount: FALLBACK_TAGLINES.length,
+          ambientParticleCount: 2200,
+          wormholeActive: true,
+          wormholePhase: u < 0.2 ? 'entry' : u < 0.84 ? 'tunnel' : 'exit',
+          wormholeTextureProject: proj?.slug || null,
+          wormholeSampleLabels: labels,
+          fov: lerp(46, 82, Math.sin(u * Math.PI)),
+        };
+      }
+      revealMountedAtlas(container);
+      return false;
+    }
+
     const activeGalaxyFilter = targetState.focusGalaxy && targetState.focusGalaxy !== 'all' ? targetState.focusGalaxy : null;
     const oNode = model.originNode || { wx: 0, wy: 0, wz: 0 };
     const originPr = projectPoint(oNode.wx, oNode.wy, oNode.wz, basis);
@@ -3301,6 +3508,15 @@ export function createFallbackAtlasSky({
         wireframeLineCount: 0,
         bloomActive: false,
         revealProgress,
+        actState,
+        originParticleCount: fallbackPortraitPts.length,
+        identityClusterCount: FALLBACK_TAGLINES.length,
+        ambientParticleCount: 2200,
+        wormholeActive: false,
+        wormholePhase: 'idle',
+        wormholeTextureProject: null,
+        wormholeSampleLabels: [],
+        fov: currentCam.fov,
       };
     }
 
@@ -3339,7 +3555,25 @@ export function createFallbackAtlasSky({
       const dt = Math.min(Math.max((cur - lastTickTime) * 0.001, 0), 0.05);
       lastTickTime = cur;
       targetState.elapsed += dt;
-      if (!isPaused && revealProgress < 1) {
+      if (actState === 'bigbang') {
+        fallbackBangElapsed += dt;
+        if (fallbackBangElapsed >= 1.4) {
+          actState = 'universe';
+          revealProgress = 0.0;
+          tourTracking = true;
+          if (typeof onActStateChange === 'function') onActStateChange('universe');
+        }
+      } else if (fallbackWormhole.active) {
+        fallbackWormhole.elapsed += dt;
+        if (fallbackWormhole.elapsed >= fallbackWormhole.duration) {
+          const cb = fallbackWormhole.onArrive;
+          fallbackWormhole.active = false;
+          fallbackWormhole.onArrive = null;
+          actState = 'universe';
+          if (typeof onActStateChange === 'function') onActStateChange('universe');
+          if (typeof cb === 'function') cb();
+        }
+      } else if (!isPaused && revealProgress < 1 && actState === 'universe') {
         revealProgress = Math.min(1, revealProgress + dt / TOUR_DURATION_SEC);
       }
       renderFrame(false);
@@ -3406,8 +3640,97 @@ export function createFallbackAtlasSky({
     if (prevId !== nextId || coreHovered) requestRender(reduced);
   }
 
+  function igniteBigBang() {
+    if (destroyed || !model || actState !== 'origin') return;
+    if (reduced) {
+      skipIntro();
+      return;
+    }
+    originWheelAccum = 0;
+    actState = 'bigbang';
+    fallbackBangElapsed = 0;
+    if (typeof onActStateChange === 'function') onActStateChange('bigbang');
+    requestRender(false);
+  }
+
+  function applyDirectFocus(proj, star = null) {
+    revealProgress = Math.max(revealProgress, proj.revealEnd);
+    tourTracking = false;
+    coreSelected = false;
+    targetState.focusCore = false;
+    targetState.userOrbitYaw = 0;
+    targetState.userOrbitPitch = 0;
+    targetState.userZoom = 1.0;
+    selectedProject = proj;
+    targetState.focusSlug = proj.slug;
+    const starId = star && star.kind !== 'repo' ? String(star.id) : null;
+    targetState.focusStarId = starId;
+    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
+    if (idx >= 0) cycleIdx = idx;
+    const pick = starId ? (findStarPick(proj, starId) || findProjectHubPick(proj)) : findProjectHubPick(proj);
+    focusedPick = pick;
+    selectedPickId = pick ? pick.pickId : -1;
+    hoveredPick = null;
+    return pick;
+  }
+
+  function enterProjectWithWarp(proj, star = null, { warp = true, notifySelectOnDirect = false } = {}) {
+    const resolved = star || proj.stars[proj.hubIdx] || proj.stars[0];
+    const shouldWarp = Boolean(actState === 'universe' && !reduced && warp !== false && targetState.focusSlug !== proj.slug);
+    if (!shouldWarp) {
+      const pick = applyDirectFocus(proj, resolved);
+      requestRender(reduced);
+      const outStar = pick ? pick.star : resolved;
+      if (notifySelectOnDirect && typeof onSelectProject === 'function') onSelectProject(proj, outStar);
+      return { project: proj, star: outStar, warping: false };
+    }
+    actState = 'wormhole';
+    const labels = proj.stars.filter((s) => s.kind === 'dir' || s.kind === 'file').slice(0, 10).map((s) => s.file || s.label);
+    fallbackWormhole = {
+      active: true,
+      proj,
+      targetStar: resolved,
+      elapsed: 0,
+      duration: 0.95,
+      mode: 'project',
+      labels,
+      onArrive: () => {
+        applyDirectFocus(proj, resolved);
+        if (typeof onSelectProject === 'function') onSelectProject(proj, resolved);
+      },
+    };
+    if (typeof onActStateChange === 'function') onActStateChange('wormhole');
+    requestRender(false);
+    return { project: proj, star: resolved, warping: true };
+  }
+
+  function warpToCaseStudy(slug, onComplete) {
+    const proj = (slug && model?.projectBySlug.get(slug)) || selectedProject || model?.projects?.[0] || null;
+    if (destroyed || reduced || !proj) {
+      if (typeof onComplete === 'function') onComplete();
+      return { warping: false };
+    }
+    actState = 'wormhole';
+    const labels = proj.stars.filter((s) => s.kind === 'dir' || s.kind === 'file').slice(0, 10).map((s) => s.file || s.label);
+    fallbackWormhole = {
+      active: true,
+      proj,
+      targetStar: null,
+      elapsed: 0,
+      duration: 0.60,
+      mode: 'case-study',
+      labels,
+      onArrive: () => {
+        if (!destroyed && typeof onComplete === 'function') onComplete();
+      },
+    };
+    if (typeof onActStateChange === 'function') onActStateChange('wormhole');
+    requestRender(false);
+    return { warping: true };
+  }
+
   function onPointerDown(e) {
-    if (destroyed || isDormant || !model) return;
+    if (destroyed || isDormant || !model || actState !== 'universe') return;
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     isDragging = true;
     downPtrX = e.clientX;
@@ -3422,6 +3745,11 @@ export function createFallbackAtlasSky({
     const rect = container.getBoundingClientRect();
     const lx = e.clientX - rect.left;
     const ly = e.clientY - rect.top;
+    if (actState === 'origin') {
+      fallbackPointer = { x: lx, y: ly, active: lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height };
+      return;
+    }
+    if (actState !== 'universe') return;
     if (lx >= 0 && lx <= rect.width && ly >= 0 && ly <= rect.height) {
       const hit = pickAtLocal(lx, ly, 22);
       emitHover(hit, e.clientX, e.clientY);
@@ -3432,6 +3760,12 @@ export function createFallbackAtlasSky({
 
   function onWindowPointerMove(e) {
     if (destroyed || isDormant || !model) return;
+    if (actState === 'origin') {
+      const rect = container.getBoundingClientRect();
+      fallbackPointer = { x: e.clientX - rect.left, y: e.clientY - rect.top, active: true };
+      return;
+    }
+    if (actState !== 'universe') return;
     if (isDragging) {
       const dx = e.clientX - lastPtrX;
       const dy = e.clientY - lastPtrY;
@@ -3464,14 +3798,54 @@ export function createFallbackAtlasSky({
   }
 
   function onPointerLeave() {
+    if (actState === 'origin') {
+      fallbackPointer.active = false;
+      return;
+    }
     if ((hoveredPick || coreHovered) && !isDragging) emitHover(null, 0, 0);
   }
 
   function onWheel(e) {
     if (destroyed || isDormant || !model) return;
+    if (actState === 'origin') {
+      e.preventDefault();
+      if (e.deltaY > 0) {
+        originWheelAccum += e.deltaY;
+        if (originWheelAccum >= 24) igniteBigBang();
+      }
+      return;
+    }
+    if (actState !== 'universe') {
+      e.preventDefault();
+      return;
+    }
     e.preventDefault();
     const factor = clamp(1 + e.deltaY * 0.001, 0.78, 1.28);
     zoomBy(factor);
+  }
+
+  function onTouchStart(e) {
+    if (destroyed || isDormant || !model || !e.touches?.length) return;
+    touchStartY = e.touches[0].clientY;
+  }
+
+  function onTouchMove(e) {
+    if (destroyed || isDormant || !model || !e.touches?.length) return;
+    if (actState === 'origin' && touchStartY !== null && touchStartY - e.touches[0].clientY >= 36) {
+      e.preventDefault();
+      touchStartY = null;
+      igniteBigBang();
+    }
+  }
+
+  function onKeyDown(e) {
+    if (destroyed || isDormant || !model || actState !== 'origin') return;
+    const tag = e.target?.tagName || '';
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+    if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
+      e.preventDefault();
+      igniteBigBang();
+    }
   }
 
   function clearSelectionInternal(notify = true) {
@@ -3489,7 +3863,7 @@ export function createFallbackAtlasSky({
   }
 
   function onClick(e) {
-    if (destroyed || isDormant || !model || draggedDist > 6) return;
+    if (destroyed || isDormant || !model || draggedDist > 6 || actState !== 'universe') return;
     const rect = container.getBoundingClientRect();
     const hit = pickAtLocal(e.clientX - rect.left, e.clientY - rect.top, 26);
     if (!hit) {
@@ -3510,19 +3884,7 @@ export function createFallbackAtlasSky({
       return;
     }
     if (hit.pick.kind === 'project' && hit.pick.project) {
-      const proj = hit.pick.project;
-      coreSelected = false;
-      targetState.focusCore = false;
-      selectedProject = proj;
-      focusedPick = hit.pick;
-      selectedPickId = hit.pick.pickId;
-      targetState.focusSlug = proj.slug;
-      targetState.focusStarId = hit.pick.star?.id || null;
-      tourTracking = false;
-      const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-      if (idx >= 0) cycleIdx = idx;
-      requestRender(reduced);
-      if (typeof onSelectProject === 'function') onSelectProject(proj, hit.pick.star);
+      enterProjectWithWarp(hit.pick.project, hit.pick.star, { warp: true, notifySelectOnDirect: true });
     } else if (hit.pick.kind === 'record' && typeof onSelectRecord === 'function') {
       focusedPick = hit.pick;
       selectedPickId = hit.pick.pickId;
@@ -3536,10 +3898,13 @@ export function createFallbackAtlasSky({
   canvas.addEventListener('pointerleave', onPointerLeave, { passive: true });
   canvas.addEventListener('click', onClick);
   canvas.addEventListener('wheel', onWheel, { passive: false });
+  canvas.addEventListener('touchstart', onTouchStart, { passive: true });
+  canvas.addEventListener('touchmove', onTouchMove, { passive: false });
   if (typeof window !== 'undefined') {
     window.addEventListener('pointermove', onWindowPointerMove, { passive: true });
     window.addEventListener('pointerup', onWindowPointerUp, { passive: true });
     window.addEventListener('pointercancel', onWindowPointerUp, { passive: true });
+    window.addEventListener('keydown', onKeyDown);
   }
 
   const onVisibilityChange = () => {
@@ -3609,6 +3974,7 @@ export function createFallbackAtlasSky({
     measure();
     renderFrame(true);
     if (!isDormant && !reduced) requestRender(false);
+    if (typeof onActStateChange === 'function') onActStateChange(actState);
 
     const info = {
       mode: ctx ? (reduced ? 'canvas2d-reduced' : 'canvas2d') : 'svg',
@@ -3629,9 +3995,10 @@ export function createFallbackAtlasSky({
 
   function replay() {
     if (destroyed || !model) return;
+    fallbackWormhole.active = false;
+    fallbackWormhole.onArrive = null;
     isPaused = false;
-    revealProgress = reduced ? 1.0 : 0.0;
-    tourTracking = !reduced;
+    originWheelAccum = 0;
     targetState.focusGalaxy = null;
     targetState.focusSlug = null;
     targetState.focusStarId = null;
@@ -3646,6 +4013,17 @@ export function createFallbackAtlasSky({
     selectedPickId = -1;
     lastProgressEmit = -1;
     emitOrbitState();
+    if (!reduced) {
+      actState = 'origin';
+      revealProgress = 0.0;
+      tourTracking = false;
+      if (typeof onActStateChange === 'function') onActStateChange('origin');
+    } else {
+      actState = 'universe';
+      revealProgress = 1.0;
+      tourTracking = false;
+      if (typeof onActStateChange === 'function') onActStateChange('universe');
+    }
     requestRender(true);
   }
 
@@ -3661,6 +4039,9 @@ export function createFallbackAtlasSky({
 
   function skipIntro() {
     if (destroyed || !model) return;
+    fallbackWormhole.active = false;
+    fallbackWormhole.onArrive = null;
+    actState = 'universe';
     revealProgress = 1.0;
     isPaused = false;
     tourTracking = false;
@@ -3670,11 +4051,13 @@ export function createFallbackAtlasSky({
     targetState.focusCore = false;
     targetState.flightSlug = null;
     lastProgressEmit = -1;
+    if (typeof onActStateChange === 'function') onActStateChange('universe');
     requestRender(true);
   }
 
   function setGalaxyFilter(galaxy = null) {
     if (destroyed || !model) return;
+    actState = 'universe';
     const nextGal = !galaxy || galaxy === 'all' ? null : galaxy;
     targetState.focusGalaxy = nextGal;
     targetState.focusSlug = null;
@@ -3689,7 +4072,7 @@ export function createFallbackAtlasSky({
     requestRender(reduced);
   }
 
-  function focusProject(slug) {
+  function focusProject(slug, opts = {}) {
     if (destroyed || !model) return null;
     if (!slug) {
       clearSelectionInternal(false);
@@ -3697,47 +4080,16 @@ export function createFallbackAtlasSky({
     }
     const proj = model.projectBySlug.get(slug);
     if (!proj) return null;
-    revealProgress = Math.max(revealProgress, proj.revealEnd);
-    tourTracking = false;
-    coreSelected = false;
-    targetState.focusCore = false;
-    targetState.userOrbitYaw = 0;
-    targetState.userOrbitPitch = 0;
-    targetState.userZoom = 1.0;
-    selectedProject = proj;
-    targetState.focusSlug = proj.slug;
-    targetState.focusStarId = null;
-    const idx = model.cycleOrder.findIndex((p) => p.slug === proj.slug);
-    if (idx >= 0) cycleIdx = idx;
     const hubStar = proj.stars[proj.hubIdx] || proj.stars[0];
-    const pick = findProjectHubPick(proj);
-    focusedPick = pick;
-    selectedPickId = pick ? pick.pickId : -1;
-    hoveredPick = null;
-    requestRender(reduced);
-    return { project: proj, star: hubStar };
+    return enterProjectWithWarp(proj, hubStar, { warp: opts?.warp, notifySelectOnDirect: false });
   }
 
-  function focusNode(projectSlug, starId) {
+  function focusNode(projectSlug, starId, opts = {}) {
     if (destroyed || !model) return null;
     const proj = model.projectBySlug.get(projectSlug);
     if (!proj) return null;
-    revealProgress = Math.max(revealProgress, proj.revealEnd);
-    tourTracking = false;
-    coreSelected = false;
-    targetState.focusCore = false;
-    targetState.userOrbitYaw = 0;
-    targetState.userOrbitPitch = 0;
-    targetState.userZoom = 1.0;
-    selectedProject = proj;
-    targetState.focusSlug = proj.slug;
-    targetState.focusStarId = starId != null ? String(starId) : null;
     const pick = findStarPick(proj, starId) || findProjectHubPick(proj);
-    focusedPick = pick;
-    selectedPickId = pick ? pick.pickId : -1;
-    hoveredPick = null;
-    requestRender(reduced);
-    return { project: proj, star: pick ? pick.star : proj.stars[0] };
+    return enterProjectWithWarp(proj, pick ? pick.star : proj.stars[0], { warp: opts?.warp, notifySelectOnDirect: false });
   }
 
   function focusCore() {
@@ -3891,10 +4243,13 @@ export function createFallbackAtlasSky({
     canvas.removeEventListener('pointerleave', onPointerLeave);
     canvas.removeEventListener('click', onClick);
     canvas.removeEventListener('wheel', onWheel);
+    canvas.removeEventListener('touchstart', onTouchStart);
+    canvas.removeEventListener('touchmove', onTouchMove);
     if (typeof window !== 'undefined') {
       window.removeEventListener('pointermove', onWindowPointerMove);
       window.removeEventListener('pointerup', onWindowPointerUp);
       window.removeEventListener('pointercancel', onWindowPointerUp);
+      window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('resize', onWindowResize);
     }
     if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', onVisibilityChange);
@@ -3907,6 +4262,8 @@ export function createFallbackAtlasSky({
 
   return {
     ready,
+    igniteBigBang,
+    warpToCaseStudy,
     replay,
     skipIntro,
     showAll: skipIntro,
@@ -3944,6 +4301,7 @@ export function createFallbackAtlasSky({
     }),
     getState: () => ({
       mode: ctx ? (reduced ? 'canvas2d-reduced' : 'canvas2d') : 'svg',
+      actState,
       dormant: isDormant,
       paused: isPaused,
       revealProgress,
