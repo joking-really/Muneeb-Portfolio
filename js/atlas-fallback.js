@@ -2575,24 +2575,47 @@ function fillAndStrokeRoundRect(ctx, x, y, w, h, r, fillStyle, strokeStyle) {
   ctx.stroke();
 }
 
+function drawFloatingCanvasLabel(ctx, text, x, y, {
+  font = '500 11px "IBM Plex Sans", system-ui, sans-serif',
+  align = 'center',
+  color = 'rgba(241, 245, 249, 0.94)',
+  glowRgb = [255, 214, 102],
+  isActive = false,
+  alpha = 1,
+} = {}) {
+  ctx.save();
+  ctx.font = font;
+  ctx.textAlign = align;
+  ctx.textBaseline = 'middle';
+  ctx.globalAlpha = alpha;
+  ctx.shadowColor = 'rgba(2, 5, 14, 0.96)';
+  ctx.shadowBlur = 8;
+  ctx.shadowOffsetX = 0;
+  ctx.shadowOffsetY = 1;
+  ctx.fillStyle = isActive ? '#ffffff' : color;
+  ctx.fillText(text, x, y);
+
+  ctx.shadowColor = rgba(glowRgb, isActive ? 0.88 : 0.34);
+  ctx.shadowBlur = isActive ? 14 : 6;
+  ctx.shadowOffsetY = 0;
+  ctx.fillText(text, x, y);
+  ctx.restore();
+}
+
 function drawMonospacePill2D(ctx, sx, sy, text, accentHex, accentRgb, clip, placedBoxes) {
   if (!text) return;
   ctx.save();
-  ctx.font = '600 11px "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace';
-  ctx.textBaseline = 'middle';
-  ctx.textAlign = 'left';
+  ctx.font = '600 11.5px "IBM Plex Sans", system-ui, sans-serif';
   const cleanText = smartTruncate(text, 34);
   const tw = ctx.measureText(cleanText).width;
-  const dotSpace = 14;
-  const padR = 10;
-  const pillW = tw + dotSpace + padR;
-  const pillH = 22;
+  const pillW = tw + 10;
+  const pillH = 20;
 
   const candidates = [
-    [sx + 22, sy - pillH * 0.5],
-    [sx - pillW - 22, sy - pillH * 0.5],
-    [sx - pillW * 0.5, sy - pillH - 20],
-    [sx - pillW * 0.5, sy + 20],
+    [sx + 20, sy - pillH * 0.5],
+    [sx - pillW - 20, sy - pillH * 0.5],
+    [sx - pillW * 0.5, sy - pillH - 18],
+    [sx - pillW * 0.5, sy + 18],
   ];
 
   let lx = candidates[0][0];
@@ -2609,15 +2632,14 @@ function drawMonospacePill2D(ctx, sx, sy, text, accentHex, accentRgb, clip, plac
     }
   }
 
-  fillAndStrokeRoundRect(ctx, lx + 0.5, ly + 0.5, pillW - 1, pillH - 1, 4, 'rgba(7, 8, 13, 0.90)', rgba(accentRgb, 0.85));
-
-  ctx.fillStyle = accentHex || '#f5c26b';
-  ctx.beginPath();
-  ctx.arc(lx + 8, ly + pillH * 0.5, 2.5, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.fillStyle = '#f8fafc';
-  ctx.fillText(cleanText, lx + dotSpace, ly + pillH * 0.52);
+  drawFloatingCanvasLabel(ctx, cleanText, lx + 4, ly + pillH * 0.52, {
+    font: '600 11.5px "IBM Plex Sans", system-ui, sans-serif',
+    align: 'left',
+    color: '#f8fafc',
+    glowRgb: accentRgb || [245, 194, 107],
+    isActive: true,
+    alpha: 0.98,
+  });
   ctx.restore();
 }
 
@@ -2674,27 +2696,21 @@ export function drawRadialUniverseOverlay2D(ctx, {
       ctx.restore();
     }
     ctx.save();
-    ctx.font = '600 11.5px "IBM Plex Sans", system-ui, sans-serif';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
+    ctx.font = '600 12.5px "IBM Plex Sans", system-ui, sans-serif';
     const tw = ctx.measureText(coreLabel).width;
-    const pw = tw + 18;
+    const pw = tw + 12;
     const ph = 20;
     const sunScreenOff = clamp(24 + (140 / Math.max(cameraDist, 28)) * 12, 26, 68);
     const px = clamp(oPr.sx - pw * 0.5, clip.left, Math.max(clip.left, clip.right - pw));
     const py = clamp(oPr.sy - sunScreenOff, clip.top, Math.max(clip.top, clip.bottom - ph));
-    fillAndStrokeRoundRect(
-      ctx,
-      px + 0.5,
-      py + 0.5,
-      pw - 1,
-      ph - 1,
-      5,
-      'rgba(8, 11, 20, 0.72)',
-      coreHovered || coreSelected ? 'rgba(255, 214, 102, 0.9)' : 'rgba(255, 214, 102, 0.45)',
-    );
-    ctx.fillStyle = '#fff8e6';
-    ctx.fillText(coreLabel, px + pw * 0.5, py + ph * 0.52);
+    drawFloatingCanvasLabel(ctx, coreLabel, px + pw * 0.5, py + ph * 0.52, {
+      font: '600 12.5px "IBM Plex Sans", system-ui, sans-serif',
+      align: 'center',
+      color: '#fff8e6',
+      glowRgb: [255, 214, 102],
+      isActive: coreHovered || coreSelected,
+      alpha: 0.98,
+    });
     placedBoxes.push({ x0: px, y0: py, x1: px + pw, y1: py + ph });
     ctx.restore();
   }
@@ -2756,7 +2772,7 @@ export function drawRadialUniverseOverlay2D(ctx, {
     }
   }
 
-  // 3. Zoom-out LOD: compact translucent pill planet labels (up to 23 on desktop, collision-culled)
+  // 3. Zoom-out LOD: borderless floating sans-serif planet labels (up to 23 on desktop, collision-culled)
   const orderList = model.orderedProjects || model.projects;
   const maxPlanetLabels = isPhone ? 9 : 23;
   const prioritized = [...orderList].sort((a, b) => {
@@ -2768,9 +2784,7 @@ export function drawRadialUniverseOverlay2D(ctx, {
   });
 
   ctx.save();
-  ctx.font = '500 10.5px "IBM Plex Sans", system-ui, sans-serif';
-  ctx.textBaseline = 'middle';
-  ctx.textAlign = 'center';
+  ctx.font = '500 11px "IBM Plex Sans", system-ui, sans-serif';
 
   let shown = 0;
   for (let i = 0; i < prioritized.length && shown < maxPlanetLabels; i += 1) {
@@ -2784,7 +2798,7 @@ export function drawRadialUniverseOverlay2D(ctx, {
 
     const label = shortProjectLabel(proj);
     const tw = ctx.measureText(label).width;
-    const pw = tw + 14;
+    const pw = tw + 10;
     const ph = 18;
     const px = clamp(pr.sx - pw * 0.5, clip.left, Math.max(clip.left, clip.right - pw));
     const py = clamp(pr.sy - 21, clip.top, Math.max(clip.top, clip.bottom - ph));
@@ -2792,28 +2806,24 @@ export function drawRadialUniverseOverlay2D(ctx, {
     if (placedBoxes.some((b) => boxesOverlapPad(box, b, 5))) continue;
     placedBoxes.push(box);
 
-    fillAndStrokeRoundRect(
-      ctx,
-      px + 0.5,
-      py + 0.5,
-      pw - 1,
-      ph - 1,
-      4,
-      'rgba(6, 9, 18, 0.62)',
-      rgba(proj.accentRgb, focusedSlug === proj.slug ? 0.72 : 0.28),
-    );
-    ctx.fillStyle = 'rgba(241, 245, 249, 0.92)';
-    ctx.fillText(label, px + pw * 0.5, py + ph * 0.52);
+    drawFloatingCanvasLabel(ctx, label, px + pw * 0.5, py + ph * 0.52, {
+      font: '500 11px "IBM Plex Sans", system-ui, sans-serif',
+      align: 'center',
+      color: 'rgba(241, 245, 249, 0.94)',
+      glowRgb: proj.accentRgb || [255, 214, 102],
+      isActive: focusedSlug === proj.slug,
+      alpha: 0.96,
+    });
     shown += 1;
   }
 
-  // 4. Zoom-in / Hover LOD: crisp directory moon labels when focused or zoomed close
+  // 4. Zoom-in / Hover LOD: crisp borderless directory moon labels when focused or zoomed close
   const detailProj = (focusedSlug && model.projectBySlug.get(focusedSlug))
     || (hoveredPick?.kind === 'project' ? hoveredPick.project : null);
   const isZoomedIn = cameraDist < 82 || Boolean(focusedSlug);
   if (detailProj && isZoomedIn) {
     const dirStars = detailProj.stars.filter((s) => s.kind === 'dir');
-    ctx.font = '500 10px "IBM Plex Mono", ui-monospace, monospace';
+    ctx.font = '500 10.5px "IBM Plex Sans", system-ui, sans-serif';
     let dirShown = 0;
     for (let i = 0; i < dirStars.length && dirShown < (isPhone ? 3 : 7); i += 1) {
       const ds = dirStars[i];
@@ -2823,17 +2833,21 @@ export function drawRadialUniverseOverlay2D(ctx, {
       if (!pr || pr.sx < clip.left + 16 || pr.sx > clip.right - 16 || pr.sy < clip.top + 16 || pr.sy > clip.bottom - 16) continue;
       const text = smartTruncate(`${ds.dir || ds.label}/`, 20);
       const tw = ctx.measureText(text).width;
-      const pw = tw + 12;
+      const pw = tw + 8;
       const ph = 17;
       const px = clamp(pr.sx + 10, clip.left, Math.max(clip.left, clip.right - pw));
       const py = clamp(pr.sy - ph * 0.5, clip.top, Math.max(clip.top, clip.bottom - ph));
       const box = { x0: px, y0: py, x1: px + pw, y1: py + ph };
       if (placedBoxes.some((b) => boxesOverlapPad(box, b, 6))) continue;
       placedBoxes.push(box);
-      fillAndStrokeRoundRect(ctx, px + 0.5, py + 0.5, pw - 1, ph - 1, 3, 'rgba(6, 9, 18, 0.72)', rgba(detailProj.accentRgb, 0.42));
-      ctx.fillStyle = '#dbe4f0';
-      ctx.textAlign = 'left';
-      ctx.fillText(text, px + 6, py + ph * 0.52);
+      drawFloatingCanvasLabel(ctx, text, px + 4, py + ph * 0.52, {
+        font: '500 10.5px "IBM Plex Sans", system-ui, sans-serif',
+        align: 'left',
+        color: '#e2e8f0',
+        glowRgb: detailProj.accentRgb || [56, 232, 255],
+        isActive: false,
+        alpha: 0.94,
+      });
       dirShown += 1;
     }
   }
@@ -3266,19 +3280,20 @@ export function createFallbackAtlasSky({
         }
 
         if (blastT < 0.3) {
-          ctx.font = '500 11px "IBM Plex Sans", system-ui, sans-serif';
-          ctx.textBaseline = 'middle';
-          ctx.textAlign = 'left';
           for (let i = 0; i < FALLBACK_TAGLINES.length; i += 1) {
             const [tag, hex, ox, oy] = FALLBACK_TAGLINES[i];
             const tx = cx + ox * width * 0.78;
             const ty = cy + oy * height * 0.78;
-            drawDiffractionStar2D(ctx, tx, ty, 3.2, hexToRgb(hex), fade * 0.85, false);
-            const tw = ctx.measureText(tag).width;
-            const pw = tw + 18;
-            fillAndStrokeRoundRect(ctx, tx - pw * 0.5, ty + 12, pw, 20, 10, 'rgba(6,9,18,0.78)', hex);
-            ctx.fillStyle = '#f8fafc';
-            ctx.fillText(tag, tx - pw * 0.5 + 9, ty + 22.5);
+            const rgb = hexToRgb(hex);
+            drawDiffractionStar2D(ctx, tx, ty, 3.2, rgb, fade * 0.85, false);
+            drawFloatingCanvasLabel(ctx, tag, tx, ty + 18, {
+              font: '500 11px "IBM Plex Sans", system-ui, sans-serif',
+              align: 'center',
+              color: 'rgba(240, 245, 255, 0.94)',
+              glowRgb: rgb,
+              isActive: false,
+              alpha: fade,
+            });
           }
         }
       }

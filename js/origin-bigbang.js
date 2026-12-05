@@ -2,17 +2,17 @@
  * Act 0 Origin Screen & Act 1 Big Bang Transition Module
  *
  * Renders:
- * - Enlarged, razor-sharp 3D Particle Portrait of Muneeb Ur Rehman (~45,000+ GPU Points)
- *   with sculptural luminance relief, elliptical + bottom vignette, warm-gold rim aura,
- *   and 10-slot GPU impulse ripple disintegration & elastic spring-back physics
- * - 20 Labeled Tilted 3D Identity Spiral Galaxies (~11,600 GPU Points across 2-4
- *   logarithmic arms, dense galactic bulges, outer halos & satellite sub-clusters
- *   + dual-tone radial nebula core sprites) + 15 Unlabeled Distant Hubble Galaxies (~4,800 Points)
+ * - Enlarged, razor-sharp 3D Particle Portrait of Muneeb Ur Rehman (~45,949 GPU Points)
+ *   using NormalBlending + luminance clamping so resting portrait details never
+ *   overexpose while cursor-disintegrated sparks glow smoothly into stardust trails
+ * - 20 Labeled 3D Identity Galaxies (~24,400 GPU Points across varied morphologies:
+ *   spiral, barred-spiral, edge-on disc, elliptical cluster + volumetric nebula clouds)
+ *   + 15 Unlabeled Distant Hubble Galaxies (~6,300 Points)
  * - ~2,400 Ambient Viewport Stardust reacting to cursor ripples everywhere on screen
- * - Act 1 Big Bang (2.35s): Blast & Spiral Unravel (0.00-0.90s) -> Singularity
- *   Collapse (0.90-1.65s) -> Volumetric Shockwave + 3,500 Embers + FOV Punch (1.65-2.35s)
+ * - Act 1 Big Bang (2.35s): Blast & Spiral Unravel -> Singularity Collapse -> Shockwave
  *
- * Zero THREE.LineSegments, zero per-frame JS vertex loops, zero em/en dashes.
+ * Borderless floating typography (zero dots, zero pill boxes), zero THREE.LineSegments,
+ * zero per-frame JS vertex loops, zero em/en dashes.
  */
 
 export const IDENTITY_TAGLINES = [
@@ -38,265 +38,306 @@ export const IDENTITY_TAGLINES = [
   'Code Craftsman',
 ];
 
-// 20 tilted 3D spiral galaxy identities arranged organically around enlarged center portrait
+// 20 enlarged, dense, morphologically diverse 3D galaxies arranged around portrait
 const CLUSTER_CONFIGS = [
   // Left Field (9 Galaxies)
   {
     tagline: IDENTITY_TAGLINES[0], // Student
+    morphology: 'spiral',
+    particleCount: 1120,
     hex: '#ffd166',
     coreRgb: [255, 224, 138],
     outerRgb: [245, 148, 52],
-    arms: 2,
-    radius: 7.4,
-    tilt: [0.88, -0.34, 0.42],
-    desktop: [-52, 42, -10],
-    mobile: [-30, 88, -8],
+    arms: 3,
+    radius: 12.6,
+    tilt: [0.84, -0.36, 0.42],
+    desktop: [-58, 46, -12],
+    mobile: [-34, 96, -10],
     phase: 0.2,
   },
   {
     tagline: IDENTITY_TAGLINES[1], // Software Engineer
+    morphology: 'spiral',
+    particleCount: 1420,
     hex: '#38e8ff',
     coreRgb: [130, 244, 255],
     outerRgb: [58, 128, 255],
-    arms: 3,
-    radius: 9.2,
-    tilt: [0.64, 0.48, -0.35],
-    desktop: [-74, 26, 8],
-    mobile: [-42, 74, 6],
+    arms: 4,
+    radius: 16.4,
+    tilt: [0.58, 0.48, -0.32],
+    desktop: [-84, 29, 8],
+    mobile: [-46, 80, 6],
     phase: 1.1,
   },
   {
     tagline: IDENTITY_TAGLINES[10], // AI Architect
+    morphology: 'edge-on',
+    particleCount: 1080,
     hex: '#67e8f9',
     coreRgb: [165, 243, 252],
     outerRgb: [37, 99, 235],
-    arms: 4,
-    radius: 6.8,
-    tilt: [-0.96, 0.28, 0.72],
-    desktop: [-44, 22, -16],
-    mobile: [-14, 78, -14],
+    arms: 2,
+    radius: 12.2,
+    tilt: [1.34, 0.22, 0.64],
+    desktop: [-49, 24, -18],
+    mobile: [-16, 84, -14],
     phase: 1.7,
   },
   {
     tagline: IDENTITY_TAGLINES[2], // Founder
+    morphology: 'barred-spiral',
+    particleCount: 1450,
     hex: '#ff9233',
     coreRgb: [255, 210, 120],
     outerRgb: [249, 102, 42],
-    arms: 3,
-    radius: 9.5,
-    tilt: [0.54, -0.52, 0.25],
-    desktop: [-76, 4, 12],
-    mobile: [-44, 58, 9],
+    arms: 2,
+    radius: 17.2,
+    tilt: [0.62, -0.50, 0.28],
+    desktop: [-86, 4, 12],
+    mobile: [-48, 62, 10],
     phase: 2.3,
   },
   {
     tagline: IDENTITY_TAGLINES[11], // Product Builder
+    morphology: 'elliptical',
+    particleCount: 1140,
     hex: '#fbbf24',
     coreRgb: [254, 240, 138],
     outerRgb: [234, 88, 12],
     arms: 2,
-    radius: 7.2,
-    tilt: [1.04, 0.22, -0.64],
-    desktop: [-47, 0, -14],
-    mobile: [-24, 56, -12],
+    radius: 12.0,
+    tilt: [0.92, 0.30, -0.58],
+    desktop: [-52, 0, -16],
+    mobile: [-26, 60, -12],
     phase: 2.9,
   },
   {
     tagline: IDENTITY_TAGLINES[3], // Full-Stack Developer
+    morphology: 'spiral',
+    particleCount: 1360,
     hex: '#4d8dff',
     coreRgb: [152, 200, 255],
     outerRgb: [99, 72, 245],
     arms: 3,
-    radius: 8.8,
+    radius: 15.6,
     tilt: [-0.74, -0.44, 0.52],
-    desktop: [-74, -20, 4],
-    mobile: [-42, -46, 5],
+    desktop: [-84, -22, 4],
+    mobile: [-46, -50, 5],
     phase: 3.4,
   },
   {
     tagline: IDENTITY_TAGLINES[12], // Automation Engineer
+    morphology: 'edge-on',
+    particleCount: 1090,
     hex: '#34d399',
     coreRgb: [134, 255, 214],
     outerRgb: [14, 165, 233],
     arms: 2,
-    radius: 7.1,
-    tilt: [0.78, 0.56, 0.18],
-    desktop: [-46, -24, -18],
-    mobile: [-16, -54, -14],
+    radius: 12.4,
+    tilt: [1.28, 0.42, -0.48],
+    desktop: [-51, -26, -20],
+    mobile: [-18, -58, -14],
     phase: 4.0,
   },
   {
     tagline: IDENTITY_TAGLINES[4], // Designer
+    morphology: 'barred-spiral',
+    particleCount: 1340,
     hex: '#f455d8',
     coreRgb: [255, 168, 240],
     outerRgb: [147, 51, 234],
-    arms: 3,
-    radius: 8.6,
+    arms: 2,
+    radius: 15.2,
     tilt: [-0.60, 0.36, -0.48],
-    desktop: [-66, -41, 7],
-    mobile: [-40, -72, 6],
+    desktop: [-74, -44, 7],
+    mobile: [-44, -76, 6],
     phase: 4.5,
   },
   {
     tagline: IDENTITY_TAGLINES[13], // Creative Technologist
+    morphology: 'elliptical',
+    particleCount: 1180,
     hex: '#fb7185',
     coreRgb: [255, 186, 205],
     outerRgb: [217, 70, 239],
-    arms: 4,
-    radius: 7.6,
-    tilt: [0.92, -0.40, -0.22],
-    desktop: [-38, -44, -8],
-    mobile: [-22, -62, -7],
+    arms: 3,
+    radius: 13.0,
+    tilt: [0.88, -0.40, -0.22],
+    desktop: [-44, -47, -10],
+    mobile: [-24, -66, -8],
     phase: 5.0,
   },
 
   // Upper Flank Galaxies (2 Galaxies cleanly above portrait crown)
   {
     tagline: IDENTITY_TAGLINES[14], // Entrepreneur
+    morphology: 'edge-on',
+    particleCount: 1060,
     hex: '#f59e0b',
     coreRgb: [255, 232, 160],
     outerRgb: [225, 29, 72],
-    arms: 3,
-    radius: 7.0,
-    tilt: [1.08, 0.18, 0.36],
-    desktop: [-24, 49, -15],
-    mobile: [0, 92, -11],
+    arms: 2,
+    radius: 11.8,
+    tilt: [1.38, 0.18, 0.32],
+    desktop: [-27, 52, -16],
+    mobile: [0, 98, -12],
     phase: 5.5,
   },
   {
     tagline: IDENTITY_TAGLINES[15], // Problem Solver
+    morphology: 'spiral',
+    particleCount: 1080,
     hex: '#38bdf8',
     coreRgb: [186, 230, 253],
     outerRgb: [129, 140, 248],
-    arms: 2,
-    radius: 6.9,
-    tilt: [-1.02, -0.24, -0.44],
-    desktop: [26, 49, -14],
-    mobile: [14, 78, -13],
+    arms: 3,
+    radius: 11.6,
+    tilt: [-0.82, -0.24, -0.44],
+    desktop: [28, 52, -15],
+    mobile: [16, 84, -13],
     phase: 0.6,
   },
 
   // Right Field (9 Galaxies)
   {
     tagline: IDENTITY_TAGLINES[5], // AI Engineer
+    morphology: 'barred-spiral',
+    particleCount: 1350,
     hex: '#34e89e',
     coreRgb: [152, 255, 208],
     outerRgb: [20, 184, 166],
-    arms: 3,
-    radius: 8.7,
-    tilt: [-0.68, 0.42, 0.32],
-    desktop: [54, 41, -6],
-    mobile: [32, 88, -6],
+    arms: 2,
+    radius: 15.4,
+    tilt: [-0.64, 0.42, 0.32],
+    desktop: [60, 45, -7],
+    mobile: [35, 96, -7],
     phase: 1.4,
   },
   {
     tagline: IDENTITY_TAGLINES[6], // Tech Enthusiast
+    morphology: 'spiral',
+    particleCount: 1380,
     hex: '#a76bff',
     coreRgb: [212, 180, 255],
     outerRgb: [79, 70, 229],
     arms: 4,
-    radius: 9.0,
-    tilt: [0.58, -0.48, -0.28],
-    desktop: [76, 25, 9],
-    mobile: [42, 72, 7],
+    radius: 16.0,
+    tilt: [0.54, -0.48, -0.28],
+    desktop: [86, 28, 9],
+    mobile: [46, 78, 7],
     phase: 2.1,
   },
   {
     tagline: IDENTITY_TAGLINES[16], // Tech Strategist
+    morphology: 'elliptical',
+    particleCount: 1080,
     hex: '#22d3ee',
     coreRgb: [165, 243, 252],
     outerRgb: [16, 185, 129],
     arms: 2,
-    radius: 6.7,
+    radius: 11.8,
     tilt: [-0.94, -0.30, 0.62],
-    desktop: [45, 21, -17],
-    mobile: [24, 58, -13],
+    desktop: [50, 23, -19],
+    mobile: [26, 62, -13],
     phase: 2.7,
   },
   {
     tagline: IDENTITY_TAGLINES[7], // Businessman
+    morphology: 'spiral',
+    particleCount: 1440,
     hex: '#ffe082',
     coreRgb: [255, 240, 175],
     outerRgb: [245, 158, 11],
     arms: 3,
-    radius: 9.3,
-    tilt: [0.72, 0.46, 0.14],
-    desktop: [76, 2, 10],
-    mobile: [44, 54, 8],
+    radius: 17.0,
+    tilt: [0.70, 0.46, 0.14],
+    desktop: [86, 2, 11],
+    mobile: [48, 58, 8],
     phase: 3.3,
   },
   {
     tagline: IDENTITY_TAGLINES[17], // Deep-Tech Explorer
+    morphology: 'edge-on',
+    particleCount: 1100,
     hex: '#818cf8',
     coreRgb: [199, 210, 254],
     outerRgb: [192, 38, 211],
-    arms: 3,
-    radius: 7.3,
-    tilt: [-0.88, 0.38, -0.56],
-    desktop: [47, -2, -15],
-    mobile: [16, -54, -12],
+    arms: 2,
+    radius: 12.5,
+    tilt: [-1.32, 0.34, -0.56],
+    desktop: [52, -2, -16],
+    mobile: [18, -58, -12],
     phase: 3.9,
   },
   {
     tagline: IDENTITY_TAGLINES[8], // AI Educator
+    morphology: 'barred-spiral',
+    particleCount: 1320,
     hex: '#2dd4bf',
     coreRgb: [153, 246, 228],
     outerRgb: [56, 189, 248],
-    arms: 3,
-    radius: 8.5,
+    arms: 2,
+    radius: 14.8,
     tilt: [0.62, -0.36, 0.48],
-    desktop: [74, -21, 3],
-    mobile: [42, -46, 4],
+    desktop: [84, -23, 3],
+    mobile: [46, -50, 4],
     phase: 4.6,
   },
   {
     tagline: IDENTITY_TAGLINES[18], // Startup Operator
+    morphology: 'elliptical',
+    particleCount: 1120,
     hex: '#fb923c',
     coreRgb: [254, 215, 170],
     outerRgb: [239, 68, 68],
     arms: 2,
-    radius: 6.9,
-    tilt: [1.02, -0.26, -0.38],
-    desktop: [46, -25, -18],
-    mobile: [0, -56, -10],
+    radius: 12.2,
+    tilt: [0.98, -0.26, -0.38],
+    desktop: [51, -27, -20],
+    mobile: [0, -60, -10],
     phase: 5.2,
   },
   {
     tagline: IDENTITY_TAGLINES[9], // Systems Builder
+    morphology: 'spiral',
+    particleCount: 1380,
     hex: '#ff4769',
     coreRgb: [255, 166, 184],
     outerRgb: [249, 115, 22],
     arms: 3,
-    radius: 8.8,
+    radius: 15.8,
     tilt: [-0.56, -0.50, 0.24],
-    desktop: [66, -42, 6],
-    mobile: [40, -72, 6],
+    desktop: [74, -45, 6],
+    mobile: [44, -76, 6],
     phase: 5.8,
   },
   {
     tagline: IDENTITY_TAGLINES[19], // Code Craftsman
+    morphology: 'spiral',
+    particleCount: 1220,
     hex: '#c084fc',
     coreRgb: [233, 213, 255],
     outerRgb: [59, 130, 246],
     arms: 4,
-    radius: 7.5,
-    tilt: [0.84, 0.44, -0.52],
-    desktop: [38, -44, -9],
-    mobile: [22, -62, -7],
+    radius: 13.4,
+    tilt: [0.80, 0.44, -0.52],
+    desktop: [43, -47, -10],
+    mobile: [24, -66, -8],
     phase: 6.1,
   },
 ];
 
+const TOTAL_IDENTITY_GALAXY_PARTICLES = CLUSTER_CONFIGS.reduce((acc, c) => acc + c.particleCount, 0);
+
 const BASE_FOV = 46;
-const PORTRAIT_Y_OFFSET = 3.0;
+const PORTRAIT_Y_OFFSET = 3.2;
 const BANG_BLAST_END = 0.90;
 const BANG_COLLAPSE_END = 1.65;
 const BANG_TOTAL_DURATION = 2.35;
 
 const IDENTITY_GALAXY_COUNT = CLUSTER_CONFIGS.length; // 20
-const PARTICLES_PER_IDENTITY_GALAXY = 580; // 11,600 spiral stars across 20 galaxies
 const BG_GALAXY_COUNT = 15;
-const PARTICLES_PER_BG_GALAXY = 320; // 4,800 distant Hubble galaxy stars
+const PARTICLES_PER_BG_GALAXY = 420; // 6,300 distant Hubble galaxy stars
 const AMBIENT_STARDUST_COUNT = 2400;
 const BANG_EMBER_COUNT = 3500;
 const IMPULSE_SLOTS = 10;
@@ -337,13 +378,14 @@ function getCompactFactor(width, height) {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  Spiral Galaxy Generator Helper (Bulge + Logarithmic Arms + Halo + Clust.) */
+/*  Multi-Morphology Galaxy Particle Builder                                  */
 /* -------------------------------------------------------------------------- */
 
-function populateSpiralGalaxyParticles({
+function populateMorphologyGalaxyParticles({
   count,
   radius,
   arms,
+  morphology,
   coreRgb,
   outerRgb,
   tilt,
@@ -359,84 +401,175 @@ function populateSpiralGalaxyParticles({
   const gOuter = outerRgb[1] / 255;
   const bOuter = outerRgb[2] / 255;
 
-  const bulgeEnd = Math.floor(count * 0.21); // ~21% dense luminous galactic bulge
-  const armEnd = bulgeEnd + Math.floor(count * 0.56); // ~56% logarithmic spiral arms
-  const haloEnd = armEnd + Math.floor(count * 0.16); // ~16% outer spherical halo
-
+  const barAngle = rng() * Math.PI * 2;
   const subCenterA = rng() * Math.PI * 2;
   const subCenterR = radius * (0.94 + rng() * 0.18);
   const subCenter2A = subCenterA + Math.PI * (0.7 + rng() * 0.6);
   const subCenter2R = radius * (0.88 + rng() * 0.22);
 
   for (let k = 0; k < count; k += 1) {
+    const f = k / count;
     let orbR = 0;
     let orbA = 0;
     let zOff = 0;
     let armNorm = 0;
-    let size = 2.0;
-    let whiteMix = 0.15;
+    let size = 1.9;
+    let whiteMix = 0.14;
     let gradT = 0.0;
 
-    if (k < bulgeEnd) {
-      // Galactic Bulge / Core: dense oblate spheroid
-      const u = Math.pow(rng(), 1.85);
-      orbR = u * radius * 0.28;
-      orbA = rng() * Math.PI * 2;
-      zOff = (rng() - 0.5) * radius * 0.18 * (1 - u * 0.45);
-      armNorm = u * 0.18;
-      whiteMix = 0.55 - u * 0.30;
-      gradT = u * 0.20;
-      size = 2.2 + (1 - u) * 1.9 + rng() * 0.8;
-    } else if (k < armEnd) {
-      // Logarithmic Spiral Arms + occasional bright H-II star-forming knots
-      const armIdx = k % arms;
-      const baseArmAngle = (armIdx / arms) * Math.PI * 2;
-      const armT = Math.pow(rng(), 0.78);
-      orbR = radius * (0.14 + armT * 0.90);
-      const spiralCurve = windTwist * Math.log(1.0 + armT * 3.8);
-      const isKnot = rng() > 0.84;
-      const scatterScale = isKnot ? 0.10 : (0.16 + armT * 0.32);
-      const spread = ((rng() + rng() - 1.0) * 0.5) * scatterScale * Math.PI * 0.55;
-      orbA = baseArmAngle + spiralCurve * spinSign + spread;
-      const discHeight = (1.0 - armT * 0.45) * 0.42;
-      zOff = (rng() - 0.5) * radius * 0.10 * discHeight;
-      armNorm = clamp(0.18 + armT * 0.82, 0, 1);
-      gradT = clamp(0.16 + armT * 0.84, 0, 1);
-      whiteMix = isKnot ? 0.52 : rng() > 0.82 ? 0.34 : 0.10;
-      size = isKnot ? (2.6 + rng() * 1.7) : (1.6 + rng() * 1.9);
-    } else if (k < haloEnd) {
-      // Outer Stellar Halo
-      const ht = Math.pow(rng(), 0.68);
-      orbR = radius * (0.45 + ht * 0.88);
-      orbA = rng() * Math.PI * 2;
-      zOff = (rng() - 0.5) * radius * 0.34;
-      armNorm = clamp(0.45 + ht * 0.55, 0, 1);
-      gradT = clamp(0.55 + ht * 0.45, 0, 1);
-      whiteMix = rng() > 0.86 ? 0.35 : 0.06;
-      size = 1.3 + rng() * 1.4;
+    if (morphology === 'elliptical') {
+      // Dense 3D de Vaucouleurs spheroid + orbiting globular star clusters
+      if (f < 0.86) {
+        const u = Math.pow(rng(), 1.65);
+        orbR = u * radius * 0.96;
+        orbA = rng() * Math.PI * 2;
+        const ellipRatio = 0.56 + 0.16 * (1 - u);
+        zOff = (rng() + rng() - 1.0) * radius * ellipRatio * 0.55;
+        armNorm = clamp(u, 0, 1);
+        gradT = clamp(Math.pow(u, 0.72), 0, 1);
+        whiteMix = u < 0.24 ? (0.58 - u * 1.4) : (rng() > 0.86 ? 0.28 : 0.08);
+        size = 1.45 + (1 - u) * 2.1 + rng() * 0.9;
+      } else {
+        const useFirst = k % 2 === 0;
+        const scR = useFirst ? subCenterR * 0.82 : subCenter2R * 0.85;
+        const scA = useFirst ? subCenterA : subCenter2A;
+        const subU = Math.pow(rng(), 1.35) * radius * 0.24;
+        const subTh = rng() * Math.PI * 2;
+        const px = Math.cos(scA) * scR + Math.cos(subTh) * subU;
+        const py = Math.sin(scA) * scR + Math.sin(subTh) * subU;
+        orbR = Math.hypot(px, py);
+        orbA = Math.atan2(py, px);
+        zOff = (rng() - 0.5) * radius * 0.24;
+        armNorm = 0.90;
+        gradT = 0.78;
+        whiteMix = 0.38;
+        size = 1.75 + rng() * 1.45;
+      }
+    } else if (morphology === 'barred-spiral') {
+      if (f < 0.28) {
+        // Luminous central stellar bar feeding 2 opposite spiral arms
+        const barAlong = (rng() - 0.5) * radius * 0.72;
+        const barWidth = (rng() + rng() - 1.0) * radius * 0.11;
+        const bx = Math.cos(barAngle) * barAlong - Math.sin(barAngle) * barWidth;
+        const by = Math.sin(barAngle) * barAlong + Math.cos(barAngle) * barWidth;
+        orbR = Math.hypot(bx, by);
+        orbA = Math.atan2(by, bx);
+        zOff = (rng() - 0.5) * radius * 0.12;
+        armNorm = clamp(orbR / Math.max(radius, 1), 0, 1);
+        gradT = clamp(armNorm * 0.45, 0, 1);
+        whiteMix = clamp(0.55 - armNorm * 0.35, 0.14, 0.60);
+        size = 2.0 + (1 - armNorm * 0.5) * 1.6 + rng() * 0.8;
+      } else if (f < 0.82) {
+        const armIdx = k % 2;
+        const barTipA = barAngle + armIdx * Math.PI;
+        const armT = Math.pow(rng(), 0.76);
+        orbR = radius * (0.30 + armT * 0.74);
+        const spiralCurve = (windTwist * 1.08) * Math.log(1.0 + armT * 3.9);
+        const isKnot = rng() > 0.83;
+        const scatter = ((rng() + rng() - 1.0) * 0.5) * (isKnot ? 0.09 : 0.15 + armT * 0.28) * Math.PI * 0.52;
+        orbA = barTipA + spiralCurve * spinSign + scatter;
+        zOff = (rng() - 0.5) * radius * 0.08 * (1 - armT * 0.4);
+        armNorm = clamp(0.28 + armT * 0.72, 0, 1);
+        gradT = clamp(0.22 + armT * 0.78, 0, 1);
+        whiteMix = isKnot ? 0.52 : rng() > 0.84 ? 0.34 : 0.10;
+        size = isKnot ? (2.5 + rng() * 1.7) : (1.55 + rng() * 1.85);
+      } else {
+        const ht = Math.pow(rng(), 0.70);
+        orbR = radius * (0.48 + ht * 0.82);
+        orbA = rng() * Math.PI * 2;
+        zOff = (rng() - 0.5) * radius * 0.32;
+        armNorm = clamp(0.50 + ht * 0.50, 0, 1);
+        gradT = clamp(0.58 + ht * 0.42, 0, 1);
+        whiteMix = 0.08;
+        size = 1.3 + rng() * 1.35;
+      }
+    } else if (morphology === 'edge-on') {
+      // Steep edge-on equatorial disc + glowing central spheroidal bulge + dust-halo sparkle
+      if (f < 0.26) {
+        const u = Math.pow(rng(), 1.9);
+        orbR = u * radius * 0.28;
+        orbA = rng() * Math.PI * 2;
+        zOff = (rng() + rng() - 1.0) * radius * 0.19 * (1 - u * 0.35);
+        armNorm = u * 0.22;
+        gradT = u * 0.22;
+        whiteMix = 0.62 - u * 0.28;
+        size = 2.1 + (1 - u) * 1.8 + rng() * 0.8;
+      } else if (f < 0.84) {
+        const armIdx = k % 2;
+        const armT = Math.pow(rng(), 0.72);
+        orbR = radius * (0.16 + armT * 0.88);
+        const spiralCurve = 1.8 * Math.log(1.0 + armT * 3.2);
+        orbA = (armIdx * Math.PI) + spiralCurve * spinSign + ((rng() - 0.5) * 0.42);
+        // Very flat disc zOff so steep edge-on inclination reads as razor-crisp star plane
+        zOff = (rng() - 0.5) * radius * 0.045;
+        armNorm = clamp(0.20 + armT * 0.80, 0, 1);
+        gradT = clamp(0.18 + armT * 0.82, 0, 1);
+        whiteMix = rng() > 0.82 ? 0.44 : 0.12;
+        size = 1.55 + rng() * 1.85;
+      } else {
+        orbR = radius * (0.35 + rng() * 0.85);
+        orbA = rng() * Math.PI * 2;
+        zOff = (rng() - 0.5) * radius * 0.38;
+        armNorm = 0.75;
+        gradT = 0.68;
+        whiteMix = 0.10;
+        size = 1.25 + rng() * 1.3;
+      }
     } else {
-      // Satellite Sub-Clusters around galaxy rim
-      const useFirst = k % 2 === 0;
-      const scR = useFirst ? subCenterR : subCenter2R;
-      const scA = useFirst ? subCenterA : subCenter2A;
-      const scX = Math.cos(scA) * scR;
-      const scY = Math.sin(scA) * scR;
-      const subU = Math.pow(rng(), 1.4) * radius * 0.22;
-      const subTh = rng() * Math.PI * 2;
-      const px = scX + Math.cos(subTh) * subU;
-      const py = scY + Math.sin(subTh) * subU;
-      orbR = Math.hypot(px, py);
-      orbA = Math.atan2(py, px);
-      zOff = (rng() - 0.5) * radius * 0.14;
-      armNorm = 0.92;
-      gradT = 0.72 + rng() * 0.28;
-      whiteMix = 0.38;
-      size = 1.8 + rng() * 1.5;
+      // Grand-design logarithmic spiral with bulge, arms, halo & sub-clusters
+      if (f < 0.20) {
+        const u = Math.pow(rng(), 1.85);
+        orbR = u * radius * 0.27;
+        orbA = rng() * Math.PI * 2;
+        zOff = (rng() - 0.5) * radius * 0.17 * (1 - u * 0.45);
+        armNorm = u * 0.18;
+        whiteMix = 0.56 - u * 0.30;
+        gradT = u * 0.20;
+        size = 2.15 + (1 - u) * 1.8 + rng() * 0.8;
+      } else if (f < 0.78) {
+        const armIdx = k % arms;
+        const baseArmAngle = (armIdx / arms) * Math.PI * 2;
+        const armT = Math.pow(rng(), 0.76);
+        orbR = radius * (0.14 + armT * 0.90);
+        const spiralCurve = windTwist * Math.log(1.0 + armT * 3.8);
+        const isKnot = rng() > 0.84;
+        const scatterScale = isKnot ? 0.09 : (0.15 + armT * 0.30);
+        const spread = ((rng() + rng() - 1.0) * 0.5) * scatterScale * Math.PI * 0.54;
+        orbA = baseArmAngle + spiralCurve * spinSign + spread;
+        zOff = (rng() - 0.5) * radius * 0.09 * (1 - armT * 0.45);
+        armNorm = clamp(0.18 + armT * 0.82, 0, 1);
+        gradT = clamp(0.16 + armT * 0.84, 0, 1);
+        whiteMix = isKnot ? 0.52 : rng() > 0.82 ? 0.34 : 0.10;
+        size = isKnot ? (2.55 + rng() * 1.65) : (1.55 + rng() * 1.85);
+      } else if (f < 0.93) {
+        const ht = Math.pow(rng(), 0.68);
+        orbR = radius * (0.45 + ht * 0.88);
+        orbA = rng() * Math.PI * 2;
+        zOff = (rng() - 0.5) * radius * 0.32;
+        armNorm = clamp(0.45 + ht * 0.55, 0, 1);
+        gradT = clamp(0.55 + ht * 0.45, 0, 1);
+        whiteMix = rng() > 0.86 ? 0.35 : 0.06;
+        size = 1.28 + rng() * 1.35;
+      } else {
+        const useFirst = k % 2 === 0;
+        const scR = useFirst ? subCenterR : subCenter2R;
+        const scA = useFirst ? subCenterA : subCenter2A;
+        const subU = Math.pow(rng(), 1.4) * radius * 0.22;
+        const subTh = rng() * Math.PI * 2;
+        const px = Math.cos(scA) * scR + Math.cos(subTh) * subU;
+        const py = Math.sin(scA) * scR + Math.sin(subTh) * subU;
+        orbR = Math.hypot(px, py);
+        orbA = Math.atan2(py, px);
+        zOff = (rng() - 0.5) * radius * 0.14;
+        armNorm = 0.92;
+        gradT = 0.72 + rng() * 0.28;
+        whiteMix = 0.38;
+        size = 1.75 + rng() * 1.45;
+      }
     }
 
-    // Keplerian differential angular velocity (inner bulge faster, outer rim graceful)
-    const speedMag = 0.14 + 0.34 / Math.max(orbR / Math.max(radius, 1.0) + 0.28, 0.28);
-    const orbSpeed = spinSign * speedMag * 0.45;
+    const speedMag = 0.14 + 0.32 / Math.max(orbR / Math.max(radius, 1.0) + 0.30, 0.30);
+    const orbSpeed = spinSign * speedMag * 0.42;
 
     const rBase = lerp(rCore, rOuter, gradT);
     const gBase = lerp(gCore, gOuter, gradT);
@@ -483,7 +616,6 @@ const GLSL_NOISE_AND_IMPULSE = /* glsl */ `
   }
 
   vec3 rotateDisk3D(vec3 p, vec3 tilt) {
-    // Roll (Z), Pitch (X), Yaw (Y) astronomical disc inclination
     float cz = cos(tilt.z);
     float sz = sin(tilt.z);
     vec3 p0 = vec3(p.x * cz - p.y * sz, p.x * sz + p.y * cz, p.z);
@@ -526,7 +658,7 @@ const GLSL_NOISE_AND_IMPULSE = /* glsl */ `
     if (pointerActive > 0.005) {
       vec2 pd = worldPos.xy - pointerWorld;
       float pDist = length(pd);
-      float pRad = 8.2 * radiusScale;
+      float pRad = 8.4 * radiusScale;
       float pFall = exp(-(pDist * pDist) / (pRad * pRad)) * pointerActive;
       if (pFall > 0.002) {
         vec2 dir = pDist > 0.001 ? pd / pDist : vec2(0.0, 1.0);
@@ -564,18 +696,18 @@ const PORTRAIT_AURA_FRAGMENT_SHADER = /* glsl */ `
     if (d >= 0.92) discard;
 
     float edgeMask = 1.0 - smoothstep(0.15, 0.92, d);
-    float innerHalo = exp(-d * d * 4.0);
-    float outerRim = exp(-pow(d - 0.42, 2.0) * 11.0) * 0.65;
+    float innerHalo = exp(-d * d * 4.2);
+    float outerRim = exp(-pow(d - 0.44, 2.0) * 11.0) * 0.55;
     float breathe = 0.92 + 0.08 * sin(uTime * 1.3);
 
     float actFade = (1.0 - smoothstep(0.0, 0.65, uBlast)) * (1.0 - uCollapse) * (1.0 - uBang);
-    float alpha = (innerHalo * 0.12 + outerRim * 0.18) * edgeMask * breathe * uFadeIn * actFade;
+    float alpha = (innerHalo * 0.08 + outerRim * 0.14) * edgeMask * breathe * uFadeIn * actFade;
     if (alpha <= 0.003) discard;
 
     vec3 warmGold = vec3(1.0, 0.82, 0.48);
-    vec3 champagne = vec3(1.0, 0.93, 0.78);
-    vec3 col = mix(warmGold, champagne, innerHalo * 0.45);
-    gl_FragColor = vec4(col, clamp(alpha, 0.0, 0.34));
+    vec3 champagne = vec3(1.0, 0.92, 0.76);
+    vec3 col = mix(warmGold, champagne, innerHalo * 0.40);
+    gl_FragColor = vec4(col, clamp(alpha, 0.0, 0.24));
   }
 `;
 
@@ -667,29 +799,31 @@ const PORTRAIT_VERTEX_SHADER = /* glsl */ `
       simPos += dir3 * outR;
     }
 
-    vec3 emberGold = vec3(1.0, 0.84, 0.42);
-    vec3 emberAmber = vec3(1.0, 0.55, 0.18);
-    vec3 emberCyan = vec3(0.32, 0.92, 1.0);
+    // Clamp resting portrait colors <= 0.82 so NormalBlending stays razor-sharp without bloom blowout
+    vec3 emberGold = vec3(0.95, 0.78, 0.38);
+    vec3 emberAmber = vec3(0.96, 0.52, 0.18);
+    vec3 emberCyan = vec3(0.30, 0.88, 0.96);
     vec3 emberPick = aSeed.y < 0.46 ? emberGold : (aSeed.y < 0.78 ? emberAmber : emberCyan);
-    vec3 dispCol = mix(aColor, emberPick, clamp(dispEnergy * 0.55, 0.0, 0.85));
+    float sparkMix = smoothstep(0.06, 0.85, dispEnergy);
+    vec3 dispCol = mix(aColor, emberPick, sparkMix * 0.72);
     float emberMix = clamp(uBlast * 1.25, 0.0, 1.0);
-    vec3 finalCol = mix(dispCol, mix(emberPick, vec3(1.0, 0.97, 0.90), 0.35), emberMix);
-    finalCol = mix(finalCol, vec3(1.0, 0.98, 0.90), uCollapse * 0.82);
+    vec3 finalCol = mix(dispCol, mix(emberPick, vec3(1.0, 0.95, 0.86), 0.30), emberMix);
+    finalCol = mix(finalCol, vec3(1.0, 0.97, 0.88), uCollapse * 0.80);
 
-    float twinkle = 0.89 + 0.11 * sin(uTime * 2.3 + phase);
-    float lumaBoost = pow(clamp(aLuma, 0.0, 1.0), 0.82);
-    float baseAlpha = clamp((0.26 + lumaBoost * 0.54) * aVig * twinkle * uFadeIn, 0.0, 0.88);
-    float emberAlpha = mix(baseAlpha, clamp((0.48 + aLuma * 0.44) * (0.45 + 0.55 * aVig), 0.0, 0.90), emberMix);
+    float twinkle = 0.92 + 0.08 * sin(uTime * 2.1 + phase);
+    float lumaBoost = pow(clamp(aLuma, 0.0, 1.0), 0.84);
+    float baseAlpha = clamp((0.34 + lumaBoost * 0.56) * aVig * twinkle * uFadeIn, 0.0, 0.94);
+    float emberAlpha = mix(baseAlpha, clamp((0.52 + aLuma * 0.42) * (0.45 + 0.55 * aVig), 0.0, 0.94), emberMix);
     float bangFade = 1.0 - smoothstep(0.12, 0.88, uBang);
     vAlpha = emberAlpha * bangFade;
     vColor = finalCol;
-    vEmber = clamp(dispEnergy * 0.5 + uBlast * 0.6 + uCollapse * 0.7, 0.0, 1.0);
+    vEmber = clamp(sparkMix * 0.65 + uBlast * 0.65 + uCollapse * 0.75, 0.0, 1.0);
 
     vec4 mvPos = modelViewMatrix * vec4(simPos, 1.0);
     float dist = max(-mvPos.z, 12.0);
     float scale = clamp(uRefDist / dist, 0.55, 2.4);
-    float sizeBoost = 1.0 + dispEnergy * 0.45 + uBlast * 0.45 - uCollapse * 0.25 + uBang * 0.55;
-    gl_PointSize = clamp(aSize * scale * sizeBoost * uPixelRatio, 1.35 * uPixelRatio, 11.0 * uPixelRatio);
+    float sizeBoost = 1.0 + sparkMix * 0.40 + uBlast * 0.45 - uCollapse * 0.25 + uBang * 0.55;
+    gl_PointSize = clamp(aSize * scale * sizeBoost * uPixelRatio, 1.35 * uPixelRatio, 10.5 * uPixelRatio);
     gl_Position = projectionMatrix * mvPos;
   }
 `;
@@ -705,17 +839,19 @@ const PORTRAIT_FRAGMENT_SHADER = /* glsl */ `
     vec2 p = gl_PointCoord * 2.0 - 1.0;
     float d = length(p);
     if (d > 1.0) discard;
-    float core = exp(-d * d * 9.5);
-    float halo = exp(-d * d * 2.8) * 0.36;
-    float intensity = clamp(core + halo, 0.0, 1.2);
-    vec3 col = mix(vColor, vec3(1.0, 0.99, 0.96), clamp(core * 0.38 + vEmber * 0.22, 0.0, 1.0));
-    float alpha = clamp(intensity * vAlpha, 0.0, 0.96);
+    float disc = exp(-d * d * 5.2);
+    float core = exp(-d * d * 12.0);
+    // Clamp resting luminance well below bloom blowout; only active hover/blast sparks brighten
+    vec3 restingCol = clamp(vColor * (0.92 + core * 0.10), 0.0, 0.84);
+    vec3 sparkCol = clamp(mix(vColor, vec3(1.0, 0.96, 0.88), core * 0.35), 0.0, 1.08);
+    vec3 col = mix(restingCol, sparkCol, vEmber);
+    float alpha = clamp((disc * 0.92 + core * 0.28) * vAlpha, 0.0, 0.95);
     if (alpha <= 0.004) discard;
     gl_FragColor = vec4(col, alpha);
   }
 `;
 
-// 20 Labeled Tilted Spiral Identity Galaxies Shader
+// 20 Labeled Morphologically Diverse Identity Galaxies Shader
 const IDENTITY_GALAXY_VERTEX_SHADER = /* glsl */ `
   attribute float aClusterIdx;
   attribute float aOrbitRadius;
@@ -756,7 +892,6 @@ const IDENTITY_GALAXY_VERTEX_SHADER = /* glsl */ `
     float ang = aOrbitAngle + uTime * aOrbitSpeed;
     float r = aOrbitRadius;
 
-    // Unravel spiral arms dramatically into flowing cosmic rivers on Blast
     if (uBlast > 0.0005) {
       float bUnwind = pow(uBlast, 1.15);
       ang += spinSign * bUnwind * (3.6 + aArmNorm * 4.8);
@@ -766,18 +901,16 @@ const IDENTITY_GALAXY_VERTEX_SHADER = /* glsl */ `
     vec3 localPos = vec3(
       cos(ang) * r,
       sin(ang) * r,
-      aZOff + sin(uTime * 1.1 + aSeed.z * 6.283) * 0.14
+      aZOff + sin(uTime * 1.1 + aSeed.z * 6.283) * 0.16
     );
     vec3 worldPos = anchor + rotateDisk3D(localPos, aTilt);
 
-    // Cursor hover warps and scatters spiral arm stars into stardust trails
-    vec4 imp = evalImpulses(worldPos, uPointerWorld, uPointerVel, uPointerActive, uImpulses, 1.30);
+    vec4 imp = evalImpulses(worldPos, uPointerWorld, uPointerVel, uPointerActive, uImpulses, 1.45);
     if (imp.w > 0.002) {
-      vec3 cTurb = curlField(worldPos * 0.10 + vec3(uTime * 0.7, aSeed.y * 3.0, 0.0));
-      worldPos += imp.xyz * (1.05 + aSeed.z * 0.55) + cTurb * (imp.w * 2.1);
+      vec3 cTurb = curlField(worldPos * 0.09 + vec3(uTime * 0.7, aSeed.y * 3.0, 0.0));
+      worldPos += imp.xyz * (1.10 + aSeed.z * 0.55) + cTurb * (imp.w * 2.2);
     }
 
-    // Cosmic rivers flow outward-then-spiral into (0, 0, 0) singularity
     if (uBlast > 0.0005) {
       vec3 cTurb = curlField(worldPos * 0.075 + vec3(uTime * 0.75, aClusterIdx * 0.5, 0.0));
       vec2 outDir = length(anchor.xy) > 0.05 ? normalize(anchor.xy) : vec2(1.0, 0.0);
@@ -785,9 +918,9 @@ const IDENTITY_GALAXY_VERTEX_SHADER = /* glsl */ `
       float riverArc = sin(uBlast * 2.35);
       float streamOffset = (0.35 + aArmNorm * 1.15) * uBlast;
       worldPos += vec3(
-        (outDir * (9.0 + aSeed.y * 8.0) + spiralTang * (22.0 + aSeed.x * 16.0)) * streamOffset,
-        (aSeed.z - 0.5) * 16.0 * uBlast
-      ) + cTurb * (7.5 * riverArc);
+        (outDir * (10.0 + aSeed.y * 8.0) + spiralTang * (24.0 + aSeed.x * 16.0)) * streamOffset,
+        (aSeed.z - 0.5) * 18.0 * uBlast
+      ) + cTurb * (8.0 * riverArc);
     }
 
     if (uCollapse > 0.0005) {
@@ -808,28 +941,28 @@ const IDENTITY_GALAXY_VERTEX_SHADER = /* glsl */ `
       float cosT = aSeed.y * 2.0 - 1.0;
       float sinT = sqrt(max(0.0, 1.0 - cosT * cosT));
       vec3 dir3 = vec3(sinT * cos(phi), cosT, sinT * sin(phi) * 0.7);
-      worldPos += dir3 * ((44.0 + aSeed.z * 98.0) * pow(uBang, 0.62));
+      worldPos += dir3 * ((46.0 + aSeed.z * 102.0) * pow(uBang, 0.62));
     }
 
-    float depthFade = clamp(0.76 + (anchor.z + 20.0) * 0.012, 0.56, 1.0);
+    float depthFade = clamp(0.76 + (anchor.z + 22.0) * 0.012, 0.54, 1.0);
     float twinkle = 0.78 + 0.22 * sin(uTime * 2.1 + aSeed.x * 12.566);
     float bangFade = 1.0 - smoothstep(0.16, 0.92, uBang);
-    vAlpha = clamp((0.84 + imp.w * 0.26) * depthFade * twinkle * bangFade, 0.0, 1.0);
+    vAlpha = clamp((0.82 + imp.w * 0.25) * depthFade * twinkle * bangFade, 0.0, 1.0);
     vColor = mix(
       aColor,
       vec3(1.0, 0.96, 0.84),
-      clamp(uCollapse * 0.86 + uBlast * 0.28 + imp.w * 0.30, 0.0, 1.0)
+      clamp(uCollapse * 0.86 + uBlast * 0.28 + imp.w * 0.28, 0.0, 1.0)
     );
 
     vec4 mvPos = modelViewMatrix * vec4(worldPos, 1.0);
     float dist = max(-mvPos.z, 12.0);
-    float scale = clamp(uRefDist / dist, 0.50, 2.5);
-    gl_PointSize = clamp(aSize * scale * (1.0 + imp.w * 0.42 + uBlast * 0.25) * uPixelRatio, 1.4 * uPixelRatio, 13.5 * uPixelRatio);
+    float scale = clamp(uRefDist / dist, 0.48, 2.4);
+    gl_PointSize = clamp(aSize * scale * (1.0 + imp.w * 0.38 + uBlast * 0.25) * uPixelRatio, 1.3 * uPixelRatio, 13.0 * uPixelRatio);
     gl_Position = projectionMatrix * mvPos;
   }
 `;
 
-// 15 Unlabeled Distant Hubble Spiral Galaxies Shader (deeper -Z parallax)
+// 15 Unlabeled Distant Hubble Background Galaxies Shader
 const BG_GALAXY_VERTEX_SHADER = /* glsl */ `
   attribute vec3 aGalaxyCenter;
   attribute float aOrbitRadius;
@@ -868,8 +1001,8 @@ const BG_GALAXY_VERTEX_SHADER = /* glsl */ `
     vec3 localPos = vec3(cos(ang) * r, sin(ang) * r, aZOff);
     float parallax = uPointerActive * (abs(aGalaxyCenter.z) * 0.045);
     vec3 worldPos = aGalaxyCenter + rotateDisk3D(localPos, aTilt);
-    worldPos.x -= clamp(uPointerWorld.x / 95.0, -1.0, 1.0) * parallax;
-    worldPos.y -= clamp(uPointerWorld.y / 65.0, -1.0, 1.0) * parallax;
+    worldPos.x -= clamp(uPointerWorld.x / 100.0, -1.0, 1.0) * parallax;
+    worldPos.y -= clamp(uPointerWorld.y / 68.0, -1.0, 1.0) * parallax;
 
     if (uCollapse > 0.0005) {
       float cEase = pow(uCollapse, 1.65);
@@ -892,7 +1025,7 @@ const BG_GALAXY_VERTEX_SHADER = /* glsl */ `
 
     float twinkle = 0.74 + 0.26 * sin(uTime * 1.4 + aSeed.x * 12.566);
     float bangFade = 1.0 - smoothstep(0.18, 0.90, uBang);
-    vAlpha = clamp((0.36 + (1.0 - aArmNorm) * 0.22) * twinkle * bangFade, 0.0, 0.64);
+    vAlpha = clamp((0.36 + (1.0 - aArmNorm) * 0.22) * twinkle * bangFade, 0.0, 0.62);
     vColor = mix(aColor, vec3(1.0, 0.95, 0.84), uCollapse * 0.75);
 
     vec4 mvPos = modelViewMatrix * vec4(worldPos, 1.0);
@@ -914,9 +1047,9 @@ const GALAXY_FRAGMENT_SHADER = /* glsl */ `
     float d = length(p);
     if (d > 1.0) discard;
     float core = exp(-d * d * 18.0);
-    float halo = exp(-d * d * 3.8) * 0.54;
-    vec3 col = mix(vColor, vec3(1.0, 0.99, 0.95), core * 0.72);
-    float alpha = clamp((core + halo) * vAlpha, 0.0, 0.96);
+    float halo = exp(-d * d * 3.8) * 0.50;
+    vec3 col = mix(vColor, vec3(1.0, 0.99, 0.95), core * 0.68);
+    float alpha = clamp((core + halo) * vAlpha, 0.0, 0.92);
     if (alpha <= 0.004) discard;
     gl_FragColor = vec4(col, alpha);
   }
@@ -976,14 +1109,14 @@ const AMBIENT_STARDUST_VERTEX_SHADER = /* glsl */ `
 
     float twinkle = 0.62 + 0.38 * sin(uTime * 1.65 + ph * 2.0);
     float bangFade = 1.0 - smoothstep(0.25, 0.96, uBang);
-    vAlpha = clamp((aAlpha + dispEnergy * 0.45) * twinkle * bangFade, 0.0, 1.0);
+    vAlpha = clamp((aAlpha + dispEnergy * 0.42) * twinkle * bangFade, 0.0, 1.0);
     vec3 sparkCol = aSeed.z > 0.5 ? vec3(1.0, 0.85, 0.48) : vec3(0.42, 0.92, 1.0);
-    vColor = mix(aColor, sparkCol, clamp(dispEnergy * 0.65 + uCollapse * 0.5, 0.0, 1.0));
+    vColor = mix(aColor, sparkCol, clamp(dispEnergy * 0.62 + uCollapse * 0.5, 0.0, 1.0));
 
     vec4 mvPos = modelViewMatrix * vec4(pos, 1.0);
     float dist = max(-mvPos.z, 18.0);
     float scale = clamp(uRefDist / dist, 0.55, 2.2);
-    gl_PointSize = clamp(aSize * scale * (1.0 + dispEnergy * 0.75) * uPixelRatio, 1.2 * uPixelRatio, 10.5 * uPixelRatio);
+    gl_PointSize = clamp(aSize * scale * (1.0 + dispEnergy * 0.72) * uPixelRatio, 1.2 * uPixelRatio, 10.0 * uPixelRatio);
     gl_Position = projectionMatrix * mvPos;
   }
 `;
@@ -1001,7 +1134,7 @@ const AMBIENT_STARDUST_FRAGMENT_SHADER = /* glsl */ `
     float core = exp(-d * d * 12.0);
     float halo = exp(-d * d * 3.0) * 0.42;
     vec3 col = mix(vColor, vec3(1.0), core * 0.55);
-    float alpha = clamp((core + halo) * vAlpha, 0.0, 0.94);
+    float alpha = clamp((core + halo) * vAlpha, 0.0, 0.92);
     if (alpha <= 0.004) discard;
     gl_FragColor = vec4(col, alpha);
   }
@@ -1140,28 +1273,8 @@ const BANG_EMBER_FRAGMENT_SHADER = /* glsl */ `
 `;
 
 /* -------------------------------------------------------------------------- */
-/*  2D Canvas Helpers & Radial Nebula Core Texture                             */
+/*  2D Canvas Helpers & Volumetric Galaxy Nebula Textures                     */
 /* -------------------------------------------------------------------------- */
-
-function fillRoundRect(ctx, x, y, w, h, r, fillStyle, strokeStyle) {
-  const rad = Math.min(r, w * 0.5, h * 0.5);
-  ctx.beginPath();
-  ctx.moveTo(x + rad, y);
-  ctx.arcTo(x + w, y, x + w, y + h, rad);
-  ctx.arcTo(x + w, y + h, x, y + h, rad);
-  ctx.arcTo(x, y + h, x, y, rad);
-  ctx.arcTo(x, y, x + w, y, rad);
-  ctx.closePath();
-  if (fillStyle) {
-    ctx.fillStyle = fillStyle;
-    ctx.fill();
-  }
-  if (strokeStyle) {
-    ctx.lineWidth = 1;
-    ctx.strokeStyle = strokeStyle;
-    ctx.stroke();
-  }
-}
 
 function boxesOverlap(a, b, pad = 4) {
   return !(
@@ -1204,14 +1317,56 @@ function createNebulaCoreTexture(THREE, coreRgb, outerRgb, disposables) {
   const [cr, cg, cb] = coreRgb;
   const [or, og, ob] = outerRgb;
   const grad = ctx.createRadialGradient(half, half, 0, half, half, half);
-  grad.addColorStop(0.0, 'rgba(255, 253, 246, 0.96)');
-  grad.addColorStop(0.14, `rgba(${cr}, ${cg}, ${cb}, 0.80)`);
-  grad.addColorStop(0.36, `rgba(${or}, ${og}, ${ob}, 0.28)`);
-  grad.addColorStop(0.66, `rgba(${or}, ${og}, ${ob}, 0.08)`);
+  grad.addColorStop(0.0, 'rgba(255, 253, 246, 0.94)');
+  grad.addColorStop(0.14, `rgba(${cr}, ${cg}, ${cb}, 0.72)`);
+  grad.addColorStop(0.36, `rgba(${or}, ${og}, ${ob}, 0.24)`);
+  grad.addColorStop(0.66, `rgba(${or}, ${og}, ${ob}, 0.06)`);
   grad.addColorStop(0.86, `rgba(${or}, ${og}, ${ob}, 0)`);
   grad.addColorStop(1.0, `rgba(${or}, ${og}, ${ob}, 0)`);
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, S, S);
+  const tex = new THREE.CanvasTexture(canvas);
+  if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  disposables.push(tex);
+  return tex;
+}
+
+function createVolumetricNebulaTexture(THREE, coreRgb, outerRgb, seedRng, disposables) {
+  const S = 192;
+  const canvas = document.createElement('canvas');
+  canvas.width = S;
+  canvas.height = S;
+  const ctx = canvas.getContext('2d');
+  const half = S * 0.5;
+  const [cr, cg, cb] = coreRgb;
+  const [or, og, ob] = outerRgb;
+
+  // Soft base cosmic cloud body fading smoothly to 0 before edge
+  const baseGrad = ctx.createRadialGradient(half, half, 0, half, half, half * 0.84);
+  baseGrad.addColorStop(0.0, `rgba(${cr}, ${cg}, ${cb}, 0.34)`);
+  baseGrad.addColorStop(0.45, `rgba(${or}, ${og}, ${ob}, 0.16)`);
+  baseGrad.addColorStop(0.80, `rgba(${or}, ${og}, ${ob}, 0.03)`);
+  baseGrad.addColorStop(1.0, `rgba(${or}, ${og}, ${ob}, 0)`);
+  ctx.fillStyle = baseGrad;
+  ctx.fillRect(0, 0, S, S);
+
+  // Offset organic cloud lobes inside safe radius so galaxies sit in volumetric nebula wisps
+  for (let l = 0; l < 4; l += 1) {
+    const a = (l / 4) * Math.PI * 2 + seedRng() * 0.8;
+    const dist = half * (0.12 + seedRng() * 0.14);
+    const lx = half + Math.cos(a) * dist;
+    const ly = half + Math.sin(a) * dist;
+    const lr = half * (0.38 + seedRng() * 0.14);
+    const rgb = l % 2 === 0 ? outerRgb : coreRgb;
+    const lg = ctx.createRadialGradient(lx, ly, 0, lx, ly, lr);
+    lg.addColorStop(0.0, `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, 0.18)`);
+    lg.addColorStop(0.55, `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, 0.05)`);
+    lg.addColorStop(1.0, `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, 0)`);
+    ctx.fillStyle = lg;
+    ctx.fillRect(0, 0, S, S);
+  }
+
   const tex = new THREE.CanvasTexture(canvas);
   if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
   tex.needsUpdate = true;
@@ -1246,7 +1401,7 @@ export function createOriginBigBangController({
   let portraitReady = false;
   let portraitParticleCount = 0;
 
-  let bangPhase = 'origin'; // 'origin' | 'blast' | 'collapse' | 'bang' | 'done'
+  let bangPhase = 'origin';
   let bangElapsed = 0;
   let peakFired = false;
   let completeFired = false;
@@ -1274,7 +1429,7 @@ export function createOriginBigBangController({
   const sharedUniforms = {
     uTime: { value: 0 },
     uPixelRatio: { value: getDpr() },
-    uRefDist: { value: 134 },
+    uRefDist: { value: 146 },
     uFadeIn: { value: 0 },
     uPointerWorld: { value: pointerWorld },
     uPointerVel: { value: pointerVel },
@@ -1290,7 +1445,7 @@ export function createOriginBigBangController({
   /*  1. Behind-Portrait Soft Warm-Gold Rim Aura                              */
   /* ------------------------------------------------------------------------ */
 
-  const auraGeo = new THREE.PlaneGeometry(114, 114);
+  const auraGeo = new THREE.PlaneGeometry(122, 122);
   const auraMat = new THREE.ShaderMaterial({
     vertexShader: PLANE_VERTEX_SHADER,
     fragmentShader: PORTRAIT_AURA_FRAGMENT_SHADER,
@@ -1312,7 +1467,7 @@ export function createOriginBigBangController({
   disposables.push(auraGeo, auraMat);
 
   /* ------------------------------------------------------------------------ */
-  /*  2. Enlarged Center Particle Portrait (40k-55k GPU Points)               */
+  /*  2. Enlarged Center Particle Portrait (NormalBlending, Clamped Glow)     */
   /* ------------------------------------------------------------------------ */
 
   let portraitPoints = null;
@@ -1325,7 +1480,6 @@ export function createOriginBigBangController({
     const natH = Math.max(img.naturalHeight || img.height || 732, 1);
     const aspect = natW / natH;
 
-    // Sample at 394px height (~356x394) -> ~46,500 qualifying GPU portrait particles
     const sampleH = 394;
     const sampleW = Math.round(sampleH * aspect);
     const offCanvas = document.createElement('canvas');
@@ -1336,7 +1490,7 @@ export function createOriginBigBangController({
     ctx.drawImage(img, 0, 0, sampleW, sampleH);
 
     const imgData = ctx.getImageData(0, 0, sampleW, sampleH).data;
-    const worldH = 78.0; // +30% scale from 60.0 with higher sampling density
+    const worldH = 84.0;
     const worldW = worldH * aspect;
 
     const posList = [];
@@ -1375,21 +1529,21 @@ export function createOriginBigBangController({
 
         const wx = nx * (worldW * 0.5) + jx;
         const wy = ny * (worldH * 0.5) + PORTRAIT_Y_OFFSET + jy;
-        const wz = (luma - 0.35) * 7.8 + jz;
+        const wz = (luma - 0.35) * 8.2 + jz;
 
-        const rimBoost = smoothstep(0.54, 0.98, luma);
+        const rimBoost = smoothstep(0.56, 0.98, luma);
         const shadowCool = 1.0 - smoothstep(0.04, 0.34, luma);
-        const baseLum = Math.pow(luma, 0.78);
-        const cr = clamp(baseLum * (0.98 + rimBoost * 0.14 - shadowCool * 0.05), 0.08, 1.0);
-        const cg = clamp(baseLum * (0.97 + rimBoost * 0.06), 0.08, 0.99);
-        const cb = clamp(baseLum * (0.95 - rimBoost * 0.09 + shadowCool * 0.08), 0.08, 0.97);
+        const baseLum = Math.pow(luma, 0.86);
+        const cr = clamp(baseLum * (0.86 + rimBoost * 0.08 - shadowCool * 0.05), 0.08, 0.82);
+        const cg = clamp(baseLum * (0.85 + rimBoost * 0.04), 0.08, 0.80);
+        const cb = clamp(baseLum * (0.83 - rimBoost * 0.06 + shadowCool * 0.06), 0.08, 0.78);
 
         posList.push(wx, wy, wz);
         colList.push(cr, cg, cb);
         lumaList.push(luma);
         vigList.push(vig);
         seedList.push(rng(), rng(), rng());
-        sizeList.push(1.65 + luma * 1.95);
+        sizeList.push(1.55 + luma * 1.55);
       }
     }
 
@@ -1421,7 +1575,7 @@ export function createOriginBigBangController({
       },
       transparent: true,
       depthWrite: false,
-      blending: THREE.AdditiveBlending,
+      blending: THREE.NormalBlending,
     });
 
     portraitPoints = new THREE.Points(portraitGeo, portraitMat);
@@ -1455,24 +1609,23 @@ export function createOriginBigBangController({
   loadPortraitImage();
 
   /* ------------------------------------------------------------------------ */
-  /*  3. 20 Tilted 3D Identity Spiral Galaxies + Nebula Cores (11,600 Pts)    */
+  /*  3. 20 Dense Morphologically Diverse Identity Galaxies + Volumetric Nebula*/
   /* ------------------------------------------------------------------------ */
 
   const clusterGroups = [];
   const clusterSprites = [];
 
-  const totalGalaxyParticles = IDENTITY_GALAXY_COUNT * PARTICLES_PER_IDENTITY_GALAXY;
-  const glIdxArr = new Float32Array(totalGalaxyParticles);
-  const glRadArr = new Float32Array(totalGalaxyParticles);
-  const glAngArr = new Float32Array(totalGalaxyParticles);
-  const glSpdArr = new Float32Array(totalGalaxyParticles);
-  const glZArr = new Float32Array(totalGalaxyParticles);
-  const glArmArr = new Float32Array(totalGalaxyParticles);
-  const glTiltArr = new Float32Array(totalGalaxyParticles * 3);
-  const glColArr = new Float32Array(totalGalaxyParticles * 3);
-  const glSeedArr = new Float32Array(totalGalaxyParticles * 3);
-  const glSizeArr = new Float32Array(totalGalaxyParticles);
-  const glDummyPos = new Float32Array(totalGalaxyParticles * 3);
+  const glIdxArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glRadArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glAngArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glSpdArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glZArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glArmArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glTiltArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES * 3);
+  const glColArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES * 3);
+  const glSeedArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES * 3);
+  const glSizeArr = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES);
+  const glDummyPos = new Float32Array(TOTAL_IDENTITY_GALAXY_PARTICLES * 3);
 
   let gCursor = 0;
 
@@ -1483,27 +1636,53 @@ export function createOriginBigBangController({
     originGroup.add(cGroup);
     clusterGroups.push(cGroup);
 
+    // Volumetric soft cosmic nebula cloud behind each galaxy core
+    const volTex = createVolumetricNebulaTexture(THREE, cfg.coreRgb, cfg.outerRgb, rng, disposables);
+    const nebMat = new THREE.SpriteMaterial({
+      map: volTex,
+      transparent: true,
+      opacity: 0.30,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    const nebSprite = new THREE.Sprite(nebMat);
+    const nebBaseScale = cfg.radius * 2.25;
+    nebSprite.scale.setScalar(nebBaseScale);
+    nebSprite.renderOrder = 2;
+    cGroup.add(nebSprite);
+    disposables.push(nebMat);
+
+    // Inner bright galactic core glow sprite
     const coreTex = createNebulaCoreTexture(THREE, cfg.coreRgb, cfg.outerRgb, disposables);
     const spMat = new THREE.SpriteMaterial({
       map: coreTex,
       transparent: true,
-      opacity: 0.90,
+      opacity: 0.78,
       depthWrite: false,
       blending: THREE.AdditiveBlending,
     });
     const sprite = new THREE.Sprite(spMat);
-    const baseScale = cfg.radius * 1.45;
+    const baseScale = cfg.radius * 1.15;
     sprite.scale.setScalar(baseScale);
     sprite.renderOrder = 3;
     cGroup.add(sprite);
-    clusterSprites.push({ sprite, mat: spMat, baseScale });
     disposables.push(spMat);
 
+    clusterSprites.push({
+      sprite,
+      mat: spMat,
+      baseScale,
+      nebSprite,
+      nebMat,
+      nebBaseScale,
+    });
+
     const spinSign = i % 2 === 0 ? 1 : -1;
-    populateSpiralGalaxyParticles({
-      count: PARTICLES_PER_IDENTITY_GALAXY,
+    populateMorphologyGalaxyParticles({
+      count: cfg.particleCount,
       radius: cfg.radius,
       arms: cfg.arms,
+      morphology: cfg.morphology,
       coreRgb: cfg.coreRgb,
       outerRgb: cfg.outerRgb,
       tilt: cfg.tilt,
@@ -1572,7 +1751,7 @@ export function createOriginBigBangController({
   disposables.push(galaxyGeo, galaxyMat);
 
   /* ------------------------------------------------------------------------ */
-  /*  4. 15 Unlabeled Distant Deep-Space Spiral Galaxies (Hubble Depth)       */
+  /*  4. 15 Unlabeled Distant Deep-Space Hubble Galaxies                      */
   /* ------------------------------------------------------------------------ */
 
   const BG_PALETTES = [
@@ -1583,11 +1762,13 @@ export function createOriginBigBangController({
     [[255, 175, 195], [225, 29, 72]],
   ];
 
+  const BG_MORPHOLOGIES = ['spiral', 'barred-spiral', 'edge-on', 'elliptical'];
+
   const bgGalaxyConfigs = [
-    [-108, 52, -52], [110, 50, -56], [-96, -54, -48], [98, -52, -50],
-    [-38, 62, -62], [38, 60, -58], [0, 68, -74], [0, -64, -68],
-    [-118, -8, -44], [116, -6, -46], [-58, 28, -72], [58, -28, -70],
-    [-64, -60, -54], [62, 58, -58], [-22, -58, -78],
+    [-118, 56, -54], [120, 54, -58], [-104, -58, -50], [108, -56, -52],
+    [-42, 66, -64], [42, 64, -60], [0, 72, -76], [0, -68, -70],
+    [-128, -8, -46], [126, -6, -48], [-64, 30, -74], [64, -30, -72],
+    [-70, -64, -56], [68, 62, -60], [-24, -62, -80],
   ];
 
   const bgTotalPts = BG_GALAXY_COUNT * PARTICLES_PER_BG_GALAXY;
@@ -1609,35 +1790,35 @@ export function createOriginBigBangController({
   for (let i = 0; i < BG_GALAXY_COUNT; i += 1) {
     const [gx, gy, gz] = bgGalaxyConfigs[i];
     const [cRgb, oRgb] = BG_PALETTES[i % BG_PALETTES.length];
-    const rad = 5.0 + rng() * 2.8;
+    const morph = BG_MORPHOLOGIES[i % BG_MORPHOLOGIES.length];
+    const rad = 6.5 + rng() * 3.8;
     const arms = i % 3 === 0 ? 3 : 2;
-    const tilt = [
-      (rng() > 0.5 ? 1 : -1) * (0.45 + rng() * 0.72),
-      (rng() - 0.5) * 0.9,
-      (rng() - 0.5) * 1.2,
-    ];
+    const tilt = morph === 'edge-on'
+      ? [1.26 + rng() * 0.16, (rng() - 0.5) * 0.8, (rng() - 0.5) * 1.1]
+      : [(rng() > 0.5 ? 1 : -1) * (0.45 + rng() * 0.72), (rng() - 0.5) * 0.9, (rng() - 0.5) * 1.2];
     const spinSign = i % 2 === 0 ? 1 : -1;
 
-    const coreTex = createNebulaCoreTexture(THREE, cRgb, oRgb, disposables);
+    const coreTex = createVolumetricNebulaTexture(THREE, cRgb, oRgb, rng, disposables);
     const spMat = new THREE.SpriteMaterial({
       map: coreTex,
       transparent: true,
-      opacity: 0.36,
+      opacity: 0.30,
       depthWrite: false,
       blending: THREE.AdditiveBlending,
     });
     const sprite = new THREE.Sprite(spMat);
     sprite.position.set(gx, gy, gz);
-    sprite.scale.setScalar(rad * 1.55);
+    sprite.scale.setScalar(rad * 1.9);
     sprite.renderOrder = 1;
     originGroup.add(sprite);
-    bgSprites.push({ sprite, mat: spMat, baseScale: rad * 1.55, baseX: gx, baseY: gy, baseZ: gz });
+    bgSprites.push({ sprite, mat: spMat, baseScale: rad * 1.9, baseX: gx, baseY: gy, baseZ: gz });
     disposables.push(spMat);
 
-    populateSpiralGalaxyParticles({
+    populateMorphologyGalaxyParticles({
       count: PARTICLES_PER_BG_GALAXY,
       radius: rad,
       arms,
+      morphology: morph,
       coreRgb: cRgb,
       outerRgb: oRgb,
       tilt,
@@ -1715,9 +1896,9 @@ export function createOriginBigBangController({
   const ambSeed = new Float32Array(AMBIENT_STARDUST_COUNT * 3);
 
   for (let i = 0; i < AMBIENT_STARDUST_COUNT; i += 1) {
-    ambPos[i * 3] = (rng() - 0.5) * 245;
-    ambPos[i * 3 + 1] = (rng() - 0.5) * 205;
-    ambPos[i * 3 + 2] = -46 + rng() * 68;
+    ambPos[i * 3] = (rng() - 0.5) * 265;
+    ambPos[i * 3 + 1] = (rng() - 0.5) * 220;
+    ambPos[i * 3 + 2] = -48 + rng() * 72;
 
     const tint = rng();
     if (tint < 0.25) {
@@ -1738,8 +1919,8 @@ export function createOriginBigBangController({
       ambCol[i * 3 + 2] = 1.0;
     }
 
-    ambSize[i] = 1.5 + Math.pow(rng(), 1.8) * 3.1;
-    ambAlpha[i] = 0.18 + rng() * 0.50;
+    ambSize[i] = 1.45 + Math.pow(rng(), 1.8) * 3.0;
+    ambAlpha[i] = 0.16 + rng() * 0.46;
     ambSeed[i * 3] = rng();
     ambSeed[i * 3 + 1] = rng();
     ambSeed[i * 3 + 2] = rng();
@@ -1901,8 +2082,8 @@ export function createOriginBigBangController({
     const h = Math.max(height || 900, 1);
     const aspect = w / h;
     const compactT = getCompactFactor(w, h);
-    const baseZ = lerp(134, 244, compactT);
-    const aspectPad = aspect < 0.48 ? (0.48 - aspect) * 95 : 0;
+    const baseZ = lerp(146, 264, compactT);
+    const aspectPad = aspect < 0.48 ? (0.48 - aspect) * 98 : 0;
     const z = baseZ + aspectPad;
     const fov = BASE_FOV + fovOffset;
     return {
@@ -2091,8 +2272,8 @@ export function createOriginBigBangController({
     shockwaveMesh.visible = uBang > 0.001 && uBang < 0.995;
     bangEmberPoints.visible = uBang > 0.001 && uBang < 0.995;
 
-    const parallaxX = pointerActive * clamp(pointerWorld.x / 90, -1, 1);
-    const parallaxY = pointerActive * clamp(pointerWorld.y / 62, -1, 1);
+    const parallaxX = pointerActive * clamp(pointerWorld.x / 96, -1, 1);
+    const parallaxY = pointerActive * clamp(pointerWorld.y / 66, -1, 1);
     const clusterFade = (1.0 - smoothstep(0.0, 0.55, uBlast)) * (1.0 - uCollapse) * (1.0 - uBang);
 
     for (let i = 0; i < IDENTITY_GALAXY_COUNT; i += 1) {
@@ -2114,8 +2295,8 @@ export function createOriginBigBangController({
         const dx = cx - pointerWorld.x;
         const dy = cy - pointerWorld.y;
         const dist = Math.hypot(dx, dy);
-        if (dist < 15.0 && dist > 0.01) {
-          const push = Math.exp(-(dist * dist) / 56.0) * 3.8 * pointerActive;
+        if (dist < 18.0 && dist > 0.01) {
+          const push = Math.exp(-(dist * dist) / 72.0) * 3.8 * pointerActive;
           cx += (dx / dist) * push;
           cy += (dy / dist) * push;
         }
@@ -2131,21 +2312,24 @@ export function createOriginBigBangController({
       clusterAnchors[i].set(cx, cy, cz);
       clusterGroups[i].position.set(cx, cy, cz);
       clusterGroups[i].visible = clusterFade > 0.01;
-      clusterSprites[i].mat.opacity = 0.88 * clusterFade;
-      clusterSprites[i].sprite.scale.setScalar(
-        clusterSprites[i].baseScale * (0.94 + Math.sin(elapsed * 2.0 + cfg.phase) * 0.06) * (0.35 + 0.65 * clusterFade),
+      const cs = clusterSprites[i];
+      cs.mat.opacity = 0.78 * clusterFade;
+      cs.sprite.scale.setScalar(
+        cs.baseScale * (0.94 + Math.sin(elapsed * 2.0 + cfg.phase) * 0.06) * (0.35 + 0.65 * clusterFade),
       );
+      cs.nebMat.opacity = 0.30 * clusterFade;
+      cs.nebSprite.scale.setScalar(cs.nebBaseScale * (0.35 + 0.65 * clusterFade));
     }
 
     const bgFade = (1.0 - smoothstep(0.0, 0.70, uBlast)) * (1.0 - uCollapse) * (1.0 - uBang);
     for (let i = 0; i < bgSprites.length; i += 1) {
       const b = bgSprites[i];
       const parallax = pointerActive * (Math.abs(b.baseZ) * 0.045);
-      const sx = b.baseX - clamp(pointerWorld.x / 95, -1, 1) * parallax;
-      const sy = b.baseY - clamp(pointerWorld.y / 65, -1, 1) * parallax;
+      const sx = b.baseX - clamp(pointerWorld.x / 100, -1, 1) * parallax;
+      const sy = b.baseY - clamp(pointerWorld.y / 68, -1, 1) * parallax;
       b.sprite.position.set(sx, sy, b.baseZ);
       b.sprite.visible = bgFade > 0.01;
-      b.mat.opacity = 0.36 * bgFade;
+      b.mat.opacity = 0.30 * bgFade;
     }
 
     return {
@@ -2172,9 +2356,9 @@ export function createOriginBigBangController({
     const isNarrow = w < 620;
     const placedBoxes = [];
 
-    // Protect enlarged center portrait silhouette (+30% scale, shifted +3.0 Y)
-    const pTL = projectWorldWithBasis(-30.5, 38.5, 0, basis, w, h);
-    const pBR = projectWorldWithBasis(30.5, -32.5, 0, basis, w, h);
+    // Protect enlarged center portrait silhouette
+    const pTL = projectWorldWithBasis(-32.5, 40.5, 0, basis, w, h);
+    const pBR = projectWorldWithBasis(32.5, -34.5, 0, basis, w, h);
     if (pTL && pBR) {
       placedBoxes.push({
         x0: Math.min(pTL.sx, pBR.sx),
@@ -2193,7 +2377,7 @@ export function createOriginBigBangController({
       placedBoxes.push({ x0: w - 110, y0: h - 68, x1: w, y1: h });
     }
 
-    // Sort front-to-back so foreground spiral galaxies claim clean label slots first
+    // Sort front-to-back so foreground galaxies claim clean borderless typography slots first
     const indices = Array.from({ length: IDENTITY_GALAXY_COUNT }, (_, idx) => idx);
     indices.sort((a, b) => clusterAnchors[b].z - clusterAnchors[a].z);
 
@@ -2201,7 +2385,7 @@ export function createOriginBigBangController({
     ctx.textBaseline = 'middle';
     ctx.textAlign = 'left';
 
-    const marginX = isNarrow ? 8 : 14;
+    const marginX = isNarrow ? 10 : 16;
     const marginTop = isNarrow ? 10 : 12;
     const marginBot = isNarrow ? 104 : 62;
 
@@ -2212,15 +2396,15 @@ export function createOriginBigBangController({
       const pr = projectWorldWithBasis(anchor.x, anchor.y, anchor.z, basis, w, h);
       if (!pr) continue;
 
-      const depthT = clamp((anchor.z + 20) / 34, 0, 1);
-      const fontSize = isNarrow ? (depthT > 0.5 ? 9.5 : 9) : (depthT > 0.55 ? 11 : 10);
+      const depthT = clamp((anchor.z + 22) / 36, 0, 1);
+      const fontSize = isNarrow ? (depthT > 0.5 ? 10 : 9.5) : (depthT > 0.55 ? 12 : 10.5);
       ctx.font = `500 ${fontSize}px "IBM Plex Sans", system-ui, sans-serif`;
 
       const text = cfg.tagline;
       const tw = ctx.measureText(text).width;
-      const pw = tw + (isNarrow ? 18 : 20);
-      const ph = isNarrow ? 16 : (depthT > 0.55 ? 19 : 17.5);
-      const gap = isNarrow ? 10 : 14;
+      const pw = tw + 8;
+      const ph = isNarrow ? 15 : 18;
+      const gap = isNarrow ? 12 : 16;
 
       const candidates = [
         { x: pr.sx - pw * 0.5, y: pr.sy + gap },
@@ -2236,7 +2420,7 @@ export function createOriginBigBangController({
         const candX = clamp(candidates[c].x, marginX, Math.max(marginX, w - marginX - pw));
         const candY = clamp(candidates[c].y, marginTop, Math.max(marginTop, h - marginBot - ph));
         const box = { x0: candX, y0: candY, x1: candX + pw, y1: candY + ph };
-        if (!placedBoxes.some((b) => boxesOverlap(box, b, 3))) {
+        if (!placedBoxes.some((b) => boxesOverlap(box, b, 4))) {
           chosen = box;
           break;
         }
@@ -2244,29 +2428,29 @@ export function createOriginBigBangController({
       if (!chosen) continue;
       placedBoxes.push(chosen);
 
-      const depthAlpha = lerp(0.74, 0.98, depthT) * labelAlpha;
+      const hoverDist = pointerActive > 0.05
+        ? Math.hypot(anchor.x - pointerWorld.x, anchor.y - pointerWorld.y)
+        : 999;
+      const isHovered = hoverDist < cfg.radius * 1.15;
+
+      const depthAlpha = lerp(0.76, 0.98, depthT) * labelAlpha;
       const [r, g, b] = cfg.coreRgb;
-      const pulse = 0.85 + 0.15 * Math.sin(elapsed * 2.0 + cfg.phase);
+      const textX = chosen.x0 + 4;
+      const textY = chosen.y0 + ph * 0.5;
 
+      // Clean borderless floating typography: dark shadow pass + soft color glow pass
       ctx.globalAlpha = depthAlpha;
-      fillRoundRect(
-        ctx,
-        chosen.x0 + 0.5,
-        chosen.y0 + 0.5,
-        pw - 1,
-        ph - 1,
-        ph * 0.5,
-        'rgba(6, 9, 18, 0.72)',
-        `rgba(${r}, ${g}, ${b}, ${(0.44 * pulse).toFixed(3)})`,
-      );
+      ctx.shadowColor = 'rgba(2, 5, 14, 0.96)';
+      ctx.shadowBlur = 8;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 1;
+      ctx.fillStyle = isHovered ? '#ffffff' : 'rgba(238, 244, 255, 0.92)';
+      ctx.fillText(text, textX, textY);
 
-      ctx.fillStyle = cfg.hex;
-      ctx.beginPath();
-      ctx.arc(chosen.x0 + 8.5, chosen.y0 + ph * 0.5, isNarrow ? 2.0 : 2.3, 0, Math.PI * 2);
-      ctx.fill();
-
-      ctx.fillStyle = 'rgba(244, 247, 255, 0.95)';
-      ctx.fillText(text, chosen.x0 + 14.0, chosen.y0 + ph * 0.52);
+      ctx.shadowColor = `rgba(${r}, ${g}, ${b}, ${isHovered ? 0.92 : 0.36})`;
+      ctx.shadowBlur = isHovered ? 14 : 6;
+      ctx.shadowOffsetY = 0;
+      ctx.fillText(text, textX, textY);
     }
 
     ctx.restore();
@@ -2277,7 +2461,7 @@ export function createOriginBigBangController({
       portraitReady,
       portraitParticleCount,
       identityClusterCount: IDENTITY_GALAXY_COUNT,
-      galaxyParticleCount: totalGalaxyParticles,
+      galaxyParticleCount: TOTAL_IDENTITY_GALAXY_PARTICLES,
       bgGalaxyCount: BG_GALAXY_COUNT,
       ambientParticleCount: AMBIENT_STARDUST_COUNT,
       bangPhase,

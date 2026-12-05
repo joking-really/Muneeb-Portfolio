@@ -102,11 +102,11 @@ const BG_STAR_VERTEX_SHADER = /* glsl */ `
 
   void main() {
     float twinkle = 0.68 + 0.32 * sin(uTime * 1.15 + aPhase * 6.28318);
-    vAlpha = clamp(aAlpha * 1.7 * twinkle, 0.0, 1.0);
+    vAlpha = clamp(aAlpha * 1.45 * twinkle, 0.0, 1.0);
     vColor = aColor;
     vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
     float dist = max(-mvPos.z, 36.0);
-    gl_PointSize = clamp(aSize * (340.0 / dist) * uPixelRatio, 1.4 * uPixelRatio, 7.2 * uPixelRatio);
+    gl_PointSize = clamp(aSize * (360.0 / dist) * uPixelRatio, 1.0 * uPixelRatio, 6.4 * uPixelRatio);
     gl_Position = projectionMatrix * mvPos;
   }
 `;
@@ -121,8 +121,8 @@ const BG_STAR_FRAGMENT_SHADER = /* glsl */ `
     vec2 p = gl_PointCoord * 2.0 - 1.0;
     float d = length(p);
     if (d > 1.0) discard;
-    float core = exp(-d * d * 8.5) * 1.45;
-    float halo = exp(-d * d * 2.4) * 0.36;
+    float core = exp(-d * d * 11.0) * 1.40;
+    float halo = exp(-d * d * 2.6) * 0.28;
     float lum = clamp((core + halo) * vAlpha, 0.0, 1.0);
     vec3 col = mix(vColor, vec3(1.0), clamp(core * 0.55, 0.0, 1.0));
     gl_FragColor = vec4(col, lum);
@@ -1236,20 +1236,32 @@ export function mountAtlasHeroAndSky(options = {}) {
     return tex;
   }
 
-  function createNebulaDustTexture(rgb) {
-    const S = 128;
+  function createNebulaDustTexture(rgb, seedRng) {
+    const S = 192;
     const c = document.createElement('canvas');
     c.width = S;
     c.height = S;
     const ctx = c.getContext('2d');
     const half = S * 0.5;
-    const g = ctx.createRadialGradient(half, half, 0, half, half, half);
-    g.addColorStop(0, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.85)`);
-    g.addColorStop(0.38, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.42)`);
-    g.addColorStop(0.75, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.10)`);
+    const g = ctx.createRadialGradient(half, half, 0, half, half, half * 0.85);
+    g.addColorStop(0, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.65)`);
+    g.addColorStop(0.40, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.32)`);
+    g.addColorStop(0.75, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.08)`);
     g.addColorStop(1, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0)`);
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, S, S);
+    for (let l = 0; l < 3; l += 1) {
+      const a = (l / 3) * Math.PI * 2 + seedRng() * 1.1;
+      const ox = half + Math.cos(a) * half * (0.14 + seedRng() * 0.14);
+      const oy = half + Math.sin(a) * half * (0.14 + seedRng() * 0.14);
+      const lr = half * (0.36 + seedRng() * 0.14);
+      const lg = ctx.createRadialGradient(ox, oy, 0, ox, oy, lr);
+      lg.addColorStop(0, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.38)`);
+      lg.addColorStop(0.6, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0.10)`);
+      lg.addColorStop(1, `rgba(${rgb[0]},${rgb[1]},${rgb[2]},0)`);
+      ctx.fillStyle = lg;
+      ctx.fillRect(0, 0, S, S);
+    }
     const tex = new THREE.CanvasTexture(c);
     if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
     tex.needsUpdate = true;
@@ -1320,8 +1332,8 @@ export function mountAtlasHeroAndSky(options = {}) {
     tempColor = new THREE.Color();
     texCache = createProceduralTextureCache(THREE);
 
-    // 1. Deep-Space Background Starfield (6,800 3D stars at r = 260..680)
-    bgStarCount = 6800;
+    // 1. Multi-layer Deep-Space Background Starfield (22,000 3D stars across 3 shells)
+    bgStarCount = 22000;
     const rng = createSeededRng(0x5A1C05);
     const bgPos = new Float32Array(bgStarCount * 3);
     const bgSize = new Float32Array(bgStarCount);
@@ -1331,23 +1343,36 @@ export function mountAtlasHeroAndSky(options = {}) {
     for (let i = 0; i < bgStarCount; i += 1) {
       const th = rng() * Math.PI * 2;
       const ph = Math.acos(2 * rng() - 1);
-      const r = 260 + rng() * 420;
+      const shellRoll = rng();
+      const r = shellRoll < 0.35
+        ? 210 + rng() * 130
+        : shellRoll < 0.75
+          ? 340 + rng() * 200
+          : 540 + rng() * 300;
       bgPos[i * 3] = r * Math.sin(ph) * Math.cos(th);
       bgPos[i * 3 + 1] = r * Math.cos(ph);
       bgPos[i * 3 + 2] = r * Math.sin(ph) * Math.sin(th);
-      bgSize[i] = 1.6 + Math.pow(rng(), 2.0) * 4.2;
-      bgAlpha[i] = 0.28 + rng() * 0.68;
+      bgSize[i] = 0.85 + Math.pow(rng(), 2.8) * 3.8;
+      bgAlpha[i] = 0.16 + Math.pow(rng(), 1.35) * 0.78;
       bgPhase[i] = rng();
       const tint = rng();
-      if (tint < 0.20) {
+      if (tint < 0.18) {
+        // Warm gold / soft amber
         bgCol[i * 3] = 1.0;
-        bgCol[i * 3 + 1] = 0.86;
-        bgCol[i * 3 + 2] = 0.62;
-      } else if (tint < 0.52) {
-        bgCol[i * 3] = 0.68;
         bgCol[i * 3 + 1] = 0.85;
+        bgCol[i * 3 + 2] = 0.60;
+      } else if (tint < 0.42) {
+        // Faint ice-blue
+        bgCol[i * 3] = 0.68;
+        bgCol[i * 3 + 1] = 0.86;
+        bgCol[i * 3 + 2] = 1.0;
+      } else if (tint < 0.56) {
+        // Pale sapphire
+        bgCol[i * 3] = 0.56;
+        bgCol[i * 3 + 1] = 0.72;
         bgCol[i * 3 + 2] = 1.0;
       } else {
+        // Crisp cool white
         bgCol[i * 3] = 0.94;
         bgCol[i * 3 + 1] = 0.96;
         bgCol[i * 3 + 2] = 1.0;
@@ -1372,31 +1397,32 @@ export function mountAtlasHeroAndSky(options = {}) {
     scene.add(bgStarPoints);
     disposables.push(bgGeo, bgStarMat);
 
-    // 2. 16 Ultra-Subtle Deep-Space Nebula Dust Sprites (0.04..0.09 opacity behind cosmos)
+    // 2. 28 Large Ultra-Subtle Deep-Space Cosmic Dust / Nebula Clouds
     nebulaSprites = [];
     const nebPalettes = [
-      [38, 72, 148],
-      [62, 42, 128],
-      [24, 96, 132],
-      [112, 64, 34],
+      [34, 62, 145],
+      [68, 42, 138],
+      [22, 92, 128],
+      [114, 68, 38],
+      [48, 44, 112],
     ];
-    const nebTextures = nebPalettes.map((rgb) => createNebulaDustTexture(rgb));
-    for (let i = 0; i < 16; i += 1) {
+    const nebTextures = nebPalettes.map((rgb) => createNebulaDustTexture(rgb, rng));
+    for (let i = 0; i < 28; i += 1) {
       const spMat = new THREE.SpriteMaterial({
         map: nebTextures[i % nebTextures.length],
         transparent: true,
-        opacity: 0.045 + rng() * 0.042,
+        opacity: 0.032 + rng() * 0.040,
         depthWrite: false,
         blending: THREE.AdditiveBlending,
       });
       const sp = new THREE.Sprite(spMat);
       sp.position.set(
-        (rng() - 0.5) * 320,
-        (rng() - 0.5) * 190,
-        -110 - rng() * 140,
+        (rng() - 0.5) * 480,
+        (rng() - 0.5) * 300,
+        -190 - rng() * 170,
       );
-      const sz = 110 + rng() * 140;
-      sp.scale.set(sz * (1.2 + rng() * 0.4), sz, 1);
+      const sz = 220 + rng() * 240;
+      sp.scale.set(sz * (1.2 + rng() * 0.45), sz, 1);
       sp.renderOrder = 0;
       scene.add(sp);
       nebulaSprites.push(sp);
@@ -2077,7 +2103,8 @@ export function mountAtlasHeroAndSky(options = {}) {
     if (bloomActive && rtScene && rtBlurA && rtBlurB && bloomBlurScene && bloomCompScene) {
       try {
         const extraBloom = (originUpdate?.bloomBoost || 0) * 0.40 + (whUpdate?.bloomBoost || 0) * 0.45;
-        bloomCompMat.uniforms.uBloomStrength.value = 0.54 + extraBloom;
+        const baseStrength = actState === 'origin' ? 0.44 : 0.54;
+        bloomCompMat.uniforms.uBloomStrength.value = baseStrength + extraBloom;
 
         renderer.setRenderTarget(rtScene);
         renderer.clear();
@@ -2089,7 +2116,7 @@ export function mountAtlasHeroAndSky(options = {}) {
 
         bloomBlurMat.uniforms.tDiffuse.value = rtScene.texture;
         bloomBlurMat.uniforms.uDirection.value.set(1, 0);
-        bloomBlurMat.uniforms.uThreshold.value = 0.40;
+        bloomBlurMat.uniforms.uThreshold.value = actState === 'origin' ? 0.56 : 0.40;
         renderer.setRenderTarget(rtBlurA);
         renderer.render(bloomBlurScene, bloomCam);
 
