@@ -2937,16 +2937,26 @@ export function createFallbackAtlasSky({
   let fallbackWormhole = { active: false, proj: null, targetStar: null, elapsed: 0, duration: 0.95, mode: 'project', labels: [], onArrive: null };
 
   const FALLBACK_TAGLINES = [
-    ['Student', '#ffd166', -0.34, -0.28],
-    ['Software Engineer', '#38e8ff', -0.40, -0.10],
-    ['Founder', '#ff9233', -0.42, 0.08],
-    ['Full-Stack Developer', '#4d8dff', -0.38, 0.26],
-    ['Designer', '#f455d8', -0.26, 0.40],
-    ['AI Engineer', '#34e89e', 0.34, -0.28],
-    ['Tech Enthusiast', '#a76bff', 0.40, -0.10],
-    ['Businessman', '#ffe082', 0.42, 0.08],
-    ['AI Educator', '#2dd4bf', 0.38, 0.26],
-    ['Systems Builder', '#ff4769', 0.26, 0.40],
+    ['Student', '#ffd166', -0.30, -0.35],
+    ['Software Engineer', '#38e8ff', -0.41, -0.22],
+    ['AI Architect', '#67e8f9', -0.26, -0.18],
+    ['Founder', '#ff9233', -0.43, -0.02],
+    ['Product Builder', '#fbbf24', -0.28, 0.02],
+    ['Full-Stack Developer', '#4d8dff', -0.41, 0.18],
+    ['Automation Engineer', '#34d399', -0.26, 0.22],
+    ['Designer', '#f455d8', -0.36, 0.34],
+    ['Creative Technologist', '#fb7185', -0.22, 0.37],
+    ['Entrepreneur', '#f59e0b', -0.14, -0.40],
+    ['Problem Solver', '#38bdf8', 0.14, -0.40],
+    ['AI Engineer', '#34e89e', 0.30, -0.35],
+    ['Tech Enthusiast', '#a76bff', 0.41, -0.22],
+    ['Tech Strategist', '#22d3ee', 0.26, -0.18],
+    ['Businessman', '#ffe082', 0.43, -0.02],
+    ['Deep-Tech Explorer', '#818cf8', 0.28, 0.02],
+    ['AI Educator', '#2dd4bf', 0.41, 0.18],
+    ['Startup Operator', '#fb923c', 0.26, 0.22],
+    ['Systems Builder', '#ff4769', 0.36, 0.34],
+    ['Code Craftsman', '#c084fc', 0.22, 0.37],
   ];
 
   if (!reduced && typeof Image !== 'undefined' && typeof document !== 'undefined') {
@@ -3221,8 +3231,8 @@ export function createFallbackAtlasSky({
 
     if (actState === 'origin' || actState === 'bigbang') {
       const cx = width * 0.5;
-      const cy = height * 0.5;
-      const scale = Math.min(width, height) * 0.36;
+      const cy = height * 0.48;
+      const scale = Math.min(width, height) * 0.45;
       const blastT = actState === 'bigbang' ? clamp(fallbackBangElapsed / 1.4, 0, 1) : 0;
       const spread = 1 + blastT * 3.8;
       const fade = actState === 'bigbang' ? 1 - smoothstep(0.45, 1.0, blastT) : 1;
