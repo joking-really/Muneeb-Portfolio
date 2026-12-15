@@ -1,0 +1,651 @@
+{
+  "totals": {
+    "chartedProjects": 23,
+    "mappedProjects": 23,
+    "uniqueCodebases": 22,
+    "totalNodes": 13488,
+    "totalLinks": 27537,
+    "totalCommunities": 890,
+    "totalSourceFiles": 1585,
+    "offLaptopUncharted": 100
+  },
+  "projects": [
+    {
+      "id": 1,
+      "slug": "astc-portal",
+      "name": "ASTC Institutional Portal",
+      "isFlagship": true,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": "https://astc.ptut.edu.pk",
+      "mockup": "assets/mockups/06_astc_site.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Next.js",
+        "React",
+        "Node.js",
+        "SQLite / PostgreSQL",
+        "PM2",
+        "Cloudflare DNS"
+      ],
+      "stats": {
+        "nodes": 423,
+        "links": 691,
+        "communities": 15,
+        "files": 116
+      },
+      "role": "Software Engineering Technologist & Program Builder, ASTC PTUT",
+      "period": "2026",
+      "highlights": [
+        "Dedicated public enrollment flows for programs, admissions, and internships",
+        "Authenticated admin dashboard for reviewing submissions and verifying fee challans",
+        "Modular API layer handling session auth and submission state updates",
+        "Operated alongside the ASTC 2-week sprint SDLC quality gates"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "ptut-100-projects",
+      "name": "PTUT 100 Projects Governance & Student Ecosystem",
+      "isFlagship": true,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": "https://project.ptut.edu.pk",
+      "mockup": "assets/mockups/20_ptut_100_projects_governance.webp",
+      "pairedMockup": "assets/mockups/04_100_projects_student_portal.webp",
+      "stack": [
+        "Node.js",
+        "Express",
+        "SQLite",
+        "Mistral AI",
+        "Puppeteer PDF",
+        "SMTP Mailer",
+        "PM2"
+      ],
+      "stats": {
+        "nodes": 364,
+        "links": 607,
+        "communities": 25,
+        "files": 31
+      },
+      "role": "Lead Systems Builder, ASTC PTUT",
+      "period": "2026",
+      "highlights": [
+        "Three-role portal separating student weekly submissions, faculty reviews, and executive governance",
+        "Asynchronous Mistral AI Invisible Radar auditing for technical quality checks",
+        "Automated Puppeteer PDF dossier generation for milestone records",
+        "Paired directly with the 100 Projects Student Portal workspace"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "sited-2027",
+      "name": "SITED 2027 Conference Portal",
+      "isFlagship": true,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": "https://sited.ptut.edu.pk",
+      "mockup": "assets/mockups/05_sited_2027_portal.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Node.js",
+        "Express",
+        "Blind PDF Generation",
+        "SMTP Notifications",
+        "Multi-Provider AI Chatbot",
+        "E2E Tests"
+      ],
+      "stats": {
+        "nodes": 1440,
+        "links": 2705,
+        "communities": 109,
+        "files": 142
+      },
+      "role": "Platform Architect, PTUT",
+      "period": "2026",
+      "highlights": [
+        "Blind PDF generation and conflict-of-interest (COI) guardrails for fair peer review",
+        "Multi-provider AI assistant with fallback manager and vector knowledge base",
+        "End-to-end automated test fixtures verifying API and SMTP notification workflows",
+        "Unified tracker and staff dashboard for manuscript status transitions"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "guidelens",
+      "name": "GuideLens",
+      "isFlagship": true,
+      "domain": "Desktop & ERP",
+      "status": "In Development",
+      "liveUrl": null,
+      "mockup": "assets/mockups/13_guidelens.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript",
+        "Windows UIA",
+        "SQLite",
+        "FastAPI Cloud",
+        "Groq Vision",
+        "MCP"
+      ],
+      "stats": {
+        "nodes": 2996,
+        "links": 7017,
+        "communities": 139,
+        "files": 161
+      },
+      "role": "Creator & Systems Architect",
+      "period": "2026",
+      "highlights": [
+        "Hybrid Windows UIA tree grounding paired with vision-language model fallback",
+        "Native Rust capture, session engine, SQLite persistence, and Windows Credential Manager",
+        "Bi-directional guidelens-mcp package connecting external coding agents to live screen context",
+        "Dedicated vision-grounding benchmark harness measuring localization accuracy"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "taxflow-ai",
+      "name": "TaxFlow AI",
+      "isFlagship": true,
+      "domain": "Desktop & ERP",
+      "status": "In Development",
+      "liveUrl": null,
+      "mockup": "assets/mockups/01_texflow_ai.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Next.js",
+        "Node.js 20 LTS",
+        "TypeScript",
+        "SQLite WAL",
+        "PostgreSQL",
+        "Docker",
+        "Vitest",
+        "Vision OCR"
+      ],
+      "stats": {
+        "nodes": 746,
+        "links": 1910,
+        "communities": 38,
+        "files": 111
+      },
+      "role": "Lead Developer & QA Architect",
+      "period": "2026",
+      "highlights": [
+        "Integer Paisa arithmetic eliminating floating-point rounding drift (100% Dr = Cr invariant)",
+        "Multi-format ingestion (.jpg,.png,.pdf,.csv,.xlsx) with SHA-256 duplicate hash rejection",
+        "Boundary-value verification on FBR Section 73 cash thresholds (> PKR 250,000)",
+        "SQLite WAL concurrency, period_lock_date protection, and automated daily snapshot backups"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "axovion-crm",
+      "name": "Axovion CRM & AI Agent Orchestrator",
+      "isFlagship": true,
+      "domain": "AI Systems & Agents",
+      "status": "In Development",
+      "liveUrl": "https://www.axovion.io/",
+      "mockup": "assets/mockups/11_axovion_crm.webp",
+      "pairedMockup": null,
+      "stack": [
+        "NestJS",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "WebSockets",
+        "Stripe"
+      ],
+      "stats": {
+        "nodes": 1213,
+        "links": 2092,
+        "communities": 86,
+        "files": 131
+      },
+      "role": "Founder & AI Systems Architect, Axovion.io",
+      "period": "2025 to Present",
+      "highlights": [
+        "Isolated database-per-tenant connection manager preventing cross-tenant data leakage",
+        "BullMQ broadcast and webhook queues with rate-limit guards and circuit-breaker safety",
+        "Omnichannel chat and voice flows with business-hour awareness and live WebSockets",
+        "Built-in Stripe billing and credit-consumption telemetry per workspace"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "ptut-guard-ai",
+      "name": "PTUT Guard AI",
+      "isFlagship": true,
+      "domain": "AI Systems & Agents",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/02_ptut_guard_ai.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Stage 1 CV + Tracker",
+        "SmolVLM / Modal VLM",
+        "PyInstaller"
+      ],
+      "stats": {
+        "nodes": 365,
+        "links": 704,
+        "communities": 13,
+        "files": 20
+      },
+      "role": "Institutional AI Systems Builder, PTUT",
+      "period": "2026",
+      "highlights": [
+        "Local-first sovereign deployment keeping institutional data inside campus boundaries",
+        "Two-stage verification architecture pairing fast local triage with VLM confirmation",
+        "Configurable polygon rules engine, incident SQLite ledger, and real-time alert broadcast",
+        "Packaged with a PyInstaller desktop build spec for repeatable zero-cloud deployment"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "n8n-automation-suite",
+      "name": "n8n AI Business Automation Suite",
+      "isFlagship": true,
+      "domain": "AI Systems & Agents",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/15_n8n_automation_suite.webp",
+      "pairedMockup": "assets/mockups/14_multimodal_google_agent.webp",
+      "stack": [
+        "n8n",
+        "Groq Llama 4 Scout",
+        "Groq Whisper",
+        "Groq Vision",
+        "REST Webhooks",
+        "Gmail & Calendar APIs"
+      ],
+      "stats": {
+        "nodes": 78,
+        "links": 171,
+        "communities": 9,
+        "files": 4
+      },
+      "role": "Founder & Automation Architect, Axovion.io",
+      "period": "2025 to Present",
+      "highlights": [
+        "15+ reusable n8n business blueprints from lead follow-up to automated invoice processing",
+        "Unified browser command UI with voice recording, file preview, and local session history",
+        "Groq Whisper, Vision, and Llama 4 Scout routing for low-latency multimodal tool execution",
+        "Paired directly with the Unified Multimodal Google Agent (8 Gmail + 4 Calendar tools)"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "ptut-timetable-manager",
+      "name": "PTUT Timetable Manager",
+      "isFlagship": false,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/03_ptut_timetable_manager.webp",
+      "pairedMockup": null,
+      "stack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "CSP Solver Engine",
+        "Tailwind CSS",
+        "SQLite"
+      ],
+      "stats": {
+        "nodes": 427,
+        "links": 970,
+        "communities": 22,
+        "files": 46
+      }
+    },
+    {
+      "id": 10,
+      "slug": "100-projects-student-portal",
+      "name": "100 Projects Student Portal",
+      "isFlagship": false,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": "https://project.ptut.edu.pk",
+      "mockup": "assets/mockups/04_100_projects_student_portal.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Node.js",
+        "Express",
+        "SQLite",
+        "Vanilla JS",
+        "Mistral AI Feedback"
+      ],
+      "stats": {
+        "nodes": 178,
+        "links": 269,
+        "communities": 17,
+        "files": 18
+      }
+    },
+    {
+      "id": 11,
+      "slug": "super-ai-business-os",
+      "name": "Super: AI Business OS",
+      "isFlagship": false,
+      "domain": "AI Systems & Agents",
+      "status": "In Development",
+      "liveUrl": null,
+      "mockup": "assets/mockups/07_super_ai_business_os.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Next.js",
+        "Prisma",
+        "Python Voice Agent",
+        "Stripe",
+        "Multi-Service Monorepo"
+      ],
+      "stats": {
+        "nodes": 744,
+        "links": 1376,
+        "communities": 51,
+        "files": 184
+      }
+    },
+    {
+      "id": 12,
+      "slug": "school-management-system",
+      "name": "School Management System",
+      "isFlagship": false,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/08_school_system.webp",
+      "pairedMockup": null,
+      "stack": [
+        "PHP MVC",
+        "MySQL",
+        "CSV Bulk Pipeline",
+        "Role-Based Auth"
+      ],
+      "stats": {
+        "nodes": 159,
+        "links": 157,
+        "communities": 48,
+        "files": 47
+      }
+    },
+    {
+      "id": 13,
+      "slug": "pourify",
+      "name": "Pourify E-Commerce & Ops",
+      "isFlagship": false,
+      "domain": "Web & Logistics",
+      "status": "Live",
+      "liveUrl": "https://pourify.pk",
+      "mockup": "assets/mockups/09_pourify.webp",
+      "pairedMockup": null,
+      "stack": [
+        "PHP",
+        "MySQL",
+        "Cloudflare DNS",
+        "Order & Invoice Ops"
+      ],
+      "stats": {
+        "nodes": 40,
+        "links": 34,
+        "communities": 18,
+        "files": 14
+      }
+    },
+    {
+      "id": 14,
+      "slug": "auto-qa",
+      "name": "Auto QA",
+      "isFlagship": false,
+      "domain": "AI Systems & Agents",
+      "status": "In Development",
+      "liveUrl": null,
+      "mockup": "assets/mockups/10_auto_qa.webp",
+      "pairedMockup": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "Hono / tRPC",
+        "Drizzle ORM",
+        "S3 Audio Storage",
+        "Vitest"
+      ],
+      "stats": {
+        "nodes": 514,
+        "links": 1095,
+        "communities": 19,
+        "files": 70
+      }
+    },
+    {
+      "id": 15,
+      "slug": "docaudit-studio",
+      "name": "DocAudit Studio v2.0",
+      "isFlagship": false,
+      "domain": "Desktop & ERP",
+      "status": "R&D Prototype",
+      "liveUrl": null,
+      "mockup": "assets/mockups/12_docaudit_studio.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Rust",
+        "Tauri",
+        "React",
+        "llama.cpp AVX2",
+        "SQLite",
+        "Windows DPAPI"
+      ],
+      "stats": {
+        "nodes": 481,
+        "links": 891,
+        "communities": 33,
+        "files": 59
+      }
+    },
+    {
+      "id": 16,
+      "slug": "multimodal-google-agent",
+      "name": "Unified Multimodal Google Agent",
+      "isFlagship": false,
+      "domain": "AI Systems & Agents",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/14_multimodal_google_agent.webp",
+      "pairedMockup": null,
+      "stack": [
+        "n8n",
+        "Groq Whisper",
+        "Groq Vision",
+        "Llama 4 Scout",
+        "Gmail API",
+        "Google Calendar API"
+      ],
+      "stats": {
+        "nodes": 95,
+        "links": 186,
+        "communities": 10,
+        "files": 5
+      }
+    },
+    {
+      "id": 17,
+      "slug": "marketintel-report",
+      "name": "MarketIntel: 3D Infinity Mirror Report",
+      "isFlagship": false,
+      "domain": "Web & Logistics",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/16_marketintel_report.webp",
+      "pairedMockup": null,
+      "stack": [
+        "JavaScript",
+        "HTML5",
+        "Interactive Charts",
+        "Margin Calculator"
+      ],
+      "stats": {
+        "nodes": 40,
+        "links": 50,
+        "communities": 7,
+        "files": 6
+      }
+    },
+    {
+      "id": 18,
+      "slug": "linkedin-content-generator",
+      "name": "LinkedIn AI Content Generator",
+      "isFlagship": false,
+      "domain": "AI Systems & Agents",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/17_linkedin_content_generator.webp",
+      "pairedMockup": null,
+      "stack": [
+        "HTML5",
+        "JavaScript",
+        "n8n Webhooks",
+        "localStorage Persistence"
+      ],
+      "stats": {
+        "nodes": 18,
+        "links": 25,
+        "communities": 5,
+        "files": 2
+      }
+    },
+    {
+      "id": 19,
+      "slug": "exampaperpro",
+      "name": "ExamPaperPro",
+      "isFlagship": false,
+      "domain": "University & EdTech",
+      "status": "In Development",
+      "liveUrl": null,
+      "mockup": "assets/mockups/18_exampaperpro.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Genkit AI",
+        "Firebase",
+        "Tesseract OCR",
+        "A4 PDF Export"
+      ],
+      "stats": {
+        "nodes": 628,
+        "links": 1548,
+        "communities": 58,
+        "files": 82
+      }
+    },
+    {
+      "id": 20,
+      "slug": "automation-analyzer",
+      "name": "AI Business Automation Analyzer",
+      "isFlagship": false,
+      "domain": "AI Systems & Agents",
+      "status": "In Development",
+      "liveUrl": null,
+      "mockup": "assets/mockups/19_automation_analyzer.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Fastify",
+        "BullMQ",
+        "Next.js",
+        "Firecrawl",
+        "Apify",
+        "Gemini",
+        "ElevenLabs",
+        "Remotion"
+      ],
+      "stats": {
+        "nodes": 411,
+        "links": 729,
+        "communities": 18,
+        "files": 55
+      }
+    },
+    {
+      "id": 21,
+      "slug": "ptut-lms-attendance",
+      "name": "PTUT LMS + Attendance & Risk System",
+      "isFlagship": false,
+      "domain": "University & EdTech",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/21_ptut_lms_attendance.webp",
+      "pairedMockup": null,
+      "stack": [
+        "PHP MVC",
+        "MongoDB",
+        "Hybrid RAG",
+        "Mistral OCR",
+        "SMTP Warning Service"
+      ],
+      "stats": {
+        "nodes": 1161,
+        "links": 2140,
+        "communities": 86,
+        "files": 158
+      }
+    },
+    {
+      "id": 22,
+      "slug": "aica-erp",
+      "name": "AICA: AI Chartered Accountant",
+      "isFlagship": false,
+      "domain": "Desktop & ERP",
+      "status": "R&D Prototype",
+      "liveUrl": null,
+      "mockup": "assets/mockups/22_aica_erp.webp",
+      "pairedMockup": null,
+      "stack": [
+        "Tauri",
+        "React",
+        "FastAPI",
+        "SQLModel",
+        "ERPNext Adapter",
+        "Multi-LLM Router"
+      ],
+      "stats": {
+        "nodes": 988,
+        "links": 2252,
+        "communities": 35,
+        "files": 95
+      }
+    },
+    {
+      "id": 23,
+      "slug": "aquadrop",
+      "name": "AquaDrop",
+      "isFlagship": false,
+      "domain": "Web & Logistics",
+      "status": "Live",
+      "liveUrl": null,
+      "mockup": "assets/mockups/23_aquadrop.webp",
+      "pairedMockup": null,
+      "stack": [
+        "PHP",
+        "MySQL",
+        "AJAX Dispatch",
+        "4-Role Portals",
+        "Shell Deploy"
+      ],
+      "stats": {
+        "nodes": 157,
+        "links": 187,
+        "communities": 46,
+        "files": 46
+      }
+    }
+  ]
+}

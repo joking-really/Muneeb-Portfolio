@@ -6,3 +6,6 @@ Thumbs.db
 node_modules/
 shots*/
 muneeb.png
+public/
+.tmp/
+.vercel/

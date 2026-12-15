@@ -1,0 +1,11 @@
+{
+  "name": "muneeb-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "build": "node build.mjs",
+    "test": "node tests/check.mjs",
+    "enable-chat": "node optional/enable.mjs"
+  }
+}
