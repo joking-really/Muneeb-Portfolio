@@ -1204,7 +1204,7 @@ export function measureHeroViewportBox(container, viewportEl) {
 
   const bandH = Math.max(bottom - top, 72);
   // Nudge center slightly higher on narrow viewports so active reticles clear .atlas-inspector cleanly
-  const cy = isNarrow ? top + bandH * 0.44 : (top + bottom) * 0.5;
+  const cy = isNarrow && inspEl ? top + bandH * 0.44 : (top + bottom) * 0.5;
 
   return {
     left,
@@ -1248,11 +1248,16 @@ export function computeCameraPose(model, targetState, viewport) {
   const breatheEl = elapsed > 0 ? Math.cos(elapsed * 0.09) * 0.014 : 0;
 
   const radialBounds = rig.radialBounds || rig.spineBounds || rig.worldBounds;
-  const worldCenter = [isCompact ? 0 : -8.5, 0, 0];
+  const worldCenter = [radialBounds.center[0], 0, 0];
   const rawPeak = safeBox
     ? fitBoxInSafeRect(radialBounds, fov, aspect, width, height, safeBox, isCompact ? 0.90 : 0.92)
     : fitBoxDistance(radialBounds, fov, aspect, isCompact ? 0.88 : 0.90);
-  const peakDist = clamp(rawPeak * 0.92, 160, isCompact ? 340 : 216);
+  // Fit the outermost planets inside the available width, including portrait displays.
+  // Keep the original wide-screen scale, pitch and orbit controls.
+  const available = Math.max(safeBox?.width || width, width * 0.55);
+  const tanHalfFov = Math.tan(fov * Math.PI / 360);
+  const fitPlanets = (radialBounds.max[0] - radialBounds.min[0]) * 0.45 * height / (available * tanHalfFov) + 18;
+  const peakDist = Math.max(clamp(rawPeak * 0.92, 160, 216), Math.min(fitPlanets, 790));
 
   let lookTarget = [...worldCenter];
   let dist = peakDist;
@@ -1289,7 +1294,10 @@ export function computeCameraPose(model, targetState, viewport) {
     } else {
       lookTarget = [...proj.anchor];
       const solarR = Math.max(proj.solarRadius || 16, 13);
-      dist = clamp(fitRadiusDistance(solarR, fov, aspect, 0.78), 34, 58);
+      // Frame the whole orbit above a bottom sheet or between the two side panels.
+      const aperture = Math.max(180, Math.min(safeBox?.width || width, safeBox?.height || height));
+      const orbitDistance = solarR * height / (tanHalfFov * aperture * 0.94);
+      dist = Math.max(clamp(fitRadiusDistance(solarR, fov, aspect, 0.78), 34, 58), orbitDistance);
     }
     az = clamp(proj.anchor[0] * 0.002, -0.22, 0.22) + pointerX * 0.04 + userOrbitYaw + breatheAz;
     el = 0.14 + pointerY * 0.025 + userOrbitPitch + breatheEl;
@@ -2592,6 +2600,10 @@ function drawFloatingCanvasLabel(ctx, text, x, y, {
   ctx.shadowBlur = 8;
   ctx.shadowOffsetX = 0;
   ctx.shadowOffsetY = 1;
+  ctx.lineJoin = 'round';
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = 'rgba(1, 5, 15, 0.92)';
+  ctx.strokeText(text, x, y);
   ctx.fillStyle = isActive ? '#ffffff' : color;
   ctx.fillText(text, x, y);
 
@@ -2618,13 +2630,13 @@ function drawMonospacePill2D(ctx, sx, sy, text, accentHex, accentRgb, clip, plac
     [sx - pillW * 0.5, sy + 18],
   ];
 
-  let lx = candidates[0][0];
-  let ly = candidates[0][1];
+  let lx = clamp(candidates[0][0], clip.left, Math.max(clip.left, clip.right - pillW));
+  let ly = clamp(candidates[0][1], clip.top, Math.max(clip.top, clip.bottom - pillH));
   for (let i = 0; i < candidates.length; i += 1) {
     const cx = clamp(candidates[i][0], clip.left, Math.max(clip.left, clip.right - pillW));
     const cy = clamp(candidates[i][1], clip.top, Math.max(clip.top, clip.bottom - pillH));
     const box = { x0: cx, y0: cy, x1: cx + pillW, y1: cy + pillH };
-    if (!placedBoxes.some((b) => boxesOverlapPad(box, b, 6))) {
+    if (i === candidates.length - 1 || !placedBoxes.some((b) => boxesOverlapPad(box, b, 6))) {
       lx = cx;
       ly = cy;
       placedBoxes.push(box);
@@ -2700,7 +2712,7 @@ export function drawRadialUniverseOverlay2D(ctx, {
     const tw = ctx.measureText(coreLabel).width;
     const pw = tw + 12;
     const ph = 20;
-    const sunScreenOff = clamp(24 + (140 / Math.max(cameraDist, 28)) * 12, 26, 68);
+    const sunScreenOff = clamp(23 + 3 * basis.f * height / oPr.depth, 32, 110);
     const px = clamp(oPr.sx - pw * 0.5, clip.left, Math.max(clip.left, clip.right - pw));
     const py = clamp(oPr.sy - sunScreenOff, clip.top, Math.max(clip.top, clip.bottom - ph));
     drawFloatingCanvasLabel(ctx, coreLabel, px + pw * 0.5, py + ph * 0.52, {
@@ -2786,6 +2798,17 @@ export function drawRadialUniverseOverlay2D(ctx, {
   ctx.save();
   ctx.font = '500 11px "IBM Plex Sans", system-ui, sans-serif';
 
+  // Reserve projected disks before placing text. Each label can move around its
+  // own planet without covering a neighbor or the selected node's description.
+  const hubs = new Map();
+  for (const p of prioritized) {
+    if (revealProgress < p.planetRevealAt - 0.001) continue;
+    const pt = projectPoint(...p.anchor, basis);
+    if (!pt) continue;
+    const r = clamp(p.planetRadius * basis.f * height / (2 * pt.depth), 6, 160);
+    hubs.set(p, { ...pt, r });
+    placedBoxes.push({ x0: pt.sx - r, x1: pt.sx + r, y0: pt.sy - r, y1: pt.sy + r });
+  }
   let shown = 0;
   for (let i = 0; i < prioritized.length && shown < maxPlanetLabels; i += 1) {
     const proj = prioritized[i];
@@ -2793,17 +2816,26 @@ export function drawRadialUniverseOverlay2D(ctx, {
     if (activeGalaxy && activeGalaxy !== 'all' && proj.galaxy !== activeGalaxy) continue;
     if (targetPick && targetPick.kind === 'project' && targetPick.isHub && targetPick.project?.slug === proj.slug) continue;
 
-    const pr = projectPoint(proj.anchor[0], proj.anchor[1], proj.anchor[2], basis);
+    const pr = hubs.get(proj);
     if (!pr || pr.sx < clip.left + 14 || pr.sx > clip.right - 14 || pr.sy < clip.top + 18 || pr.sy > clip.bottom - 10) continue;
 
     const label = shortProjectLabel(proj);
     const tw = ctx.measureText(label).width;
     const pw = tw + 10;
     const ph = 18;
-    const px = clamp(pr.sx - pw * 0.5, clip.left, Math.max(clip.left, clip.right - pw));
-    const py = clamp(pr.sy - 21, clip.top, Math.max(clip.top, clip.bottom - ph));
-    const box = { x0: px, y0: py, x1: px + pw, y1: py + ph };
-    if (placedBoxes.some((b) => boxesOverlapPad(box, b, 5))) continue;
+    const gap = pr.r + 6;
+    const cx = pr.sx - pw / 2;
+    const cy = pr.sy - ph / 2;
+    let box;
+    for (const [x, y] of [[cx, pr.sy - gap - ph], [cx, pr.sy + gap], [pr.sx + gap, cy], [pr.sx - gap - pw, cy]]) {
+      const x0 = clamp(x, clip.left, Math.max(clip.left, clip.right - pw));
+      const candidate = { x0, y0: y, x1: x0 + pw, y1: y + ph };
+      if (y < clip.top || candidate.y1 > clip.bottom || placedBoxes.some(b => boxesOverlapPad(candidate,b,3))) continue;
+      box = candidate;
+      break;
+    }
+    if (!box) continue;
+    const { x0: px, y0: py } = box;
     placedBoxes.push(box);
 
     drawFloatingCanvasLabel(ctx, label, px + pw * 0.5, py + ph * 0.52, {
@@ -3169,7 +3201,7 @@ export function createFallbackAtlasSky({
     ctx.restore();
   }
 
-  function renderFrame(snap = false) {
+  function renderFrame(snap = false, dt = 1 / 60) {
     if (destroyed || !model) return true;
     if (width <= 1 || height <= 1) measure();
 
@@ -3194,7 +3226,7 @@ export function createFallbackAtlasSky({
     }
 
     const immediate = snap || reduced || !currentCam.initialized;
-    const t = immediate ? 1 : 0.085;
+    const t = immediate ? 1 : 1 - Math.pow(1 - 0.085, dt * 60);
     for (let i = 0; i < 3; i += 1) {
       currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], t);
       currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], t);
@@ -3551,7 +3583,7 @@ export function createFallbackAtlasSky({
       container.setAttribute('data-sc-verify-state', sig);
     }
 
-    if (typeof onRevealProgress === 'function' && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
+    if (typeof onRevealProgress === 'function' && revealProgress !== lastProgressEmit && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
       lastProgressEmit = revealProgress;
       onRevealProgress(revealStats);
     }
@@ -3601,7 +3633,7 @@ export function createFallbackAtlasSky({
       } else if (!isPaused && revealProgress < 1 && actState === 'universe') {
         revealProgress = Math.min(1, revealProgress + dt / TOUR_DURATION_SEC);
       }
-      renderFrame(false);
+      renderFrame(false, dt);
       rafId = window.requestAnimationFrame(tick);
     };
     rafId = window.requestAnimationFrame(tick);
@@ -3746,7 +3778,10 @@ export function createFallbackAtlasSky({
       mode: 'case-study',
       labels,
       onArrive: () => {
-        if (!destroyed && typeof onComplete === 'function') onComplete();
+        if (destroyed) return;
+        actState = 'universe';
+        if (typeof onActStateChange === 'function') onActStateChange('universe');
+        if (typeof onComplete === 'function') onComplete();
       },
     };
     if (typeof onActStateChange === 'function') onActStateChange('wormhole');
@@ -3849,12 +3884,28 @@ export function createFallbackAtlasSky({
     zoomBy(factor);
   }
 
+  let pinchDistance = 0;
+  const span = ([a,b]) => Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
   function onTouchStart(e) {
+    pinchDistance = 0;
+    if (actState === 'universe' && e.touches.length === 2) {
+      onWindowPointerUp();
+      draggedDist = 12;
+      pinchDistance = span(e.touches);
+      return;
+    }
     if (destroyed || isDormant || !model || !e.touches?.length) return;
     touchStartY = e.touches[0].clientY;
   }
 
   function onTouchMove(e) {
+    if (pinchDistance && actState === 'universe' && e.touches.length === 2) {
+      e.preventDefault();
+      const next = Math.max(1,span(e.touches));
+      zoomBy(pinchDistance / next);
+      pinchDistance = next;
+      return;
+    }
     if (destroyed || isDormant || !model || !e.touches?.length) return;
     if (actState === 'origin' && touchStartY !== null && touchStartY - e.touches[0].clientY >= 36) {
       e.preventDefault();
@@ -3866,7 +3917,7 @@ export function createFallbackAtlasSky({
   function onKeyDown(e) {
     if (destroyed || isDormant || !model || actState !== 'origin') return;
     const tag = e.target?.tagName || '';
-    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+    if (/^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(tag)) return;
     if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
       e.preventDefault();
       igniteBigBang();

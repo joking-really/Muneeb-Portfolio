@@ -1948,7 +1948,7 @@ export function mountAtlasHeroAndSky(options = {}) {
         currentCam.offsetY = 0;
         currentCam.initialized = true;
       } else {
-        const tCam = snap ? 1 : 0.065;
+        const tCam = snap ? 1 : 1 - Math.pow(1 - 0.065, dt * 60);
         for (let i = 0; i < 3; i += 1) {
           currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], tCam);
           currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], tCam);
@@ -1959,7 +1959,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       }
     } else if (pose) {
       const immediate = snap || !currentCam.initialized;
-      const t = immediate ? 1 : 0.135;
+      const t = immediate ? 1 : 1 - Math.pow(1 - 0.135, dt * 60);
       for (let i = 0; i < 3; i += 1) {
         currentCam.pos[i] = lerp(currentCam.pos[i], pose.pos[i], t);
         currentCam.target[i] = lerp(currentCam.target[i], pose.target[i], t);
@@ -2030,6 +2030,9 @@ export function mountAtlasHeroAndSky(options = {}) {
         const pPop = revealProgress >= pe.proj.planetRevealAt - 0.0005
           ? clamp((revealProgress - pe.proj.planetRevealAt) / 0.015, 0, 1)
           : 0;
+        // Keep orbit and spin time intact, skip draw calls until the first visible frame.
+        pe.group.visible = pPop > 0;
+        if (!pe.group.visible) continue;
         const ease = 1 - Math.pow(1 - pPop, 3);
         pe.group.scale.setScalar(Math.max(ease, 0.0001));
         const galDim = !activeGalaxyFilter || pe.proj.galaxy === activeGalaxyFilter ? 1.0 : 0.16;
@@ -2243,7 +2246,7 @@ export function mountAtlasHeroAndSky(options = {}) {
       container.setAttribute('data-sc-verify-state', sig);
     }
 
-    if (actState === 'universe' && typeof onRevealProgress === 'function' && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
+    if (actState === 'universe' && typeof onRevealProgress === 'function' && revealProgress !== lastProgressEmit && (Math.abs(revealProgress - lastProgressEmit) >= 0.002 || revealProgress === 1 || revealProgress === 0)) {
       lastProgressEmit = revealProgress;
       onRevealProgress(revealStats);
     }
@@ -2451,7 +2454,10 @@ export function mountAtlasHeroAndSky(options = {}) {
       duration: 0.60,
       mode: 'case-study',
       onArrive: () => {
-        if (!destroyed && typeof onComplete === 'function') onComplete();
+        if (destroyed) return;
+        actState = 'universe';
+        if (typeof onActStateChange === 'function') onActStateChange('universe');
+        if (typeof onComplete === 'function') onComplete();
       },
     });
     requestRender(false);
@@ -2568,7 +2574,16 @@ export function mountAtlasHeroAndSky(options = {}) {
     zoomBy(factor);
   }
 
+  let pinchDistance = 0;
+  const span = ([a,b]) => Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
   function onTouchStart(e) {
+    pinchDistance = 0;
+    if (actState === 'universe' && e.touches.length === 2) {
+      onWindowPointerUp();
+      draggedDist = 12;
+      pinchDistance = span(e.touches);
+      return;
+    }
     if (destroyed || isDormant || !model || !e.touches || !e.touches.length) return;
     const t = e.touches[0];
     touchStartY = t.clientY;
@@ -2581,6 +2596,13 @@ export function mountAtlasHeroAndSky(options = {}) {
   }
 
   function onTouchMove(e) {
+    if (pinchDistance && actState === 'universe' && e.touches.length === 2) {
+      e.preventDefault();
+      const next = Math.max(1,span(e.touches));
+      zoomBy(pinchDistance / next);
+      pinchDistance = next;
+      return;
+    }
     if (destroyed || isDormant || !model || !e.touches || !e.touches.length) return;
     if (actState === 'origin') {
       const t = e.touches[0];
@@ -2606,7 +2628,7 @@ export function mountAtlasHeroAndSky(options = {}) {
   function onKeyDown(e) {
     if (destroyed || isDormant || !model || actState !== 'origin') return;
     const tag = e.target && e.target.tagName ? e.target.tagName : '';
-    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+    if (/^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(tag)) return;
     if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
       e.preventDefault();
       igniteBigBang();

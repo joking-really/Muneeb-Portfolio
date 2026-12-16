@@ -1,3 +1,4 @@
+import { mountFinder } from './finder.js';
 import { mountAtlasHeroAndSky } from './atlas-canvas.js';
 
 const ACCENT_KEY_MAP = {
@@ -85,6 +86,18 @@ function createRightDrawer(onRequestClear, getAtlas) {
   const overviewEl = drawer?.querySelector('[data-drawer-overview]');
   const linksEl = drawer?.querySelector('[data-drawer-links]');
 
+  let catalogPromise;
+  let currentSlug;
+  const quickLink = drawer?.querySelector('[data-drawer-dossier]');
+  function syncLocation(project, star) {
+    const url = new URL(location.href);
+    if (project) url.searchParams.set('project', project.slug);
+    else url.searchParams.delete('project');
+    if (star?.id && star.kind !== 'repo') url.searchParams.set('node', star.id);
+    else url.searchParams.delete('node');
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+  }
+
   function isOpen() {
     return Boolean(drawer && !drawer.hidden);
   }
@@ -94,6 +107,7 @@ function createRightDrawer(onRequestClear, getAtlas) {
     drawer.hidden = true;
     drawer.setAttribute('aria-hidden', 'true');
     shell?.classList.remove('is-drawer-open');
+    if (notifyAtlas) syncLocation(null,null);
     if (notifyAtlas && typeof onRequestClear === 'function') {
       onRequestClear();
     }
@@ -155,6 +169,8 @@ function createRightDrawer(onRequestClear, getAtlas) {
     }
 
     const star = clickedStar || project.stars?.[0] || null;
+    currentSlug = project.slug;
+    syncLocation(project, star);
     const starKind = star?.kind || 'repo';
     if (nodeBox) {
       if (star && starKind !== 'repo') {
@@ -214,13 +230,27 @@ function createRightDrawer(onRequestClear, getAtlas) {
       if (project.narrative?.outcome) {
         appendParagraph(overviewEl, project.narrative.outcome, 'Outcome');
       }
+      // Keep the full public catalog off the portrait's initial download path.
+      if (!project.narrative) {
+        catalogPromise ??= fetch('/portfolio.json').then(response => response.json());
+        catalogPromise.then(({ projects }) => {
+          if (currentSlug !== project.slug || overviewEl.querySelector('h3')) return;
+          const story = projects.find(p => p.slug === currentSlug);
+          if (!story) return;
+          appendParagraph(overviewEl, story.problem, 'Problem');
+          appendParagraph(overviewEl, story.design, 'Architecture');
+          appendParagraph(overviewEl, story.outcome, 'Outcome');
+        }).catch(() => { catalogPromise = null; });
+      }
     }
 
     if (linksEl) {
       linksEl.textContent = '';
-      if (project.caseStudyUrl) {
-        const dossierLink = createLinkAnchor(project.caseStudyUrl, 'Dossier', true, false);
-        dossierLink.addEventListener('click', (event) => {
+      if (project.slug) {
+        const base = project.caseStudyUrl || '/work/' + project.slug + '/';
+        const target = star && star.kind !== 'repo' ? base + '?node=' + encodeURIComponent(star.id) + '#constellation-title' : base;
+        const dossierLink = createLinkAnchor(target, 'Dossier', true, false);
+        const openDossier = (event) => {
           const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
           const ctrl = typeof getAtlas === 'function' ? getAtlas() : null;
           if (
@@ -242,12 +272,18 @@ function createRightDrawer(onRequestClear, getAtlas) {
           ctrl.warpToCaseStudy(project.slug, () => {
             window.location.href = targetHref;
           });
-        });
+        };
+        dossierLink.addEventListener('click', openDossier);
+        if (quickLink) {
+          quickLink.href = target;
+          quickLink.hidden = false;
+          quickLink.onclick = openDossier;
+        }
         linksEl.appendChild(dossierLink);
       }
       const liveHref = override.landingPageUrl || project.liveUrl;
       if (liveHref) {
-        linksEl.appendChild(createLinkAnchor(liveHref, 'Live System', !project.caseStudyUrl, true));
+        linksEl.appendChild(createLinkAnchor(liveHref, project.status === 'Live' ? 'Live System' : 'Product site', false, true));
       }
       if (project.slug === 'guidelens' && links.guidelensDemo) {
         linksEl.appendChild(createLinkAnchor(links.guidelensDemo, 'Watch Demo', false, true));
@@ -273,6 +309,9 @@ function createRightDrawer(onRequestClear, getAtlas) {
   }
 
   function openCoreProfile(totals = {}) {
+    currentSlug = null;
+    if (quickLink) quickLink.hidden = true;
+    syncLocation(null,null);
     if (!drawer) return;
     drawer.setAttribute('data-accent-key', 'gold');
 
@@ -311,7 +350,7 @@ function createRightDrawer(onRequestClear, getAtlas) {
       );
       appendParagraph(
         overviewEl,
-        'Built twenty-three charted software codebases across omnichannel multi-tenant CRMs, sovereign university portals serving 100+ governed projects, and offline-first native Rust/Tauri desktop applications.',
+        'Built twenty-three projects across twenty-two codebases across omnichannel multi-tenant CRMs, sovereign university portals serving 100+ governed projects, and offline-first native Rust/Tauri desktop applications.',
         'Scope & Practice',
       );
       appendParagraph(
@@ -323,6 +362,7 @@ function createRightDrawer(onRequestClear, getAtlas) {
 
     if (linksEl) {
       linksEl.textContent = '';
+      linksEl.appendChild(createLinkAnchor('/about/', 'Background & résumé', true, false));
       if (links.axovion) linksEl.appendChild(createLinkAnchor(links.axovion, 'Axovion.io', true, true));
       if (links.workEmail) linksEl.appendChild(createLinkAnchor(`mailto:${links.workEmail}`, links.workEmail, false, false));
       if (links.email) linksEl.appendChild(createLinkAnchor(`mailto:${links.email}`, links.email, false, false));
@@ -622,8 +662,17 @@ function initSolarUniversePortfolio() {
     scrollCue?.classList.add('is-hidden');
   }
 
+  let finder;
+  function syncSidebarFocus() {
+    const origin = shell.classList.contains('is-origin');
+    if (sidebarEl) sidebarEl.inert = origin || shell.classList.contains('is-sidebar-collapsed');
+    if (expandBtn) expandBtn.inert = origin;
+  }
+  syncSidebarFocus();
+
   function setSidebarCollapsed(collapsed) {
     shell?.classList.toggle('is-sidebar-collapsed', collapsed);
+    syncSidebarFocus();
     if (sidebarEl) sidebarEl.setAttribute('aria-hidden', collapsed ? 'true' : 'false');
     collapseBtn?.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
     if (expandBtn) {
@@ -682,7 +731,7 @@ function initSolarUniversePortfolio() {
   });
 
   function updateTourPill(complete) {
-    if (!tourPill) return;
+    if (!tourPill || tourPill.dataset.tourState === (complete ? 'complete' : 'playing')) return;
     if (complete) {
       tourPill.textContent = 'Replay';
       tourPill.setAttribute('data-tour-state', 'complete');
@@ -702,6 +751,10 @@ function initSolarUniversePortfolio() {
       setCoreButtonActive(false);
       drawer.close(false);
       sidebarApi.collapseAll();
+      const url = new URL(location.href);
+      url.searchParams.delete('project');
+      url.searchParams.delete('node');
+      history.replaceState(history.state, '', url);
       sidebarApi.setSelected(null);
       updateTourPill(false);
       atlas?.replay?.();
@@ -724,11 +777,11 @@ function initSolarUniversePortfolio() {
       if (fallback) {
         fallback.setAttribute('data-atlas-mounted', 'true');
       }
-      sidebarApi = buildAccordionSidebar(treeEl, projects || [], {
-        onSelectProject: (proj) => {
+      const actions = {
+        onSelectProject: (proj, warp = true) => {
           hasUserSelection = true;
           setCoreButtonActive(false);
-          const res = atlas?.focusProject?.(proj.slug, { warp: true });
+          const res = atlas?.focusProject?.(proj.slug, { warp });
           if (res?.warping) {
             if (window.innerWidth < 768) setSidebarCollapsed(true);
             return;
@@ -739,10 +792,10 @@ function initSolarUniversePortfolio() {
           drawer.openProject(proj, hubStar);
           if (window.innerWidth < 768) setSidebarCollapsed(true);
         },
-        onSelectStar: (proj, star) => {
+        onSelectStar: (proj, star, warp = true) => {
           hasUserSelection = true;
           setCoreButtonActive(false);
-          const shouldWarp = focusedProjectSlug !== proj.slug;
+          const shouldWarp = warp && focusedProjectSlug !== proj.slug;
           const res = atlas?.focusNode?.(proj.slug, star.id, { warp: shouldWarp });
           if (res?.warping) {
             if (window.innerWidth < 768) setSidebarCollapsed(true);
@@ -753,7 +806,11 @@ function initSolarUniversePortfolio() {
           drawer.openProject(proj, star);
           if (window.innerWidth < 768) setSidebarCollapsed(true);
         },
-      });
+      };
+      sidebarApi = buildAccordionSidebar(treeEl, projects || [], actions);
+      finder?.abort();
+      finder = new AbortController();
+      mountFinder(projects, actions, atlas, finder.signal);
     },
     onActStateChange: (actState) => {
       if (actState === 'origin') {
@@ -768,6 +825,7 @@ function initSolarUniversePortfolio() {
       } else if (actState === 'wormhole') {
         drawer.close(false);
       }
+      syncSidebarFocus();
     },
     onRevealProgress: (stats) => {
       if (!stats) return;
@@ -798,7 +856,7 @@ function initSolarUniversePortfolio() {
       focusedProjectSlug = null;
       setCoreButtonActive(false);
       sidebarApi.setSelected(null);
-      drawer.close(false);
+      drawer.close(true);
     },
   });
 

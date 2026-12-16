@@ -4,15 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Muneeb Ur Rehman, The Systems Atlas</title>
-  <meta name="description" content="AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live as a 3D radial galaxy from twenty-three real codebases.">
+  <meta name="description" content="AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live as a 3D radial galaxy from 23 projects across 22 codebases.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='4' fill='%23060609'/%3E%3Ccircle cx='12' cy='12' r='7.5' stroke='%23f3efe6' stroke-opacity='0.45' stroke-width='1.25'/%3E%3Cpath d='M12 2.5V6M12 18V21.5M2.5 12H6M18 12H21.5' stroke='%23f3efe6' stroke-width='1.25' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%23f5c26b'/%3E%3C/svg%3E">
   <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" as="image" href="assets/muneeb.webp" crossorigin>
+  <link rel="preload" as="fetch" href="data/atlas-data.json" crossorigin>
+  <link rel="modulepreload" href="js/home.js">
+  <link rel="modulepreload" href="js/atlas-canvas.js">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Rethink+Sans:wght@500;700&display=swap">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/atlas.css">
+  <link rel="stylesheet" href="css/finder.css">
   <script src="site.config.js"></script>
   <!-- SEO:HEAD_START -->
   <link rel="canonical" href="https://muneebs-portfolio-alpha.vercel.app/">
@@ -591,6 +596,10 @@
       </div>
 
       <div id="universe-sidebar-body" class="universe-sidebar__body">
+        <div class="atlas-shortcuts">
+          <button type="button" data-find disabled aria-haspopup="dialog">Search <kbd>/</kbd></button>
+          <a href="/work/">All projects ↗</a>
+        </div>
         <button class="tree-core-btn" type="button" data-select-core aria-pressed="false">
           <span class="tree-core-btn__star" aria-hidden="true"></span>
           <span class="tree-core-btn__label">Muneeb Ur Rehman</span>
@@ -617,6 +626,7 @@
           <div class="universe-drawer__badges">
             <span class="status-badge status-badge--live" data-drawer-status>Live</span>
             <span class="universe-drawer__domain" data-drawer-domain>Axovion.io</span>
+            <a class="quick-dossier" data-drawer-dossier hidden>Open dossier ↗</a>
           </div>
           <h2 id="drawer-project-title" class="universe-drawer__title" data-drawer-title>Axovion CRM &amp; AI Orchestrator</h2>
         </div>
@@ -643,6 +653,19 @@
         <div class="universe-drawer__links" data-drawer-links></div>
       </div>
     </aside>
+
+    <div class="atlas-access">
+      <a href="/work/">Project index ↗</a>
+      <button type="button" data-find aria-label="Search the universe" title="Search the universe (/)" aria-haspopup="dialog" disabled>
+        <svg viewBox="0 0 20 20" height="16" width="16" aria-hidden="true" stroke="currentColor" stroke-width="1.6" fill="none"><circle cx="8" cy="8" r="5.8"/><path d="M12 12L18 18"/></svg>
+      </button>
+    </div>
+    <dialog id="atlas-finder" aria-labelledby="finder-title">
+      <form method="dialog"><label id="finder-title" for="find-node">Search the universe</label><button aria-label="Close search">Esc</button></form>
+      <input id="find-node" type="search" autocomplete="off" placeholder="Galaxy, technology, file or symbol" autofocus>
+      <output aria-live="polite"></output><ul></ul>
+      <a href="/work/">Browse the 23 project dossiers ↗</a>
+    </dialog>
 
     <!-- Overlay 3: Minimal Ghost Skip / Replay Pill -->
     <button class="universe-tour-pill" type="button" data-tour-pill data-tour-state="playing">Skip</button>
@@ -951,7 +974,7 @@
   </main>
 
   <div class="file-protocol-banner" role="status" data-file-notice hidden>
-    3D modules require a local web server: double-click START-PORTFOLIO.bat or open http://localhost:4524.
+    3D modules require a local web server: double-click START-PORTFOLIO.bat or open http://127.0.0.1:4537.
   </div>
   <script>
     if (window.location.protocol === 'file:') {

@@ -20,12 +20,13 @@ import { fileURLToPath } from "node:url";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const PORTFOLIO_DIR = path.resolve(__dirname, "..");
+const PORTFOLIO_DIR = path.resolve(__dirname, "../dist");
 
 const require = createRequire(import.meta.url);
 const SITE_CONFIG = require(path.join(PORTFOLIO_DIR, "site.config.js"));
 const atlasData = JSON.parse(fs.readFileSync(path.join(PORTFOLIO_DIR, "data", "atlas-data.json"), "utf8"));
 
+for (const p of atlasData.projects) p.caseStudyUrl = 'work/' + p.slug + '/';
 const BASE_URL = (SITE_CONFIG.links?.portfolioUrl || "https://muneebs-portfolio-alpha.vercel.app").replace(/\/+$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 
@@ -183,7 +184,7 @@ function buildLlmsTxt(skills, contacts) {
     lines.push("");
     if (p.stats) {
       lines.push(
-        `- Graphify Metrics: ${p.stats.nodes} nodes, ${p.stats.files} files, ${p.stats.communities} directories/communities, ${p.stats.links} dependency links`
+        `- Graphify Metrics: ${p.stats.nodes} nodes, ${p.stats.files} files, ${p.stats.communities} communities, ${p.stats.links} dependency links`
       );
     }
     if (Array.isArray(p.stack) && p.stack.length > 0) {
@@ -232,6 +233,7 @@ function buildRobotsTxt() {
 function buildSitemapXml() {
   const urls = [
     { loc: `${BASE_URL}/`, priority: "1.0", changefreq: "weekly" },
+    ...['work','business','education','hiring','ventures','about'].map(page=>({loc:BASE_URL+'/'+page+'/',priority:'0.8',changefreq:'weekly'})),
     { loc: `${BASE_URL}/llms.txt`, priority: "0.8", changefreq: "weekly" }
   ];
   for (const p of atlasData.projects || []) {
@@ -288,7 +290,7 @@ function buildJsonLd(skills) {
         jobTitle: cleanInline(id.headline || "Full-Stack AI & Desktop Product Builder"),
         description: cleanInline(id.subheadline || ""),
         url: `${BASE_URL}/`,
-        image: `${BASE_URL}/muneeb.png`,
+        image: `${BASE_URL}/assets/muneeb.webp`,
         email: l.email ? `mailto:${l.email}` : undefined,
         address: {
           "@type": "PostalAddress",
@@ -310,7 +312,7 @@ function buildJsonLd(skills) {
         name: "Muneeb Ur Rehman, The Systems Atlas",
         url: `${BASE_URL}/`,
         description:
-          "AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live as a 3D radial galaxy from twenty-three real codebases.",
+          "AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live as a 3D radial galaxy from 23 projects across 22 codebases.",
         author: { "@id": `${BASE_URL}/#person` }
       },
       {
@@ -330,8 +332,8 @@ function buildHeadSeoBlock(skills) {
   const id = SITE_CONFIG.identity || {};
   const title = "Muneeb Ur Rehman, The Systems Atlas";
   const desc =
-    "AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live as a 3D radial galaxy from twenty-three real codebases.";
-  const ogImage = `${BASE_URL}/muneeb.png`;
+    "AI agents, Rust desktop tools, and sovereign university platforms built by Muneeb Ur Rehman in Lahore, charted live as a 3D radial galaxy from 23 projects across 22 codebases.";
+  const ogImage = `${BASE_URL}/assets/muneeb.webp`;
   const jsonLd = buildJsonLd(skills);
 
   return [
@@ -382,7 +384,7 @@ function buildSemanticBodyBlock(skills, contacts) {
       if (landingUrl && landingUrl !== liveUrl) links.push(`<a href="${escapeHtml(landingUrl)}">Project Website</a>`);
       if (caseStudyUrl) links.push(`<a href="${escapeHtml(caseStudyUrl)}">Case Study</a>`);
       const statsLine = p.stats
-        ? `${p.stats.nodes} Graphify nodes, ${p.stats.files} source files, ${p.stats.communities} directories, ${p.stats.links} dependency links.`
+        ? `${p.stats.nodes} Graphify nodes, ${p.stats.files} source files, ${p.stats.communities} communities, ${p.stats.links} dependency links.`
         : "";
       const nar = p.narrative
         ? `<p>Role: ${escapeHtml(p.narrative.role)} (${escapeHtml(p.narrative.period)}). Problem: ${escapeHtml(
@@ -458,7 +460,7 @@ function updateCaseStudyPages() {
     if (!fs.existsSync(htmlPath)) continue;
     let html = fs.readFileSync(htmlPath, "utf8");
     const canonicalUrl = `${BASE_URL}/${p.caseStudyUrl.replace(/^\/+/, "")}`;
-    const ogImage = p.mockup ? `${BASE_URL}/${p.mockup.replace(/^\/+/, "")}` : `${BASE_URL}/muneeb.png`;
+    const ogImage = p.mockup ? `${BASE_URL}/${p.mockup.replace(/^\/+/, "")}` : `${BASE_URL}/assets/muneeb.webp`;
     const jsonLd = JSON.stringify(
       {
         "@context": "https://schema.org",

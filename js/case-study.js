@@ -8,8 +8,6 @@
  * - Hover, click, cycle, orbit, zoom, reset, and top-module focus synchronization
  */
 
-import { mountConstellationViewer } from './atlas-canvas.js';
-
 function initNavigation() {
   const nav = document.querySelector('[data-site-nav], .site-nav');
   const toggleBtn = document.querySelector('[data-mobile-nav-toggle], .site-nav__toggle');
@@ -123,7 +121,7 @@ function hydrateSiteConfig() {
 
 function formatStarMetrics(star, degree, granularity) {
   const linkLabel = `${degree} ${degree === 1 ? 'link' : 'links'}`;
-  if (granularity === 'symbols' || star.nodeCount === 1) {
+  if (star.kind === 'symbol' || granularity === 'symbols') {
     return degree > 0 ? `Symbol, ${linkLabel}` : 'Symbol node';
   }
   if (typeof star.nodeCount === 'number' && Number.isFinite(star.nodeCount) && star.nodeCount > 1) {
@@ -165,9 +163,17 @@ function initConstellation() {
     });
   };
 
+  const tools = document.querySelector('.node-tools');
+  const jump = tools?.querySelector('a');
+  const choices = tools?.querySelector('select');
+  const search = tools?.querySelector('input');
   const renderInspector = (star, stateLabel) => {
     if (!star) return;
     const starId = star.id != null ? String(star.id) : '';
+    if (jump && starId && !stateLabel.startsWith('Hovered')) {
+      jump.href = '/?' + new URLSearchParams({project: document.body.dataset.caseSlug, node: starId});
+      if (choices.value !== starId) choices.value = starId;
+    }
     const degree = degreeById.get(starId) || 0;
     const granularity = constellationData?.granularity || 'communities';
 
@@ -218,12 +224,14 @@ function initConstellation() {
 
   if (!detailUrl) return;
 
-  fetch(detailUrl)
+  Promise.all([
+    import('./atlas-canvas.js'),
+    fetch(detailUrl)
     .then((resp) => {
       if (!resp.ok) throw new Error(`Failed to fetch ${detailUrl}`);
       return resp.json();
-    })
-    .then((payload) => {
+    }),
+  ]).then(([{mountConstellationViewer}, payload]) => {
       constellationData = payload;
       const stars = Array.isArray(payload.stars) ? payload.stars : [];
       const edges = Array.isArray(payload.edges) ? payload.edges : [];
@@ -277,6 +285,35 @@ function initConstellation() {
           }
         },
       });
+
+      if (tools && stars.length) {
+        function select(id) {
+          const star = viewer.selectStar(id);
+          if (!star) return;
+          pinnedStar = star;
+          renderInspector(star, 'Selected ' + (kinds[star.kind]?.toLowerCase() || 'module'));
+        }
+        const kinds = {repo:'Repository',dir:'Directory',file:'File',symbol:'Symbol'};
+        function filter() {
+          const words = search.value.toLowerCase().trim().split(/s+/);
+          const results = stars.filter(s => {
+            const key = [s.label, s.file, s.dir, s.kind].join(' ').toLowerCase();
+            return words.every(w => key.includes(w));
+          });
+          choices.replaceChildren(new Option(results.length ? 'Select from ' + results.length + ' matches' : 'No matches', ''),
+            ...results.map(s => new Option([kinds[s.kind], s.label, s.kind === 'dir' ? null : s.file].filter(Boolean).join(' · '),s.id)));
+          choices.disabled = !results.length;
+        }
+        filter();
+        search.oninput = filter;
+        search.onkeydown = e => {
+          if (e.key === 'Enter' && !choices.disabled) select(choices.options[1].value);
+        };
+        choices.onchange = () => { if (choices.value) select(choices.value); };
+        tools.hidden = false;
+        const target = new URLSearchParams(location.search).get('node') || pinnedStar?.id;
+        if (target) Promise.resolve(viewer.ready).then(() => select(target));
+      }
 
       const posterEl = stage.querySelector('[data-atlas-poster]');
       if (posterEl && viewer?.ready) {
@@ -375,10 +412,9 @@ function initConstellation() {
 
       window.addEventListener(
         'pagehide',
-        () => {
-          viewer?.destroy();
+        (event) => {
+          if (!event.persisted) viewer?.destroy();
         },
-        { once: true },
       );
     })
     .catch(() => {

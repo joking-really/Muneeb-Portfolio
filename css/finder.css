@@ -1,0 +1,71 @@
+/* Keep the portrait and the galaxy stage edge to edge. */
+.atlas-access, .atlas-shortcuts {
+  display: flex;
+  align-items: center;
+  color: #f8f3e7;
+  font: 500 12px var(--font-body);
+}
+.atlas-access {
+  position: fixed;
+  z-index: 30;
+  bottom: 18px;
+  left: 18px;
+  background: rgba(6,9,18,.75);
+  border: 1px solid #ffffff3d;
+  border-radius: 22px;
+  backdrop-filter: blur(12px);
+  pointer-events: auto;
+}
+.universe-shell:not(.is-origin):not(.is-sidebar-collapsed) .atlas-access,
+.universe-shell.is-drawer-open .atlas-access { display: none; }
+.atlas-access a, .atlas-access button, .atlas-shortcuts a, .atlas-shortcuts button {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: inherit; color: inherit; cursor: pointer; text-decoration: none; padding: 0 13px;
+  background: transparent; border: 0; min-height: 34px;
+}
+.atlas-access button { padding-left: 10px; border-left: 1px solid #fff3; }
+.atlas-shortcuts { justify-content: space-between; padding: 0 3px; border-bottom: 1px solid #fff2; }
+.atlas-shortcuts a,.atlas-shortcuts button {padding: 0 9px; min-height: 36px;}
+.atlas-shortcuts kbd {font: 11px var(--font-outlier); border: 1px solid #fff4; padding: 0 4px; border-radius: 3px;}
+.atlas-access :is(button,a):hover,.atlas-shortcuts :is(button,a):hover,#atlas-finder a {color: #ffdb8b;}
+#atlas-finder {
+  color-scheme: dark; margin: auto; width: min(560px, 94vw); max-height: 90dvh;
+  padding: 20px; background: #090f1af7; color: #fff; font: 15px var(--font-body);
+  border: 1px solid #fff3; border-radius: 16px; pointer-events: auto;
+}
+#atlas-finder::backdrop { background:#01040ac2; }
+#atlas-finder form { display:flex; align-items:center; justify-content:space-between; margin-bottom: 14px; font-size:19px; }
+#atlas-finder button {background:transparent; color:inherit; font:inherit; text-align:left; border:0; cursor:pointer; padding:9px;}
+#atlas-finder form button {border:1px solid #fff4; border-radius:6px; font: 12px var(--font-outlier);}
+#atlas-finder input {display:block; width:100%; font-size:16px; color:#fff; background:#fff1; padding:12px; border:1px solid #ffffff30; border-radius:6px;}
+#atlas-finder :focus-visible {outline:2px solid #ffd166;outline-offset:-2px;}
+#atlas-finder output,#atlas-finder small { display:block; color:#b5c5d7; font:12px/1.5 var(--font-outlier); }
+#atlas-finder output {padding:14px 0 6px;}
+#atlas-finder ul { list-style:none; margin:0 0 12px; padding:0; max-height:45dvh; overflow:auto; overscroll-behavior:contain; }
+#atlas-finder li button {width:100%; border-bottom:1px solid #fff1; overflow-wrap:anywhere;}
+#atlas-finder li button:hover {background:#ffffff0d;}
+#atlas-finder li button::before {content:'';display:inline-block; width:7px;height:7px;border-radius:50%;background:var(--light);box-shadow:0 0 8px var(--light);margin-right:10px;}
+#atlas-finder small {margin-left:17px;}
+@media(max-width: 610px) {
+  .origin-scroll-cue {bottom: 72px;}
+  .atlas-access, .universe-tour-pill { bottom: max(15px,env(safe-area-inset-bottom)); }
+  .atlas-access a,.atlas-access button,.universe-tour-pill { min-height:40px; }
+}
+
+/* On phones keep the selected star in sight while the original drawer scrolls. */
+@media (max-width: 55.99rem) and (orientation: portrait) {
+  .universe-shell.is-drawer-open .universe-canvas-slot {bottom:49dvh;}
+  .universe-drawer {width:100%;top:51dvh;border-left:none;}
+  .universe-drawer__body {padding-bottom:max(24px,env(safe-area-inset-bottom));}
+  .universe-drawer__header {padding-block:10px;}
+  .universe-drawer__title {font-size:17px;}
+  .universe-shell.is-drawer-open .universe-tour-pill {bottom:calc(49dvh + 10px);}
+}
+@media (max-width: 55.99rem) and (orientation: landscape) {
+  .universe-shell.is-drawer-open .universe-canvas-slot {right: min(46%,var(--drawer-w));}
+  .universe-drawer {width:min(46%,var(--drawer-w));}
+  .universe-shell.is-drawer-open .universe-tour-pill {right:calc(min(46%,var(--drawer-w)) + 10px);}
+}
+
+.quick-dossier:not([hidden]) {color:#fff;font-size:12px;font-weight:500;text-underline-offset:3px;}
+.quick-dossier:hover {color:var(--rail-accent,#ffdb8b);}
