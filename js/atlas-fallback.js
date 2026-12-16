@@ -1290,7 +1290,10 @@ export function computeCameraPose(model, targetState, viewport) {
     const focusStar = focusStarId && proj.starById ? proj.starById.get(String(focusStarId)) : null;
     if (focusStar && focusStar.kind !== 'repo') {
       lookTarget = [focusStar.wx, focusStar.wy, focusStar.wz];
-      dist = focusStar.kind === 'dir' ? 28 : 22;
+      const availableWidth = safeBox?.width || width;
+      const availableHeight = safeBox?.height || height;
+      const scale = clamp(height / Math.min(availableWidth, availableHeight) * 0.85, 1, 2.1);
+      dist = (focusStar.kind === 'dir' ? 28 : 22) * scale;
     } else {
       lookTarget = [...proj.anchor];
       const solarR = Math.max(proj.solarRadius || 16, 13);

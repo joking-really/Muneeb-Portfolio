@@ -69,3 +69,7 @@
 
 .quick-dossier:not([hidden]) {color:#fff;font-size:12px;font-weight:500;text-underline-offset:3px;}
 .quick-dossier:hover {color:var(--rail-accent,#ffdb8b);}
+
+@media (min-width:48rem) {
+  .universe-shell:not(.is-origin):not(.is-sidebar-collapsed) .universe-canvas-slot {left:var(--sidebar-w);}
+}

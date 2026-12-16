@@ -686,7 +686,24 @@ function initSolarUniversePortfolio() {
   }
 
   collapseBtn?.addEventListener('click', () => setSidebarCollapsed(true));
-  expandBtn?.addEventListener('click', () => setSidebarCollapsed(false));
+  const compactPanels = window.matchMedia('(max-width: 63.99rem)');
+  let restoreTree = false;
+  function fitPanels() {
+    if (drawer.isOpen() && compactPanels.matches) {
+      if (!shell.classList.contains('is-sidebar-collapsed')) {
+        restoreTree = window.innerWidth >= 768;
+        setSidebarCollapsed(true);
+      }
+    } else if (restoreTree) {
+      restoreTree = false;
+      setSidebarCollapsed(window.innerWidth < 768);
+    }
+  }
+  compactPanels.addEventListener('change', fitPanels);
+  expandBtn?.addEventListener('click', () => {
+    if (compactPanels.matches && drawer.isOpen()) drawer.close(true);
+    setSidebarCollapsed(false);
+  });
 
   scrollCue?.addEventListener('click', () => {
     atlas?.igniteBigBang?.();
@@ -710,6 +727,7 @@ function initSolarUniversePortfolio() {
       focusedProjectSlug = null;
       setCoreButtonActive(false);
       sidebarApi.setSelected(null);
+      fitPanels();
       atlas?.clearSelection?.();
     },
     () => atlas,
@@ -728,6 +746,7 @@ function initSolarUniversePortfolio() {
     setCoreButtonActive(true);
     atlas?.focusCore?.();
     drawer.openCoreProfile(cachedTotals);
+    fitPanels();
   });
 
   function updateTourPill(complete) {
@@ -750,6 +769,7 @@ function initSolarUniversePortfolio() {
       focusedProjectSlug = null;
       setCoreButtonActive(false);
       drawer.close(false);
+      fitPanels();
       sidebarApi.collapseAll();
       const url = new URL(location.href);
       url.searchParams.delete('project');
@@ -790,7 +810,7 @@ function initSolarUniversePortfolio() {
           focusedProjectSlug = proj.slug;
           sidebarApi.setSelected(proj, hubStar);
           drawer.openProject(proj, hubStar);
-          if (window.innerWidth < 768) setSidebarCollapsed(true);
+          fitPanels();
         },
         onSelectStar: (proj, star, warp = true) => {
           hasUserSelection = true;
@@ -804,7 +824,7 @@ function initSolarUniversePortfolio() {
           focusedProjectSlug = proj.slug;
           sidebarApi.setSelected(proj, star);
           drawer.openProject(proj, star);
-          if (window.innerWidth < 768) setSidebarCollapsed(true);
+          fitPanels();
         },
       };
       sidebarApi = buildAccordionSidebar(treeEl, projects || [], actions);
@@ -843,6 +863,7 @@ function initSolarUniversePortfolio() {
       setCoreButtonActive(false);
       sidebarApi.setSelected(project, clickedStar);
       drawer.openProject(project, clickedStar);
+      fitPanels();
     },
     onSelectCore: () => {
       hasUserSelection = true;
@@ -850,6 +871,7 @@ function initSolarUniversePortfolio() {
       sidebarApi.setSelected(null);
       setCoreButtonActive(true);
       drawer.openCoreProfile(cachedTotals);
+      fitPanels();
     },
     onClearSelection: () => {
       hasUserSelection = false;
